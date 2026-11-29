@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PulsEdge Explained: RBI week</title>
+<!-- Seven 1080x1350 Instagram carousel slides in the PulsEdge look. Brand voice: descriptive explainer, no personal views, no buy/sell calls, no forecasts of our own. Smallest text 20px. Figures as of 29 Nov 2026. -->
+<style>
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:PlexMono;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:PlexMono;src:url(fonts/ibm-plex-mono-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Rupee;src:local("Inter Bold"),local("Inter-Bold"),local("Inter");unicode-range:U+20B9}
+@page{size:1080px 1350px;margin:0}
+:root{--bg:#09080e;--ink:#f6f5fb;--mute:#b9b5c8;--dim:#8c889b;--acc:#a58bff;--deep:#6c43f0;--green:#2ee6a0;--red:#ff4d5e;--amber:#ffc24d;--line:rgba(255,255,255,.12)}
+html,body{margin:0;background:var(--bg)}
+*{box-sizing:border-box}
+.s{width:1080px;height:1350px;padding:62px 80px 54px;background:var(--bg);color:var(--ink);font-family:Rupee,Plex,sans-serif;display:flex;flex-direction:column;position:relative;overflow:hidden;break-after:page;-webkit-font-smoothing:antialiased}
+.s>*{position:relative;z-index:1}
+.s>.bgl{position:absolute;inset:0;z-index:0}
+.grid{position:absolute;inset:0;z-index:0;opacity:.22;background:linear-gradient(#ffffff10 1px,transparent 1px) 0 0/90px 90px,linear-gradient(90deg,#ffffff10 1px,transparent 1px) 0 0/90px 90px;-webkit-mask-image:radial-gradient(80% 60% at 50% 45%,#000 30%,transparent 85%)}
+.top{display:flex;justify-content:space-between;align-items:center;font:600 22px/1 PlexMono,monospace;letter-spacing:.18em}
+.top .b{display:flex;align-items:center;gap:14px}
+.top .b i{width:16px;height:16px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 6px #a58bff33,0 0 22px var(--acc)}
+.top .b span{color:var(--mute);letter-spacing:.14em}
+.top .pg{color:var(--dim);letter-spacing:.08em}
+.tag{align-self:flex-start;margin-top:40px;display:inline-flex;align-items:center;gap:12px;font:600 22px/1 PlexMono,monospace;letter-spacing:.12em;padding:12px 18px;border-radius:10px}
+.tag.g{background:var(--green);color:#03140d}.tag.r{background:var(--red);color:#2a0007}.tag.a{background:var(--amber);color:#2a1d00}.tag.p{background:var(--acc);color:#150c33}
+.h{margin:22px 0 0;font-weight:700;font-size:68px;line-height:1.04;letter-spacing:-.025em}
+.sub{margin:16px 0 0;font-size:30px;line-height:1.4;color:var(--mute);font-weight:500}
+.mid{flex:1 1 auto;display:flex;flex-direction:column;justify-content:center;padding:26px 0 18px}
+.card{background:rgba(255,255,255,.04);border:1.5px solid var(--line);border-radius:20px}
+.mono{font-family:Rupee,PlexMono,monospace}
+.lbl{font:600 20px/1.2 PlexMono,monospace;letter-spacing:.14em;color:var(--dim)}
+.big{font-weight:700;letter-spacing:-.035em;line-height:.95}
+.src{font-size:20px;line-height:1.42;color:var(--dim);margin:14px 0 18px}
+.foot{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-size:20px;color:var(--dim)}
+.foot b{color:var(--ink);font-weight:600}
+.g{color:var(--green)}.r{color:var(--red)}.a{color:var(--amber)}.p{color:var(--acc)}
+.chip{display:inline-block;font:600 20px/1 PlexMono,monospace;letter-spacing:.04em;padding:8px 12px;border-radius:8px;white-space:nowrap}
+.chip.r{background:rgba(255,77,94,.14);color:#ff8a95;border:1px solid rgba(255,77,94,.45)}
+.chip.n{background:rgba(165,139,255,.14);color:#c9b8ff;border:1px solid rgba(165,139,255,.45)}
+.tv{display:grid;grid-template-columns:248px 156px 226px 1fr;align-items:center}
+.tv>div{padding:20px 0;border-bottom:1px solid var(--line)}
+.row3>div{display:grid;grid-template-columns:230px 1fr;align-items:center;gap:20px;padding:26px 30px}
+.step{display:flex;align-items:center;gap:24px}
+.step .n{width:52px;height:52px;flex:0 0 auto;border-radius:26px;border:2px solid var(--acc);display:flex;align-items:center;justify-content:center;font:600 20px/1 PlexMono,monospace;color:var(--acc);background:var(--bg)}
+.dl{display:grid;grid-template-columns:200px 1fr;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.dl .d{font:600 22px/1.2 PlexMono,monospace;letter-spacing:.06em;color:var(--green)}
+.dl .e{font-size:28px;font-weight:600}
+</style>
+</head>
+<body>
+<!-- 1 · COVER -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(60% 40% at 85% 12%,#6c43f066,transparent 70%),radial-gradient(70% 45% at 10% 75%,#ffc24d26,transparent 70%),linear-gradient(170deg,#120c26 0%,#09080e 55%,#140f05 100%)"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· EXPLAINED</span></div><div class="pg">01/07</div></div>
+  <div class="mid">
+    <div class="tag a" style="margin-top:0">● RBI WEEK · 2–4 DEC 2026</div>
+    <div class="big a" style="margin-top:26px;font-size:190px;text-shadow:0 0 70px rgba(255,194,77,.3)">Fri, 10 AM</div>
+    <h1 class="h" style="font-size:86px;margin-top:26px">The RBI decides<br>your loan rate.</h1>
+    <p class="sub" style="font-size:34px;margin-top:20px">What's on the table, what it means for an EMI, and what to watch beyond the headline number.</p>
+    <div style="align-self:flex-start;margin-top:44px;display:inline-flex;align-items:center;gap:16px;background:var(--ink);color:var(--bg);font-weight:700;font-size:36px;border-radius:999px;padding:24px 40px;box-shadow:0 20px 60px -10px #ffc24d66">What to watch <span style="font-size:34px">→</span></div>
+  </div>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 2 · WHERE WE ARE -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(60% 40% at 90% 5%,#6c43f04d,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· EXPLAINED</span></div><div class="pg">02/07</div></div>
+  <div class="tag p">WHERE WE ARE</div>
+  <h2 class="h">Rates are already going up.</h2>
+  <div class="mid">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+      <div class="card" style="padding:26px 28px"><div class="lbl">REPO RATE</div><div class="big" style="font-size:84px;margin-top:14px">5.50%</div><div style="margin-top:14px;font-size:25px;line-height:1.38;color:var(--mute)">Raised 0.25% on 7 Oct, the <b style="color:var(--ink)">first hike since Feb 2023</b></div></div>
+      <div class="card" style="padding:26px 28px"><div class="lbl">INFLATION · OCT</div><div class="big r" style="font-size:84px;margin-top:14px">6.09%</div><div style="margin-top:14px;font-size:25px;line-height:1.38;color:var(--mute)">Above the top of the RBI's <b style="color:var(--ink)">2–6% comfort band</b></div></div>
+    </div>
+    <div class="lbl" style="margin-top:44px">INFLATION AGAINST THE RBI'S BAND</div>
+    <!-- 0–8% across 920px: 2% = 230px, 6% = 690px, 6.09% = 700px -->
+    <div role="img" aria-label="India's retail inflation was 6.09% in October, just above the RBI's 2 to 6 percent tolerance band" style="position:relative;margin-top:22px;height:150px">
+      <div style="position:absolute;left:0;right:0;top:54px;height:30px;border-radius:15px;background:rgba(255,255,255,.08)"></div>
+      <div style="position:absolute;left:230px;width:460px;top:54px;height:30px;background:rgba(46,230,160,.28);border-left:2px solid var(--green);border-right:2px solid var(--green)"></div>
+      <div style="position:absolute;left:330px;top:10px;font:600 22px/1 PlexMono,monospace;color:var(--green);letter-spacing:.06em">COMFORT BAND 2–6%</div>
+      <div style="position:absolute;left:697px;top:40px;width:6px;height:58px;border-radius:3px;background:var(--red);box-shadow:0 0 20px var(--red)"></div>
+      <div style="position:absolute;left:640px;top:108px;font:700 26px/1 PlexMono,monospace;color:var(--red)">6.09%</div>
+      <div style="position:absolute;left:0;top:108px;font:500 22px/1 PlexMono,monospace;color:var(--dim)">0%</div>
+      <div style="position:absolute;right:0;top:108px;font:500 22px/1 PlexMono,monospace;color:var(--dim)">8%</div>
+    </div>
+    <div class="card" style="margin-top:30px;padding:22px 28px;display:flex;align-items:center;gap:22px"><span class="chip n">STANCE</span><span style="font-size:27px;font-weight:600">"Calibrated tightening", set in October on a 4–2 vote</span></div>
+  </div>
+  <p class="src">Sources: RBI policy statement and minutes (Oct 2026), MoSPI CPI (12 Nov 2026), via press.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 3 · WHAT'S EXPECTED -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(60% 40% at 85% 10%,#6c43f04d,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· EXPLAINED</span></div><div class="pg">03/07</div></div>
+  <div class="tag a">WHAT'S EXPECTED</div>
+  <h2 class="h">Most economists expect another 0.25%.</h2>
+  <div class="mid">
+    <div style="display:flex;align-items:flex-end;gap:24px"><div class="big a" style="font-size:150px">56</div><div style="font-size:40px;font-weight:700;padding-bottom:12px">of 61 <span style="color:var(--mute);font-weight:500">economists</span></div></div>
+    <div style="margin-top:12px;font-size:28px;line-height:1.38;color:var(--mute)">in a Reuters poll expect a hike to <b style="color:var(--ink)">5.75%</b> on Friday.</div>
+    <div id="dots" role="img" aria-label="56 of 61 economists, shown as dots, expect a hike" style="margin-top:30px;display:grid;grid-template-columns:repeat(16,1fr);gap:12px;width:920px"></div>
+    <div class="card" style="margin-top:34px;padding:24px 28px"><div style="font-size:28px;line-height:1.38;font-weight:600">34 of 46 also expect <span class="a">another hike in February</span>, to 6%.</div></div>
+    <div class="card" style="margin-top:16px;padding:24px 28px;border-color:rgba(165,139,255,.5);background:rgba(108,67,240,.12)"><div class="lbl" style="color:var(--acc)">WHY THAT MATTERS</div><div style="margin-top:10px;font-size:28px;line-height:1.36;font-weight:600">When a move is this widely expected, markets react more to the RBI's words than to the number.</div></div>
+  </div>
+  <p class="src">Source: Reuters poll of economists, 13–20 Nov 2026, via press. A poll, not a PulsEdge forecast.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 4 · WHAT IT MEANS FOR AN EMI -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(60% 40% at 10% 10%,#2ee6a01f,transparent 70%),radial-gradient(60% 40% at 90% 90%,#6c43f04d,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· EXPLAINED</span></div><div class="pg">04/07</div></div>
+  <div class="tag g">YOUR MONEY</div>
+  <h2 class="h">What 0.25% does to an EMI.</h2>
+  <div class="mid">
+    <div class="lbl">EXAMPLE · ₹50 LAKH · 20 YEARS</div>
+    <div style="margin-top:18px;display:grid;grid-template-columns:1fr 70px 1fr;align-items:center">
+      <div class="card" style="padding:26px 28px"><div class="lbl">AT 8.50%</div><div class="big mono" style="font-size:66px;margin-top:12px">₹43,391</div><div style="margin-top:10px;font-size:24px;color:var(--mute)">EMI a month</div></div>
+      <div style="text-align:center;font-size:48px;color:var(--amber);font-weight:700">→</div>
+      <div class="card" style="padding:26px 28px;border-color:rgba(255,194,77,.5)"><div class="lbl" style="color:var(--amber)">AT 8.75%</div><div class="big mono" style="font-size:66px;margin-top:12px">₹44,186</div><div style="margin-top:10px;font-size:24px;color:var(--mute)">EMI a month</div></div>
+    </div>
+    <div style="margin-top:30px;display:flex;align-items:baseline;gap:20px"><div class="big a" style="font-size:92px">+₹794</div><div style="font-size:30px;font-weight:600;color:var(--mute)">a month, ~₹1.9 lakh over the full term</div></div>
+    <div style="margin-top:34px;border-top:1px solid rgba(255,255,255,.3)">
+      <div class="dl" style="grid-template-columns:260px 1fr"><div class="d">REPO-LINKED</div><div class="e" style="font-size:26px">Changes at your bank's next reset date</div></div>
+      <div class="dl" style="grid-template-columns:260px 1fr"><div class="d">FIXED-RATE</div><div class="e" style="font-size:26px">Doesn't change until the fixed period ends</div></div>
+      <div class="dl" style="grid-template-columns:260px 1fr"><div class="d">FIXED DEPOSITS</div><div class="e" style="font-size:26px">Rates often rise too, usually with a lag</div></div>
+    </div>
+  </div>
+  <p class="src">Illustration only: standard EMI formula, assuming the bank passes on the full 0.25%. Your rate, spread and reset date will differ.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 5 · BEYOND THE NUMBER -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(60% 40% at 85% 15%,#6c43f052,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· EXPLAINED</span></div><div class="pg">05/07</div></div>
+  <div class="tag p">BEYOND THE NUMBER</div>
+  <h2 class="h">Watch the words too.</h2>
+  <div class="mid">
+    <div style="position:relative">
+      <div style="position:absolute;left:25px;top:30px;bottom:30px;width:2px;background:rgba(165,139,255,.4)"></div>
+      <div style="display:flex;flex-direction:column;gap:34px;position:relative">
+        <div class="step"><div class="n">01</div><div><div style="font-size:31px;font-weight:700">The stance</div><div style="margin-top:6px;font-size:25px;color:var(--mute)">Still "calibrated tightening", or softer?</div></div></div>
+        <div class="step"><div class="n">02</div><div><div style="font-size:31px;font-weight:700">The inflation forecast</div><div style="margin-top:6px;font-size:25px;color:var(--mute)">Raised again, or held where it was?</div></div></div>
+        <div class="step"><div class="n">03</div><div><div style="font-size:31px;font-weight:700">The vote</div><div style="margin-top:6px;font-size:25px;color:var(--mute)">Unanimous, or members split?</div></div></div>
+        <div class="step"><div class="n">04</div><div><div style="font-size:31px;font-weight:700">The rupee and liquidity</div><div style="margin-top:6px;font-size:25px;color:var(--mute)">Any steps to steady the currency or cash in banks?</div></div></div>
+      </div>
+    </div>
+    <div class="lbl" style="margin-top:46px">SECTORS THAT USUALLY REACT</div>
+    <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:12px"><span class="chip n">BANKS</span><span class="chip n">NBFCs</span><span class="chip n">HOUSING FINANCE</span><span class="chip n">REAL ESTATE</span><span class="chip n">AUTOS</span></div>
+  </div>
+  <p class="src">What markets typically read in an RBI policy. A checklist, not a prediction.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 6 · THE WEEK -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(60% 40% at 85% 10%,#6c43f04d,transparent 70%),radial-gradient(60% 40% at 10% 90%,#ffc24d1a,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· EXPLAINED</span></div><div class="pg">06/07</div></div>
+  <div class="tag g">SAVE THIS</div>
+  <h2 class="h">The week, day by day.</h2>
+  <div class="mid">
+    <div style="border-top:1px solid rgba(255,255,255,.3)">
+      <div class="dl" style="grid-template-columns:220px 1fr"><div class="d">MON 30 NOV</div><div class="e">India GDP, Jul–Sep quarter<div style="font-size:23px;font-weight:500;color:var(--mute);margin-top:6px">Poll median 7.6%; last quarter 7.8%</div></div></div>
+      <div class="dl" style="grid-template-columns:220px 1fr"><div class="d">WED 2 DEC</div><div class="e">RBI's rate-setting committee meets</div></div>
+      <div class="dl" style="grid-template-columns:220px 1fr"><div class="d a" style="color:var(--amber)">FRI 4 DEC</div><div class="e" style="color:var(--amber)">10:00 · RBI decision and statement</div></div>
+      <div class="dl" style="grid-template-columns:220px 1fr"><div class="d">FRI 4 DEC</div><div class="e">Evening · US jobs report, November</div></div>
+      <div class="dl" style="grid-template-columns:220px 1fr"><div class="d">THU 10 DEC</div><div class="e">00:30 · US Fed decision</div></div>
+    </div>
+    <div class="card" style="margin-top:36px;padding:26px 30px;border-color:rgba(165,139,255,.5);background:rgba(108,67,240,.12)">
+      <div class="lbl" style="color:var(--acc)">THE SHORT VERSION</div>
+      <div style="margin-top:10px;font-size:32px;line-height:1.3;font-weight:700">A hike is widely expected. The stance and the inflation forecast are what move markets.</div>
+    </div>
+  </div>
+  <p class="src">Dates: RBI, MoSPI and US Fed calendars via press, as of 29 Nov 2026. Times IST.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 7 · CTA -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(70% 50% at 50% 40%,#6c43f055,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· EXPLAINED</span></div><div class="pg">07/07</div></div>
+  <div class="mid" style="align-items:flex-start">
+    <div class="tag p" style="margin-top:0">FRIDAY</div>
+    <h2 class="h" style="font-size:84px;margin-top:26px">We'll explain the decision in 30 seconds.</h2>
+    <p class="sub" style="font-size:32px;margin-top:22px">What changed, what it means for loans and deposits, and what the RBI said about next time.</p>
+    <div style="margin-top:44px;display:inline-flex;align-items:center;gap:14px;background:var(--ink);color:var(--bg);font-weight:700;font-size:32px;border-radius:999px;padding:22px 38px">Follow @pulsedge.in · market news, sorted</div>
+    <div style="margin-top:22px;font-size:26px;color:var(--mute)">Save this post to check the list on Friday.</div>
+  </div>
+  <p class="src">For information and education only. Not investment advice or a recommendation to buy or sell any security. Figures as of 29 Nov 2026; poll figures are third-party expectations, not PulsEdge forecasts. Investments in securities markets are subject to market risks.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<script>
+(function(){var d=document.getElementById('dots');if(!d)return;for(var i=0;i<61;i++){var e=document.createElement('div');e.style.cssText='height:40px;border-radius:50%;width:40px;'+(i<56?'background:#ffc24d;box-shadow:0 0 14px #ffc24d55':'border:2px solid rgba(255,255,255,.35)');d.appendChild(e);}})();
+</script>
+</body></html>
