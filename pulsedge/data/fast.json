@@ -1,7 +1,66 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-11-30T10:55:20+05:30",
+ "updated": "2026-11-30T10:57:49+05:30",
  "items": [
+  {
+   "id": "c1ed8715b015d2a1",
+   "time": "2026-11-30T10:54:28+05:30",
+   "headline": "Should you buy Tata Steel, APL Apollo Tubes shares? Stocks jump ahead of important board meeting amid SEBI review news",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/should-you-buy-tata-steel-apl-apollo-tubes-shares-stocks-jump-ahead-of-important-board-meeting-amid-sebi-review-news-11796013214382.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "TATASTEEL",
+     "direction": "up"
+    },
+    {
+     "symbol": "APLAPOLLO",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Metals",
+    "Steel"
+   ],
+   "impact": 60,
+   "confidence": 70,
+   "category": "M&A/Corporate Action",
+   "action": "Watch for regulatory updates or board meeting outcomes before assuming the rally continues.",
+   "reason": [
+    "Stocks are rising due to anticipation of a board meeting regarding the Tata Steel-APL Apollo deal.",
+    "SEBI review news adds uncertainty, making the current price movement speculative."
+   ],
+   "risks": [
+    "Regulatory rejection or delays could cause a sharp price correction.",
+    "The rally is already extended, increasing the risk of a pullback."
+   ],
+   "plain": "Two steel companies' shares are rising because investors expect a major business deal to be approved soon.",
+   "why": "The price is moving on hope, not confirmed facts. If the deal fails, the price could drop quickly.",
+   "check": "Look for official announcements from the companies or the regulator regarding the deal status.",
+   "original": "Tata Steel-APL Apollo deal: Tata Steel shares exteded the rally for third day in a row, whereas APL Apollo Tubes share price ascended 5% during the early morning session",
+   "latency": 201.7,
+   "lane": "fast",
+   "quotes": {
+    "TATASTEEL": {
+     "px": 164.79,
+     "prev": 163.94,
+     "move": 0.52,
+     "at": "2026-11-30T10:57:49+05:30",
+     "delay": 900
+    },
+    "APLAPOLLO": {
+     "px": 1575.5,
+     "prev": 1509.5,
+     "move": 4.37,
+     "at": "2026-11-30T10:57:49+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "d9bdc15edcec35be",
    "time": "2026-11-30T10:52:57+05:30",
@@ -2444,33 +2503,6 @@
    "why": "No new information affecting listed companies; can be skipped.",
    "check": "",
    "original": "Nippon Life India Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Nippon India Mutual Fund - Nippon India Nifty India Manufacturing ETF as on November 27, 2026 is Rs. 160.8539. |SUBJECT: Declaration of NAV",
-   "latency": 472.1,
-   "lane": "fast"
-  },
-  {
-   "id": "4557b9fc98eab32c",
-   "time": "2026-11-30T09:47:00+05:30",
-   "headline": "Nippon India Mutual Fund-Nippon India Nifty 1D Rate Liquid ETF-Growth",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "macro",
-   "action": "",
-   "reason": [
-    "Routine NAV disclosure."
-   ],
-   "risks": [],
-   "plain": "The fund manager reported the latest net asset value of the ETF.",
-   "why": "No new information affecting listed companies; can be skipped.",
-   "check": "",
-   "original": "Nippon Life India Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Nippon India Mutual Fund-Nippon India Nifty 1D Rate Liquid ETF-Growth as on November 27, 2026 is Rs. 1066.2771. |SUBJECT: Declaration of NAV",
    "latency": 472.1,
    "lane": "fast"
   }
