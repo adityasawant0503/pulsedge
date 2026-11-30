@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-11-30T12:11:51+05:30",
+ "updated": "2026-11-30T12:12:22+05:30",
  "items": [
   {
    "id": "f4e479111c1aa800",
@@ -60,6 +60,43 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "dd3e2594b2905784",
+   "time": "2026-11-30T12:07:38+05:30",
+   "headline": "National Aluminium Company Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/bharatsahu_30112026120641_SELETTER.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "NATIONALUM",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Metals"
+   ],
+   "impact": 10,
+   "confidence": 60,
+   "category": "Regulatory",
+   "action": "Check if the fine amount is material relative to the company's quarterly profit.",
+   "reason": [
+    "Exchange fines are typically small and administrative.",
+    "No immediate operational impact on production or sales."
+   ],
+   "risks": [
+    "Reputational risk if the fine relates to serious compliance failure."
+   ],
+   "plain": "The company was fined by the stock exchanges for a minor rule violation.",
+   "why": "These fines are usually small and do not change the company's business or profits.",
+   "check": "Look at the company's latest earnings to see if the fine is tiny compared to its profit.",
+   "original": "National Aluminium Company Limited has informed the Exchange about Imposition of fine by BSE and NSE. |SUBJECT: General Updates",
+   "latency": 285.0,
+   "lane": "fast"
   },
   {
    "id": "d5824b262494805d",
@@ -2598,37 +2635,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "4b082b43da6d1afb",
-   "time": "2026-11-30T11:18:33+05:30",
-   "headline": "Jindal Drilling And Industries Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_PARA_B_2480_WebXMLFile_20261130_111832038.xml",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [],
-   "sectors": [
-    "Energy"
-   ],
-   "impact": 45,
-   "confidence": 60,
-   "category": "company",
-   "action": "Watch for order execution details and revenue guidance updates",
-   "reason": [
-    "Company reported receiving new contracts, indicating potential revenue boost"
-   ],
-   "risks": [
-    "Order size and timing uncertain; execution risk"
-   ],
-   "plain": "Jindal Drilling says it has received new contracts.",
-   "why": "New contracts could increase future earnings, but details are unclear.",
-   "check": "Look for the company's next earnings release or order fulfillment updates.",
-   "original": "Jindal Drilling & Industries Limited has informed the Exchange about Bagging/Receiving of orders/contracts (Sub-para 4-Para B) |SUBJECT: Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
-   "latency": 107.0,
-   "lane": "fast"
   }
  ]
 }
