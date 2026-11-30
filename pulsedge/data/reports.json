@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-11-30T09:01+05:30",
+ "updated": "2026-11-30T09:15+05:30",
  "nifty50": {
   "updated": "2026-11-26",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "Oil prices fell as Middle East exports increased, despite a third tanker hitting a mine in the Strait of Hormuz. OPEC+ members met but did not announce new production plans for 2027, leaving supply uncertainty. Indian cement makers expect stronger growth from housing and infrastructure projects. Siemens Energy sees higher sales from power transmission investments in India and abroad.",
+  "summary": "Oil prices fell as Middle East exports increased, despite a third tanker hitting a mine in the Strait of Hormuz. OPEC+ members met but did not announce new production targets for 2027, leaving supply plans unclear. In India, Nava Limited restarted its 150-megawatt power plant, which could boost its income. Cement companies expect stronger growth in the second half of the year due to increased housing and infrastructure activity.",
   "themes": [
-   "Oil supply uncertainty from OPEC+ silence and shipping disruptions",
-   "Infrastructure and construction activity boosting cement and energy sector expectations",
-   "Mixed sector performance with metals strong and IT weak"
+   "Oil supply uncertainty from Middle East shipping risks and OPEC+ silence",
+   "Infrastructure and power sector activity driving company earnings",
+   "Mixed market sentiment with foreign investors slightly reducing long positions"
   ],
   "watch": [
-   "Potential oil price spikes if OPEC+ unexpectedly cuts production",
-   "Cement company margins if raw material prices rise",
-   "Siemens Energy project execution and regulatory approvals"
+   "Further developments in the Strait of Hormuz that could affect oil shipping",
+   "Cement companies' actual sales results as construction projects progress",
+   "Whether Nava Limited's plant restart leads to immediate financial improvements"
   ],
   "date": "2026-11-30",
-  "basis": "c37cf3e5e005",
-  "updated": "2026-11-30T08:20+05:30",
+  "basis": "e1c03ada9d40",
+  "updated": "2026-11-30T09:15+05:30",
   "model": "qwen/qwen3.8-27b",
-  "items": 6
+  "items": 9
  },
  "stocks": {
   "GRAPHITE": {
@@ -283,6 +283,22 @@
    "updated": "2026-11-30T08:20+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "INFY": {
+   "summary": "Infosys shares recently closed below a key long-term price average, a sign that the long-term upward trend may be weakening. This happened alongside a sharp drop in the broader Indian stock market, where tech stocks like Infosys led the losses.",
+   "why": "For a shareholder, these signals suggest the stock's recent momentum has slowed, which can make the share price more volatile in the near term.",
+   "upside": "The stock could recover if strong fundamental news emerges, which can sometimes override negative technical signals.",
+   "downside": "The long-term trend may continue to weaken if global risk-off sentiment persists, dragging the share price lower.",
+   "watch": [
+    "Whether the stock stays below its 200-day moving average.",
+    "How the broader IT sector performs in the coming sessions.",
+    "Any new company-specific news that might change the trend."
+   ],
+   "about": "Infosys is a major Indian information technology company and one of the 50 largest listed companies in India.",
+   "basis": "a2c16364a511",
+   "items": 2,
+   "updated": "2026-11-30T09:15+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "TCS": {
    "summary": "TCS shares are in focus as the Tata Sons board meeting may affect ownership or leadership, and a recent market sell‑off pulled the stock down along with other tech names. The IT sector index fell 1.9% in the last session but has risen 6% over the past five sessions.",
    "why": "Shareholders watch board outcomes because they can change control or strategy, and broader market risk‑off sentiment can move the stock regardless of company‑specific news.",
@@ -346,22 +362,6 @@
    "items": 2,
    "updated": "2026-11-30T08:30+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "INFY": {
-   "summary": "Infosys shares fell as the broader market dropped sharply, with tech stocks leading the losses. The IT sector index was down 1.9% in the last session but has risen 6.0% over the past five sessions.",
-   "why": "Share owners see the stock move with overall market sentiment, especially in the tech segment.",
-   "upside": "The recent five‑session gain in the IT sector could help lift Infosys if broader sentiment improves.",
-   "downside": "Continued global risk‑off sentiment could keep pressure on the stock.",
-   "watch": [
-    "Broader market risk‑off sentiment",
-    "IT sector index performance",
-    "Overall Sensex/Nifty direction"
-   ],
-   "about": "Infosys provides IT consulting and services.",
-   "basis": "f666b2f642b8",
-   "items": 1,
-   "updated": "2026-11-30T08:30+05:30",
-   "model": "openai/gpt-oss-120b"
   },
   "ZENTEC": {
    "summary": "Zen Technologies Ltd. said its business in the second half of the fiscal year will be much better than in the first half.",
@@ -666,6 +666,22 @@
    "updated": "2026-11-27T10:30+05:30",
    "model": "qwen/qwen3.8-27b"
   },
+  "TMCV": {
+   "summary": "Tata Motors shares recently closed below a key long-term price average, a technical sign that the upward trend may be weakening. At the same time, the stock is in focus because the Tata Sons board is meeting to discuss future plans for the group.",
+   "why": "These events matter because a weakening trend can pressure share prices, while board decisions could change ownership or leadership, directly affecting the company's direction.",
+   "upside": "Strong fundamental news could override the negative technical signal and support the share price.",
+   "downside": "The board meeting decisions may be postponed, limiting any immediate positive impact, or the long-term trend may continue to weaken.",
+   "watch": [
+    "Outcomes of the Tata Sons board meeting",
+    "Whether the stock recovers above the 200-day moving average",
+    "Any announcements regarding ownership or leadership changes"
+   ],
+   "about": "",
+   "basis": "b19f0f5e04a5",
+   "items": 2,
+   "updated": "2026-11-30T09:15+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "IDFCFIRSTB": {
    "summary": "IDFC First Bank’s shares rose about 3% in a subdued market, bringing the stock close to its 52‑week high as the bank attracted cheaper deposits. The broader financials index slipped 1.3% in the last session but was flat over the past five days.",
    "why": "Lower‑cost deposits can improve the bank’s profit margins, which matters to shareholders.",
@@ -776,6 +792,22 @@
    "basis": "f86527aa90fc",
    "items": 2,
    "updated": "2026-11-27T10:30+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "TEGA": {
+   "summary": "Tega Industries recently received trading approval from the NSE and BSE. The company also announced that it has obtained key regulatory licenses.",
+   "why": "These steps allow the company to trade on major stock exchanges and expand its business operations, which can increase its visibility and potential for growth.",
+   "upside": "New licenses may enable the company to take on more business and earn additional revenue in the future.",
+   "downside": "The new approvals might not lead to immediate income, and the stock market may not react strongly to the news.",
+   "watch": [
+    "Whether the new licenses result in actual business deals",
+    "How the share price reacts to the exchange listing",
+    "Any further regulatory updates from the company"
+   ],
+   "about": "Tega Industries operates in the Capital Goods sector.",
+   "basis": "f2fa73d41f9b",
+   "items": 2,
+   "updated": "2026-11-30T09:15+05:30",
    "model": "qwen/qwen3.8-27b"
   }
  }
