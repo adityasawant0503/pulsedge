@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-11-30T13:00+05:30",
+ "updated": "2026-11-30T13:15+05:30",
  "nifty50": {
   "updated": "2026-11-26",
   "symbols": [
@@ -57,24 +57,40 @@
   ]
  },
  "today": {
-  "summary": "On 30 November the market mixed corporate news with sector moves. MT Educare announced it had defaulted on debt, raising worries for investors, while KEC International and BEML secured new contracts that could lift future earnings. ITC Hotels saw a large block sale that pushed its price up, and Bosch announced a stock split after a record rise. The Sensex climbed about 900 points, led by bank stocks and foreign investor inflows, but the IT and auto sectors slipped.",
+  "summary": "PulsEdge flagged a busy day of corporate news, featuring major company acquisitions, new business deals, and sector-wide movements. Zydus Lifesciences, Adani Energy, and Raymond secured important international expansions and agreements, while MT Educare reported a debt default. Meanwhile, the defence index surged, and various stocks saw sharp rallies or drops due to fresh business wins and ownership updates. Foreign funds held low long positions in index futures, and sector performances varied widely.",
   "themes": [
-   "Corporate earnings and new contracts",
-   "Large block trades and investor confidence",
-   "Sector performance and foreign inflows"
+   "Corporate expansions and new business wins drove stock movements.",
+   "Strong sector momentum in defence contrasted with weaknesses in IT and auto.",
+   "Major ownership updates and financial distress at specific firms caught investor attention."
   ],
   "watch": [
-   "Monitor MT Educare’s legal actions and debt repayment status",
-   "Watch for profit‑taking after the recent gains in ITC Hotels and Bosch",
-   "Keep an eye on the defence sector and steel companies’ board meeting outcomes"
+   "Execution risks and integration challenges for companies with new deals and acquisitions.",
+   "Further developments in stocks experiencing sharp price rallies or drops, such as Tech Mahindra and Bosch.",
+   "Broader market trends and foreign fund positions in index futures."
   ],
   "date": "2026-11-30",
-  "basis": "c4962859676c",
-  "updated": "2026-11-30T12:30+05:30",
-  "model": "openai/gpt-oss-20b",
-  "items": 53
+  "basis": "d2c7e6019166",
+  "updated": "2026-11-30T13:15+05:30",
+  "model": "gemini-flash-lite-latest",
+  "items": 67
  },
  "stocks": {
+  "ADANIGREEN": {
+   "summary": "Adani Green Energy has signed new power sale agreements and will be impacted by upcoming MSCI index rebalancing, with details on value and timing still unclear.",
+   "why": "The contracts could affect future earnings, while the index changes may create price volatility for shareholders.",
+   "upside": "Favorable tariffs in the new agreements could boost earnings.",
+   "downside": "Low tariffs or delayed cash flow from the agreements could weaken earnings.",
+   "watch": [
+    "Terms of the new power sale agreements",
+    "Impact of MSCI index rebalancing on trading",
+    "Energy sector performance"
+   ],
+   "about": "Adani Green Energy generates and sells electricity.",
+   "basis": "344f109e4333",
+   "items": 3,
+   "updated": "2026-11-30T13:00+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "GRAPHITE": {
    "summary": "Graphite India Ltd (GRAPHITE) is planning a ₹650 crore expansion of its graphite electrode capacity, as flagged by HEG’s independent listing. At the same time, the EU is considering tighter export controls on battery waste, which could affect raw material supplies for Indian battery‑related firms.",
    "why": "The expansion could boost future sales and profits for shareholders, while the EU policy could impact the company’s raw material availability and cost structure.",
@@ -267,22 +283,6 @@
    "updated": "2026-11-30T11:16+05:30",
    "model": "openai/gpt-oss-120b"
   },
-  "TATASTEEL": {
-   "summary": "PulsEdge flagged that Tata Steel’s proposed deal with APL Apollo Tubes is under SEBI scrutiny, with an extension granted until Dec 8 and investors watching a forthcoming Tata Sons board meeting. Shares have risen on hopes of deal approval but face uncertainty from possible regulatory action.",
-   "why": "The outcome of the deal and board decisions could directly affect the company’s valuation and share price.",
-   "upside": "If SEBI clears the deal and the board supports it, the transaction could boost Tata Steel’s growth prospects.",
-   "downside": "Regulatory rejection, penalties or delays could derail the deal and hurt the share price.",
-   "watch": [
-    "SEBI’s final ruling on the Tata Steel‑APL Apollo deal",
-    "Outcome of the Tata Sons board meeting",
-    "Deadline of Dec 8 for the open offer extension"
-   ],
-   "about": "Tata Steel Ltd. is a major Indian steel producer.",
-   "basis": "776757a6a3d4",
-   "items": 5,
-   "updated": "2026-11-30T13:00+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
   "BEML": {
    "summary": "BEML announced it has received new business contracts, including a Rs 320 crore order. The contracts add to its order book and could boost future revenue.",
    "why": "New contracts can increase future sales, which matters to shareholders because it may improve earnings.",
@@ -297,6 +297,22 @@
    "basis": "6e6303dacb43",
    "items": 4,
    "updated": "2026-11-30T11:16+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "TATASTEEL": {
+   "summary": "PulsEdge flagged that Tata Steel’s proposed deal with APL Apollo Tubes is under SEBI scrutiny, with an extension granted until Dec 8 and investors watching a forthcoming Tata Sons board meeting. Shares have risen on hopes of deal approval but face uncertainty from possible regulatory action.",
+   "why": "The outcome of the deal and board decisions could directly affect the company’s valuation and share price.",
+   "upside": "If SEBI clears the deal and the board supports it, the transaction could boost Tata Steel’s growth prospects.",
+   "downside": "Regulatory rejection, penalties or delays could derail the deal and hurt the share price.",
+   "watch": [
+    "SEBI’s final ruling on the Tata Steel‑APL Apollo deal",
+    "Outcome of the Tata Sons board meeting",
+    "Deadline of Dec 8 for the open offer extension"
+   ],
+   "about": "Tata Steel Ltd. is a major Indian steel producer.",
+   "basis": "776757a6a3d4",
+   "items": 5,
+   "updated": "2026-11-30T13:00+05:30",
    "model": "openai/gpt-oss-120b"
   },
   "INFY": {
@@ -490,22 +506,6 @@
    "items": 4,
    "updated": "2026-11-30T11:30+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "ADANIGREEN": {
-   "summary": "Adani Green Energy has signed new power sale agreements and will be impacted by upcoming MSCI index rebalancing, with details on value and timing still unclear.",
-   "why": "The contracts could affect future earnings, while the index changes may create price volatility for shareholders.",
-   "upside": "Favorable tariffs in the new agreements could boost earnings.",
-   "downside": "Low tariffs or delayed cash flow from the agreements could weaken earnings.",
-   "watch": [
-    "Terms of the new power sale agreements",
-    "Impact of MSCI index rebalancing on trading",
-    "Energy sector performance"
-   ],
-   "about": "Adani Green Energy generates and sells electricity.",
-   "basis": "344f109e4333",
-   "items": 3,
-   "updated": "2026-11-30T13:00+05:30",
-   "model": "openai/gpt-oss-120b"
   },
   "AMBER": {
    "summary": "Amber Enterprises India Ltd. recently held a court hearing regarding a planned merger with AmberPR Technoplast India Private Limited. The company has filed an update with the stock exchange about this corporate restructuring scheme.",
