@@ -1,7 +1,67 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-11-30T13:00:20+05:30",
+ "updated": "2026-11-30T13:00:53+05:30",
  "items": [
+  {
+   "id": "84064bbdbc464262",
+   "time": "2026-11-30T12:59:36+05:30",
+   "headline": "ADANI ENERGY SOLUTIONS LTD: CO. ENTERS INTO POWER SALE AGREEMENTS WITH SUBSIDIARIES OF ADANI GREEN ENERGY; TARIFF SET AT ₹4.94/KWH PLUS CHARGING COSTS; TOTAL CAPACITY OF 10,258 MWH.",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/10341",
+   "section": "news",
+   "call": "buy",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "ADANIENSOL",
+     "direction": "up"
+    },
+    {
+     "symbol": "ADANIGREEN",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Power",
+    "Renewable Energy"
+   ],
+   "impact": 70,
+   "confidence": 80,
+   "category": "news",
+   "action": "Watch for price reaction and any updates on contract volumes",
+   "reason": [
+    "New power sale agreements lock in revenue at a defined tariff.",
+    "Adds to pipeline of contracted capacity for the company."
+   ],
+   "risks": [
+    "Tariff may be lower than market rates.",
+    "Execution risk of delivering the contracted power."
+   ],
+   "plain": "Adani Energy Solutions signed power sale deals with Adani Green’s subsidiaries for 10,258 MWh at ₹4.94/kWh.",
+   "why": "The contracts give the company guaranteed revenue, which could lift the share price.",
+   "check": "Look for the company’s next earnings release for impact on revenue.",
+   "original": "ADANI ENERGY SOLUTIONS LTD: CO. ENTERS INTO POWER SALE AGREEMENTS WITH SUBSIDIARIES OF ADANI GREEN ENERGY; TARIFF SET AT ₹4.94/KWH PLUS CHARGING COSTS; TOTAL CAPACITY OF 10,258 MWH.",
+   "latency": 77.4,
+   "lane": "fast",
+   "checked": "confirmed by a second AI check",
+   "quotes": {
+    "ADANIENSOL": {
+     "px": 1372.7,
+     "prev": 1337.0,
+     "move": 2.67,
+     "at": "2026-11-30T13:00:55+05:30",
+     "delay": 900
+    },
+    "ADANIGREEN": {
+     "px": 1338.0,
+     "prev": 1327.6,
+     "move": 0.78,
+     "at": "2026-11-30T13:00:55+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "4056fb3a4d9cb9aa",
    "time": "2026-11-30T12:58:22+05:30",
@@ -2255,34 +2315,6 @@
    "check": "",
    "original": "NSE share price has been on an uptrend after hitting the 52-week low of ₹1,640.25 mon the BSE",
    "latency": 202.9,
-   "lane": "fast"
-  },
-  {
-   "id": "63d158c4680b8357",
-   "time": "2026-11-30T12:04:43+05:30",
-   "headline": "Elecon Engineering Company Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/ELECON2_30112026120416_AnalystMeet30112026_F.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Routine Filing",
-   "action": "No action required for this routine announcement.",
-   "reason": [
-    "Routine scheduling of an analyst/investor meet.",
-    "No new financial data or material change disclosed."
-   ],
-   "risks": [],
-   "plain": "The company announced the schedule for a meeting with investors.",
-   "why": "This is a standard administrative update that does not change the company's business or financials.",
-   "check": "",
-   "original": "Elecon Engineering Company Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "latency": 44.2,
    "lane": "fast"
   }
  ]
