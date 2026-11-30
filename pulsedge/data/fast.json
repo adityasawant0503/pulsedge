@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-11-30T15:24:33+05:30",
+ "updated": "2026-11-30T15:25:02+05:30",
  "items": [
+  {
+   "id": "b8936748b00672ab",
+   "time": "2026-11-30T15:23:25+05:30",
+   "headline": "Radico Khaitan Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/RADICO_30112026152226_Exchangeintimation301126.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "RADICO",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Radico Khaitan Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+   "latency": 97.6,
+   "lane": "fast"
+  },
   {
    "id": "b37e95a27f83cf15",
    "time": "2026-11-30T15:21:29+05:30",
@@ -2653,52 +2685,6 @@
    "original": "Samvardhana Motherson International Limited has informed the Exchange regarding 'RTA Correspondence Address Change'. |SUBJECT: Updates",
    "latency": 145.5,
    "lane": "fast"
-  },
-  {
-   "id": "f8bc770d794253ee",
-   "time": "2026-11-30T13:40:56+05:30",
-   "headline": "COFORGE: TODAY AT 3PM MSCI STD INDEX NOVEMBER REJIG STOCK TO SEES INCLSION OF USD 630M (RS 58.6B)",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10347",
-   "section": "news",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "COFORGE",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "IT"
-   ],
-   "impact": 75,
-   "confidence": 90,
-   "category": "Index Inclusion",
-   "action": "Watch for volume surge around the inclusion time.",
-   "reason": [
-    "MSCI Standard Index inclusion brings passive inflows of approximately USD 630 million.",
-    "Expected high volume activity towards the end of the trading session."
-   ],
-   "risks": [
-    "Potential sharp reversal if the inflow is already priced in."
-   ],
-   "plain": "Coforge is joining the major global stock index today, bringing large foreign investments into the company.",
-   "why": "Index changes cause massive buying by global funds that track these indexes, often creating sudden price spikes.",
-   "check": "Look at the closing volume and price movement at the end of the day.",
-   "original": "COFORGE: TODAY AT 3PM MSCI STD INDEX NOVEMBER REJIG STOCK TO SEES INCLSION OF USD 630M (RS 58.6B)",
-   "latency": 23.8,
-   "lane": "fast",
-   "quotes": {
-    "COFORGE": {
-     "px": 2011.9,
-     "prev": 2071.0,
-     "move": -2.85,
-     "at": "2026-11-30T13:41:19+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
