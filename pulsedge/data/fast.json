@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-11-30T13:39:49+05:30",
+ "updated": "2026-11-30T13:40:19+05:30",
  "items": [
+  {
+   "id": "d8ac4c492d5ccb7f",
+   "time": "2026-11-30T13:39:04+05:30",
+   "headline": "Multibagger stock to buy: Up 130% in 6 months! Chemical stock hits 52-week high logging 6% intraday gain; do you own?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/multibagger-stock-to-buy-up-130-in-6-months-chemical-stock-hits-52-week-high-logging-6-intraday-gain-do-you-own-11796023027810.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Chemicals"
+   ],
+   "impact": 10,
+   "confidence": 90,
+   "category": "market_report",
+   "action": "",
+   "reason": [
+    "Reports on a stock that has already jumped significantly.",
+    "No specific listed company name provided in the candidate list."
+   ],
+   "risks": [
+    "Chasing stocks after big rallies can lead to short-term corrections."
+   ],
+   "plain": "A chemical stock hit a new yearly high after rising sharply over the last six months.",
+   "why": "It is safe to skip because looking at past gains does not tell you if the stock will keep rising.",
+   "check": "",
+   "original": "Multibagger chemical stock today opened with an upside gap at ₹112 and touched an intraday high of ₹117.66 per share, logging an intraday gain of over 6%",
+   "latency": 75.0,
+   "lane": "fast"
+  },
   {
    "id": "25ca277c5206d832",
    "time": "2026-11-30T13:39:02+05:30",
@@ -2357,35 +2389,6 @@
    "why": "NAV updates are routine and do not affect the ETF’s underlying holdings.",
    "check": "",
    "original": "GOLDAXIS : Axis Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Axis Mutual Fund - Axis Gold ETF as on November 27, 2026 is Rs. 104.505. |SUBJECT: Declaration of NAV",
-   "latency": 325.0,
-   "lane": "fast"
-  },
-  {
-   "id": "1668b492e2ac7d81",
-   "time": "2026-11-30T12:34:00+05:30",
-   "headline": "Axis Mutual Fund - Axis Nifty500 Value 50 ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "ETF"
-   ],
-   "impact": 5,
-   "confidence": 20,
-   "category": "news",
-   "action": "",
-   "reason": [
-    "Routine filing with no material impact."
-   ],
-   "risks": [],
-   "plain": "Axis Nifty500 Value 50 ETF NAV was updated for the reporting date.",
-   "why": "NAV updates are routine and do not affect the ETF’s underlying holdings.",
-   "check": "",
-   "original": "VALUEAXIS : Axis Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Axis Mutual Fund - Axis Nifty500 Value 50 ETF as on November 27, 2026 is Rs. 32.0363. |SUBJECT: Declaration of NAV",
    "latency": 325.0,
    "lane": "fast"
   }
