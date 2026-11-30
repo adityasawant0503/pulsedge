@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-11-30T11:20:49+05:30",
+ "updated": "2026-11-30T11:21:48+05:30",
  "items": [
   {
    "id": "6013ff9d701516df",
@@ -46,6 +46,54 @@
      "prev": 2071.0,
      "move": -3.57,
      "at": "2026-11-30T11:20:49+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "dda808754978ea47",
+   "time": "2026-11-30T11:19:21+05:30",
+   "headline": "Jindal Drilling shares surge 17% after ONGC awards 2 rig contracts; experts see further upside | Key levels to watch",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/jindal-drilling-shares-surge-17-after-ongc-awards-2-rig-contracts-experts-see-further-upside-key-levels-to-watch-11796015621915.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "ONGC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Oil & Gas",
+    "Drilling Services"
+   ],
+   "impact": 30,
+   "confidence": 60,
+   "category": "Contract Award",
+   "action": "Monitor ONGC for sustained buying interest as a proxy for sector activity, but note the primary beneficiary is not in the candidate list.",
+   "reason": [
+    "ONGC is the client awarding the contract, signaling continued capex and operational activity.",
+    "The headline focuses on Jindal Drilling's surge, which is not a candidate symbol, limiting direct impact on ONGC."
+   ],
+   "risks": [
+    "ONGC's stock may not react significantly to a service provider's contract win.",
+    "The news is already priced in for the primary beneficiary, Jindal Drilling."
+   ],
+   "plain": "A major oil company awarded drilling contracts to a service provider, causing that provider's stock to rise sharply.",
+   "why": "It shows the oil company is actively spending on operations, which is generally positive for its business health.",
+   "check": "Look at recent news about the oil company's production targets or capital expenditure plans.",
+   "original": "Jindal Drilling shares jumped 17% after ONGC awarded three-year contracts for the Jindal Star and Virtue-I rigs, with daily rates of about $55,172 and $54,632. Analysts cited bullish technical signals but cautioned that resistance near ₹570– ₹575 could limit the recovery.",
+   "latency": 147.6,
+   "lane": "fast",
+   "quotes": {
+    "ONGC": {
+     "px": 223.22,
+     "prev": 224.31,
+     "move": -0.49,
+     "at": "2026-11-30T11:21:48+05:30",
      "delay": 900
     }
    }
@@ -2544,39 +2592,6 @@
    "check": "",
    "original": "Eight Nifty 500 stocks, including Paytm, Godrej Properties and Oberoi Realty, close more than 1.5% below their respective volume-weighted average prices (VWAPs) on November 27, according to StockEdge data. The technical scan identifies stocks that end the session below their average traded prices, w",
    "latency": 1652.6,
-   "lane": "fast"
-  },
-  {
-   "id": "dd739c5d2d31d415",
-   "time": "2026-11-30T09:48:52+05:30",
-   "headline": "Dilip Buildcon Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_PARA_B_14078_WebXMLFile_20261130_094851583.xml",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [],
-   "sectors": [
-    "Infrastructure"
-   ],
-   "impact": 40,
-   "confidence": 80,
-   "category": "Order Win",
-   "action": "Monitor Dilip Buildcon's stock reaction to the order size and payment terms.",
-   "reason": [
-    "New order win for a construction company is typically positive.",
-    "No specific NSE symbol provided in candidates, but company is listed."
-   ],
-   "risks": [
-    "Order value may be small relative to revenue.",
-    "Execution delays are common in construction."
-   ],
-   "plain": "Dilip Buildcon announced it has received a new construction contract.",
-   "why": "New contracts can increase future revenue and profits for the company.",
-   "check": "Look for the total value of the new contract in the announcement.",
-   "original": "Dilip Buildcon Limited has informed the Exchange about Bagging/Receiving of orders/contracts (Sub-para 4-Para B) |SUBJECT: Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
-   "latency": 273.0,
    "lane": "fast"
   }
  ]
