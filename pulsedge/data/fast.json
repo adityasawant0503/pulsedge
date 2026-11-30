@@ -1,7 +1,77 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-11-30T14:44:36+05:30",
+ "updated": "2026-11-30T14:50:20+05:30",
  "items": [
+  {
+   "id": "04cc42c78c0e7550",
+   "time": "2026-11-30T14:47:13+05:30",
+   "headline": "Bull trend on Dalal Street! Sensex rises 1200 points, Nifty near 26K — why is market rising today? 3 reasons to explain",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/bull-trend-on-dalal-street-sensex-rises-1200-points-nifty-near-26k-why-is-market-rising-today-3-reasons-to-explain-11796028241277.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [],
+   "impact": 20,
+   "confidence": 50,
+   "category": "market_trend",
+   "action": "",
+   "reason": [
+    "Broad market roundup with no specific stock catalysts."
+   ],
+   "risks": [],
+   "plain": "The stock market rose sharply today with major indices gaining significantly.",
+   "why": "It shows general market enthusiasm, but does not give specific information about individual companies.",
+   "check": "",
+   "original": "Stock market today: The Sensex had surged more than 1,300 points to 84,651, while the Nifty 50 climbed over 350 points to trade above the 25,950 mark.",
+   "latency": 187.3,
+   "lane": "fast"
+  },
+  {
+   "id": "fc216dc364d9eb3d",
+   "time": "2026-11-30T14:46:57+05:30",
+   "headline": "Chambal Fertilizers & Chemicals Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/content/debt/WDM/YASHIKAN_30112026144404_Record_Date_CP_30112026.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "CHAMBLFERT",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 40,
+   "confidence": 70,
+   "category": "corporate_action",
+   "action": "Watch for stock price adjustment around the record date.",
+   "reason": [
+    "Record date update for corporate actions."
+   ],
+   "risks": [
+    "Operational details or shareholder eligibility nuances."
+   ],
+   "plain": "The company announced a record date for an upcoming corporate action.",
+   "why": "Shareholders need to know the cutoff date to be eligible for dividends or other benefits.",
+   "check": "Check the company's investor relations page for details on the specific corporate action.",
+   "original": "Record Date Updates |SUBJECT: Record Date Updates",
+   "latency": 203.3,
+   "lane": "fast",
+   "quotes": {
+    "CHAMBLFERT": {
+     "px": 368.75,
+     "prev": 374.25,
+     "move": -1.47,
+     "at": "2026-11-30T14:50:20+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "ceb0b3a71bedb3a5",
    "time": "2026-11-30T14:41:54+05:30",
@@ -2537,56 +2607,6 @@
    "why": "",
    "check": "",
    "original": "PSUBANK : Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund as on November 27, 2026 is Rs. 94.9383. |SUBJECT: Declaration of NAV",
-   "latency": 176.5,
-   "lane": "fast"
-  },
-  {
-   "id": "c0798d4296de8046",
-   "time": "2026-11-30T12:50:00+05:30",
-   "headline": "Kotak Mutual Fund - Gold Exchange Traded Fund",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "ignore",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "",
-   "why": "",
-   "check": "",
-   "original": "GOLD1 : Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Mutual Fund - Gold Exchange Traded Fund as on November 27, 2026 is Rs. 104.6809. |SUBJECT: Declaration of NAV",
-   "latency": 176.5,
-   "lane": "fast"
-  },
-  {
-   "id": "6950e93c54cc32a1",
-   "time": "2026-11-30T12:50:00+05:30",
-   "headline": "Kotak Nifty 50 ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "ignore",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "",
-   "why": "",
-   "check": "",
-   "original": "NIFTY1 : Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund-Kotak Nifty ETF as on November 27, 2026 is Rs. 284.7311. |SUBJECT: Declaration of NAV",
    "latency": 176.5,
    "lane": "fast"
   }
