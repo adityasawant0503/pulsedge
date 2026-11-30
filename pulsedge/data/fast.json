@@ -1,7 +1,32 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-11-30T09:34:21+05:30",
+ "updated": "2026-11-30T09:34:49+05:30",
  "items": [
+  {
+   "id": "f3d98a537e1f6c62",
+   "time": "2026-11-30T09:33:12+05:30",
+   "headline": "Small mutual funds outperform bigger rivals as stock picks drive returns",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/mutual-fund/small-mutual-funds-outperform-bigger-rivals-as-stock-picks-drive-returns-126113000166_1.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "news",
+   "action": "",
+   "reason": [],
+   "risks": [],
+   "plain": "Mutual funds ITI Flexi Cap and Taurus Flexi Cap outperformed the market.",
+   "why": "The story is about fund performance, not the listed ITI company, so it has no direct stock impact.",
+   "check": "",
+   "original": "ITI Flexi Cap and Taurus Flexi Cap returned 15.5% and 14.5%, respectively, through November 26, against a 1.8% gain for the Nifty 500 TRI",
+   "latency": 97.8,
+   "lane": "fast"
+  },
   {
    "id": "e9daf0029f28cb32",
    "time": "2026-11-30T09:32:00+05:30",
@@ -1054,6 +1079,51 @@
    "original": "MOHEALTH : Motilal Oswal Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Motilal Oswal Mutual Fund - Motilal Oswal S&P BSE Healthcare ETF as on November 27, 2026 is Rs. 54.74. |SUBJECT: Declaration of NAV",
    "latency": 114.4,
    "lane": "fast"
+  },
+  {
+   "id": "b8bae95b91320de8",
+   "time": "2026-11-30T09:20:02+05:30",
+   "headline": "Oil prices fall as West Asian crude exports continue despite attacks",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/commodities/oil-prices-fall-as-west-asian-crude-exports-continue-despite-attacks-126113000074_1.html",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "OIL",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Energy"
+   ],
+   "impact": 45,
+   "confidence": 65,
+   "category": "macro",
+   "action": "Watch for oil price reversal and its effect on earnings.",
+   "reason": [
+    "Falling crude prices could pressure revenue and profit margins for oil producers."
+   ],
+   "risks": [
+    "Geopolitical tensions could quickly lift oil prices."
+   ],
+   "plain": "Global oil prices fell, with Brent near $95 and WTI around $83 a barrel.",
+   "why": "Lower crude prices may reduce future earnings for Oil India Ltd, but the impact depends on price trends.",
+   "check": "Track daily oil price movements and OIL's earnings guidance.",
+   "original": "Brent falls to $94.94 a barrel and US WTI to $82.96, with both benchmarks on track for their first monthly decline since June",
+   "latency": 887.8,
+   "lane": "fast",
+   "quotes": {
+    "OIL": {
+     "px": 431.9,
+     "prev": 433.45,
+     "move": -0.36,
+     "at": "2026-11-30T09:34:49+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "56c1011981922892",
@@ -2123,54 +2193,6 @@
    "why": "",
    "check": "",
    "original": "BSLNIFTY : Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Birla Sun Life Mutual Fund - Birla Sun Life Nifty ETF - Growth as on November 27, 2026 is Rs. 30.0741. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "3ddb5f6c77fd28da",
-   "time": "2026-11-30T07:01:00+05:30",
-   "headline": "AdityaBirlaSunLifeMF-Aditya Birla Sun Life CRISIL Broad Based Gilt ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "ignore",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "",
-   "why": "",
-   "check": "",
-   "original": "ABGSEC : Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of AdityaBirlaSunLifeMF-Aditya Birla Sun Life CRISIL Broad Based Gilt ETF as on November 27, 2026 is Rs. 113.576. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "645a6efc0b6e4466",
-   "time": "2026-11-30T07:01:00+05:30",
-   "headline": "Aditya Birla Sun Life Mutual Fund-Aditya Birla Sun Life Nifty PSE ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "ignore",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "",
-   "why": "",
-   "check": "",
-   "original": "ABSLPSE : Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Aditya Birla Sun Life Mutual Fund-Aditya Birla Sun Life Nifty PSE ETF as on November 27, 2026 is Rs. 9.9605. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
