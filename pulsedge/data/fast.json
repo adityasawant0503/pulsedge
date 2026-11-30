@@ -1,7 +1,35 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-11-30T11:29:48+05:30",
+ "updated": "2026-11-30T11:30:18+05:30",
  "items": [
+  {
+   "id": "fce567d12599976a",
+   "time": "2026-11-30T11:28:29+05:30",
+   "headline": "RACL Geartech Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/RACL1983_30112026112819_Stock_Exchange_Intimation_-_Final_PPT.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "routine",
+   "action": "No specific trade action required for this routine announcement.",
+   "reason": [
+    "Routine investor presentation notification.",
+    "No new financial data or material change disclosed."
+   ],
+   "risks": [],
+   "plain": "A company told the stock exchange it is holding a meeting to show investors its plans.",
+   "why": "This is a standard notice and does not change the company's value or stock price immediately.",
+   "check": "",
+   "original": "RACL Geartech Limited has informed the Exchange about Investor Presentation |SUBJECT: Investor Presentation",
+   "latency": 109.8,
+   "lane": "fast"
+  },
   {
    "id": "10c0cd56d64b4d68",
    "time": "2026-11-30T11:21:53+05:30",
@@ -2523,43 +2551,6 @@
    "check": "",
    "original": "ARSIFHDAD : Bandhan AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Bandhan MF-Arudha Hybrid Long-Short Fund Plan Direct Plan-A IDCW as on November 27, 2026 is Rs. 10.404. |SUBJECT: Declaration of NAV",
    "latency": 232.9,
-   "lane": "fast"
-  },
-  {
-   "id": "9af3051471226224",
-   "time": "2026-11-30T09:58:03+05:30",
-   "headline": "Trident among 7 stocks showing RSI trending up",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/trident-among-7-stocks-showing-rsi-trending-up/slideshow/136281810.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "TRIDENT",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Textiles"
-   ],
-   "impact": 10,
-   "confidence": 20,
-   "category": "technical_scan",
-   "action": "No specific action required; technical scans are lagging indicators.",
-   "reason": [
-    "Routine technical scanner output.",
-    "No fundamental news or new information."
-   ],
-   "risks": [
-    "Technical signals can fail without volume confirmation."
-   ],
-   "plain": "A computer program flagged this stock because its recent price movement looks strong.",
-   "why": "This is just a math formula looking at past prices, not new news about the company.",
-   "check": "",
-   "original": "Seven Nifty500 stocks that gained over 4% on November 30 featured in StockEdge’s RSI Trending Up scan, with their Relative Strength Index (RSI) crossing above 50 from below, indicating strengthening price momentum.",
-   "latency": 1247.6,
    "lane": "fast"
   }
  ]
