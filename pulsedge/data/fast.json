@@ -1,7 +1,56 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-11-30T13:35:49+05:30",
+ "updated": "2026-11-30T13:38:20+05:30",
  "items": [
+  {
+   "id": "dd526d045a62467b",
+   "time": "2026-11-30T13:37:30+05:30",
+   "headline": "AXIS Bank - Guidance Cut on NIMs",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/10345",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "AXISBANK",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 70,
+   "confidence": 80,
+   "category": "Earnings/Guidance",
+   "action": "Watch for support near the previous swing low before considering entry.",
+   "reason": [
+    "Kept at Watch: Analyst guidance cut/estimate revision, not direct company announcement.",
+    "Lower net interest margin guidance points to reduced core profitability.",
+    "Expectation of flat margins instead of expansion dampens earnings growth prospects."
+   ],
+   "risks": [
+    "Broader banking sector sentiment could offset individual guidance cuts.",
+    "Management might have been conservative in their new projection."
+   ],
+   "plain": "Axis Bank lowered its profit margin expectations for the upcoming quarters.",
+   "why": "When a bank expects lower profit margins from lending, its overall earnings growth slows down, which can disappoint investors.",
+   "check": "Look at upcoming brokerage reports to see how much they reduce their profit estimates for the bank.",
+   "original": "Axis Bank now expected Flat Net interest margins (NIMs) vs higher QoQ NIMs",
+   "latency": 50.7,
+   "lane": "fast",
+   "checked": "Analyst guidance cut/estimate revision, not direct company announcement.",
+   "quotes": {
+    "AXISBANK": {
+     "px": 1412.1,
+     "prev": 1380.1,
+     "move": 2.32,
+     "at": "2026-11-30T13:38:21+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "aa6c36fb3b394650",
    "time": "2026-11-30T13:34:22+05:30",
@@ -2301,35 +2350,6 @@
    "why": "NAV updates are routine and do not affect the ETF’s underlying holdings.",
    "check": "",
    "original": "Axis Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Axis Mutual Fund - Axis Nifty Energy ETF as on November 27, 2026 is Rs. 18.5337. |SUBJECT: Declaration of NAV",
-   "latency": 325.0,
-   "lane": "fast"
-  },
-  {
-   "id": "1cdd67e6e561a22d",
-   "time": "2026-11-30T12:34:00+05:30",
-   "headline": "AXIS MUTUAL FUND - Axis NIFTY India Consumption ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "ETF"
-   ],
-   "impact": 5,
-   "confidence": 20,
-   "category": "news",
-   "action": "",
-   "reason": [
-    "Routine filing with no material impact."
-   ],
-   "risks": [],
-   "plain": "Axis Consumption ETF NAV was updated for the reporting date.",
-   "why": "NAV updates are routine and do not affect the ETF’s underlying holdings.",
-   "check": "",
-   "original": "Axis Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Axis Mutual Fund - Axis Consumption ETF as on November 27, 2026 is Rs. 126.5005. |SUBJECT: Declaration of NAV",
    "latency": 325.0,
    "lane": "fast"
   }
