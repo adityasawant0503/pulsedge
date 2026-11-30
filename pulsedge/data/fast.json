@@ -1,7 +1,66 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-11-30T12:03:18+05:30",
+ "updated": "2026-11-30T12:04:18+05:30",
  "items": [
+  {
+   "id": "7b5924e1bce85591",
+   "time": "2026-11-30T12:03:04+05:30",
+   "headline": "UPI'S SHARE OF TOTAL INDIA PAYMENTS AT 86.7% IN 1H OF 2026 (PAYTM, ONE MOBIKWIK, PINE LABS)",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/10338",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "positional",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "PAYTM",
+     "direction": "down"
+    },
+    {
+     "symbol": "PINELABS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Fintech",
+    "Payments"
+   ],
+   "impact": 40,
+   "confidence": 60,
+   "category": "Market Structure",
+   "action": "Monitor how high UPI adoption affects transaction volume and fee revenue for digital wallet and payment infrastructure players.",
+   "reason": [
+    "High UPI share indicates strong competition for digital wallet companies like Paytm.",
+    "Payment infrastructure providers like Pine Labs benefit from the volume of UPI transactions."
+   ],
+   "risks": [
+    "Regulatory changes could alter fee structures.",
+    "Competition may compress margins for wallet providers."
+   ],
+   "plain": "The most popular payment method in India now handles nearly 87% of all digital payments.",
+   "why": "This shows a shift in how people pay, which can change the business models of companies that provide these services.",
+   "check": "Look at recent quarterly reports to see how transaction volumes are changing for these companies.",
+   "original": "UPI'S SHARE OF TOTAL INDIA PAYMENTS AT 86.7% IN 1H OF 2026 (PAYTM, ONE MOBIKWIK, PINE LABS)",
+   "latency": 74.8,
+   "lane": "fast",
+   "quotes": {
+    "PAYTM": {
+     "px": 1770.6,
+     "prev": 1741.9,
+     "move": 1.65,
+     "at": "2026-11-30T12:04:18+05:30",
+     "delay": 900
+    },
+    "PINELABS": {
+     "px": 169.1,
+     "prev": 164.06,
+     "move": 3.07,
+     "at": "2026-11-30T12:04:18+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "2745b25d4aa9cbd3",
    "time": "2026-11-30T12:02:32+05:30",
@@ -2557,36 +2616,6 @@
    "why": "This is a standard daily report that does not change the company's business or stock value.",
    "check": "",
    "original": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Nifty Midcap 150 Exchange Traded Fund (ETF) as on November 27, 2026 is Rs. 229.3125. |SUBJECT: Declaration of NAV",
-   "latency": 204.5,
-   "lane": "fast"
-  },
-  {
-   "id": "f63cc832eac35b5e",
-   "time": "2026-11-30T10:32:00+05:30",
-   "headline": "UTI Mutual Fund - UTI Silver Exchange Traded Fund (UTI Silver ETF)",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Mutual Funds"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Routine Filing",
-   "action": "No action required for this routine NAV update.",
-   "reason": [
-    "Daily NAV disclosure is a standard regulatory requirement.",
-    "No new information affecting stock price."
-   ],
-   "risks": [],
-   "plain": "The fund manager published the daily value of its mutual fund units.",
-   "why": "This is a standard daily report that does not change the company's business or stock value.",
-   "check": "",
-   "original": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Silver Exchange Traded Fund (UTI Silver ETF) as on November 27, 2026 is Rs. 148.3984. |SUBJECT: Declaration of NAV",
    "latency": 204.5,
    "lane": "fast"
   }
