@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-11-30T11:30+05:30",
+ "updated": "2026-11-30T11:45+05:30",
  "nifty50": {
   "updated": "2026-11-26",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "The market opened higher, with the Sensex jumping about 900 points as foreign investors poured in and bank stocks performed well. ITC Hotels shares surged after a large block sale, while BEML and NAVA Limited announced new contracts and a power plant restart, giving a boost to their outlook. Oil prices fell on continued West Asian exports, which could affect oil‑related earnings. Overall, the day saw a mix of big share moves, new business wins and external supply news.",
+  "summary": "PulsEdge flagged a strong market rally on Monday, with the Sensex jumping 900 points as foreign investors bought shares and bank stocks performed well. The defence sector saw major gains, pushing key companies to record highs, while several firms like KEC International and BEML announced new business contracts. In the steel sector, shares rose on hopes for a major deal, though this move is based on expectation rather than confirmed facts. Investors remain cautious as upcoming economic data could change the market's direction.",
   "themes": [
-   "Large private share sales driving price moves",
-   "New contracts and operational resumption boosting company outlook",
-   "Market gains supported by foreign inflows and bank stocks"
+   "Defence stocks hit record highs on strong investor confidence.",
+   "Multiple companies announced new contracts, boosting future income expectations.",
+   "Foreign investors continued buying, though their net position slightly decreased."
   ],
   "watch": [
-   "ITC Hotels price may correct after the jump",
-   "Oil price volatility could rise with geopolitical tensions",
-   "BEML contract execution risk may impact future earnings"
+   "Upcoming GDP data that could impact market trends.",
+   "The outcome of the pending steel sector board meeting.",
+   "Potential price corrections in stocks that have risen sharply recently."
   ],
   "date": "2026-11-30",
-  "basis": "efdaa767fc79",
-  "updated": "2026-11-30T10:46+05:30",
-  "model": "openai/gpt-oss-20b",
-  "items": 24
+  "basis": "346d6becc351",
+  "updated": "2026-11-30T11:45+05:30",
+  "model": "qwen/qwen3.8-27b",
+  "items": 41
  },
  "stocks": {
   "BSE": {
@@ -380,36 +380,36 @@
    "model": "qwen/qwen3.8-27b"
   },
   "OIL": {
-   "summary": "Oil India Ltd is seeing pressure as global oil prices have slipped, with Brent near $95 and WTI around $83 a barrel. The sector index also fell slightly, reflecting broader market softness.",
-   "why": "Lower crude prices could reduce the company’s earnings, affecting shareholders’ returns.",
-   "upside": "Higher oil prices could result if geopolitical tensions or unexpected production cuts lift global prices.",
-   "downside": "Further declines in oil prices could erode revenue and profit margins.",
+   "summary": "Oil India Ltd. is facing pressure as global oil prices fall due to continued exports from the Middle East. The company's sector index has also declined slightly over the last week.",
+   "why": "Lower oil prices can reduce the profits of oil companies, which may affect the value of shares held by investors.",
+   "upside": "Uncertainty about future oil production plans from major producers could keep prices higher, potentially benefiting the company.",
+   "downside": "If Middle East exports continue, oil prices may drop further, reducing the company's revenue.",
    "watch": [
-    "Global oil price movements (Brent and WTI)",
-    "OPEC+ production decisions and any future supply changes",
-    "Geopolitical developments that could affect oil supply"
+    "Changes in OPEC+ production targets for 2027",
+    "Trends in West Asian crude oil exports",
+    "Impact of RBI policy on broader market sentiment"
    ],
-   "about": "Oil India Ltd explores, produces and markets crude oil and natural gas in India.",
-   "basis": "e25338520a14",
-   "items": 14,
-   "updated": "2026-11-30T11:30+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "",
+   "basis": "a57be228fc39",
+   "items": 13,
+   "updated": "2026-11-30T11:45+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "BANKINDIA": {
-   "summary": "Bank of India is part of the Financial Services sector, which recently saw a small drop in its index. Market attention is focused on the Reserve Bank of India's expected decision to raise interest rates in December.",
-   "why": "Higher interest rates can increase a bank's profit from lending, but they also make borrowing more expensive for customers, which may lead to more unpaid loans.",
-   "upside": "If the RBI raises rates as expected, it could improve the bank's profitability from its lending activities.",
-   "downside": "Rising rates and high oil prices might increase the risk that borrowers struggle to repay their loans.",
+   "summary": "Bank of India is facing a backdrop of expected RBI rate hikes, with the central bank likely to raise rates by 50 basis points in December. Market sentiment is also being shaped by foreign investor flows, oil price movements and broader bond market reactions.",
+   "why": "Higher rates can lift bank margins but also raise borrowing costs and credit risk, directly affecting shareholders.",
+   "upside": "If the rate rise improves net interest margins, profitability could improve.",
+   "downside": "Higher rates could increase credit risk and squeeze profits if loan defaults rise.",
    "watch": [
-    "The RBI's final decision on interest rates in December.",
-    "Changes in oil prices and their effect on inflation.",
-    "Movements of foreign investors in the market."
+    "RBI’s December policy decision on rates",
+    "Oil price trends influencing market sentiment",
+    "Bond market movements and rate‑hike expectations"
    ],
-   "about": "Bank of India is a financial services company listed in India's Nifty 500 index.",
-   "basis": "fd0bce64f4b2",
-   "items": 6,
-   "updated": "2026-11-30T08:30+05:30",
-   "model": "qwen/qwen3.8-27b"
+   "about": "Bank of India is a commercial bank offering a range of banking and financial services in India.",
+   "basis": "fd69d8792207",
+   "items": 5,
+   "updated": "2026-11-30T11:45+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "TRIDENT": {
    "summary": "Trident Ltd. is part of a group of textile stocks that recently rose as global brands moved orders to India. This shift is linked to labor unrest in other countries.",
