@@ -1,7 +1,38 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-11-30T15:20:33+05:30",
+ "updated": "2026-11-30T15:22:03+05:30",
  "items": [
+  {
+   "id": "b37e95a27f83cf15",
+   "time": "2026-11-30T15:21:29+05:30",
+   "headline": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "IT",
+    "Metals"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: AI and chips, China and metals",
+   "action": "Check how these sectors open",
+   "reason": [
+    "AI and chips news usually moves Indian IT, Metals",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about AI and chips abroad often moves Indian IT, Metals shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
+   "latency": 34.4,
+   "lane": "fast"
+  },
   {
    "id": "7298a9390d30288b",
    "time": "2026-11-30T15:17:34+05:30",
@@ -2610,39 +2641,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "dec4c390b7f9a1e0",
-   "time": "2026-11-30T13:38:49+05:30",
-   "headline": "Encube Ethicals, Swara Baby Products among 7 IPOs to raise Rs 5,122 crore this week. Check details",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-swara-baby-products-among-7-ipos-to-raise-rs-5122-crore-this-week-check-details/slideshow/136287718.cms",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "IPO",
-    "Primary Market"
-   ],
-   "impact": 5,
-   "confidence": 80,
-   "category": "IPO Calendar",
-   "action": "No action required for existing listed stock holders.",
-   "reason": [
-    "News concerns upcoming IPOs, not currently listed stocks.",
-    "No candidate symbols from the provided list are involved."
-   ],
-   "risks": [
-    "Potential liquidity diversion to primary market, but negligible for specific listed stocks."
-   ],
-   "plain": "Seven new companies are planning to sell shares to the public for the first time this week.",
-   "why": "This is about new companies entering the market, not about companies you might already own.",
-   "check": "",
-   "original": "Seven IPOs, including Encube Ethicals, Swara Baby Products and Integris Medtech, will open for subscription this week, seeking to raise a combined Rs 5,122 crore across mainboard and SME segments.",
-   "latency": 1697.0,
-   "lane": "fast"
   }
  ]
 }
