@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-11-30T11:55:18+05:30",
+ "updated": "2026-11-30T11:55:50+05:30",
  "items": [
   {
    "id": "b83e74388013c4fa",
@@ -200,6 +200,53 @@
    "lane": "fast"
   },
   {
+   "id": "a13dd6495581f69f",
+   "time": "2026-11-30T11:44:55+05:30",
+   "headline": "Gold, ICICI Bank, India exposure: Chris Wood's market playbook",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/gold-icici-bank-india-exposure-chris-wood-s-market-playbook-126113000334_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "ICICIBANK",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 30,
+   "confidence": 60,
+   "category": "Institutional Flow",
+   "action": "Monitor if the stock holds support levels following the news of foreign institutional interest.",
+   "reason": [
+    "Global fund manager Chris Wood has added ICICI Bank to his portfolio.",
+    "This signals positive sentiment from a prominent international investor."
+   ],
+   "risks": [
+    "The 4% weight is relatively small and may not drive significant price action alone.",
+    "Market sentiment can shift quickly, negating the impact of a single fund's move."
+   ],
+   "plain": "A famous global fund manager has bought shares in a major Indian bank.",
+   "why": "It shows that big international investors are confident in this specific bank's future performance.",
+   "check": "Look at recent news to see if other large investors are also buying this bank.",
+   "original": "Among stocks, Wood took exposure to ICICI Bank - the only Indian bank Asia ex-Japan long-only equity portfolio - with a weight of 4 per cent",
+   "latency": 655.4,
+   "lane": "fast",
+   "quotes": {
+    "ICICIBANK": {
+     "px": 1628.6,
+     "prev": 1593.4,
+     "move": 2.21,
+     "at": "2026-11-30T11:55:50+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
    "id": "a0eba47c3cf286a9",
    "time": "2026-11-30T11:43:11+05:30",
    "headline": "Alkem Laboratories Limited",
@@ -227,6 +274,38 @@
    "check": "",
    "original": "Alkem Laboratories Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
    "latency": 187.0,
+   "lane": "fast"
+  },
+  {
+   "id": "250550c2f368d883",
+   "time": "2026-11-30T11:42:17+05:30",
+   "headline": "Gold, silver prices rise as global equity rally eases selling pressure",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/commodities/gold-silver-prices-rise-as-global-equity-rally-eases-selling-pressure-126113000332_1.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Commodities"
+   ],
+   "impact": 10,
+   "confidence": 80,
+   "category": "Market Colour",
+   "action": "No specific action required for equity investors as this is a commodity market update.",
+   "reason": [
+    "Gold and silver prices are rising due to global equity rallies.",
+    "MCX is an exchange, not a listed stock, so there is no direct equity impact."
+   ],
+   "risks": [
+    "Commodity price movements do not directly translate to stock price changes for most investors."
+   ],
+   "plain": "The prices of gold and silver went up slightly in the trading market.",
+   "why": "This is normal market movement for precious metals and does not directly affect most stock portfolios.",
+   "check": "",
+   "original": "In the domestic market, gold futures on the Multi Commodity Exchange (MCX) were trading near ₹1,28,000 per 10 gram, while silver futures were trading near ₹1,58,650 per kg",
+   "latency": 813.4,
    "lane": "fast"
   },
   {
@@ -2529,79 +2608,6 @@
    "original": "Indo Count share price: In the past month, the stock price of textile company surged 40% compared to a 10% rise in the Nifty 50.",
    "latency": 865.5,
    "lane": "fast"
-  },
-  {
-   "id": "430716a009bcc70e",
-   "time": "2026-11-30T10:18:25+05:30",
-   "headline": "Integris Medtech IPO to open on Dec 4; aims to raise up to ₹1,113 crore",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/ipo/integris-medtech-ipo-to-open-on-dec-4-aims-to-raise-up-to-1-113-crore-126113000180_1.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "news",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "Integris Medtech plans to launch its IPO on Dec 4 to raise up to ₹1,113 crore.",
-   "why": "It does not affect existing listed stocks, so investors can ignore it for now.",
-   "check": "",
-   "original": "Integris Medtech Ltd, a diversified medical technology platform backed by Everstone Capital, will launch its initial public offering (IPO) on December 4 to raise Rs 1,113 crore. The company has fixed a price band of Rs 450-473 per share, valuing it at approximately Rs 5,475 crore at the lower end an",
-   "latency": 264.6,
-   "lane": "fast"
-  },
-  {
-   "id": "f962b95ecb901db9",
-   "time": "2026-11-30T10:16:17+05:30",
-   "headline": "ITC Hotels shares jump 7% as BAT eyes full exit via ₹2,288-cr block deal; stock up 28% in 6 months; Buy, sell or hold?",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/itc-hotels-shares-jump-7-as-bat-eyes-full-exit-via-rs-2-288-cr-block-deal-stock-up-28-in-6-months-buy-sell-or-hold-11796011495374.html",
-   "section": "news",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "ITCHOTELS",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Hotels",
-    "Consumer"
-   ],
-   "impact": 65,
-   "confidence": 70,
-   "category": "M&A/Ownership Change",
-   "action": "Monitor if the stock holds its gains after the initial spike to confirm sustained interest.",
-   "reason": [
-    "A large block deal exit by a major shareholder often signals confidence in the company's valuation.",
-    "The news is specific to ITC Hotels and has already triggered a significant price move."
-   ],
-   "risks": [
-    "The price has already jumped 7%, so buying now may mean chasing a high.",
-    "Block deals can sometimes indicate a desire to exit, which might dampen long-term sentiment."
-   ],
-   "plain": "A major owner is selling a large chunk of shares, causing the stock price to rise sharply.",
-   "why": "It shows big investors value the company, but the price has already gone up a lot.",
-   "check": "Look at the trading volume to see if many people are still buying.",
-   "original": "ITC Hotels shares rose more than 7% after reports that British American Tobacco may sell its remaining 6.3% stake through a block deal worth about $246 million. The proposed sale, priced at a 5.2% discount to Friday’s close, would complete BAT’s exit from the hotel company.",
-   "latency": 123.2,
-   "lane": "fast",
-   "quotes": {
-    "ITCHOTELS": {
-     "px": 197.0,
-     "prev": 184.66,
-     "move": 6.68,
-     "at": "2026-11-30T10:18:20+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
