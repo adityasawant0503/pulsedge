@@ -1,7 +1,66 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-11-30T12:11:21+05:30",
+ "updated": "2026-11-30T12:11:51+05:30",
  "items": [
+  {
+   "id": "f4e479111c1aa800",
+   "time": "2026-11-30T12:11:22+05:30",
+   "headline": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "positional",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BANKINDIA",
+     "direction": "up"
+    },
+    {
+     "symbol": "OIL",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Banking",
+    "Energy"
+   ],
+   "impact": 20,
+   "confidence": 40,
+   "category": "Global Macro",
+   "action": "Monitor global bond yields and crude oil prices for spillover effects on Indian rates and energy costs.",
+   "reason": [
+    "Stronger yen expectations may reduce global risk appetite, potentially pressuring emerging market flows.",
+    "High producer prices in Japan signal persistent global inflation, which may keep crude oil prices elevated."
+   ],
+   "risks": [
+    "Unexpected dovish pivot by the Bank of Japan could reverse the trend.",
+    "Global growth slowdown could offset inflation concerns."
+   ],
+   "plain": "Japan's central bank says prices might rise faster than expected, which could lead to higher interest rates there.",
+   "why": "Higher rates in Japan can affect global money flows and oil prices, which indirectly impacts Indian banks and energy stocks.",
+   "check": "Look at how global oil prices and Indian bank stock trends change over the next few days.",
+   "original": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
+   "latency": 29.2,
+   "lane": "fast",
+   "quotes": {
+    "BANKINDIA": {
+     "px": 165.5,
+     "prev": 162.5,
+     "move": 1.85,
+     "at": "2026-11-30T12:11:51+05:30",
+     "delay": 900
+    },
+    "OIL": {
+     "px": 436.2,
+     "prev": 433.45,
+     "move": 0.63,
+     "at": "2026-11-30T12:11:51+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "d5824b262494805d",
    "time": "2026-11-30T12:04:56+05:30",
@@ -2569,36 +2628,6 @@
    "check": "Look for the company's next earnings release or order fulfillment updates.",
    "original": "Jindal Drilling & Industries Limited has informed the Exchange about Bagging/Receiving of orders/contracts (Sub-para 4-Para B) |SUBJECT: Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
    "latency": 107.0,
-   "lane": "fast"
-  },
-  {
-   "id": "cc4c91286a656a4e",
-   "time": "2026-11-30T11:10:48+05:30",
-   "headline": "Future Consumer Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/CIRP_7002_WebXMLFile_20261130_111047496.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [],
-   "sectors": [
-    "Consumer"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Corporate Action",
-   "action": "No specific listed stock to monitor.",
-   "reason": [
-    "No candidate symbol provided for Future Consumer Limited.",
-    "Insolvency news for a non-listed or unlisted entity has no direct NSE price impact."
-   ],
-   "risks": [],
-   "plain": "A company named Future Consumer Limited is going through a legal process to resolve its debts.",
-   "why": "This company is not on the stock exchange list you are tracking, so it does not affect your shares.",
-   "check": "",
-   "original": "FUTURE CONSUMER LIMITED has informed the Exchange about Corporate Insolvency Resolution Process for the event related to Prior or Post-facto intimation of the meetings of Committee of Creditors |SUBJECT: Corporate Insolvency Resolution Process-XBRL",
-   "latency": 91.0,
    "lane": "fast"
   }
  ]
