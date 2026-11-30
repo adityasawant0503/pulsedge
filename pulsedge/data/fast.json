@@ -1,7 +1,55 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-11-30T10:17:19+05:30",
+ "updated": "2026-11-30T10:18:20+05:30",
  "items": [
+  {
+   "id": "f962b95ecb901db9",
+   "time": "2026-11-30T10:16:17+05:30",
+   "headline": "ITC Hotels shares jump 7% as BAT eyes full exit via ₹2,288-cr block deal; stock up 28% in 6 months; Buy, sell or hold?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/itc-hotels-shares-jump-7-as-bat-eyes-full-exit-via-rs-2-288-cr-block-deal-stock-up-28-in-6-months-buy-sell-or-hold-11796011495374.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "ITCHOTELS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Hotels",
+    "Consumer"
+   ],
+   "impact": 65,
+   "confidence": 70,
+   "category": "M&A/Ownership Change",
+   "action": "Monitor if the stock holds its gains after the initial spike to confirm sustained interest.",
+   "reason": [
+    "A large block deal exit by a major shareholder often signals confidence in the company's valuation.",
+    "The news is specific to ITC Hotels and has already triggered a significant price move."
+   ],
+   "risks": [
+    "The price has already jumped 7%, so buying now may mean chasing a high.",
+    "Block deals can sometimes indicate a desire to exit, which might dampen long-term sentiment."
+   ],
+   "plain": "A major owner is selling a large chunk of shares, causing the stock price to rise sharply.",
+   "why": "It shows big investors value the company, but the price has already gone up a lot.",
+   "check": "Look at the trading volume to see if many people are still buying.",
+   "original": "ITC Hotels shares rose more than 7% after reports that British American Tobacco may sell its remaining 6.3% stake through a block deal worth about $246 million. The proposed sale, priced at a 5.2% discount to Friday’s close, would complete BAT’s exit from the hotel company.",
+   "latency": 123.2,
+   "lane": "fast",
+   "quotes": {
+    "ITCHOTELS": {
+     "px": 197.0,
+     "prev": 184.66,
+     "move": 6.68,
+     "at": "2026-11-30T10:18:20+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "114711a6966b3a9e",
    "time": "2026-11-30T10:15:38+05:30",
@@ -2287,36 +2335,6 @@
    "why": "This is a standard daily report that does not change the company's business outlook.",
    "check": "",
    "original": "MAKEINDIA : Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Mirae Asset Mutual Fund - Mirae Asset Nifty India Manufacturing ETF as on November 27, 2026 is Rs. 162.8356. |SUBJECT: Declaration of NAV",
-   "latency": 385.0,
-   "lane": "fast"
-  },
-  {
-   "id": "68c6b8af53560b3b",
-   "time": "2026-11-30T09:47:00+05:30",
-   "headline": "Mirae Asset Mutual Fund - Mirae Asset Nifty Smallcap 250 ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financials"
-   ],
-   "impact": 5,
-   "confidence": 95,
-   "category": "Routine Filing",
-   "action": "No action required for this routine NAV update.",
-   "reason": [
-    "Daily NAV updates for ETFs are routine administrative filings.",
-    "No new information affecting the parent company's stock price."
-   ],
-   "risks": [],
-   "plain": "Mirae Asset published the daily value of its Smallcap fund.",
-   "why": "This is a standard daily report that does not change the company's business outlook.",
-   "check": "",
-   "original": "SMALL250 : Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Mirae Asset Mutual Fund - Mirae Asset Nifty Smallcap 250 ETF as on November 27, 2026 is Rs. 17.8931. |SUBJECT: Declaration of NAV",
    "latency": 385.0,
    "lane": "fast"
   }
