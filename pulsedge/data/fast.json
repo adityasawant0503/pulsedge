@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-11-30T10:05:52+05:30",
+ "updated": "2026-11-30T10:06:19+05:30",
  "items": [
   {
    "id": "31b3cc5c91b2deaf",
@@ -28,6 +28,38 @@
    "check": "",
    "original": "PANAMA PETROCHEM LIMITED has informed the Exchange about Board Meeting to be held on 03-Dec-2026 to consider Buyback. |SUBJECT: Board Meeting Intimation",
    "latency": 138.9,
+   "lane": "fast"
+  },
+  {
+   "id": "929de666ed32fad4",
+   "time": "2026-11-30T10:02:57+05:30",
+   "headline": "What next for Sensex after 10,000 points rally in Nov? Analysts expect this",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/what-next-for-sensex-after-10-000-points-rally-in-nov-analysts-expect-this-126113000197_1.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Market"
+   ],
+   "impact": 10,
+   "confidence": 20,
+   "category": "Market Analysis",
+   "action": "No specific stock action; monitor overall market trend.",
+   "reason": [
+    "General analyst opinion on index levels.",
+    "No specific company news."
+   ],
+   "risks": [
+    "Market volatility."
+   ],
+   "plain": "An analyst predicts where the main stock market index might go next.",
+   "why": "It is just an opinion about the whole market, not news about a specific company.",
+   "check": "",
+   "original": "Shrikant Chouhan of Kotak Neo sees 83,000 as the key trend-deciding level for the Sensex. On the upside, the analyst expects strength for the BSE benchmark on sustained trade above 84,500.",
+   "latency": 202.3,
    "lane": "fast"
   },
   {
@@ -409,6 +441,54 @@
      "prev": 300.75,
      "move": 3.87,
      "at": "2026-11-30T10:05:52+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "0460ea8cafc74ad6",
+   "time": "2026-11-30T09:56:27+05:30",
+   "headline": "ITC Hotels shares jump 9% as shares change hands in ₹2,367-cr block deal",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/itc-hotels-shares-jump-9-as-shares-change-hands-in-2-367-cr-block-deal-126113000189_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "ITCHOTELS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Hotels",
+    "FMCG"
+   ],
+   "impact": 60,
+   "confidence": 70,
+   "category": "Block Deal",
+   "action": "Watch for price stability after the large block deal execution.",
+   "reason": [
+    "Large block deal of 13.08 crore shares at ₹181.",
+    "Shares already jumped 9%, indicating strong demand."
+   ],
+   "risks": [
+    "Price may correct after the initial jump.",
+    "Liquidity impact from large volume."
+   ],
+   "plain": "A large number of shares of a hotel company were sold in a single private deal.",
+   "why": "Big private sales can show strong interest, but the price has already moved up significantly.",
+   "check": "Check if the share price holds steady after the initial jump.",
+   "original": "Data available on NSE showed that as many as 13.08 crore shares changed hands in a pre-market transaction on the NSE at ₹181 apiece, taking the value to ₹2,367.05 crore.",
+   "latency": 592.3,
+   "lane": "fast",
+   "quotes": {
+    "ITCHOTELS": {
+     "px": 200.64,
+     "prev": 184.66,
+     "move": 8.65,
+     "at": "2026-11-30T10:06:19+05:30",
      "delay": 900
     }
    }
@@ -2222,66 +2302,6 @@
    "why": "This is a standard daily report that does not change the company's business outlook.",
    "check": "",
    "original": "MIDSMALL : Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of MiraeAssetMF-Mirae Asset Nifty MidSmallcap400 Momentum Quality 100 ETF as on November 27, 2026 is Rs. 52.22. |SUBJECT: Declaration of NAV",
-   "latency": 385.0,
-   "lane": "fast"
-  },
-  {
-   "id": "52f1ccc576655567",
-   "time": "2026-11-30T09:47:00+05:30",
-   "headline": "Mirae Asset Mutual Fund - MIRAE ASSET NIFTY NEXT 50 ETF (MANXT50) - Mi",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financials"
-   ],
-   "impact": 5,
-   "confidence": 95,
-   "category": "Routine Filing",
-   "action": "No action required for this routine NAV update.",
-   "reason": [
-    "Daily NAV updates for ETFs are routine administrative filings.",
-    "No new information affecting the parent company's stock price."
-   ],
-   "risks": [],
-   "plain": "Mirae Asset published the daily value of its Next 50 fund.",
-   "why": "This is a standard daily report that does not change the company's business outlook.",
-   "check": "",
-   "original": "NEXT50 : Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Mirae Asset Mutual Fund - MIRAE ASSET NIFTY NEXT 50 ETF (MANXT50) - Mi as on November 27, 2026 is Rs. 751.6774. |SUBJECT: Declaration of NAV",
-   "latency": 385.0,
-   "lane": "fast"
-  },
-  {
-   "id": "2da6869b861487bd",
-   "time": "2026-11-30T09:47:00+05:30",
-   "headline": "Mirae Asset Mutual Fund - Mirae Asset Silver ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financials"
-   ],
-   "impact": 5,
-   "confidence": 95,
-   "category": "Routine Filing",
-   "action": "No action required for this routine NAV update.",
-   "reason": [
-    "Daily NAV updates for ETFs are routine administrative filings.",
-    "No new information affecting the parent company's stock price."
-   ],
-   "risks": [],
-   "plain": "Mirae Asset published the daily value of its Silver fund.",
-   "why": "This is a standard daily report that does not change the company's business outlook.",
-   "check": "",
-   "original": "SILVERAG : Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Mirae Asset Mutual Fund - Mirae Asset Silver ETF as on November 27, 2026 is Rs. 149.9849. |SUBJECT: Declaration of NAV",
    "latency": 385.0,
    "lane": "fast"
   }
