@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-01T13:31+05:30",
+ "updated": "2026-12-01T13:46+05:30",
  "nifty50": {
   "updated": "2026-11-26",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge noted that major companies like Tata Sons, L&T, and Max Healthcare made headlines with large investments, contracts, and expansion plans. Meanwhile, stocks like MTAR Technologies and various Tata group firms saw sharp moves tied to business deals and listing updates. On the global front, rising geopolitical tensions in the Middle East brought oil price risks back into focus.",
+  "summary": "PulsEdge flagged a major missile export deal for Bharat Dynamics worth 7,300 crore rupees, showing a boost to future revenue. PulsEdge also highlighted Tata Sons’ move toward a public listing, which has already pushed Tata group stocks higher. PulsEdge noted a large contract win for Larsen & Toubro, adding to the theme of big orders for engineering firms. PulsEdge mentioned rising market indices, with banks and realty leading gains and media and consumer durables slightly weaker.",
   "themes": [
-   "Major capital investments and large contract wins by key firms",
-   "Sharp stock movements driven by listing plans and customer deals",
-   "Potential regulatory changes and upcoming policy decisions"
+   "Large international contracts driving future earnings",
+   "Tata Sons listing moves affecting group stocks",
+   "Geopolitical and policy events adding market volatility"
   ],
   "watch": [
-   "Indigo Paints' upcoming board meeting regarding a share buyback",
-   "Government decisions on imported solar cells and their impact on local makers",
-   "Geopolitical updates from the Middle East and their effect on oil prices"
+   "Execution of the Bharat Dynamics missile deal and potential delays",
+   "Progress of Tata Sons listing and any regulatory hurdles",
+   "Impact of Middle East conflict on oil prices and Indian importers"
   ],
   "date": "2026-12-01",
-  "basis": "2bcdaf77404a",
-  "updated": "2026-12-01T13:00+05:30",
-  "model": "gemini-flash-lite-latest",
-  "items": 131
+  "basis": "03df1a617348",
+  "updated": "2026-12-01T13:46+05:30",
+  "model": "openai/gpt-oss-20b",
+  "items": 156
  },
  "stocks": {
   "LT": {
@@ -105,6 +105,22 @@
    "basis": "ae94faf67b93",
    "items": 3,
    "updated": "2026-12-01T13:15+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "BDL": {
+   "summary": "PulsEdge flagged that Bharat Dynamics secured a missile export deal worth about ₹7,300 crore and that the UAE is in advanced talks to buy at least five Brahmos missiles valued at $800 million.",
+   "why": "These large international orders could boost future revenue and enhance BDL’s global market position.",
+   "upside": "If the contracts are finalized and delivered on schedule, BDL could see strong revenue growth.",
+   "downside": "Delays in execution or final contract formalisation could postpone or reduce the expected benefits.",
+   "watch": [
+    "Final signing of the UAE Brahmos missile contract",
+    "Progress on delivery timelines for the ₹7,300 crore deal",
+    "Any new international orders or partnership announcements"
+   ],
+   "about": "Bharat Dynamics Ltd designs and manufactures missile systems for defence customers.",
+   "basis": "e65b6ee4e24b",
+   "items": 2,
+   "updated": "2026-12-01T13:46+05:30",
    "model": "openai/gpt-oss-120b"
   },
   "MAXHEALTH": {
@@ -362,6 +378,21 @@
    "updated": "2026-12-01T11:16+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "BSE": {
+   "summary": "PulsEdge noted that BSE recently reported revenue growth of up to 170% over a one-year period. The company was also named among capital market stocks viewed positively by Jefferies.",
+   "why": "This matters to shareholders because rapid revenue growth can impact the company's business progress, though experts note such high growth might not be sustainable.",
+   "upside": "Continued rapid revenue growth could further support the company's financial performance.",
+   "downside": "The impressive revenue growth rate may not be sustainable over the long term.",
+   "watch": [
+    "Whether the company can sustain its rapid revenue growth",
+    "Broader capital market trends and analyst views on the stock"
+   ],
+   "about": "BSE Ltd. is one of India's 50 largest listed companies operating in the financial services sector.",
+   "basis": "6e44b111b7ac",
+   "items": 3,
+   "updated": "2026-12-01T13:46+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "RADICO": {
    "summary": "Radico Khaitan recently reached new highs along with other Nifty 500 stocks. At the same time, the Delhi government is considering a new liquor excise policy with higher taxes and stricter rules.",
    "why": "Changes in government rules and taxes can directly impact how easily liquor companies do business and make a profit. Reaching new highs shows strong market attention.",
@@ -392,22 +423,6 @@
    "basis": "b43d73f98f96",
    "items": 2,
    "updated": "2026-12-01T10:01+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
-  "BSE": {
-   "summary": "BSE Ltd. reported revenue growth of up to 170% over the past year. The broader financial sector has also seen a recent rise, with its index gaining 2.5% in the last session.",
-   "why": "Strong revenue growth suggests the company is expanding its business, which is a key factor for long-term value. However, investors should note that such high growth rates can be difficult to maintain.",
-   "upside": "If the rapid revenue growth continues, it could support the company's valuation.",
-   "downside": "The reported growth rate may not be sustainable in the future.",
-   "watch": [
-    "Future revenue reports to see if growth continues",
-    "General financial sector trends",
-    "Central bank policy decisions affecting the market"
-   ],
-   "about": "BSE Ltd. is a financial services company and one of India's 50 largest listed firms.",
-   "basis": "9f129fa6bf3e",
-   "items": 2,
-   "updated": "2026-11-30T19:21+05:30",
    "model": "qwen/qwen3.8-27b"
   },
   "HINDZINC": {
@@ -539,20 +554,20 @@
    "model": "openai/gpt-oss-20b"
   },
   "MCX": {
-   "summary": "MCX shares were among the new highs in the Nifty 500, while gold prices have fallen sharply, dropping about 20% in the last three months. The exchange’s trading volume could be affected by these price movements.",
-   "why": "MCX earns most of its revenue from trading activity, so changes in gold and silver prices directly influence how much business the exchange does.",
-   "upside": "If gold or silver prices recover, trading activity could rise, boosting MCX’s revenue.",
-   "downside": "Further declines in precious‑metal prices could reduce trading volumes and hurt MCX’s earnings.",
+   "summary": "Multi Commodity Exchange of India Ltd. recently hit new highs as part of the Nifty 500 index. At the same time, gold and silver prices have crashed sharply due to a stronger US dollar and interest rate worries.",
+   "why": "Commodity exchanges earn money from trading activity, so big drops in precious metal prices can change how much people trade on the platform.",
+   "upside": "Rapid recovery in global gold prices could reverse the current sentiment and boost trading activity.",
+   "downside": "Sustained price drops and further global selloffs in precious metals may reduce overall trading volumes.",
    "watch": [
-    "Trend of gold prices in the next few days",
-    "Trend of silver prices and ETF performance",
-    "MCX trading volume and its impact on revenue"
+    "Movements in gold and silver prices",
+    "Changes in trading volumes on the exchange",
+    "Global interest rate and US dollar updates"
    ],
-   "about": "MCX is a commodity exchange that facilitates trading in metals such as gold and silver.",
-   "basis": "270ff613deec",
-   "items": 6,
-   "updated": "2026-12-01T11:45+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "Multi Commodity Exchange of India Ltd. is a commodity exchange platform where people trade goods like precious metals.",
+   "basis": "9603f7d9ccb2",
+   "items": 7,
+   "updated": "2026-12-01T13:46+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "BPCL": {
    "summary": "BPCL announced a change in its top management team. It also revealed plans to raise ₹82,326 crore in debt for a new refinery and is seeking a strategic partner. These moves have caused the stock to dip about 2%.",
@@ -967,6 +982,22 @@
    "updated": "2026-11-30T17:47+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "GROWW": {
+   "summary": "Groww's shares rose about 42% in 2026, and the platform has overtaken Zerodha in NSE F&O (Futures and Options, a type of advanced trading) trader count. The company also plans to offer pre-orders for upcoming global IPOs (Initial Public Offerings, when a company first sells shares to the public) after seeing strong user interest.",
+   "why": "These updates show strong growth in user activity and new business plans, which directly impact the company's market position and potential earnings.",
+   "upside": "New features like global IPO pre-orders could boost Groww's revenue and user growth if successful.",
+   "downside": "A high valuation may limit future gains, and the new pre-order platform faces execution and regulatory risks.",
+   "watch": [
+    "Whether the global IPO pre-order feature launches smoothly",
+    "Changes in F&O trader counts and market share",
+    "Brokers' views and general market interest in the stock"
+   ],
+   "about": "Billionbrains Garage Ventures Ltd. operates in the financial services sector through its platform Groww.",
+   "basis": "f0785b606f4f",
+   "items": 3,
+   "updated": "2026-12-01T13:46+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "DABUR": {
    "summary": "Dabur India has announced a merger with Sesa Care Private Limited, with the official date confirmed by the exchange. The company also reported a change in the chief executive of its overseas subsidiary, Dabur International FZE.",
    "why": "Mergers and leadership changes can alter how a company operates, its earnings, and its future growth prospects.",
@@ -1237,6 +1268,22 @@
    "updated": "2026-12-01T11:16+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "PERSISTENT": {
+   "summary": "Persistent Systems has launched a new engineering program with Microsoft Foundry to speed up work. Its sector index has also seen recent gains in the market.",
+   "why": "New technical services and partnerships can help the company win more business.",
+   "upside": "Advanced technical solutions could help the company win more business.",
+   "downside": "The market may already be pricing in this new partnership.",
+   "watch": [
+    "Updates on the new Microsoft Foundry program",
+    "Performance of the IT sector index",
+    "Further company press releases"
+   ],
+   "about": "Persistent Systems Ltd. is an Information Technology company in India.",
+   "basis": "01f40132d381",
+   "items": 2,
+   "updated": "2026-12-01T13:46+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "AEGISLOG": {
    "summary": "Aegis Logistics recently held a board meeting to discuss corporate matters. The company also invested in its Singapore step-down subsidiary, Aegis Logistics International Pte. Ltd.",
    "why": "Overseas expansion can boost earnings, but it also adds execution risk if the investment does not pay off. Board meetings can reveal important decisions that shape the company's future.",
@@ -1347,22 +1394,6 @@
    "basis": "bd3d4fa219bd",
    "items": 2,
    "updated": "2026-12-01T12:00+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "GROWW": {
-   "summary": "Billionbrains Garage Ventures Ltd. (Groww) saw its share price rise about 42% in 2026, closing near ₹224.44. The company also announced plans to offer pre-orders for upcoming global IPOs after drawing strong user interest.",
-   "why": "This news matters to shareholders because strong investor interest and new service offerings can impact the company's business growth and market position.",
-   "upside": "Launching pre-orders for global IPOs could boost Groww's revenue and user growth.",
-   "downside": "A high valuation might limit further gains, and the new global IPO platform could face technical or regulatory hurdles.",
-   "watch": [
-    "The launch and user adoption of global IPO pre-orders.",
-    "Stock price volatility and valuation levels.",
-    "Regulatory developments affecting the platform."
-   ],
-   "about": "",
-   "basis": "e927bb56744a",
-   "items": 2,
-   "updated": "2026-12-01T12:15+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "URBANCO": {
