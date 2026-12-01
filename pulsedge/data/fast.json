@@ -1,7 +1,34 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T12:29:11+05:30",
+ "updated": "2026-12-01T12:29:41+05:30",
  "items": [
+  {
+   "id": "4adcb7c1d60d72a7",
+   "time": "2026-12-01T12:29:04+05:30",
+   "headline": "Mastek Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/AIATOP_158_WebXMLFile_20261201_122902839.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 90,
+   "category": "regulatory",
+   "action": "",
+   "reason": [
+    "Routine regulatory disclosure with no specified impact."
+   ],
+   "risks": [],
+   "plain": "A company reported a routine regulatory update to the stock exchange.",
+   "why": "This is standard administrative paperwork that does not affect the company's daily business or share value.",
+   "check": "",
+   "original": "MASTEK LIMITED has informed the Exchange about Action(s) taken or orders passed (sub-para 20) |SUBJECT: Actions initiated/taken or orders passed-XBRL",
+   "latency": 37.7,
+   "lane": "fast"
+  },
   {
    "id": "6d6c17716a652a88",
    "time": "2026-12-01T12:27:43+05:30",
@@ -50,6 +77,33 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "4ac41877b0475120",
+   "time": "2026-12-01T12:27:42+05:30",
+   "headline": "Deccan Cements Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/DECCANCE_01122026122733_NewspaperPublication.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 90,
+   "category": "compliance",
+   "action": "",
+   "reason": [
+    "Routine newspaper publication notice."
+   ],
+   "risks": [],
+   "plain": "The company published a routine notice in the newspapers as required by law.",
+   "why": "Newspaper publication notices are standard compliance formalities and contain no new business information.",
+   "check": "",
+   "original": "Deccan Cements Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
+   "latency": 119.7,
+   "lane": "fast"
   },
   {
    "id": "f249fa65b2880656",
@@ -2676,99 +2730,6 @@
    "original": "HEG ADVANCED: PROPOSED SUPPLY OF UP TO 3 GWH OF BATTERY PACKS IN FY 2027-28 FOR AROUND 5,000 ELECTRIC BUSES AND 4,000 MEDIUM AND HEAVY COMMERCIAL TRUCKS",
    "latency": 24.5,
    "lane": "fast"
-  },
-  {
-   "id": "4e50163202526eb6",
-   "time": "2026-12-01T11:19:16+05:30",
-   "headline": "Gold falls on stronger dollar, US Fed rate-hike fears; silver mixed",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/commodities/gold-falls-on-stronger-dollar-us-fed-rate-hike-fears-silver-mixed-126120100276_1.html",
-   "section": "news",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "MCX",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Commodities",
-    "Exchange"
-   ],
-   "impact": 40,
-   "confidence": 70,
-   "category": "Market Update",
-   "action": "Watch trading volumes on the exchange as precious metals face selling pressure.",
-   "reason": [
-    "Gold futures dropped due to a stronger dollar and US rate-hike fears.",
-    "Lower commodity values and subdued trading interest can impact exchange turnover."
-   ],
-   "risks": [
-    "Rapid recovery in global gold prices could reverse the intraday sentiment."
-   ],
-   "plain": "Gold prices dropped in the domestic market due to a stronger US dollar and worries about interest rates.",
-   "why": "Lower trading activity in precious metals can reduce the transaction revenue for the commodity exchange.",
-   "check": "See if global currency trends stabilize during the upcoming trading sessions.",
-   "original": "In the domestic market, gold futures on the Multi Commodity Exchange (MCX) were trading near Rs 1,24,900 per 10 gram, while silver futures were trading near Rs 1,53,450 per kg",
-   "latency": 175.8,
-   "lane": "fast",
-   "quotes": {
-    "MCX": {
-     "px": 4023.2,
-     "prev": 4100.7,
-     "move": -1.89,
-     "at": "2026-12-01T11:22:11+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "063b141ff485f82f",
-   "time": "2026-12-01T11:19:15+05:30",
-   "headline": "MAHINDRA & MAHINDRA: M&M: (AUTO) NOVEMBER TOTAL SALES 105624 UNITS VS 92670 UNITS (YOY); EST 115200",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10441",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "M&M",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Auto"
-   ],
-   "impact": 60,
-   "confidence": 75,
-   "category": "Sales Data",
-   "action": "Watch for reaction near support levels as monthly sales missed market estimates.",
-   "reason": [
-    "Total sales grew year-on-year but missed analyst estimates.",
-    "May cause near-term negative sentiment due to the earnings miss."
-   ],
-   "risks": [
-    "Broader auto sector trends could overshadow individual sales figures."
-   ],
-   "plain": "An automaker reported higher monthly vehicle sales compared to last year, but the numbers fell short of expert estimates.",
-   "why": "Missing expert expectations can cause short-term disappointment among investors, even when sales are growing.",
-   "check": "Look at how the stock reacts during the first hour of trading compared to the broader market.",
-   "original": "MAHINDRA & MAHINDRA: M&M: (AUTO) NOVEMBER TOTAL SALES 105624 UNITS VS 92670 UNITS (YOY); EST 115200",
-   "latency": 56.5,
-   "lane": "fast",
-   "quotes": {
-    "M&M": {
-     "px": 3490.7,
-     "prev": 3500.0,
-     "move": -0.27,
-     "at": "2026-12-01T11:20:11+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
