@@ -1,7 +1,83 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T10:16:42+05:30",
+ "updated": "2026-12-01T10:18:12+05:30",
  "items": [
+  {
+   "id": "f97ccff9b1b91beb",
+   "time": "2026-12-01T10:17:44+05:30",
+   "headline": "INDIAS TOTAL GROSS NOV GST COLLECTION 2.16T VS 1.7T (YOY)",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/10428",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Economy"
+   ],
+   "impact": 20,
+   "confidence": 50,
+   "category": "Economy",
+   "action": "",
+   "reason": [
+    "Routine macro economic data release."
+   ],
+   "risks": [],
+   "plain": "India's total tax collection from the goods and services tax rose significantly compared to last year.",
+   "why": "It shows broader economic activity, but does not point to any single company's profit directly.",
+   "check": "",
+   "original": "INDIAS TOTAL GROSS NOV GST COLLECTION 2.16T VS 1.7T (YOY)",
+   "latency": 28.5,
+   "lane": "fast"
+  },
+  {
+   "id": "ff1b2baf55d24b6a",
+   "time": "2026-12-01T10:17:08+05:30",
+   "headline": "MAX HEALTHCARE INSTITUTE LTD: BOARD APPROVES PURCHASE OF LAND FOR 650 BEDDED HOSPITAL IN KANPUR AT ₹402 CRORE; AGREES TO SET UP ~275 BEDDED HOSPITAL IN BANGALORE WITH INVESTMENT OF ~₹360 CRORE.",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/10427",
+   "section": "news",
+   "call": "buy",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "MAXHEALTH",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Healthcare"
+   ],
+   "impact": 75,
+   "confidence": 80,
+   "category": "Expansion",
+   "action": "Watch for follow-through as the hospital expands its capacity in new cities.",
+   "reason": [
+    "Board approved setting up new hospitals adding significant bed capacity.",
+    "Capital allocation towards long-term growth in Kanpur and Bangalore."
+   ],
+   "risks": [
+    "Execution delays in setting up new infrastructure."
+   ],
+   "plain": "A major healthcare company is investing heavily to build two new large hospitals in Kanpur and Bangalore.",
+   "why": "Adding hundreds of beds in growing cities helps the company expand its business and reach more patients over time.",
+   "check": "Look at how the company plans to fund these large capital expenditures without hurting its cash reserves.",
+   "original": "MAX HEALTHCARE INSTITUTE LTD: BOARD APPROVES PURCHASE OF LAND FOR 650 BEDDED HOSPITAL IN KANPUR AT ₹402 CRORE; AGREES TO SET UP ~275 BEDDED HOSPITAL IN BANGALORE WITH INVESTMENT OF ~₹360 CRORE.",
+   "latency": 64.5,
+   "lane": "fast",
+   "checked": "confirmed by a second AI check",
+   "quotes": {
+    "MAXHEALTH": {
+     "px": 1049.6,
+     "prev": 1060.5,
+     "move": -1.03,
+     "at": "2026-12-01T10:18:13+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "5b1979a0b7f98579",
    "time": "2026-12-01T10:12:54+05:30",
@@ -2499,62 +2575,6 @@
    "why": "This is standard compliance reporting that carries no new business insights for shareholders.",
    "check": "",
    "original": "HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Mutual Fund - HDFC FMP Sr 47 - 2638D Feb 2023 - DP-QIDCWPO as on November 30, 2026 is Rs. 10.0636. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "fe4489fa07c9d39f",
-   "time": "2026-12-01T07:00:00+05:30",
-   "headline": "HDFC Mutual Fund - HDFC FMP Sr 47 - 2638D Feb 2023 - DP-GO",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financials"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Corporate Actions",
-   "action": "",
-   "reason": [
-    "Routine NAV disclosure.",
-    "No material price-sensitive information."
-   ],
-   "risks": [],
-   "plain": "The fund house published the latest net asset value for a specific maturity plan.",
-   "why": "Mandatory administrative filings like NAV updates are routine and safe to skip for stock investors.",
-   "check": "",
-   "original": "HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Mutual Fund - HDFC FMP Sr 47 - 2638D Feb 2023 - DP-GO as on November 30, 2026 is Rs. 13.2755. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "87b7e564d4b57900",
-   "time": "2026-12-01T07:00:00+05:30",
-   "headline": "HDFC Mutual Fund - HDFC FMP Sr 47 - 2638D Feb 2023 - RP-QIDCWPO",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Routine Disclosure",
-   "action": "",
-   "reason": [
-    "Routine NAV disclosure for a mutual fund scheme.",
-    "No direct impact on the asset management company's stock."
-   ],
-   "risks": [],
-   "plain": "A mutual fund shared its daily net asset value update.",
-   "why": "This is a routine administrative update that does not affect company business or share value.",
-   "check": "",
-   "original": "HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Mutual Fund - HDFC FMP Sr 47 - 2638D Feb 2023 - RP-QIDCWPO as on November 30, 2026 is Rs. 10.0596. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
