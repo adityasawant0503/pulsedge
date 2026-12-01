@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-01T10:30+05:30",
+ "updated": "2026-12-01T10:45+05:30",
  "nifty50": {
   "updated": "2026-11-26",
   "symbols": [
@@ -57,24 +57,40 @@
   ]
  },
  "today": {
-  "summary": "Middle East tensions escalated as missiles were fired toward Riyadh, raising concerns about rising oil costs for India. At home, the Delhi government is considering higher taxes and stricter rules for the liquor industry. Meanwhile, several companies reported strong business updates, including record home sales and increased car deliveries.",
+  "summary": "Larsen & Toubro won a big contract worth up to 150 billion rupees, boosting its future earnings. Max Healthcare is buying land for two large hospitals, expanding its reach. Tata Sons’ listing plans sent Tata group stocks higher, while Indigo Paints is considering a share buyback. Banks and realty indices were the strongest, and foreign funds added more long positions.",
   "themes": [
-   "Geopolitical risks are pushing up oil price concerns.",
-   "New government regulations are targeting the liquor sector.",
-   "Companies in real estate and autos reported strong monthly sales."
+   "New contracts lift earnings",
+   "Healthcare expansion",
+   "IPO plans affect related stocks"
   ],
   "watch": [
-   "How oil prices react to the ongoing Middle East conflict.",
-   "Final details on the new Delhi liquor excise policy.",
-   "Whether strong sales figures for autos and real estate lead to further stock movement."
+   "Indigo Paints board meeting on Dec 4 for buyback",
+   "Progress on Tata Sons listing",
+   "Oil price moves from Middle East conflict"
   ],
   "date": "2026-12-01",
-  "basis": "01d77dbbfb3c",
-  "updated": "2026-12-01T09:49+05:30",
-  "model": "qwen/qwen3.8-27b",
-  "items": 24
+  "basis": "151f6a088578",
+  "updated": "2026-12-01T10:45+05:30",
+  "model": "openai/gpt-oss-20b",
+  "items": 53
  },
  "stocks": {
+  "LT": {
+   "summary": "L&T has announced receipt of new business contracts, including a mega contract worth up to 150 billion rupees. It also secured a large order that could boost future earnings.",
+   "why": "New contracts can increase future work and income for the company.",
+   "upside": "The mega contract could boost future earnings.",
+   "downside": "Execution delays could weigh on margins.",
+   "watch": [
+    "Size of new contracts versus market expectations",
+    "Execution timeline for the mega contract",
+    "Overall order book value"
+   ],
+   "about": "L&T is a major construction company in India.",
+   "basis": "ba54e49b9d7d",
+   "items": 3,
+   "updated": "2026-12-01T10:45+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "MAXHEALTH": {
    "summary": "Max Healthcare Institute announced plans to build two new large hospitals in Kanpur and Bangalore. The company approved spending about ₹402 crore on land in Kanpur and roughly ₹360 crore for a facility in Bangalore.",
    "why": "These investments show the company is expanding its network to reach more patients in major cities. This growth could help increase future business, though it requires significant upfront spending.",
@@ -298,6 +314,22 @@
    "updated": "2026-12-01T10:01+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "TECHM": {
+   "summary": "Tech Mahindra shares fell sharply, dropping about 50% in a single day and were among the top losers when the market slumped. The stock is on a watchlist, but no material news has been reported.",
+   "why": "The sharp fall can affect the value of shareholders' holdings and may reflect concerns about the company's fundamentals.",
+   "upside": "The IT sector has been gaining, up 2.1% in the last session and 6.8% over five sessions, which could support the stock.",
+   "downside": "The 50% drop in a day raises concerns that the company's fundamentals might be weak.",
+   "watch": [
+    "Next price movement of Tech Mahindra",
+    "Overall market trend and any further sector rally",
+    "Any new company announcements or earnings reports"
+   ],
+   "about": "Tech Mahindra Ltd. is an information technology company.",
+   "basis": "799ec413785e",
+   "items": 3,
+   "updated": "2026-12-01T10:45+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "INDIGO": {
    "summary": "Indigo Paints Limited is holding a board meeting to consider its first-ever share buyback. Following this news, the company's shares rallied by 8 percent.",
    "why": "A share buyback means the company plans to buy back some of its own shares, which can reduce the total number of shares and potentially increase the value of the remaining ones.",
@@ -328,22 +360,6 @@
    "items": 2,
    "updated": "2026-12-01T10:01+05:30",
    "model": "gemini-flash-lite-latest"
-  },
-  "TECHM": {
-   "summary": "Tech Mahindra shares fell by about half in a single day on November 30, 2026. The stock was also listed as a top watch item for December 1, though no specific news was attached to that listing.",
-   "why": "A sudden drop of this size can significantly change the value of an investor's portfolio. It may reflect a strong market reaction to recent events, even if the company's long-term business remains stable.",
-   "upside": "The IT sector index has risen 6.8% over the last five sessions, which could support a recovery for Tech Mahindra if the broader market trend continues.",
-   "downside": "The sharp price drop suggests that underlying business fundamentals might be weak, which could lead to further declines if investors remain concerned.",
-   "watch": [
-    "Whether the share price stabilizes after the recent sharp fall",
-    "Any new official statements or earnings updates from the company",
-    "The continued performance of the broader IT sector index"
-   ],
-   "about": "Tech Mahindra is an Information Technology company and one of India's 50 largest listed firms.",
-   "basis": "d1639d15a5ae",
-   "items": 2,
-   "updated": "2026-12-01T10:01+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "GODFRYPHLP": {
    "summary": "Godfrey Phillips India shares rose sharply after a long-standing family dispute between Lalit Modi and his mother, Bina Modi, was settled. This news removed a major source of uncertainty for the company, which is part of the Nifty 500 index.",
@@ -424,6 +440,22 @@
    "items": 2,
    "updated": "2026-11-30T09:01+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "CCL": {
+   "summary": "CCL Products recently told reporters it expects sales to grow by 15-20%, which is faster than its earlier estimate of 10-15%. The company operates in the Fast Moving Consumer Goods sector and is part of the Nifty 500 index.",
+   "why": "Faster sales growth can improve the company's earnings, which is generally positive for shareholders. However, the stock price may have already adjusted to reflect this better outlook.",
+   "upside": "The company's actual sales growth could exceed the new, higher estimate.",
+   "downside": "The stock price might not rise further if investors have already priced in the improved growth expectations.",
+   "watch": [
+    "Whether the stock price continues to rise after the news",
+    "The next quarterly earnings report to see actual sales figures",
+    "Overall trends in the FMCG sector index"
+   ],
+   "about": "CCL Products is a company in the Fast Moving Consumer Goods sector.",
+   "basis": "cd23168d59c9",
+   "items": 1,
+   "updated": "2026-12-01T10:45+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "ASHOKLEY": {
    "summary": "Ashok Leyland reportedly won a contract to build 124 defence armoured vehicles and plans more orders in coming months.",
@@ -616,21 +648,69 @@
    "updated": "2026-11-30T13:00+05:30",
    "model": "openai/gpt-oss-120b"
   },
-  "OIL": {
-   "summary": "Oil India Ltd. is facing a period of change with new senior management taking over. At the same time, global oil prices are heading for a monthly drop as supplies continue to flow from the Middle East and major producers disagree.",
-   "why": "PulsEdge notes that leadership changes can alter how the company operates, while shifting global oil prices can directly impact its revenues.",
-   "upside": "Uncertainty about future oil supply from major producers could keep prices higher and benefit oil companies.",
-   "downside": "Global oil prices are falling and could drop further if exports continue.",
+  "ESCORTS": {
+   "summary": "Escorts Kubota Ltd. reported strong business performance for November 2026. The company shared these monthly updates with the stock exchange.",
+   "why": "Strong business results can support the value of the company for shareholders. However, the market may have already adjusted the share price to reflect this good news.",
+   "upside": "The strong performance indicates the company is operating well, which is generally positive for its value.",
+   "downside": "The market may have already priced in the strong performance, limiting further immediate gains.",
    "watch": [
-    "Changes in the company's senior management",
-    "Global oil price trends and OPEC+ production decisions",
-    "Geopolitical developments affecting crude exports"
+    "Future monthly business updates",
+    "How the stock price reacts to the news",
+    "Other Capital Goods sector trends"
    ],
-   "about": "Oil India Ltd. is an energy company operating in the oil, gas, and consumable fuels sector.",
-   "basis": "830788c83f4c",
-   "items": 14,
-   "updated": "2026-11-30T17:47+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "",
+   "basis": "d75d1659aaa1",
+   "items": 1,
+   "updated": "2026-12-01T10:45+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "OIL": {
+   "summary": "Oil India Ltd. (OIL) has announced changes in its senior management. Oil prices are fluctuating, with recent declines that could affect the company’s revenue. The Oil & Gas sector index moved +0.5% in the last session and -0.4% over five sessions.",
+   "why": "Oil price movements directly influence OIL’s earnings, and a change in leadership could alter the company’s operational direction.",
+   "upside": "New leadership could bring operational changes that might benefit the company.",
+   "downside": "Oil price declines could reduce revenue, and uncertainty during the leadership transition may impact performance.",
+   "watch": [
+    "Leadership changes announced by OIL",
+    "Recent oil price movements and their impact on revenue",
+    "Sector index performance and OPEC+ supply decisions"
+   ],
+   "about": "",
+   "basis": "c02cc09948a9",
+   "items": 16,
+   "updated": "2026-12-01T10:45+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "UPL": {
+   "summary": "UPL Ltd. is buying a seed company in Egypt, called Misr Hytech Seed International S.A.E., as part of its expansion plans.",
+   "why": "The acquisition could increase UPL's sales and market reach, but it also brings integration and regulatory challenges.",
+   "upside": "If the integration goes smoothly, UPL could boost its sales in the Egyptian market.",
+   "downside": "High acquisition costs and regulatory hurdles could strain UPL's cash flow.",
+   "watch": [
+    "Progress of the acquisition integration",
+    "Regulatory approvals in Egypt and India",
+    "Impact on UPL's cash flow"
+   ],
+   "about": "UPL Ltd. is a chemicals company.",
+   "basis": "b616a9277d5f",
+   "items": 3,
+   "updated": "2026-12-01T10:45+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "ACMESOLAR": {
+   "summary": "ACME Solar Holdings Ltd. has announced a key business update to the exchange. The details of the update are not fully visible, so its impact is uncertain.",
+   "why": "Shareholders should note that the update could influence the company's future performance.",
+   "upside": "Potential growth opportunities if the update is favorable.",
+   "downside": "Details are incomplete, and the update may be neutral or negative.",
+   "watch": [
+    "Details of the key business update",
+    "Any subsequent disclosures from the company",
+    "Performance of the Energy sector index"
+   ],
+   "about": "ACME Solar Holdings Ltd. is a solar energy company.",
+   "basis": "cd9fdaf01f1c",
+   "items": 2,
+   "updated": "2026-12-01T10:45+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "NTPC": {
    "summary": "NTPC recently announced changes involving its directors or key management personnel. It is also part of an upcoming MSCI index rebalancing that triggers heavy buying and selling by passive funds.",
