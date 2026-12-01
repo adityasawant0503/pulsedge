@@ -1,7 +1,55 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T10:39:11+05:30",
+ "updated": "2026-12-01T10:42:42+05:30",
  "items": [
+  {
+   "id": "4544de52999aed00",
+   "time": "2026-12-01T10:41:09+05:30",
+   "headline": "Larsen & Toubro Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/PAM_01122026104052_PressRelease01122026.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "LT",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Infrastructure",
+    "Engineering"
+   ],
+   "impact": 65,
+   "confidence": 70,
+   "category": "Order Book",
+   "action": "Watch for the specific value and nature of the contract in the full filing to gauge revenue impact.",
+   "reason": [
+    "New order receipts directly boost future revenue visibility.",
+    "Market reaction depends on the size and margin profile of the new contract."
+   ],
+   "risks": [
+    "Contract value may be smaller than market expectations.",
+    "Execution delays could impact near-term cash flows."
+   ],
+   "plain": "A major construction company announced it has secured new business contracts.",
+   "why": "This suggests the company has more work to do, which is generally a positive sign for its future income.",
+   "check": "Read the full announcement to see the total value of the new contracts.",
+   "original": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
+   "latency": 93.7,
+   "lane": "fast",
+   "quotes": {
+    "LT": {
+     "px": 4175.3,
+     "prev": 4200.0,
+     "move": -0.59,
+     "at": "2026-12-01T10:42:42+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "798a7d85b2671792",
    "time": "2026-12-01T10:36:30+05:30",
@@ -1798,6 +1846,47 @@
    "lane": "fast"
   },
   {
+   "id": "9dc052d4d9e7a396",
+   "time": "2026-12-01T07:14:30+05:30",
+   "headline": "Stock Market Live Updates: Sensex drops over 550 pts, Nifty below 25,950; ICICI Bank, Infosys top drags",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-tata-group-share-price-01-december-2026/liveblog/136311208.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "ICICIBANK",
+     "direction": "down"
+    },
+    {
+     "symbol": "INFY",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Banking",
+    "IT"
+   ],
+   "impact": 20,
+   "confidence": 90,
+   "category": "Market Colour",
+   "action": "No specific action required as this is a general market update.",
+   "reason": [
+    "This is a live market update describing current price movements.",
+    "It contains no new fundamental information or specific news event."
+   ],
+   "risks": [
+    "Market sentiment could shift rapidly."
+   ],
+   "plain": "The stock market is currently down, with some major companies leading the decline.",
+   "why": "This is just a report on current prices, not a new event, so it does not change the long-term value of the companies.",
+   "check": "",
+   "original": "Stock Market Live Updates: Sensex drops over 550 pts, Nifty below 25,950; ICICI Bank, Infosys top drags",
+   "lane": "fast"
+  },
+  {
    "id": "84c3411970ccb05f",
    "time": "2026-12-01T07:14:30+05:30",
    "headline": "Stock Market Live Updates: Sensex falls over 450 pts, Nifty below 26,000; ICICI Bank, Infosys top drags",
@@ -2669,62 +2758,6 @@
    "why": "Routine administrative filings of fund prices are expected daily and do not influence stock performance.",
    "check": "",
    "original": "HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Mutual Fund - HDFC FMP - Series 46 Plan 3 - DON - IDCW as on November 30, 2026 is Rs. 13.478. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "ec485128ed922336",
-   "time": "2026-12-01T07:00:00+05:30",
-   "headline": "HDFC Mutual Fund - HDFC NIFTY 100 ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financial Services"
-   ],
-   "impact": 0,
-   "confidence": 90,
-   "category": "Corporate Disclosure",
-   "action": "",
-   "reason": [
-    "Routine NAV disclosure by mutual fund."
-   ],
-   "risks": [],
-   "plain": "The mutual fund shared its daily net asset value for a specific fund.",
-   "why": "This is a routine update for existing investors and does not impact the company's business value.",
-   "check": "",
-   "original": "HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Mutual Fund - HDFC NIFTY 100 ETF as on November 30, 2026 is Rs. 27.96. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "17b756d7ef6bdf14",
-   "time": "2026-12-01T07:00:00+05:30",
-   "headline": "360 ONE Mutual Fund - 360 ONE Silver ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financial Services"
-   ],
-   "impact": 0,
-   "confidence": 90,
-   "category": "Corporate Disclosure",
-   "action": "",
-   "reason": [
-    "Routine NAV disclosure."
-   ],
-   "risks": [],
-   "plain": "The fund manager published the latest net asset value for its silver exchange traded fund.",
-   "why": "Routine reporting required by regulators with no direct impact on stock prices.",
-   "check": "",
-   "original": "SILVER360 : 360 ONE Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of 360 ONE Mutual Fund - 360 ONE Silver ETF as on November 30, 2026 is Rs. 149.0855. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
