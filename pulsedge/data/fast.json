@@ -1,7 +1,34 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T14:17:50+05:30",
+ "updated": "2026-12-01T14:19:14+05:30",
  "items": [
+  {
+   "id": "784285682872964e",
+   "time": "2026-12-01T14:18:31+05:30",
+   "headline": "Tembo Global Industries Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/TEMBO_01122026141818_Transcript_of_Concall_27-11-26_SD.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 90,
+   "category": "Corporate Governance",
+   "action": "",
+   "reason": [
+    "Routine investor meet transcript filing."
+   ],
+   "risks": [],
+   "plain": "A company shared a written record of its recent meeting with financial analysts and large investors.",
+   "why": "These transcripts usually contain routine discussions and rarely introduce brand new, price-moving information.",
+   "check": "",
+   "original": "Tembo Global Industries Limited has informed the Exchange about Transcript |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+   "latency": 43.6,
+   "lane": "fast"
+  },
   {
    "id": "470bc5545eb499e7",
    "time": "2026-12-01T14:17:02+05:30",
@@ -45,6 +72,52 @@
      "prev": 53100.0,
      "move": 1.19,
      "at": "2026-12-01T14:17:50+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "bcd9c259aa65a7cb",
+   "time": "2026-12-01T14:14:24+05:30",
+   "headline": "Bata India Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/BATAINDIA_01122026141338_Change_in_SMP_01122026_Signed.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BATAINDIA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Consumer Goods"
+   ],
+   "impact": 40,
+   "confidence": 70,
+   "category": "Management",
+   "action": "Watch for any strategic shifts announced by the incoming senior management.",
+   "reason": [
+    "Change in senior management personnel.",
+    "Could signal shifts in operational strategy."
+   ],
+   "risks": [
+    "Leadership transitions can cause short-term uncertainty."
+   ],
+   "plain": "A major footwear maker announced a change in its senior management position.",
+   "why": "New leaders often bring different strategies that can change how the business performs over time.",
+   "check": "Look for announcements regarding the background and past experience of the new leader.",
+   "original": "Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about change in SMP |SUBJECT: Appointment",
+   "latency": 290.6,
+   "lane": "fast",
+   "quotes": {
+    "BATAINDIA": {
+     "px": 623.1,
+     "prev": 624.05,
+     "move": -0.15,
+     "at": "2026-12-01T14:19:14+05:30",
      "delay": 900
     }
    }
@@ -2618,69 +2691,6 @@
    "check": "",
    "original": "Mohammed Imran said that the near-term crude balance is moving from deficit toward surplus, even as the product system remains tight.",
    "latency": 859.3,
-   "lane": "fast"
-  },
-  {
-   "id": "3a639745f3224891",
-   "time": "2026-12-01T12:34:54+05:30",
-   "headline": "Nuvoco Vistas Corporation Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/NUVOCO_01122026123440_ESGratingNSE.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "NUVOCO",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Cement"
-   ],
-   "impact": 10,
-   "confidence": 50,
-   "category": "ESG",
-   "action": "Watch for any broader ESG score trends in the sector.",
-   "reason": [
-    "General update regarding ESG rating received by the company."
-   ],
-   "risks": [
-    "ESG updates rarely trigger immediate short-term price action."
-   ],
-   "plain": "Nuvoco Vistas released an update regarding its environmental and governance rating.",
-   "why": "ESG ratings are good for long-term tracking but rarely cause immediate stock price movements.",
-   "check": "Read the detailed ESG report to see how the company compares to industry peers.",
-   "original": "Nuvoco Vistas Corporation Limited has informed the Exchange about ESG Rating |SUBJECT: General Updates",
-   "latency": 441.2,
-   "lane": "fast"
-  },
-  {
-   "id": "5919715f0959366e",
-   "time": "2026-12-01T12:34:41+05:30",
-   "headline": "Lyka Labs Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/LYKALABS_01122026123402_Outcome_of_the_BM_01122026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Corporate Updates",
-   "action": "",
-   "reason": [
-    "Routine board meeting outcome filing."
-   ],
-   "risks": [],
-   "plain": "Lyka Labs submitted a routine update regarding its recent board meeting.",
-   "why": "No actionable business information was provided in the announcement.",
-   "check": "",
-   "original": "Lyka Labs Limited has informed the Exchange regarding Outcome of Board Meeting held on December 01, 2026. |SUBJECT: Outcome of Board Meeting",
-   "latency": 454.2,
    "lane": "fast"
   }
  ]
