@@ -1,7 +1,66 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T15:45:14+05:30",
+ "updated": "2026-12-01T15:47:12+05:30",
  "items": [
+  {
+   "id": "55efc9c723bf343d",
+   "time": "2026-12-01T15:45:45+05:30",
+   "headline": "HRH Next Services Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/HRHNEXT_01122026154510_HRH_Investor_Meet_Transcript_Upload.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "HRH Next Services Limited has informed the Exchange about Transcript |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+   "latency": 87.7,
+   "lane": "fast"
+  },
+  {
+   "id": "17b0bd051f995121",
+   "time": "2026-12-01T15:45:18+05:30",
+   "headline": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "IT",
+    "Banks",
+    "Realty"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: AI and chips, US rates",
+   "action": "Check how these sectors open",
+   "reason": [
+    "AI and chips news usually moves Indian IT, Banks, Realty",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about AI and chips abroad often moves Indian IT, Banks, Realty shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "From U.S. President Donald Trump resigning to humans not being allowed to drive on the road, Saxo Bank laid out its most outrageous 2027 predictions on Monday.",
+   "latency": 114.7,
+   "lane": "fast"
+  },
   {
    "id": "96bf29dae368bda8",
    "time": "2026-12-01T15:42:40+05:30",
@@ -2504,74 +2563,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "831373b5cd94d258",
-   "time": "2026-12-01T14:09:23+05:30",
-   "headline": "BAJAJ AUTO: NOVEMBER TOTAL SALES 454935 UNITS VS 453273 UNITS (YOY); EST 510000",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10476",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "BAJAJ-AUTO",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "BAJAJ AUTO: NOVEMBER TOTAL SALES 454935 UNITS VS 453273 UNITS (YOY); EST 510000",
-   "latency": 21.5,
-   "lane": "fast",
-   "quotes": {
-    "BAJAJ-AUTO": {
-     "px": 10276.0,
-     "prev": 10550.0,
-     "move": -2.6,
-     "at": "2026-12-01T14:09:44+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "42a9762a1737f090",
-   "time": "2026-12-01T14:09:11+05:30",
-   "headline": "NCDEX in talks with Sebi to open spot agricultural commodity markets to institutional investors",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/commodities/ncdex-sebi-spot-agri-commodity-market-institutional-investors-11796101789033.html",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "At present, commodity market participants largely comprise farmers, processors, stockists, wholesalers and other businesses that use or handle physical commodities.",
-   "latency": 62.0,
-   "lane": "fast"
   }
  ]
 }
