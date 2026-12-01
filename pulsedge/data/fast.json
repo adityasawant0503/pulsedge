@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T15:07:51+05:30",
+ "updated": "2026-12-01T15:09:35+05:30",
  "items": [
   {
    "id": "db50a67ce7c4573c",
@@ -234,6 +234,58 @@
    "original": "COSMO FIRST LIMITED has informed the Exchange regarding Appointment of Ms. Sonia Swami as Other of the company w.e.f. December 01, 2026. |SUBJECT: Appointment",
    "latency": 217.4,
    "lane": "fast"
+  },
+  {
+   "id": "e79be2cccc060067",
+   "time": "2026-12-01T14:58:34+05:30",
+   "headline": "Hotel shares extend rally; Indian Hotels, ITC, EIH, Chalet surge up to 5%",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/hotel-shares-extend-rally-indian-hotels-itc-eih-chalet-surge-up-to-5-126120100590_1.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "ITC",
+     "direction": "up"
+    },
+    {
+     "symbol": "INDHOTEL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Analysts expect the hospitality sector to maintain its healthy growth trajectory, supported by domestic tourism, corporate travel, premiumisation and increasing demand for organised accommodation.",
+   "latency": 661.9,
+   "lane": "fast",
+   "quotes": {
+    "ITC": {
+     "px": 309.95,
+     "prev": 310.55,
+     "move": -0.19,
+     "at": "2026-12-01T15:09:35+05:30",
+     "delay": 900
+    },
+    "INDHOTEL": {
+     "px": 916.1,
+     "prev": 894.3,
+     "move": 2.44,
+     "at": "2026-12-01T15:09:35+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "dbc3a8674cc4c5e0",
@@ -2532,37 +2584,6 @@
    "check": "Check if management discloses the financial value of the new contract.",
    "original": "Forge Auto International Limited has informed the Exchange about Awarding of order(s)/contract(s) |SUBJECT: Awarding of order(s)/contract(s)",
    "latency": 158.3,
-   "lane": "fast"
-  },
-  {
-   "id": "ce46b1276369b1be",
-   "time": "2026-12-01T13:27:06+05:30",
-   "headline": "Indian Emulsifiers Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/INDIANEMULSIFIERS_01122026132426_General_Business_Update.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [],
-   "sectors": [
-    "Chemicals"
-   ],
-   "impact": 50,
-   "confidence": 65,
-   "category": "Expansion",
-   "action": "Watch for quarterly revenue updates from the new subsidiary.",
-   "reason": [
-    "Entry into a large new market offers growth potential."
-   ],
-   "risks": [
-    "High competition in the construction chemicals sector."
-   ],
-   "plain": "The specialty chemical maker is entering a large new market through a subsidiary.",
-   "why": "Expanding into a multi-billion dollar market can open significant new revenue streams over time.",
-   "check": "See how much capital the company is investing in this new venture.",
-   "original": "Indian Emulsifiers Limited has informed the Exchange about entering India's USD 5.63 billion construction chemicals market through its wholly owned subsidiary, Monarch Infrachem Private Limited (Monarch Infrachem) Revenue potential expected to be 200 crores approximately over the next 2 - 3 years. |",
-   "latency": 161.3,
    "lane": "fast"
   }
  ]
