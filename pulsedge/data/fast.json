@@ -1,7 +1,37 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T14:00:42+05:30",
+ "updated": "2026-12-01T14:01:42+05:30",
  "items": [
+  {
+   "id": "90ad2a4c711fe089",
+   "time": "2026-12-01T14:00:14+05:30",
+   "headline": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "IT"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: AI and chips",
+   "action": "Check how these sectors open",
+   "reason": [
+    "AI and chips news usually moves Indian IT",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about AI and chips abroad often moves Indian IT shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
+   "latency": 88.9,
+   "lane": "fast"
+  },
   {
    "id": "a2b8250a87d6f798",
    "time": "2026-12-01T13:57:32+05:30",
@@ -2681,51 +2711,6 @@
    "original": "AXISCADES Technologies Limited has informed the Exchange about Acquisition |SUBJECT: Acquisition",
    "latency": 325.9,
    "lane": "fast"
-  },
-  {
-   "id": "fabe5818f3f1edc7",
-   "time": "2026-12-01T12:20:33+05:30",
-   "headline": "Bank Of India",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/content/debt/WDM/BANKINDIA2_01122026122016_pressrelease_infomerics.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "positional",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "BANKINDIA",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Banking"
-   ],
-   "impact": 30,
-   "confidence": 70,
-   "category": "Credit Rating",
-   "action": "Check credit rating agency reports for underlying rationale.",
-   "reason": [
-    "Bank received a credit rating update which is a routine disclosure."
-   ],
-   "risks": [
-    "Any downgrade in future could affect borrowing costs."
-   ],
-   "plain": "The bank received a credit rating update from an agency.",
-   "why": "Credit ratings show how safely a bank can borrow money, affecting its overall financial health.",
-   "check": "Review whether the rating was upgraded, downgraded, or reaffirmed.",
-   "original": "Credit rating |SUBJECT: Credit rating",
-   "latency": 371.9,
-   "lane": "fast",
-   "quotes": {
-    "BANKINDIA": {
-     "px": 166.5,
-     "prev": 163.78,
-     "move": 1.66,
-     "at": "2026-12-01T12:26:44+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
