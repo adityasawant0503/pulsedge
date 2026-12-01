@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T14:06:46+05:30",
+ "updated": "2026-12-01T14:09:44+05:30",
  "items": [
+  {
+   "id": "831373b5cd94d258",
+   "time": "2026-12-01T14:09:23+05:30",
+   "headline": "BAJAJ AUTO: NOVEMBER TOTAL SALES 454935 UNITS VS 453273 UNITS (YOY); EST 510000",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/10476",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BAJAJ-AUTO",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "BAJAJ AUTO: NOVEMBER TOTAL SALES 454935 UNITS VS 453273 UNITS (YOY); EST 510000",
+   "latency": 21.5,
+   "lane": "fast",
+   "quotes": {
+    "BAJAJ-AUTO": {
+     "px": 10276.0,
+     "prev": 10550.0,
+     "move": -2.6,
+     "at": "2026-12-01T14:09:44+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "537ed962dc3c9a32",
    "time": "2026-12-01T14:06:29+05:30",
@@ -2661,33 +2702,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "4adcb7c1d60d72a7",
-   "time": "2026-12-01T12:29:04+05:30",
-   "headline": "Mastek Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/AIATOP_158_WebXMLFile_20261201_122902839.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 90,
-   "category": "regulatory",
-   "action": "",
-   "reason": [
-    "Routine regulatory disclosure with no specified impact."
-   ],
-   "risks": [],
-   "plain": "A company reported a routine regulatory update to the stock exchange.",
-   "why": "This is standard administrative paperwork that does not affect the company's daily business or share value.",
-   "check": "",
-   "original": "MASTEK LIMITED has informed the Exchange about Action(s) taken or orders passed (sub-para 20) |SUBJECT: Actions initiated/taken or orders passed-XBRL",
-   "latency": 37.7,
-   "lane": "fast"
   }
  ]
 }
