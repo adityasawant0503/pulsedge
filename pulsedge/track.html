@@ -103,21 +103,22 @@ footer{margin-top:36px;font-size:12px;color:var(--mute)}
 
   <p class="kick">Track record</p>
   <h1>How our verdicts did.</h1>
-  <p class="lede">Every Watch and Act verdict on a named stock is logged the moment it's made, then checked against NSE's official closing prices. We measure from the first close after the news reached you, the earliest price you could have traded at, not from before the news broke. Nothing is removed.</p>
+  <p class="lede">Act is the verdict that says "act on this", so it is the one we lead with. Every Watch and Act verdict on a named stock is logged the moment it's made, then checked against NSE's official closing prices. We measure from the first close after the news reached you, the earliest price you could have traded at, not from before the news broke. Nothing is removed.</p>
 
   <div class="tiles">
-    <div class="tile"><b id="t-calls">–</b><span>verdicts tracked</span></div>
-    <div class="tile"><b id="t-h1">–</b><span id="t-h1s">1-day hit rate</span></div>
-    <div class="tile"><b id="t-h5">–</b><span id="t-h5s">5-day hit rate</span></div>
-    <div class="tile"><b id="t-mv">–</b><span>avg 1-day move after news</span></div>
+    <div class="tile"><b id="t-calls">–</b><span id="t-callss">Act verdicts since 20 Nov</span></div>
+    <div class="tile"><b id="t-h1">–</b><span id="t-h1s">next-day hit rate, Act since 20 Nov</span></div>
+    <div class="tile"><b id="t-h5">–</b><span id="t-h5s">next-day hit rate, all Act verdicts</span></div>
+    <div class="tile"><b id="t-mv">–</b><span id="t-mvs">avg next-day move, called direction</span></div>
   </div>
-  <p class="note" id="note">A verdict counts as a hit when the stock moved the way the AI said it would after that close. Most of a news move happens before anyone can act on it, so these numbers are lower than a measure from before the news would show. That is the honest version. Verdicts made by keyword rules (while AI is off) carry no direction, so they show the price move but are never counted.</p>
+  <p class="note" id="allnote"></p>
+  <p class="note" id="note">A verdict is a hit when the stock closed the way the verdict said at the next NSE close after the news reached readers; the size of the move isn't counted. Act is the only verdict that says to act, so it leads; Watch means "keep an eye on it" and is counted in the line above for completeness. "Since 20 Nov" is when the stricter Act checks and today's way of measuring took effect; the all-Act figure includes the earlier, looser rules. Small samples swing a lot: read the ± as the range the true rate could plausibly sit in. Most of a news move happens before anyone can act on it, so these figures are lower than a measure from before the news would show. That is the honest version.</p>
 
   <div class="bar">
     <div class="seg" role="group" aria-label="Filter verdicts">
-      <button type="button" data-f="all" aria-pressed="true">All</button>
+      <button type="button" data-f="act" aria-pressed="true">Act</button>
       <button type="button" data-f="scored" aria-pressed="false">Scored</button>
-      <button type="button" data-f="act" aria-pressed="false">Act</button>
+      <button type="button" data-f="all" aria-pressed="false">All</button>
     </div>
     <span class="upd" id="upd"></span>
   </div>
@@ -130,7 +131,7 @@ footer{margin-top:36px;font-size:12px;color:var(--mute)}
 </main>
 <script>
 (function(){
-  var data=null,filter="all",$=function(id){return document.getElementById(id)};
+  var data=null,filter="act",$=function(id){return document.getElementById(id)};
   // Exchange filings read "Company: Company has informed the Exchange about X |SUBJECT: Y"; keep "Company: X"
   function clean(h){
     h=String(h||"").split(" |SUBJECT")[0];
@@ -147,7 +148,7 @@ footer{margin-top:36px;font-size:12px;color:var(--mute)}
     return '<span class="tag '+(h?"hit":"miss")+'">'+(h?"hit":"miss")+(c.hit5!=null?" · 5D":" · 1D")+'</span>';
   }
   function render(){
-    var calls=(data&&data.calls||[]).filter(function(c){return filter==="all"||(filter==="scored"?c.scored:c.call==="act"||c.call==="buy"||c.call==="sell")});
+    var calls=(data&&data.calls||[]).filter(function(c){return filter==="all"||(filter==="scored"?c.scored:isAct(c))});
     if(!calls.length){$("rows").innerHTML='<tr><td class="empty" colspan="8">'+(data&&data.calls&&data.calls.length?"No verdicts match this filter yet.":"Tracking has started. Calls appear here as they're made, and prices fill in after each NSE close.")+'</td></tr>';return}
     $("rows").innerHTML=calls.slice(0,400).map(function(c){
       var dir=c.dir?(c.dir==="up"?" ↑":" ↓"):"";
@@ -157,14 +158,26 @@ footer{margin-top:36px;font-size:12px;color:var(--mute)}
         '<td class="c-hl"><span class="hl">'+(c.url?'<a href="'+esc(c.url)+'" target="_blank" rel="noopener">'+esc(clean(c.headline))+'</a>':esc(clean(c.headline)))+'</span></td></tr>';
     }).join("");
   }
+  // Act verdicts lead: they are the ones that say "act". The cut-off is when the stricter checks and the current way of measuring began.
+  var CUT="2026-11-20";
+  function isAct(c){return c.call==="act"||c.call==="buy"||c.call==="sell"}
+  function stat(rows,h){
+    var sc=rows.filter(function(c){return c["hit"+h]!=null}),n=sc.length,hits=sc.filter(function(c){return c["hit"+h]}).length,z=1.96,p=n?hits/n:0;
+    return {n:n,hits:hits,rate:n?Math.round(p*100):null,pm:n?Math.round(z*Math.sqrt(p*(1-p)/n+z*z/(4*n*n))/(1+z*z/n)*100):0};
+  }
+  function move(rows){var v=rows.filter(function(c){return c.r1!=null}).map(function(c){return c.r1*(c.dir==="down"?-1:1)});return v.length?v.reduce(function(a,b){return a+b},0)/v.length:null}
+  function show(id,st){$(id).textContent=st.rate!=null?st.rate+"%":"–"}
   function tiles(){
-    var s=data.summary||{};
-    $("t-calls").textContent=s.calls!=null?s.calls:"0";
-    [["1","d1"],["5","d5"]].forEach(function(p){var r=s[p[1]]||{};
-      $("t-h"+p[0]).textContent=r.hit_rate!=null?r.hit_rate+"%":"–";
-      $("t-h"+p[0]+"s").textContent=p[0]+"-day hit rate"+(r.scored?" ("+r.hits+"/"+r.scored+")":" · none scored yet")});
-    $("t-mv").textContent=s.avg_abs_move_1d!=null?s.avg_abs_move_1d.toFixed(2)+"%":"–";
-    if(data.updated)$("upd").textContent="Updated "+day(data.updated)+" IST"+(s.since?" · since "+s.since:"");
+    var all=data.calls||[],act=all.filter(isAct),cur=act.filter(function(c){return c.time.slice(0,10)>=CUT});
+    var c1=stat(cur,"1"),a1=stat(act,"1"),a5=stat(act,"5"),c5=stat(cur,"5"),mv=move(cur),first=act.length?act[act.length-1].time.slice(0,10):CUT;
+    var fd=function(d){return new Date(d+"T12:00:00+05:30").toLocaleDateString("en-IN",{day:"numeric",month:"short"})};
+    $("t-calls").textContent=cur.length;$("t-callss").textContent="Act verdicts since 20 Nov";
+    show("t-h1",c1);$("t-h1s").textContent="next-day hit rate, Act since 20 Nov"+(c1.n?" ("+c1.hits+" of "+c1.n+", \u00b1"+c1.pm+" pts"+(c1.n<50?", early sample":"")+")":" \u00b7 none scored yet");
+    show("t-h5",a1);$("t-h5s").textContent="next-day hit rate, all "+act.length+" Act verdicts since "+fd(first)+(a1.n?" ("+a1.hits+" of "+a1.n+", \u00b1"+a1.pm+" pts)":"");
+    $("t-mv").textContent=mv!=null?(mv>0?"+":"")+mv.toFixed(2)+"%":"–";$("t-mvs").textContent="avg next-day move in the called direction, Act since 20 Nov";
+    var s=data.summary||{},d1=s.d1||{},d5=s.d5||{},extra=c5.n>=20?" Five days later, Act verdicts since 20 Nov: "+c5.rate+"% ("+c5.hits+" of "+c5.n+").":" Five-day results for Act verdicts since 20 Nov are still building ("+c5.n+" scored).";
+    $("allnote").textContent="All verdicts, Watch included: "+(d1.hit_rate!=null?d1.hit_rate+"% next day ("+d1.hits+" of "+d1.scored+")":"–")+(d5.hit_rate!=null?", "+d5.hit_rate+"% at five days ("+d5.hits+" of "+d5.scored+")":"")+"."+extra;
+    if(data.updated)$("upd").textContent="Updated "+day(data.updated)+" IST"+(s.since?" \u00b7 since "+s.since:"");
   }
   document.querySelectorAll(".seg button").forEach(function(b){b.addEventListener("click",function(){
     filter=b.dataset.f;document.querySelectorAll(".seg button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});render()})});

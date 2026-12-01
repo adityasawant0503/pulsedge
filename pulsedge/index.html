@@ -737,7 +737,7 @@ footer{margin-top:96px;border-top:1px solid var(--line);padding-block:48px 40px;
   <section class="s w" id="track">
     <div class="split">
       <div class="card" aria-label="Latest tracked calls">
-        <div class="top"><b>Latest tracked calls</b><span id="tr-since">from NSE closing prices</span></div>
+        <div class="top"><b>Latest Act verdicts</b><span id="tr-since">from NSE closing prices</span></div>
         <ul class="trk" id="tr-list"><li><span><b>Loading…</b><small>Fetching the track record</small></span></li></ul>
       </div>
       <div>
@@ -1111,10 +1111,11 @@ footer{margin-top:96px;border-top:1px solid var(--line);padding-block:48px 40px;
   // ---------- track record teaser ----------
   function renderTrack(t){
     var ul=$("tr-list");ul.textContent="";
-    var calls=(t&&t.calls||[]).slice(0,5);
+    var isAct=function(c){return c.call==="act"||c.call==="buy"||c.call==="sell"},acts=(t&&t.calls||[]).filter(isAct),calls=acts.slice(0,5);
     if(!calls.length){var li=el("li");li.appendChild(el("span",null,"Tracking starts with the first calls of the day."));ul.appendChild(li);return}
     var s=t.summary||{};
-    $("tr-since").textContent=(s.calls||calls.length)+" calls since "+new Date((s.since||calls[calls.length-1].time.slice(0,10))+"T12:00:00+05:30").toLocaleDateString("en-IN",{day:"numeric",month:"short"});
+    var cur=acts.filter(function(c){return c.time.slice(0,10)>="2026-11-20"&&c.hit1!=null}),hit=cur.filter(function(c){return c.hit1}).length;
+    $("tr-since").textContent=cur.length>=20?"Act verdicts since 20 Nov: "+Math.round(100*hit/cur.length)+"% moved the called way by the next close ("+hit+" of "+cur.length+")":(s.calls||calls.length)+" calls tracked";
     calls.forEach(function(c){
       var li=el("li"),a=el("span");a.append(el("b",null,c.symbol),el("small",null,clean(c.headline)));
       var mv=c.r1!=null?el("span","mv "+(c.r1>0?"up":c.r1<0?"down":""),(c.r1>0?"+":"")+c.r1.toFixed(2)+"% 1D"):el("span","mv","1D pending");
