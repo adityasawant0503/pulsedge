@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T15:59:02+05:30",
+ "updated": "2026-12-01T15:59:16+05:30",
  "items": [
   {
    "id": "595e1840e0331ab7",
@@ -27,6 +27,42 @@
    "check": "Open the source and read what the company actually said.",
    "original": "SUN PHARMA: CO CEO – API BUSINESS & HEAD – R&D GX S. DAMODHARAN RESIGNS DUE TO PERSONAL REASONS",
    "latency": 49.1,
+   "lane": "fast"
+  },
+  {
+   "id": "43b5594db33c3209",
+   "time": "2026-12-01T15:57:48+05:30",
+   "headline": "Rupee slips after RBI asks oil firms to partly tap market for dollars",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-after-rbi-asks-oil-firms-to-partly-tap-market-for-dollars/articleshow/136325731.cms",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BANKINDIA",
+     "direction": "up"
+    },
+    {
+     "symbol": "OIL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "The Indian rupee closed at 92.50 per dollar after peaking at 91.56 during trading. This drop came after the Reserve Bank of India advised oil firms to acquire dollars from the open market and state-run banks. In November, the rupee saw its most significant monthly increase in eight years, driven by ",
+   "latency": 88.7,
    "lane": "fast"
   },
   {
@@ -2435,35 +2471,6 @@
    "check": "",
    "original": "RBI – Digital Payments Index for March 2026",
    "latency": 365.9,
-   "lane": "fast"
-  },
-  {
-   "id": "8d400d6073f0d5be",
-   "time": "2026-12-01T14:39:25+05:30",
-   "headline": "SPOT SILVER RISES 3% TO $44.25/OZ",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10478",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Metals"
-   ],
-   "impact": 10,
-   "confidence": 90,
-   "category": "Commodity",
-   "action": "",
-   "reason": [
-    "Global silver price movement with no direct specific listed Indian stock mapping in the given universe."
-   ],
-   "risks": [],
-   "plain": "Silver prices in the global market went up by three percent today.",
-   "why": "This is general commodity market news that does not directly affect any specific listed company in our focus list.",
-   "check": "",
-   "original": "SPOT SILVER RISES 3% TO $44.25/OZ",
-   "latency": 20.2,
    "lane": "fast"
   }
  ]
