@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T11:21:11+05:30",
+ "updated": "2026-12-01T11:22:11+05:30",
  "items": [
   {
    "id": "f5b576ffd2389807",
@@ -130,6 +130,53 @@
    "original": "HEG ADVANCED: PROPOSED SUPPLY OF UP TO 3 GWH OF BATTERY PACKS IN FY 2027-28 FOR AROUND 5,000 ELECTRIC BUSES AND 4,000 MEDIUM AND HEAVY COMMERCIAL TRUCKS",
    "latency": 24.5,
    "lane": "fast"
+  },
+  {
+   "id": "4e50163202526eb6",
+   "time": "2026-12-01T11:19:16+05:30",
+   "headline": "Gold falls on stronger dollar, US Fed rate-hike fears; silver mixed",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/commodities/gold-falls-on-stronger-dollar-us-fed-rate-hike-fears-silver-mixed-126120100276_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "MCX",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Commodities",
+    "Exchange"
+   ],
+   "impact": 40,
+   "confidence": 70,
+   "category": "Market Update",
+   "action": "Watch trading volumes on the exchange as precious metals face selling pressure.",
+   "reason": [
+    "Gold futures dropped due to a stronger dollar and US rate-hike fears.",
+    "Lower commodity values and subdued trading interest can impact exchange turnover."
+   ],
+   "risks": [
+    "Rapid recovery in global gold prices could reverse the intraday sentiment."
+   ],
+   "plain": "Gold prices dropped in the domestic market due to a stronger US dollar and worries about interest rates.",
+   "why": "Lower trading activity in precious metals can reduce the transaction revenue for the commodity exchange.",
+   "check": "See if global currency trends stabilize during the upcoming trading sessions.",
+   "original": "In the domestic market, gold futures on the Multi Commodity Exchange (MCX) were trading near Rs 1,24,900 per 10 gram, while silver futures were trading near Rs 1,53,450 per kg",
+   "latency": 175.8,
+   "lane": "fast",
+   "quotes": {
+    "MCX": {
+     "px": 4023.2,
+     "prev": 4100.7,
+     "move": -1.89,
+     "at": "2026-12-01T11:22:11+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "063b141ff485f82f",
@@ -2989,35 +3036,6 @@
    "why": "This is a routine way for companies to reward employees and does not significantly affect the stock price.",
    "check": "",
    "original": "Infosys Limited has informed the Exchange regarding Allotment of 283474 Shares. |SUBJECT: ESOP/ESOS/ESPS",
-   "lane": "fast"
-  },
-  {
-   "id": "93f02281813c6dd7",
-   "time": "2026-12-01T07:40:37+05:30",
-   "headline": "Indigo Paints Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/CLOSURE_TRADING_WINDOW_18919_WebXMLFile_20261201_074036126.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Paints"
-   ],
-   "impact": 5,
-   "confidence": 95,
-   "category": "Trading Window",
-   "action": "No specific action required.",
-   "reason": [
-    "Closure of trading window is a routine compliance update.",
-    "No direct impact on stock price."
-   ],
-   "risks": [],
-   "plain": "A paint company announced that its directors cannot trade shares for a period.",
-   "why": "This is a standard rule to prevent insider trading and does not affect the company's business or stock price.",
-   "check": "",
-   "original": "Indigo Paints Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "lane": "fast"
   }
  ]
