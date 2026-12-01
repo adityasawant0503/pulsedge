@@ -1,7 +1,53 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T12:56:45+05:30",
+ "updated": "2026-12-01T12:57:16+05:30",
  "items": [
+  {
+   "id": "f371c32c52110f25",
+   "time": "2026-12-01T12:57:05+05:30",
+   "headline": "TATA MOTORS PASSENGER VEHICLES: NOVEMBER TOTAL 62158 SALES UNITS VS 59199 UNITS (YOY); EST 68500",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/10465",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "TMPV",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Auto"
+   ],
+   "impact": 55,
+   "confidence": 70,
+   "category": "sales_numbers",
+   "action": "Watch for the stock reaction to missing analyst sales estimates.",
+   "reason": [
+    "November total sales rose YoY but missed market estimates.",
+    "Volume miss could pressure the stock in the near term."
+   ],
+   "risks": [
+    "Broader auto sector demand trends could offset individual numbers."
+   ],
+   "plain": "Tata Motors reported monthly sales that grew compared to last year, but fell short of what market experts expected.",
+   "why": "Missing expert estimates often disappoints investors who expected higher growth, which can cause the share price to drop temporarily.",
+   "check": "Look at how other major car makers performed in the same month.",
+   "original": "TATA MOTORS PASSENGER VEHICLES: NOVEMBER TOTAL 62158 SALES UNITS VS 59199 UNITS (YOY); EST 68500",
+   "latency": 11.7,
+   "lane": "fast",
+   "quotes": {
+    "TMPV": {
+     "px": 272.1,
+     "prev": 260.85,
+     "move": 4.31,
+     "at": "2026-12-01T12:57:16+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "9dbef9739adacba2",
    "time": "2026-12-01T12:52:03+05:30",
@@ -2683,36 +2729,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "210528529e699dc6",
-   "time": "2026-12-01T11:34:58+05:30",
-   "headline": "HeidelbergCement India Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/CIM_699_WebXMLFile_20261201_113457417.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Cement"
-   ],
-   "impact": 10,
-   "confidence": 85,
-   "category": "Corporate Governance",
-   "action": "",
-   "reason": [
-    "Routine board level changes.",
-    "No immediate operational disruption."
-   ],
-   "risks": [],
-   "plain": "The cement company reported routine changes in its directors and key personnel.",
-   "why": "Board changes happen regularly and rarely impact stock prices immediately unless involving key promoters.",
-   "check": "",
-   "original": "HEIDELBERGCEMENT INDIA LIMITED has informed the Exchange about Change in Directors/KMP/SMP/Auditor/RTA |SUBJECT: Change in Directors/KMP/SMP/Auditor/RTA",
-   "latency": 436.5,
-   "lane": "fast"
   }
  ]
 }
