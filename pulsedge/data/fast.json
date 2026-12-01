@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T10:07:10+05:30",
+ "updated": "2026-12-01T10:07:42+05:30",
  "items": [
   {
    "id": "bae048cf60bd6c67",
@@ -38,6 +38,54 @@
    "original": "Vijaya Diagnostic Centre Limited has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
    "latency": 125.3,
    "lane": "fast"
+  },
+  {
+   "id": "8e3fca6b3bae21d0",
+   "time": "2026-12-01T10:03:56+05:30",
+   "headline": "BPCL dips 2% on ₹1.27-trn refinery project: What does it mean for PSU firm?",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/bpcl-share-price-dips-2-on-1-27-trn-refinery-project-what-does-it-mean-for-psu-stock-126120100184_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "BPCL",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Oil & Gas",
+    "PSU"
+   ],
+   "impact": 45,
+   "confidence": 60,
+   "category": "Corporate Action",
+   "action": "Monitor if the stock stabilizes after the initial drop to see if the market accepts the long-term growth story.",
+   "reason": [
+    "Large capital expenditure (capex) of ₹1.27 trillion is a significant financial commitment.",
+    "Analysts note limited upside potential due to ongoing pressure on the marketing business."
+   ],
+   "risks": [
+    "High debt levels from the new project could strain cash flows.",
+    "Continued weakness in fuel margins may offset refinery gains."
+   ],
+   "plain": "A major state-owned fuel company announced a huge spending plan for a new refinery, causing its stock price to fall.",
+   "why": "Investors are worried that spending this much money might hurt the company's profits in the near future.",
+   "check": "Look at the company's recent profit reports to see if they are making enough money to cover this cost.",
+   "original": "Given a strong capex cycle ahead and with its marketing business still under pressure, MOFSL analysts see limited re-rating scope for BPCL shares.",
+   "latency": 226.8,
+   "lane": "fast",
+   "quotes": {
+    "BPCL": {
+     "px": 305.65,
+     "prev": 311.5,
+     "move": -1.88,
+     "at": "2026-12-01T10:07:42+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "765fc9753abd8ea6",
@@ -974,6 +1022,35 @@
    "lane": "fast"
   },
   {
+   "id": "d18f896e0f3a2b18",
+   "time": "2026-12-01T08:01:29+05:30",
+   "headline": "Stock Market LIVE: Sensex down 300 pts, Nifty around 26,000; Rupee hits near 9-month high against $",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Market"
+   ],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Market Update",
+   "action": "No specific action required as this is a general market snapshot.",
+   "reason": [
+    "Routine live market update with no specific company news.",
+    "Broad market movements do not indicate specific stock opportunities."
+   ],
+   "risks": [],
+   "plain": "The overall stock market went down slightly, and the Indian rupee became stronger against the US dollar.",
+   "why": "This is just a general update on how the market is doing today and does not point to any specific company news.",
+   "check": "",
+   "original": "Sensex Today | Stock Market LIVE Updates Tuesday: In the broader markets, the Nifty MidCap 100 fell 0.26 per cent while the Nifty SmallCap 100 rose 0.47 per cent",
+   "lane": "fast"
+  },
+  {
    "id": "5e736b4d55d1f8e1",
    "time": "2026-12-01T07:59:52+05:30",
    "headline": "Infosys Limited",
@@ -1088,6 +1165,64 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "e8e5ec518bbd00b9",
+   "time": "2026-12-01T07:00:00+05:30",
+   "headline": "Invesco Mutual Fund - Invesco India BSE Sensex ETF",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Mutual Funds"
+   ],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Fund NAV",
+   "action": "No action needed; this is a standard daily valuation update.",
+   "reason": [
+    "Routine daily Net Asset Value (NAV) disclosure for an ETF.",
+    "No new information or material change in the fund's holdings."
+   ],
+   "risks": [],
+   "plain": "A fund manager reported the daily value of a specific investment fund that tracks the stock market.",
+   "why": "This is a standard daily report that happens for all funds and does not contain any new news or surprises.",
+   "check": "",
+   "original": "IVZSENSEX : Invesco Asset Management (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Invesco Mutual Fund - Invesco India BSE Sensex ETF as on November 30, 2026 is Rs. 85.1138. |SUBJECT: Declaration of NAV",
+   "lane": "fast"
+  },
+  {
+   "id": "af5efcf8dfb827ab",
+   "time": "2026-12-01T07:00:00+05:30",
+   "headline": "Invesco India Nifty 50 Exchange Traded Fund",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Mutual Funds"
+   ],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Fund NAV",
+   "action": "No action needed; this is a standard daily valuation update.",
+   "reason": [
+    "Routine daily Net Asset Value (NAV) disclosure for an ETF.",
+    "No new information or material change in the fund's holdings."
+   ],
+   "risks": [],
+   "plain": "A fund manager reported the daily value of a specific investment fund that tracks the top 50 companies.",
+   "why": "This is a standard daily report that happens for all funds and does not contain any new news or surprises.",
+   "check": "",
+   "original": "Invesco Asset Management (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Invesco India Nifty Exchange Traded Fund as on November 30, 2026 is Rs. 300.4364. |SUBJECT: Declaration of NAV",
+   "lane": "fast"
   },
   {
    "id": "3c7f40415eb3cdca",
@@ -2446,118 +2581,6 @@
    "why": "This is a routine administrative update that has no impact on stock prices.",
    "check": "",
    "original": "HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Mutual Fund - HDFC NIFTY 100 ETF as on November 30, 2026 is Rs. 27.96. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "17b756d7ef6bdf14",
-   "time": "2026-12-01T07:00:00+05:30",
-   "headline": "360 ONE Mutual Fund - 360 ONE Silver ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financials"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "NAV Disclosure",
-   "action": "",
-   "reason": [
-    "Routine disclosure of mutual fund net asset value."
-   ],
-   "risks": [],
-   "plain": "A mutual fund disclosed its daily net asset value per unit.",
-   "why": "This is a routine administrative update that has no impact on stock prices.",
-   "check": "",
-   "original": "SILVER360 : 360 ONE Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of 360 ONE Mutual Fund - 360 ONE Silver ETF as on November 30, 2026 is Rs. 149.0855. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "51a35f400d1eb49d",
-   "time": "2026-12-01T07:00:00+05:30",
-   "headline": "HSBC MF - RedHex Hybrid Long-Short Fund - Direct IDCW Reinvest Option",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financials"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "NAV Disclosure",
-   "action": "",
-   "reason": [
-    "Routine disclosure of mutual fund net asset value."
-   ],
-   "risks": [],
-   "plain": "A mutual fund disclosed its daily net asset value per unit.",
-   "why": "This is a routine administrative update that has no impact on stock prices.",
-   "check": "",
-   "original": "RHEXHDDIR : HSBC Asset Management (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of HSBC MF - RedHex Hybrid Long-Short Fund - Direct IDCW Reinvest Option as on November 27, 2026 is Rs. 10.3448. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "00e553c6dd323186",
-   "time": "2026-12-01T07:00:00+05:30",
-   "headline": "Invesco Mutual Fund - Invesco India Silver ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financials"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "NAV Disclosure",
-   "action": "",
-   "reason": [
-    "Routine disclosure of mutual fund net asset value."
-   ],
-   "risks": [],
-   "plain": "A mutual fund disclosed its daily net asset value per unit.",
-   "why": "This is a routine administrative update that has no impact on stock prices.",
-   "check": "",
-   "original": "IVZSILVER : Invesco Asset Management (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Invesco Mutual Fund - Invesco India Silver ETF as on November 30, 2026 is Rs. 15.3252. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "6cd549f3ad26006a",
-   "time": "2026-12-01T07:00:00+05:30",
-   "headline": "Invesco Mutual Fund - Invesco India Nifty Bank ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financials"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "NAV Disclosure",
-   "action": "",
-   "reason": [
-    "Routine disclosure of mutual fund net asset value."
-   ],
-   "risks": [],
-   "plain": "A mutual fund disclosed its daily net asset value per unit.",
-   "why": "This is a routine administrative update that has no impact on stock prices.",
-   "check": "",
-   "original": "IVZBANKNF : Invesco Asset Management (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Invesco Mutual Fund - Invesco India Nifty Bank ETF as on November 30, 2026 is Rs. 64.7211. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
