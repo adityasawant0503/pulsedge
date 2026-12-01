@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T11:53:10+05:30",
+ "updated": "2026-12-01T11:53:40+05:30",
  "items": [
   {
    "id": "cbef59dd2b0414d8",
@@ -130,6 +130,33 @@
    }
   },
   {
+   "id": "3f534efd56b7fd46",
+   "time": "2026-12-01T11:46:11+05:30",
+   "headline": "Nomura pegs India 2027 GDP growth at 6.8%; warns of inflation risk",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/nomura-pegs-india-2027-gdp-growth-at-6-8-warns-of-inflation-risk-126120100322_1.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "No listed-stock impact",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "No listed company is clearly affected.",
+   "check": "",
+   "original": "Inflation pressures, Nomura said, are likely to continue at least till mid-2027 led by higher food prices.",
+   "latency": 449.5,
+   "lane": "fast"
+  },
+  {
    "id": "6b92423ef1e5c432",
    "time": "2026-12-01T11:42:58+05:30",
    "headline": "CEAT Limited",
@@ -210,6 +237,47 @@
    "original": "Intimation regarding change in address of Corporate Office of Registrar to an Issue and Share Transfer Agent of the Company |SUBJECT: General Updates",
    "latency": 100.5,
    "lane": "fast"
+  },
+  {
+   "id": "801f0afc7c13e2b2",
+   "time": "2026-12-01T11:39:11+05:30",
+   "headline": "Axis Bank shares rise 2% despite weak market mood; what's driving gains?",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/axis-bank-share-price-rise-2-percent-despite-weak-market-mood-what-s-driving-gains-126120100273_1.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "AXISBANK",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Jefferies said a rise in RoE amid favourable valuations can drive re-rating for Axis Bank's stock.",
+   "latency": 869.5,
+   "lane": "fast",
+   "quotes": {
+    "AXISBANK": {
+     "px": 1410.8,
+     "prev": 1391.0,
+     "move": 1.42,
+     "at": "2026-12-01T11:53:40+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "a3fb55a70a1b5917",
@@ -2908,85 +2976,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "765fc9753abd8ea6",
-   "time": "2026-12-01T10:01:24+05:30",
-   "headline": "UPL Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/UPL_01122026100110_Hytech_Closing_Intimation.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "UPL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Agrochemicals"
-   ],
-   "impact": 40,
-   "confidence": 60,
-   "category": "M&A",
-   "action": "Monitor for regulatory approvals and integration details.",
-   "reason": [
-    "Acquisition of an Egyptian seed company expands UPL's international footprint.",
-    "Strategic move in the seed sector could drive long-term growth."
-   ],
-   "risks": [
-    "Regulatory hurdles in Egypt or India.",
-    "Integration costs and execution risks."
-   ],
-   "plain": "UPL is buying a seed company in Egypt to grow its business.",
-   "why": "This helps the company sell more products in a new country, which is good for owners.",
-   "check": "Look for news about government approval of the deal.",
-   "original": "Update on Acquisition of Misr Hytech Seed International S.A.E., an Egyptian entity by Advanta Holdings B.V |SUBJECT: General Updates",
-   "latency": 137.5,
-   "lane": "fast",
-   "quotes": {
-    "UPL": {
-     "px": 562.65,
-     "prev": 569.05,
-     "move": -1.12,
-     "at": "2026-12-01T10:03:41+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "e971fb15771319ec",
-   "time": "2026-12-01T10:01:10+05:30",
-   "headline": "V.S.T Tillers Tractors Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/VSTTILLERS_01122026100020_SALES.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Agriculture"
-   ],
-   "impact": 10,
-   "confidence": 50,
-   "category": "Routine Filing",
-   "action": "No specific action required for this routine update.",
-   "reason": [
-    "Monthly business updates are routine disclosures.",
-    "No specific candidate symbol provided for the company."
-   ],
-   "risks": [
-    "None specific to this headline."
-   ],
-   "plain": "A tractor company shared its usual monthly sales numbers.",
-   "why": "This is a standard report that does not change the company's long-term value.",
-   "check": "",
-   "original": "V.S.T Tillers Tractors Limited has informed the Exchange regarding Monthly Business Updates for the month of November 2026 |SUBJECT: Monthly Business Updates",
-   "latency": 151.5,
-   "lane": "fast"
   }
  ]
 }
