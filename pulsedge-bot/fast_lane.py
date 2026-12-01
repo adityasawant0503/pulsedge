@@ -344,7 +344,7 @@ def main():
             added += check(sources, sorter, universe, known, a.dry_run, a.publish and not a.dry_run)
         except Exception as e:                       # one bad check never stops the lane
             log(f"check failed ({type(e).__name__}: {str(e)[:160]})")
-        if a.live and time.time() >= next_live:
+        if a.live and time.time() >= next_live and t.strftime("%H:%M") < "16:00":   # live market data only while NSE trades
             live_tick(a.publish and not a.dry_run, a.dry_run)
             next_live = time.time() + live_every(now()) - 5
         checks += 1

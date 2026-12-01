@@ -1,7 +1,7 @@
 name: PulsEdge fast lane
 
 # RedBox Global India and Walter Bloomberg (every source with "fast": true in pulsedge-bot/sources.json) checked every 30 seconds
-# from 07:00 to 16:00 IST on NSE trading days, instead of every 15 minutes. New posts are sorted at once; Act cards
+# from 07:00 to 21:30 IST on NSE trading days, instead of every 15 minutes. New posts are sorted at once; Act cards
 # and market-moving news go straight to the Telegram channel (within about a minute of the post), then everything is
 # written to pulsedge/data/fast.json and the site redeployed (the terminal has it two to three minutes after posting).
 #
@@ -95,7 +95,7 @@ jobs:
       run: |
         git config user.name "pulsedge-bot"
         git config user.email "pulsedge-bot@users.noreply.github.com"
-        python pulsedge-bot/fast_lane.py --loop --publish --live --start 07:00 --until 16:00 --minutes 345
+        python pulsedge-bot/fast_lane.py --loop --publish --live --start 07:00 --until 21:30 --minutes 345
     - name: Hand over to the next run
       if: github.ref == 'refs/heads/master' && steps.lane.outputs.more == '1'
       run: gh workflow run pulsedge-fast.yml --repo "${{ github.repository }}" --ref master && echo "Next run queued."
