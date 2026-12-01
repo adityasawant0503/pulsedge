@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T14:25:16+05:30",
+ "updated": "2026-12-01T14:29:37+05:30",
  "items": [
   {
    "id": "034347ccf702da57",
@@ -432,6 +432,34 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "fcb011a4fe827ca6",
+   "time": "2026-12-01T14:08:24+05:30",
+   "headline": "Beyond dividends: 7 stocks that offer shareholders exclusive discounts and other perks",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-dividends-7-stocks-that-offer-shareholders-exclusive-discounts-and-other-perks/slideshow/136321775.cms",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "market_colour",
+   "action": "No specific trading action required as this is general market information.",
+   "reason": [
+    "Headline is a listicle about shareholder perks, not specific corporate news.",
+    "No single stock is named or materially impacted."
+   ],
+   "risks": [],
+   "plain": "An article lists seven companies that give special discounts to their shareholders.",
+   "why": "This is general information about company benefits, not news that changes the value of any specific stock.",
+   "check": "",
+   "original": "From hotel stay discounts and jewellery offers to shopping vouchers and free meals, these seven listed companies offer shareholders exclusive perks beyond conventional returns from dividends and capital appreciation.",
+   "latency": 1273.6,
+   "lane": "fast"
   },
   {
    "id": "2242ff259ed0cf99",
@@ -2684,43 +2712,6 @@
    "check": "",
    "original": "BSE Limited has informed the Exchange about resignation and re-designation of Shri Vivek Jain (Key Management Personnel & Senior Management) |SUBJECT: Change in Management",
    "latency": 160.2,
-   "lane": "fast"
-  },
-  {
-   "id": "be54c37dd662242c",
-   "time": "2026-12-01T12:42:31+05:30",
-   "headline": "Nuvama Wealth Management Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_21997_WebXMLFile_20261201_124229400.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "NUVAMA",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Financial Services"
-   ],
-   "impact": 5,
-   "confidence": 90,
-   "category": "Investor Meet",
-   "action": "",
-   "reason": [
-    "Standard intimation about scheduled analyst or institutional investor meetings.",
-    "No unpublished price-sensitive information is typically disclosed in these routine schedules."
-   ],
-   "risks": [
-    "None."
-   ],
-   "plain": "The wealth management firm announced an upcoming meeting with institutional investors and analysts.",
-   "why": "These meetings are routine updates and do not involve immediate business decisions or earnings releases.",
-   "check": "",
-   "original": "Nuvama Wealth Management Limited has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
-   "latency": 161.2,
    "lane": "fast"
   }
  ]
