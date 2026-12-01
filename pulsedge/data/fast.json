@@ -1,7 +1,80 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T14:14:12+05:30",
+ "updated": "2026-12-01T14:14:42+05:30",
  "items": [
+  {
+   "id": "b385a79ce6eb1de3",
+   "time": "2026-12-01T14:12:44+05:30",
+   "headline": "Tube Investments of India Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/TIINDIA_01122026141236_TIINSEBSEICRA.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "TIINDIA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Tube Investments of India Limited has informed the Exchange about Credit Rating |SUBJECT: Credit Rating",
+   "latency": 118.7,
+   "lane": "fast"
+  },
+  {
+   "id": "f41e4c50a908987e",
+   "time": "2026-12-01T14:12:06+05:30",
+   "headline": "Eicher Motors Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/Navneetnse_01122026141129_VECVNov26salesUpdate1st_Dec26UpdatedSigned.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "EICHERMOT",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Eicher Motors Limited has informed the Exchange regarding Monthly Business Updates for the month of November 2026 of VE Commercial Vehicles LImited, an unlisted material subsidiary of Eicher Motors Limited |SUBJECT: Monthly Business Updates",
+   "latency": 156.7,
+   "lane": "fast",
+   "quotes": {
+    "EICHERMOT": {
+     "px": 8112.0,
+     "prev": 8070.0,
+     "move": 0.52,
+     "at": "2026-12-01T14:14:42+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "831373b5cd94d258",
    "time": "2026-12-01T14:09:23+05:30",
@@ -2592,78 +2665,6 @@
    "check": "Look up the official press release to see if there is any major business update.",
    "original": "Datamatics Global Services Limited has informed the Exchange regarding 'Press Release'. |SUBJECT: Updates",
    "latency": 617.2,
-   "lane": "fast"
-  },
-  {
-   "id": "9187d9e2216b6486",
-   "time": "2026-12-01T12:31:12+05:30",
-   "headline": "MARUTI SUZUKI: NOVEMBER TOTAL SALES UNITS VS 229021 UNITS (YOY); EST 238000",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10463",
-   "section": "news",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "MARUTI",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Automobile"
-   ],
-   "impact": 55,
-   "confidence": 70,
-   "category": "Sales Data",
-   "action": "Watch how the stock reacts to missing total sales estimates in early trade.",
-   "reason": [
-    "November total sales came in below analyst estimates.",
-    "Could lead to a negative reaction in the near term."
-   ],
-   "risks": [
-    "Broader market trends might overshadow the miss."
-   ],
-   "plain": "The auto maker reported monthly sales numbers that fell short of what experts had expected.",
-   "why": "Missing sales estimates can make investors nervous about demand, putting short-term pressure on the share price.",
-   "check": "Look at how the stock handles opening price support levels.",
-   "original": "MARUTI SUZUKI: NOVEMBER TOTAL SALES UNITS VS 229021 UNITS (YOY); EST 238000",
-   "latency": 74.2,
-   "lane": "fast",
-   "quotes": {
-    "MARUTI": {
-     "px": 13740.0,
-     "prev": 13880.0,
-     "move": -1.01,
-     "at": "2026-12-01T12:32:26+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "77fffe736c2e1d71",
-   "time": "2026-12-01T12:31:03+05:30",
-   "headline": "​SpaceX and Tesla could merge before the end of 2026. 5 key things to know",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/spacex-and-tesla-could-merge-before-2026-ends-5-things-you-need-to-know/slideshow/136317867.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "​SpaceX, which went public earlier this year, is valued at around $1.8 trillion, while Tesla’s valuation stands at approximately $1.6 trillion.",
    "lane": "fast"
   }
  ]
