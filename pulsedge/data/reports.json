@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-01T12:15+05:30",
+ "updated": "2026-12-01T12:30+05:30",
  "nifty50": {
   "updated": "2026-11-26",
   "symbols": [
@@ -90,6 +90,22 @@
    "items": 3,
    "updated": "2026-12-01T10:45+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "TEJASNET": {
+   "summary": "Tata Sons has approved an investment of 1800 crore rupees into Tejas Networks. This move provides the company with significant financial resources to support its operations.",
+   "why": "This investment strengthens the company's financial position, which is important for anyone holding its shares as it supports future business activities.",
+   "upside": "The new capital could help the company expand its telecom and technology business effectively.",
+   "downside": "There is a risk of delays in scaling up business operations despite the new funding.",
+   "watch": [
+    "How quickly the company uses the new funds",
+    "Progress in scaling business operations",
+    "Any updates on execution timelines"
+   ],
+   "about": "Tejas Networks operates in the telecommunication sector.",
+   "basis": "97520fa28427",
+   "items": 1,
+   "updated": "2026-12-01T12:30+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "MAXHEALTH": {
    "summary": "Max Healthcare Institute announced plans to build two new large hospitals in Kanpur and Bangalore. The company approved spending about ₹402 crore on land in Kanpur and roughly ₹360 crore for a facility in Bangalore.",
@@ -298,6 +314,22 @@
    "updated": "2026-12-01T09:49+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "INDIGO": {
+   "summary": "Domestic air traffic declined 6.4% in Q3FY27, with passenger traffic remaining weak in November, indicating pressure on airline volumes for InterGlobe Aviation.",
+   "why": "Lower passenger volumes can reduce revenue and earnings, directly affecting shareholder returns.",
+   "upside": "",
+   "downside": "Weak passenger traffic may hurt the company’s profitability.",
+   "watch": [
+    "Domestic air traffic trend in Q3FY27",
+    "November passenger traffic figures",
+    "Overall airline industry performance"
+   ],
+   "about": "InterGlobe Aviation Ltd. operates in the services sector and is a constituent of the Nifty 50 index.",
+   "basis": "714343c9c7f7",
+   "items": 4,
+   "updated": "2026-12-01T12:30+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "AXISBANK": {
    "summary": "Axis Bank shares rose 2% on December 1 despite a weak market mood. Analysts noted that the bank may keep profit margins flat this quarter and recently cut guidance on net interest margins (NIMs).",
    "why": "Share price movements and margin guidance directly affect the value of Axis Bank holdings for investors.",
@@ -328,22 +360,6 @@
    "basis": "527a103bc677",
    "items": 4,
    "updated": "2026-12-01T11:16+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "INDIGO": {
-   "summary": "PulsEdge noted that Indigo Paints shares jumped after the company announced a board meeting to consider its first-ever share buyback. A buyback means the company plans to use its own cash to purchase shares from the open market.",
-   "why": "This matters because a share buyback can reduce the total number of shares and potentially increase the value of the remaining ones.",
-   "upside": "The upcoming board meeting could result in an approved buyback proposal, which may further boost the stock.",
-   "downside": "The board might decide against the buyback or offer a smaller size than expected.",
-   "watch": [
-    "The December 4 board meeting results",
-    "Any official announcements regarding the buyback size",
-    "Changes in share price movement"
-   ],
-   "about": "",
-   "basis": "13227c503d2a",
-   "items": 3,
-   "updated": "2026-12-01T12:15+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "RADICO": {
@@ -507,20 +523,20 @@
    "model": "openai/gpt-oss-120b"
   },
   "BANKINDIA": {
-   "summary": "Bank of India is navigating a period shaped by broader macroeconomic shifts, including potential interest rate hikes by the Reserve Bank of India and new regulatory directions for money markets. At the same time, currency fluctuations and global interest rate expectations are influencing the wider financial sector.",
-   "why": "For someone who owns shares, these updates matter because changing central bank rules and interest rates can impact how much it costs the bank to borrow money and how profitable its loans are.",
-   "upside": "If the bank adapts quickly to new rules and benefits from potential interest rate hikes, its profitability could see a boost.",
-   "downside": "Higher interest rates could also increase borrowing costs and credit risk, while currency and global market shifts could create indirect pressures.",
+   "summary": "Bank of India received a credit rating update, with the possibility that the rating will remain unchanged. RBI has issued new money‑market directions and guidelines for urban co‑operative banks, and the currency market shows a strong dollar and a rupee that has logged its best month in eight years.",
+   "why": "Credit ratings influence the bank’s borrowing costs and investor sentiment, while RBI rules affect funding costs and regulatory clarity. Currency movements can impact the bank’s profitability.",
+   "upside": "A stable or improved rating could keep borrowing costs low.",
+   "downside": "A downgrade could raise borrowing costs.",
    "watch": [
-    "Upcoming RBI policy decisions and potential interest rate changes",
-    "Changes in bank funding costs under new money-market directions",
-    "Broader currency trends involving the US dollar and the Indian rupee"
+    "Credit rating update status",
+    "RBI money‑market direction changes",
+    "Rupee strength and foreign inflows"
    ],
-   "about": "Bank of India is a financial services company included in India's Nifty 500 index.",
-   "basis": "5d416008e9fc",
-   "items": 9,
-   "updated": "2026-12-01T10:15+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "Bank of India is a major Indian bank that provides banking and financial services.",
+   "basis": "2585618b287f",
+   "items": 11,
+   "updated": "2026-12-01T12:30+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "MCX": {
    "summary": "MCX shares were among the new highs in the Nifty 500, while gold prices have fallen sharply, dropping about 20% in the last three months. The exchange’s trading volume could be affected by these price movements.",
@@ -714,20 +730,36 @@
    "model": "qwen/qwen3.8-27b"
   },
   "OIL": {
-   "summary": "Oil India Ltd. (OIL) has announced it will acquire companies that are not yet incorporated. The move could change its growth prospects and risk profile. Oil prices and the rupee’s strength are also influencing the company’s environment.",
-   "why": "Shareholders should note that the acquisition may bring new assets or liabilities, and that oil price swings directly affect OIL’s revenue.",
-   "upside": "The acquisition could provide new growth opportunities for the company.",
-   "downside": "If the acquisition is financed through equity, it could dilute existing shareholders, and falling oil prices could hurt earnings.",
+   "summary": "Oil India Ltd. has announced plans to buy new, not-yet-formed businesses and shared news of senior management changes. At the same time, global crude oil prices have seen recent drops and volatility, which can affect domestic producers.",
+   "why": "PulsEdge notes that leadership shifts, new business acquisitions, and changing oil prices can all impact how the company executes projects and earns its revenue.",
+   "upside": "Higher crude oil prices or successful integration of new businesses could potentially benefit the company.",
+   "downside": "Falling oil prices or leadership changes might disrupt operations and hurt profits.",
    "watch": [
-    "Progress of the acquisition of the new companies",
-    "Oil price movements in the coming weeks",
-    "Impact of a stronger rupee on the company’s margins"
+    "Updates on the acquisition of the new businesses",
+    "Further changes in senior management",
+    "Movements in global crude oil prices"
    ],
-   "about": "Oil India Ltd. operates in the oil and gas sector.",
-   "basis": "a893c4833661",
-   "items": 18,
-   "updated": "2026-12-01T12:00+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "Oil India Ltd. is an oil and gas company that is part of the Nifty 500 index of India's largest listed firms.",
+   "basis": "96bf9c83fb3c",
+   "items": 20,
+   "updated": "2026-12-01T12:30+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "COALINDIA": {
+   "summary": "Coal India released its provisional production and sales numbers for November. Production rose by 4.7 percent compared to the same month last year, while off-take or sales increased by 8.9 percent.",
+   "why": "These monthly operational figures help investors gauge the company's delivery pace and potential revenue generation. They also hint at short-term earnings, which can sway investor sentiment.",
+   "upside": "Higher production and sales volumes could point toward stronger future revenue trends.",
+   "downside": "A potential demand slowdown from key consuming sectors remains a risk.",
+   "watch": [
+    "Final production and sales numbers",
+    "Single Window Mode Agnostic e-auction data updates",
+    "Demand trends from key consuming sectors"
+   ],
+   "about": "Coal India is a state-owned coal miner and one of India's 50 largest listed companies.",
+   "basis": "3c4945ccdd8d",
+   "items": 5,
+   "updated": "2026-12-01T12:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "BSOFT": {
    "summary": "Birlasoft Ltd. has entered into a new strategic partnership with PTC to accelerate intelligent product lifecycle transformation for manufacturing companies. This collaboration aims to help clients speed up how they build and manage products.",
@@ -904,6 +936,22 @@
    "updated": "2026-11-30T16:02+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "DABUR": {
+   "summary": "Dabur India is moving forward with its amalgamation with Sesa Care Private Limited. The exchange has confirmed the official date for this corporate merger to take effect.",
+   "why": "Mergers can change how a company operates, its earnings, and its future growth prospects.",
+   "upside": "The merger could improve the company's growth and operations.",
+   "downside": "The deal might face regulatory delays and integration risks.",
+   "watch": [
+    "The completion of the Sesa Care amalgamation",
+    "Any updates on regulatory approvals",
+    "Changes in company operations after the merger"
+   ],
+   "about": "Dabur India is a fast-moving consumer goods company included in the Nifty 500 index.",
+   "basis": "1b0d525fd6a4",
+   "items": 2,
+   "updated": "2026-12-01T12:30+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "SYRMA": {
    "summary": "Syrma SGS Technology leaders recently stated they expect sales to grow by 35 percent every year over the next two to three years. Meanwhile, the stock showed rising momentum indicators like the RSI, which can point to short-term buying interest.",
    "why": "These updates matter because ambitious growth targets and shifting momentum can directly impact how the market views the company's future value.",
@@ -1064,6 +1112,22 @@
    "updated": "2026-12-01T12:15+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "ONGC": {
+   "summary": "Oil & Natural Gas Corporation Ltd. (ONGC) recently announced senior management changes. At the same time, the company has been active by awarding two rig contracts to a drilling service provider.",
+   "why": "Leadership changes and active operational spending on projects can influence the company's direction and business health.",
+   "upside": "Active spending on oil projects is a positive sign for the company's operations.",
+   "downside": "New leaders might not change day-to-day operations, and service contracts have an indirect impact on ONGC itself.",
+   "watch": [
+    "How the new senior management team settles into their roles",
+    "Further updates on ONGC's drilling projects and operations",
+    "Movements in the Oil & Gas sector index"
+   ],
+   "about": "Oil & Natural Gas Corporation Ltd. is one of India's 50 largest listed companies operating in the oil, gas, and consumable fuels sector.",
+   "basis": "9c278dac8229",
+   "items": 4,
+   "updated": "2026-12-01T12:30+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "INFY": {
    "summary": "Infosys recently saw its stock price fall alongside the broader market, making it one of the top drags on major indexes. At the same time, the stock closed below a key long-term price average, while some analysts listed it as a short-term pick.",
    "why": "When a major company's stock falls and trades below its long-term average, it can signal a weakening trend that pulls down the wider market. However, differing analyst opinions mean sentiment could swing either way.",
@@ -1159,22 +1223,6 @@
    "items": 2,
    "updated": "2026-12-01T11:45+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "ONGC": {
-   "summary": "Oil & Natural Gas Corporation Ltd. recently awarded two rig contracts to a service provider. This shows the company is actively spending on and working on its oil projects.",
-   "why": "Active operations are a sign of business health, but the impact of these contracts on ONGC itself is indirect and smaller compared to the service provider.",
-   "upside": "Continued spending on operations could support the company's overall business health.",
-   "downside": "ONGC's stock may not react significantly to a service provider winning a contract.",
-   "watch": [
-    "Updates on ONGC's ongoing oil projects",
-    "Further contract awards and operational spending",
-    "Movements in the Oil & Gas sector index"
-   ],
-   "about": "Oil & Natural Gas Corporation Ltd. is a major Indian company operating in the oil, gas, and consumable fuels sector.",
-   "basis": "1c48826b277f",
-   "items": 2,
-   "updated": "2026-11-30T13:46+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "ETERNAL": {
    "summary": "Eternal Ltd. has been mentioned in recent analyst recommendations and long‑term stock lists. The company is highlighted as a buy by a few analysts and included in a top‑long‑term picks list by an investment firm.",
