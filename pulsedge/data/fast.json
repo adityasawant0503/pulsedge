@@ -1,7 +1,44 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T10:06:40+05:30",
+ "updated": "2026-12-01T10:07:10+05:30",
  "items": [
+  {
+   "id": "bae048cf60bd6c67",
+   "time": "2026-12-01T10:05:05+05:30",
+   "headline": "Vijaya Diagnostic Centre Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_19532_WebXMLFile_20261201_100504566.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "VIJAYA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Healthcare"
+   ],
+   "impact": 10,
+   "confidence": 20,
+   "category": "Corporate Action",
+   "action": "No immediate action required; monitor for future price discovery.",
+   "reason": [
+    "Routine regulatory filing regarding capital alteration.",
+    "No immediate financial impact disclosed."
+   ],
+   "risks": [
+    "Potential dilution if new shares are issued, but details are standard."
+   ],
+   "plain": "The company filed a standard form with the stock exchange about changing its share capital structure.",
+   "why": "This is a routine paperwork step that does not change the company's business or value today.",
+   "check": "Look for any news about new investors joining the company later.",
+   "original": "Vijaya Diagnostic Centre Limited has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
+   "latency": 125.3,
+   "lane": "fast"
+  },
   {
    "id": "765fc9753abd8ea6",
    "time": "2026-12-01T10:01:24+05:30",
@@ -1051,6 +1088,35 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "3c7f40415eb3cdca",
+   "time": "2026-12-01T07:00:00+05:30",
+   "headline": "Invesco India Gold Exchange Traded Fund",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "ETFs"
+   ],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Market Data",
+   "action": "No action needed.",
+   "reason": [
+    "Daily NAV update for an ETF.",
+    "No impact on listed equities."
+   ],
+   "risks": [],
+   "plain": "The fund manager published the daily value of the gold fund units.",
+   "why": "This is just a daily price update and does not affect any specific company's stock.",
+   "check": "",
+   "original": "IVZINGOLD : Invesco Asset Management (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Invesco India Gold Exchange Traded Fund as on November 30, 2026 is Rs. 108.0801. |SUBJECT: Declaration of NAV",
+   "lane": "fast"
   },
   {
    "id": "9292c7bc4309cec5",
@@ -2492,62 +2558,6 @@
    "why": "This is a routine administrative update that has no impact on stock prices.",
    "check": "",
    "original": "IVZBANKNF : Invesco Asset Management (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Invesco Mutual Fund - Invesco India Nifty Bank ETF as on November 30, 2026 is Rs. 64.7211. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "e8e5ec518bbd00b9",
-   "time": "2026-12-01T07:00:00+05:30",
-   "headline": "Invesco Mutual Fund - Invesco India BSE Sensex ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financials"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "NAV Disclosure",
-   "action": "",
-   "reason": [
-    "Routine disclosure of mutual fund net asset value."
-   ],
-   "risks": [],
-   "plain": "A mutual fund disclosed its daily net asset value per unit.",
-   "why": "This is a routine administrative update that has no impact on stock prices.",
-   "check": "",
-   "original": "IVZSENSEX : Invesco Asset Management (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Invesco Mutual Fund - Invesco India BSE Sensex ETF as on November 30, 2026 is Rs. 85.1138. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "af5efcf8dfb827ab",
-   "time": "2026-12-01T07:00:00+05:30",
-   "headline": "Invesco India Nifty 50 Exchange Traded Fund",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financials"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "NAV Disclosure",
-   "action": "",
-   "reason": [
-    "Routine disclosure of mutual fund net asset value."
-   ],
-   "risks": [],
-   "plain": "A mutual fund disclosed its daily net asset value per unit.",
-   "why": "This is a routine administrative update that has no impact on stock prices.",
-   "check": "",
-   "original": "Invesco Asset Management (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Invesco India Nifty Exchange Traded Fund as on November 30, 2026 is Rs. 300.4364. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
