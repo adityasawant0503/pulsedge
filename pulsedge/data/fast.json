@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T13:15:15+05:30",
+ "updated": "2026-12-01T13:15:44+05:30",
  "items": [
   {
    "id": "e00c41fd7decbf1f",
@@ -47,6 +47,38 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "93af486619202939",
+   "time": "2026-12-01T13:13:05+05:30",
+   "headline": "Health stock close to 52-week high jumps despite stock market crash; what's driving the rally? Experts' views, target",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/health-stock-close-to-52-week-high-jumps-despite-stock-market-crash-whats-driving-the-rally-experts-views-target-11796105657611.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Healthcare"
+   ],
+   "impact": 20,
+   "confidence": 50,
+   "category": "market_report",
+   "action": "",
+   "reason": [
+    "General market roundup discussing a health stock near 52-week highs.",
+    "No specific company name or material filing provided."
+   ],
+   "risks": [
+    "Avoid chasing stocks simply because they buck a broader market trend without fundamental catalysts."
+   ],
+   "plain": "A healthcare stock rose despite a broader market fall.",
+   "why": "It is safe to skip because it is a general market report without specific actionable news.",
+   "check": "",
+   "original": "Healthcare stock shot up over 2% despite key benchmark indices Sensex, Nifty and Bank Nifty witnessing a sizeable wealth erosion on Tuesday",
+   "latency": 159.3,
+   "lane": "fast"
   },
   {
    "id": "75a20583e4c9f6b5",
@@ -2697,40 +2729,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "8b80a2b3c97a4cde",
-   "time": "2026-12-01T11:46:37+05:30",
-   "headline": "Aditya Birla Sun Life AMC Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/ABSLAMC_01122026114601_ABSLAMC.pdf",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "ABSLAMC",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Financial Services"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Corporate Filing",
-   "action": "",
-   "reason": [
-    "Routine intimation of analyst and institutional investor meetings."
-   ],
-   "risks": [],
-   "plain": "An asset management company shared a routine schedule of upcoming meetings with institutional investors.",
-   "why": "These meetings are standard administrative updates and do not contain new financial results or material business changes.",
-   "check": "",
-   "original": "Aditya Birla Sun Life AMC Limited has informed the Exchange about schedule of Investor Meeting |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "latency": 35.8,
-   "lane": "fast"
   }
  ]
 }
