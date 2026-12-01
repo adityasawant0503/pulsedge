@@ -1,7 +1,82 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T11:19:41+05:30",
+ "updated": "2026-12-01T11:20:11+05:30",
  "items": [
+  {
+   "id": "62db15788a3820e4",
+   "time": "2026-12-01T11:19:47+05:30",
+   "headline": "HEG ADVANCED: PROPOSED SUPPLY OF UP TO 3 GWH OF BATTERY PACKS IN FY 2027-28 FOR AROUND 5,000 ELECTRIC BUSES AND 4,000 MEDIUM AND HEAVY COMMERCIAL TRUCKS",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/10442",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Auto"
+   ],
+   "impact": 0,
+   "confidence": 0,
+   "category": "Contract",
+   "action": "",
+   "reason": [
+    "No listed company is named in the headline."
+   ],
+   "risks": [],
+   "plain": "A company announced plans to supply battery packs for electric buses and trucks in the future.",
+   "why": "Since no listed company is mentioned, this does not affect the stock market directly.",
+   "check": "",
+   "original": "HEG ADVANCED: PROPOSED SUPPLY OF UP TO 3 GWH OF BATTERY PACKS IN FY 2027-28 FOR AROUND 5,000 ELECTRIC BUSES AND 4,000 MEDIUM AND HEAVY COMMERCIAL TRUCKS",
+   "latency": 24.5,
+   "lane": "fast"
+  },
+  {
+   "id": "063b141ff485f82f",
+   "time": "2026-12-01T11:19:15+05:30",
+   "headline": "MAHINDRA & MAHINDRA: M&M: (AUTO) NOVEMBER TOTAL SALES 105624 UNITS VS 92670 UNITS (YOY); EST 115200",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/10441",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "M&M",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Auto"
+   ],
+   "impact": 60,
+   "confidence": 75,
+   "category": "Sales Data",
+   "action": "Watch for reaction near support levels as monthly sales missed market estimates.",
+   "reason": [
+    "Total sales grew year-on-year but missed analyst estimates.",
+    "May cause near-term negative sentiment due to the earnings miss."
+   ],
+   "risks": [
+    "Broader auto sector trends could overshadow individual sales figures."
+   ],
+   "plain": "An automaker reported higher monthly vehicle sales compared to last year, but the numbers fell short of expert estimates.",
+   "why": "Missing expert expectations can cause short-term disappointment among investors, even when sales are growing.",
+   "check": "Look at how the stock reacts during the first hour of trading compared to the broader market.",
+   "original": "MAHINDRA & MAHINDRA: M&M: (AUTO) NOVEMBER TOTAL SALES 105624 UNITS VS 92670 UNITS (YOY); EST 115200",
+   "latency": 56.5,
+   "lane": "fast",
+   "quotes": {
+    "M&M": {
+     "px": 3490.7,
+     "prev": 3500.0,
+     "move": -0.27,
+     "at": "2026-12-01T11:20:11+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "30de2f9dfdb2a6e8",
    "time": "2026-12-01T11:18:07+05:30",
@@ -2959,105 +3034,6 @@
    "check": "Look at the overall market trend to see if the selling continues.",
    "original": "Stock Market Live Updates: Sensex falls over 450 pts, Nifty below 26,000; ICICI Bank, Infosys top drags",
    "lane": "fast"
-  },
-  {
-   "id": "0bbc03c37defd8aa",
-   "time": "2026-12-01T07:14:30+05:30",
-   "headline": "Stock Market Live Updates: Sensex falls over 350 pts, Nifty below 26,000; ICICI Bank, Infosys top drags",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-tata-group-share-price-01-december-2026/liveblog/136311208.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "ICICIBANK",
-     "direction": "down"
-    },
-    {
-     "symbol": "INFY",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Banking",
-    "IT"
-   ],
-   "impact": 20,
-   "confidence": 50,
-   "category": "Market Colour",
-   "action": "Monitor if the broader market stabilizes to see if these stocks recover their intraday losses.",
-   "reason": [
-    "This is a live market update summarizing current price movements.",
-    "No new fundamental news is provided, only the current state of the index."
-   ],
-   "risks": [
-    "Market sentiment could worsen if the decline continues."
-   ],
-   "plain": "The stock market is currently down, with two major companies leading the decline.",
-   "why": "This is just a status update on today's price drops, not a new event that changes the companies' value.",
-   "check": "Look at the overall market index to see if the drop is widespread or specific to these stocks.",
-   "original": "Stock Market Live Updates: Sensex falls over 350 pts, Nifty below 26,000; ICICI Bank, Infosys top drags",
-   "lane": "fast"
-  },
-  {
-   "id": "93c36f57027b91c1",
-   "time": "2026-12-01T07:14:30+05:30",
-   "headline": "Stock Market Live Updates: Sensex falls over 200 pts, Nifty below 26,050; ICICI Bank, Infosys top drags",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-tata-group-share-price-01-december-2026/liveblog/136311208.cms",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "ICICIBANK",
-     "direction": "down"
-    },
-    {
-     "symbol": "INFY",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Banking",
-    "IT"
-   ],
-   "impact": 40,
-   "confidence": 70,
-   "category": "Market Update",
-   "action": "Watch for broader market sentiment to see if the decline continues or reverses.",
-   "reason": [
-    "Sensex and Nifty are falling, indicating broad market weakness.",
-    "ICICI Bank and Infosys are top drags, suggesting they are leading the decline."
-   ],
-   "risks": [
-    "Market may stabilize if broader economic data is positive.",
-    "Individual stock news may offset sector-wide declines."
-   ],
-   "plain": "The stock market is down, with two major companies leading the decline.",
-   "why": "When major companies fall, it can drag the overall market down, affecting many stocks.",
-   "check": "Look at the overall market index to see if the decline is widespread or limited to a few stocks.",
-   "original": "Stock Market Live Updates: Sensex falls over 200 pts, Nifty below 26,050; ICICI Bank, Infosys top drags",
-   "lane": "fast",
-   "quotes": {
-    "ICICIBANK": {
-     "px": 1655.4,
-     "prev": 1685.1,
-     "move": -1.76,
-     "at": "2026-12-01T09:50:47+05:30",
-     "delay": 900
-    },
-    "INFY": {
-     "px": 1164.9,
-     "prev": 1184.4,
-     "move": -1.65,
-     "at": "2026-12-01T09:50:47+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
