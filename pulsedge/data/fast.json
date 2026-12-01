@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T10:24:10+05:30",
+ "updated": "2026-12-01T10:25:11+05:30",
  "items": [
   {
    "id": "486bee00874f8a63",
@@ -1292,6 +1292,48 @@
    "lane": "fast"
   },
   {
+   "id": "84c3411970ccb05f",
+   "time": "2026-12-01T07:14:30+05:30",
+   "headline": "Stock Market Live Updates: Sensex falls over 450 pts, Nifty below 26,000; ICICI Bank, Infosys top drags",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-tata-group-share-price-01-december-2026/liveblog/136311208.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "ICICIBANK",
+     "direction": "down"
+    },
+    {
+     "symbol": "INFY",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Banking",
+    "IT"
+   ],
+   "impact": 20,
+   "confidence": 80,
+   "category": "Market Colour",
+   "action": "Monitor if the broader market stabilizes or continues to slide in the next session.",
+   "reason": [
+    "This is a live market update describing current price action, not a new fundamental event.",
+    "The drop is attributed to general market weakness, with these stocks cited as top drags."
+   ],
+   "risks": [
+    "Continued broad market sell-off could pressure these stocks further.",
+    "Lack of specific company news makes the move reactive rather than fundamental."
+   ],
+   "plain": "The stock market fell today, with two major companies causing the biggest drop.",
+   "why": "This is just a report of what is happening right now, not new news about the companies themselves.",
+   "check": "Look at the overall market trend to see if the selling continues.",
+   "original": "Stock Market Live Updates: Sensex falls over 450 pts, Nifty below 26,000; ICICI Bank, Infosys top drags",
+   "lane": "fast"
+  },
+  {
    "id": "0bbc03c37defd8aa",
    "time": "2026-12-01T07:14:30+05:30",
    "headline": "Stock Market Live Updates: Sensex falls over 350 pts, Nifty below 26,000; ICICI Bank, Infosys top drags",
@@ -2565,35 +2607,6 @@
    "why": "This is routine administrative data sharing that does not affect the business earnings or stock price.",
    "check": "",
    "original": "GROWWEV : Groww Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Groww Mutual Fund - Groww Nifty EV & New Age Automotive ETF as on November 30, 2026 is Rs. 32.6234. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "754c279e26354fa1",
-   "time": "2026-12-01T07:00:00+05:30",
-   "headline": "Groww Mutual Fund - Groww Nifty 1D Rate Liquid ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financials"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Corporate Actions",
-   "action": "",
-   "reason": [
-    "Routine NAV disclosure by mutual fund.",
-    "No impact on listed stock fundamentals."
-   ],
-   "risks": [],
-   "plain": "A liquid exchange-traded fund published its regular daily net asset value update.",
-   "why": "Daily NAV filings are mandatory disclosures with no new financial information for investors.",
-   "check": "",
-   "original": "Groww Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Groww Mutual Fund - Groww Nifty 1D Rate Liquid ETF as on November 30, 2026 is Rs. 111.884. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
