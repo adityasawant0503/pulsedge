@@ -1,7 +1,83 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T12:26:10+05:30",
+ "updated": "2026-12-01T12:26:44+05:30",
  "items": [
+  {
+   "id": "cd842ddf13ed7983",
+   "time": "2026-12-01T12:21:19+05:30",
+   "headline": "AXISCADES Technologies Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/AXISCADES_01122026121807_IncorporationFrance_01122026.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "Technology"
+   ],
+   "impact": 50,
+   "confidence": 60,
+   "category": "Acquisition",
+   "action": "Watch for details on how the acquisition impacts revenue growth.",
+   "reason": [
+    "Company announced an acquisition which could expand its business footprint."
+   ],
+   "risks": [
+    "Integration risks and financial burden from the buyout."
+   ],
+   "plain": "The technology company announced a new business acquisition.",
+   "why": "Acquisitions can help a company grow faster, but we need details on the cost and benefits.",
+   "check": "Look for the official financial size of the deal in upcoming reports.",
+   "original": "AXISCADES Technologies Limited has informed the Exchange about Acquisition |SUBJECT: Acquisition",
+   "latency": 325.9,
+   "lane": "fast"
+  },
+  {
+   "id": "fabe5818f3f1edc7",
+   "time": "2026-12-01T12:20:33+05:30",
+   "headline": "Bank Of India",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/content/debt/WDM/BANKINDIA2_01122026122016_pressrelease_infomerics.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "positional",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BANKINDIA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 30,
+   "confidence": 70,
+   "category": "Credit Rating",
+   "action": "Check credit rating agency reports for underlying rationale.",
+   "reason": [
+    "Bank received a credit rating update which is a routine disclosure."
+   ],
+   "risks": [
+    "Any downgrade in future could affect borrowing costs."
+   ],
+   "plain": "The bank received a credit rating update from an agency.",
+   "why": "Credit ratings show how safely a bank can borrow money, affecting its overall financial health.",
+   "check": "Review whether the rating was upgraded, downgraded, or reaffirmed.",
+   "original": "Credit rating |SUBJECT: Credit rating",
+   "latency": 371.9,
+   "lane": "fast",
+   "quotes": {
+    "BANKINDIA": {
+     "px": 166.5,
+     "prev": 163.78,
+     "move": 1.66,
+     "at": "2026-12-01T12:26:44+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "290b4f2c14788d38",
    "time": "2026-12-01T12:19:47+05:30",
@@ -39,6 +115,78 @@
      "prev": 5644.1,
      "move": 0.7,
      "at": "2026-12-01T12:20:39+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "349ceb87902635c5",
+   "time": "2026-12-01T12:19:02+05:30",
+   "headline": "Kamdhenu Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/KAMDHENU_01122026121852_Intimation_Change_in_the_Corporate_office_address_of_RTA_sign.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Administrative",
+   "action": "",
+   "reason": [
+    "Routine change of registrar and share transfer agent office address."
+   ],
+   "risks": [],
+   "plain": "The company changed the office address of its shareholder service agent.",
+   "why": "This is purely administrative paperwork and does not affect the company's business or profits.",
+   "check": "",
+   "original": "Kamdhenu Limited has informed the Exchange regarding the change in the Corporate office address of the Registrar and Share Transfer Agent (RTA) of the Company. |SUBJECT: General Updates",
+   "latency": 462.9,
+   "lane": "fast"
+  },
+  {
+   "id": "7ad1b6a81ce96f30",
+   "time": "2026-12-01T12:17:33+05:30",
+   "headline": "Punjab National Bank",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/pnb2_01122026121353_Intimation_Change_in_Management_01122026_DS.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "PNB",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 40,
+   "confidence": 70,
+   "category": "Management",
+   "action": "Watch for leadership vision and strategic continuity.",
+   "reason": [
+    "Changes in top management can shift the bank's strategic direction."
+   ],
+   "risks": [
+    "Leadership transition can sometimes cause short-term uncertainty."
+   ],
+   "plain": "The public sector bank announced a change in its management team.",
+   "why": "New leaders can bring fresh strategies or alter how the bank manages its loans and growth.",
+   "check": "Read the profile and background of the newly appointed management members.",
+   "original": "Punjab National Bank has informed the Exchange about change in Management |SUBJECT: Change in Management",
+   "latency": 551.9,
+   "lane": "fast",
+   "quotes": {
+    "PNB": {
+     "px": 151.96,
+     "prev": 149.5,
+     "move": 1.65,
+     "at": "2026-12-01T12:26:44+05:30",
      "delay": 900
     }
    }
@@ -2634,150 +2782,6 @@
      "prev": 311.5,
      "move": -1.91,
      "at": "2026-12-01T11:15:40+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "789d72495079e078",
-   "time": "2026-12-01T11:11:48+05:30",
-   "headline": "Godrej Housing Finance Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/CTL_01122026111148_SCC_GHFL_SEPT26.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "regulatory",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "Godrej Housing Finance filed a security cover certificate for Q2.",
-   "why": "It's a routine filing with no new information, so it likely won’t affect the share price.",
-   "check": "",
-   "original": "Catalyst Trusteeship Limited has informed the exchange for Godrej Housing Finance Limited regarding Security Cover Certificate of ISIN INE02JD07074 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "latency": 113.3,
-   "lane": "fast"
-  },
-  {
-   "id": "781b05a71bd3a7a7",
-   "time": "2026-12-01T11:09:51+05:30",
-   "headline": "Godrej Finance Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/CTL_01122026110950_GFL_SCC_SEPT26.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Finance"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Routine Filing",
-   "action": "No action required; this is a standard regulatory update.",
-   "reason": [
-    "Routine quarterly compliance filing.",
-    "No new financial or operational information."
-   ],
-   "risks": [],
-   "plain": "A company filed a standard certificate with the stock exchange.",
-   "why": "This is a routine paperwork requirement that does not change the company's business or value.",
-   "check": "",
-   "original": "Catalyst Trusteeship Limited has informed the exchange for Godrej Finance Limited regarding Security Cover Certificate of ISIN INE02KN07113 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "latency": 79.9,
-   "lane": "fast"
-  },
-  {
-   "id": "e1b60d4ea0504063",
-   "time": "2026-12-01T11:08:35+05:30",
-   "headline": "Fine Organic Industries Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/FINEORG_01122026110745_Intimation_regarding_change_in_Corporate_Office_Address_of_RTA.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financial Services"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Routine Filing",
-   "action": "No action required; this is an administrative update.",
-   "reason": [
-    "Change of office address for a related entity.",
-    "No impact on operations or financials."
-   ],
-   "risks": [],
-   "plain": "A company moved its office to a new location.",
-   "why": "Changing an office address is a normal business task that does not affect the company's performance.",
-   "check": "",
-   "original": "Fine Organic Industries Limited has informed the Exchange regarding 'Intimation regarding change in Corporate Office Address of KFin Technologies Limited, the Registrar and Share Transfer Agent (RTA) of the Company'. |SUBJECT: Updates",
-   "latency": 155.9,
-   "lane": "fast"
-  },
-  {
-   "id": "5e25fb583b735a9a",
-   "time": "2026-12-01T11:04:40+05:30",
-   "headline": "AKANKSHA POWER: CO. RECEIVES TATA POWER RENEWABLE ENERGY ORDER FOR HIGH-PASS FILTERS, MARKING ENTRY INTO SOLAR POWER QUALITY SOLUTIONS SEGMENT - SME",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10439",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "SOLARINDS",
-     "direction": "up"
-    },
-    {
-     "symbol": "TATAPOWER",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Renewable Energy",
-    "Power Equipment"
-   ],
-   "impact": 40,
-   "confidence": 60,
-   "category": "Order Win",
-   "action": "Monitor if this order leads to a broader partnership or increased revenue visibility for the supplier.",
-   "reason": [
-    "Akanksha Power (SME) won an order from Tata Power Renewable Energy.",
-    "This marks entry into the solar power quality solutions segment."
-   ],
-   "risks": [
-    "Akanksha Power is an SME and may have limited liquidity or market cap.",
-    "Single order may not significantly impact overall financials yet."
-   ],
-   "plain": "A smaller power equipment company won a contract from a major renewable energy firm.",
-   "why": "It shows the smaller company is gaining trust in the solar sector, which could help its future growth.",
-   "check": "Look for news on whether this is part of a larger, long-term supply agreement.",
-   "original": "AKANKSHA POWER: CO. RECEIVES TATA POWER RENEWABLE ENERGY ORDER FOR HIGH-PASS FILTERS, MARKING ENTRY INTO SOLAR POWER QUALITY SOLUTIONS SEGMENT - SME",
-   "latency": 89.8,
-   "lane": "fast",
-   "quotes": {
-    "SOLARINDS": {
-     "px": 20160.0,
-     "prev": 20100.0,
-     "move": 0.3,
-     "at": "2026-12-01T11:06:09+05:30",
-     "delay": 900
-    },
-    "TATAPOWER": {
-     "px": 328.55,
-     "prev": 323.05,
-     "move": 1.7,
-     "at": "2026-12-01T11:06:09+05:30",
      "delay": 900
     }
    }
