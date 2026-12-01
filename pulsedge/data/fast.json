@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T10:25:11+05:30",
+ "updated": "2026-12-01T10:26:10+05:30",
  "items": [
   {
    "id": "486bee00874f8a63",
@@ -184,6 +184,65 @@
    "original": "GIPCL has informed the Exchange about Copy of Newspaper Publication regrading opening of another Special Window. |SUBJECT: Copy of Newspaper Publication",
    "latency": 198.0,
    "lane": "fast"
+  },
+  {
+   "id": "d914c19d469dd322",
+   "time": "2026-12-01T10:07:57+05:30",
+   "headline": "Tata group stocks rally: Tata Chemicals, Tata Investment surge up to 10%",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/tata-group-stocks-rally-on-tata-sons-listing-plan-tata-chemicals-tata-investment-surge-up-to-10-126120100180_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "TATACHEM",
+     "direction": "up"
+    },
+    {
+     "symbol": "TATAINVEST",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Chemicals",
+    "Financial Services"
+   ],
+   "impact": 65,
+   "confidence": 70,
+   "category": "Corporate Action",
+   "action": "Monitor if the rally holds after the initial surge; watch for profit-booking pressure in the afternoon session.",
+   "reason": [
+    "Tata Sons board approval for listing is a positive catalyst for group stocks.",
+    "Intraday surge indicates strong immediate market reaction."
+   ],
+   "risks": [
+    "Rally may be short-lived if the listing timeline is unclear.",
+    "Profit-booking could reverse gains quickly."
+   ],
+   "plain": "Tata group shares jumped because the parent company approved plans to list on the stock market.",
+   "why": "This signals confidence in the group's future and may attract more investors to its companies.",
+   "check": "Look at the trading volume to see if many people are buying or just a few.",
+   "original": "Tata group stocks rallied up to 10% in Tuesday's intraday deals after Tata Sons' board approved the proposal to list the company in compliance with the RBI's upper-layer NBFC regulations.",
+   "latency": 1093.5,
+   "lane": "fast",
+   "quotes": {
+    "TATACHEM": {
+     "px": 713.0,
+     "prev": 670.4,
+     "move": 6.35,
+     "at": "2026-12-01T10:26:10+05:30",
+     "delay": 900
+    },
+    "TATAINVEST": {
+     "px": 641.95,
+     "prev": 594.35,
+     "move": 8.01,
+     "at": "2026-12-01T10:26:10+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "bae048cf60bd6c67",
@@ -1229,6 +1288,37 @@
    "risks": [],
    "plain": "The overall stock market went down slightly, and the Indian rupee became stronger against the US dollar.",
    "why": "This is just a general update on how the market is doing today and does not point to any specific company news.",
+   "check": "",
+   "original": "Sensex Today | Stock Market LIVE Updates Tuesday: In the broader markets, the Nifty MidCap 100 fell 0.26 per cent while the Nifty SmallCap 100 rose 0.47 per cent",
+   "lane": "fast"
+  },
+  {
+   "id": "07b8846019d40835",
+   "time": "2026-12-01T08:01:27+05:30",
+   "headline": "Stock Market LIVE: Sensex down 400 pts, Nifty below 26,000; Rupee hits near 9-month high against $",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Market Index"
+   ],
+   "impact": 10,
+   "confidence": 90,
+   "category": "Market Update",
+   "action": "No specific action required for individual stocks based on this general market update.",
+   "reason": [
+    "General market movement without specific company news.",
+    "Live blog format provides no new actionable information."
+   ],
+   "risks": [
+    "Broad market weakness could affect all stocks, but no specific driver identified."
+   ],
+   "plain": "The overall stock market fell slightly, and the rupee became stronger against the dollar.",
+   "why": "This is a general market update that does not point to any specific company news.",
    "check": "",
    "original": "Sensex Today | Stock Market LIVE Updates Tuesday: In the broader markets, the Nifty MidCap 100 fell 0.26 per cent while the Nifty SmallCap 100 rose 0.47 per cent",
    "lane": "fast"
@@ -2552,61 +2642,6 @@
    "why": "Routine reporting of fund values does not affect the underlying companies.",
    "check": "",
    "original": "Groww Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Groww Mutual Fund - Groww Nifty Metal ETF as on November 30, 2026 is Rs. 11.4694. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "3a4f92dd011db6fb",
-   "time": "2026-12-01T07:00:00+05:30",
-   "headline": "Groww Mutual Fund - Groww Gold ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "NAV Update",
-   "action": "",
-   "reason": [
-    "Routine NAV disclosure for a gold ETF."
-   ],
-   "risks": [],
-   "plain": "A gold exchange-traded fund published its daily asset value update.",
-   "why": "Routine reporting of fund values does not affect the broader market.",
-   "check": "",
-   "original": "GROWWGOLD : Groww Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Groww Mutual Fund - Groww Gold ETF as on November 30, 2026 is Rs. 12.152. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "60387a968ad62c27",
-   "time": "2026-12-01T07:00:00+05:30",
-   "headline": "Groww Mutual Fund - Groww Nifty EV & New Age Automotive ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financials"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Corporate Actions",
-   "action": "",
-   "reason": [
-    "Routine NAV disclosure by mutual fund.",
-    "No direct impact on the asset management company's stock."
-   ],
-   "risks": [],
-   "plain": "A mutual fund disclosed its daily net asset value for a specific exchange-traded fund.",
-   "why": "This is routine administrative data sharing that does not affect the business earnings or stock price.",
-   "check": "",
-   "original": "GROWWEV : Groww Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Groww Mutual Fund - Groww Nifty EV & New Age Automotive ETF as on November 30, 2026 is Rs. 32.6234. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
