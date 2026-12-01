@@ -5,7 +5,10 @@ GitHub's own cron is often hours late for this repository, so every run of the n
 books the following one itself: it waits for the next slot below and then starts the workflow again.
 
 Slots, Monday to Friday, India time:
+  01:00 and 06:30                    kind "relay"    a quiet run that only keeps the chain alive overnight (GitHub's early-morning
+                                                     cron often never fires, so the chain relays itself: 21:30 -> 01:00 -> 06:30 -> 08:15)
   08:15 to 16:00, every 15 minutes   kind "tick"     collect, classify, deploy, post new Act signals
+  16:30 to 21:30, every 30 minutes   kind "tick"     the same, for results and announcements that come out after the close
   19:20                              kind "evening"  the same, plus the evening summary and the daily reel
 
 Prints "<unix time> <kind>" for the next slot, or nothing when the next slot is more than MAX_WAIT away
@@ -24,11 +27,16 @@ def slots(day):
     if day.weekday() >= 5:
         return []
     at = lambda h, m: day.replace(hour=h, minute=m, second=0, microsecond=0)
-    out, t = [], at(8, 15)
+    out, t = [(at(1, 0), "relay"), (at(6, 30), "relay")], at(8, 15)
     while t <= at(16, 0):
         out.append((t, "tick"))
         t += timedelta(minutes=15)
+    t = at(16, 30)
+    while t <= at(21, 30):
+        out.append((t, "tick"))
+        t += timedelta(minutes=30)
     out.append((at(19, 20), "evening"))
+    out.sort()
     return out
 
 
