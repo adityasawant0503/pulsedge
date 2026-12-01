@@ -1,7 +1,81 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T12:44:40+05:30",
+ "updated": "2026-12-01T12:45:12+05:30",
  "items": [
+  {
+   "id": "d67445f3a81bc05f",
+   "time": "2026-12-01T12:42:32+05:30",
+   "headline": "BSE Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/BSE1_01122026124142_NSEintimation.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BSE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "impact": 10,
+   "confidence": 90,
+   "category": "Management Change",
+   "action": "",
+   "reason": [
+    "Routine resignation and re-designation of a Key Management Personnel.",
+    "Typically has no material financial impact on the company's business."
+   ],
+   "risks": [
+    "Leadership changes can occasionally cause short-term transition friction."
+   ],
+   "plain": "A senior management official at the stock exchange has resigned and taken on a new role.",
+   "why": "Routine executive shuffles rarely change a company's underlying business performance or long-term value for investors.",
+   "check": "",
+   "original": "BSE Limited has informed the Exchange about resignation and re-designation of Shri Vivek Jain (Key Management Personnel & Senior Management) |SUBJECT: Change in Management",
+   "latency": 160.2,
+   "lane": "fast"
+  },
+  {
+   "id": "be54c37dd662242c",
+   "time": "2026-12-01T12:42:31+05:30",
+   "headline": "Nuvama Wealth Management Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_21997_WebXMLFile_20261201_124229400.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "NUVAMA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "impact": 5,
+   "confidence": 90,
+   "category": "Investor Meet",
+   "action": "",
+   "reason": [
+    "Standard intimation about scheduled analyst or institutional investor meetings.",
+    "No unpublished price-sensitive information is typically disclosed in these routine schedules."
+   ],
+   "risks": [
+    "None."
+   ],
+   "plain": "The wealth management firm announced an upcoming meeting with institutional investors and analysts.",
+   "why": "These meetings are routine updates and do not involve immediate business decisions or earnings releases.",
+   "check": "",
+   "original": "Nuvama Wealth Management Limited has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
+   "latency": 161.2,
+   "lane": "fast"
+  },
   {
    "id": "a0b6489746d25c4b",
    "time": "2026-12-01T12:42:12+05:30",
@@ -2683,81 +2757,6 @@
    "check": "",
    "original": "DOLAT ALGOTECH LIMITED has informed the Exchange about Action(s) taken or orders passed (sub-para 20) |SUBJECT: Actions initiated/taken or orders passed-XBRL",
    "latency": 38.5,
-   "lane": "fast"
-  },
-  {
-   "id": "c36948548f7cccd5",
-   "time": "2026-12-01T11:28:03+05:30",
-   "headline": "Stronger rupee aids Indian bonds amid fears of larger RBI rate hike",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/stronger-rupee-aids-indian-bonds-amid-fears-of-larger-rbi-rate-hike/articleshow/136315690.cms",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "OIL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Indian government bonds regained most initial losses due to falling oil prices and a strengthened rupee. The yield on the benchmark bond slightly decreased after rising earlier in the day. The rupee gained against the dollar on heavy foreign investment in Indian equities. Concerns about a central ba",
-   "latency": 1298.3,
-   "lane": "fast",
-   "quotes": {
-    "OIL": {
-     "px": 441.2,
-     "prev": 449.1,
-     "move": -1.76,
-     "at": "2026-12-01T11:49:41+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "7ea98ae9c4af2e58",
-   "time": "2026-12-01T11:27:08+05:30",
-   "headline": "NCC Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/NCC_01122026112642_RTA.pdf",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "NCC",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Infrastructure"
-   ],
-   "impact": 5,
-   "confidence": 95,
-   "category": "Corporate Action",
-   "action": "",
-   "reason": [
-    "Routine administrative update regarding the change of address of the Registrar and Transfer Agent."
-   ],
-   "risks": [],
-   "plain": "The company's shareholder record-keeping office has moved to a new address.",
-   "why": "Administrative changes like this have zero impact on business operations or share value.",
-   "check": "",
-   "original": "NCC Limited has informed the Exchange regarding 'Change in the Corporate Office address of Registrar and Transfer Agent (RTA) of the Company '. |SUBJECT: Updates",
-   "latency": 124.5,
    "lane": "fast"
   }
  ]
