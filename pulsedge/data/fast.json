@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T12:57:16+05:30",
+ "updated": "2026-12-01T12:57:45+05:30",
  "items": [
   {
    "id": "f371c32c52110f25",
@@ -47,6 +47,34 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "0c5773a2196a5167",
+   "time": "2026-12-01T12:56:18+05:30",
+   "headline": "GLOBE ENTERPRISES (INDIA) LIMITED",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/GLOBE_01122026125604_Newspaper_Pblication_Meeting_of_demerger_signed.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Corporate Filing",
+   "action": "Ignore routine newspaper publication filings.",
+   "reason": [
+    "Routine regulatory compliance filing regarding newspaper publication.",
+    "Contains no new material financial information."
+   ],
+   "risks": [],
+   "plain": "A company shared a routine copy of a newspaper publication with the stock exchange.",
+   "why": "This is a standard administrative compliance filing that does not affect business operations or share value.",
+   "check": "",
+   "original": "GLOBE ENTERPRISES (INDIA) LIMITED has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
+   "latency": 87.6,
+   "lane": "fast"
   },
   {
    "id": "9dbef9739adacba2",
@@ -2683,52 +2711,6 @@
    "original": "Punjab & Sind Bank has informed the Exchange about change in Management |SUBJECT: Change in Management",
    "latency": 320.5,
    "lane": "fast"
-  },
-  {
-   "id": "ef68c46e3fba0f25",
-   "time": "2026-12-01T11:36:23+05:30",
-   "headline": "MAHINDRA & MAHINDRA: WHILE HIGHER MSPS FOR FOOD GRAINS AND IMPROVED FARM CASH FLOWS ARE SUPPORTING RURAL DEMAND, LOWER RESERVOIR LEVELS AND SLOWER RABI SOWING REMAINS KEY AREAS TO WATCH OUT FOR",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10449",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "M&M",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Automobile"
-   ],
-   "impact": 40,
-   "confidence": 60,
-   "category": "Fundamentals",
-   "action": "Watch for updates on rural demand trends in upcoming quarterly results.",
-   "reason": [
-    "Higher support prices and farm cash flows boost tractor demand.",
-    "Low reservoir levels pose a risk to future crop sowing and rural spending."
-   ],
-   "risks": [
-    "Poor water availability could hurt rural incomes later in the year."
-   ],
-   "plain": "Higher crop support prices help rural buyers, but low water reservoirs pose risks to future farming income.",
-   "why": "Rural areas buy many tractors and vehicles, so farm health directly impacts vehicle sales.",
-   "check": "Look at upcoming tractor sales reports for signs of shifting rural demand.",
-   "original": "MAHINDRA & MAHINDRA: WHILE HIGHER MSPS FOR FOOD GRAINS AND IMPROVED FARM CASH FLOWS ARE SUPPORTING RURAL DEMAND, LOWER RESERVOIR LEVELS AND SLOWER RABI SOWING REMAINS KEY AREAS TO WATCH OUT FOR",
-   "latency": 78.6,
-   "lane": "fast",
-   "quotes": {
-    "M&M": {
-     "px": 3443.2,
-     "prev": 3500.0,
-     "move": -1.62,
-     "at": "2026-12-01T11:37:41+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
