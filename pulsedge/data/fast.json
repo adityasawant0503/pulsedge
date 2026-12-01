@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T11:06:09+05:30",
+ "updated": "2026-12-01T11:09:10+05:30",
  "items": [
   {
    "id": "5e25fb583b735a9a",
@@ -57,6 +57,53 @@
      "prev": 323.05,
      "move": 1.7,
      "at": "2026-12-01T11:06:09+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "e6c45d5fa0faabe2",
+   "time": "2026-12-01T11:03:14+05:30",
+   "headline": "Nifty IT falls 2% as rupee, AI rally weigh on sentiment; TechM top loser",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/nifty-it-falls-2-as-rupee-ai-rally-weigh-on-sentiment-techm-top-loser-126120100253_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "TECHM",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "IT"
+   ],
+   "impact": 60,
+   "confidence": 75,
+   "category": "sector_headwind",
+   "action": "Monitor if the sector stabilizes after the initial drop; avoid catching a falling knife without a clear reversal signal.",
+   "reason": [
+    "Rupee appreciation below 93/USD directly reduces revenue for IT firms earning in dollars.",
+    "TechM is identified as the top loser, indicating high sensitivity to this macro factor."
+   ],
+   "risks": [
+    "Further rupee strength could trigger deeper sector-wide sell-offs.",
+    "AI rally fatigue may compound the currency headwind."
+   ],
+   "plain": "The Indian rupee got stronger against the dollar, which hurts IT companies that earn money in dollars.",
+   "why": "IT firms lose value on their foreign earnings when the rupee rises, leading to lower expected profits and stock prices.",
+   "check": "Check the current rupee-dollar exchange rate and how it has moved in the last hour.",
+   "original": "Sharp appreciation of the rupee against the US dollar, with the exchange rate moving below 93 per dollar, has emerged as a significant headwind for Indian IT exporters.",
+   "latency": 356.7,
+   "lane": "fast",
+   "quotes": {
+    "TECHM": {
+     "px": 920.55,
+     "prev": 950.5,
+     "move": -3.15,
+     "at": "2026-12-01T11:09:10+05:30",
      "delay": 900
     }
    }
@@ -236,6 +283,53 @@
    "original": "K2 Infragen Limited has informed the Exchange regarding Outcome of Board Meeting held on December 01, 2026. |SUBJECT: Outcome of Board Meeting",
    "latency": 200.5,
    "lane": "fast"
+  },
+  {
+   "id": "7b58e93edf1915ee",
+   "time": "2026-12-01T10:56:05+05:30",
+   "headline": "HEG Advanced Materials zooms 15%, hits new high; here's why",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/heg-advanced-materials-zooms-15-hits-new-high-here-s-why-126120100236_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "HEGAM",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Metals"
+   ],
+   "impact": 40,
+   "confidence": 60,
+   "category": "insider_activity",
+   "action": "Observe if the stock holds its new high or reverts to previous support levels after the spike.",
+   "reason": [
+    "Promoter buying is generally a positive signal of confidence, but the stake is small (0.19%).",
+    "The stock has already jumped 15% and hit a new high, so much of the news may be priced in."
+   ],
+   "risks": [
+    "Small promoter stake may not sustain the 15% rally.",
+    "Profit-booking could occur after the sharp rise."
+   ],
+   "plain": "The owners of the company bought a small amount of their own shares, and the stock price went up a lot.",
+   "why": "When owners buy shares, it can show they believe the company is worth more, but the price has already risen significantly.",
+   "check": "Look at the trading volume to see if many other buyers are joining in.",
+   "original": "The promoters of HEG Advanced Materials purchased 638,860 shares or 0.19% stake of the company via open market trades on November 25, 2026.",
+   "latency": 785.7,
+   "lane": "fast",
+   "quotes": {
+    "HEGAM": {
+     "px": 317.5,
+     "prev": 277.37,
+     "move": 14.47,
+     "at": "2026-12-01T11:09:10+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "992864b844f02795",
@@ -2407,6 +2501,37 @@
    "lane": "fast"
   },
   {
+   "id": "bf2b50f90a1fddd9",
+   "time": "2026-12-01T08:01:00+05:30",
+   "headline": "Stock Market LIVE: Sensex slumps 600 pts, Nifty tests 25,900; Nifty Bank down 1%",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Banking",
+    "Midcap",
+    "Smallcap"
+   ],
+   "impact": 10,
+   "confidence": 90,
+   "category": "market_colour",
+   "action": "No specific action required for individual stocks; this is general market noise.",
+   "reason": [
+    "This is a live blog summary of broad market movements without new fundamental information.",
+    "No specific company is named or impacted in a unique way."
+   ],
+   "risks": [],
+   "plain": "The overall stock market went down a bit today, with bank stocks falling and small companies rising slightly.",
+   "why": "This is just a general update on how the market is doing right now, not news about a specific company.",
+   "check": "",
+   "original": "Sensex Today | Stock Market LIVE Updates Tuesday: In the broader markets, the Nifty MidCap 100 fell 0.26 per cent while the Nifty SmallCap 100 rose 0.47 per cent",
+   "lane": "fast"
+  },
+  {
    "id": "5e736b4d55d1f8e1",
    "time": "2026-12-01T07:59:52+05:30",
    "headline": "Infosys Limited",
@@ -2870,93 +2995,6 @@
    "why": "Routine disclosures of fund values are regular operations and do not change the parent company's stock value.",
    "check": "",
    "original": "Nippon Life India Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Reliance Mutual Fund - Reliance Int. Fund - QIF - SII - RP- DP - DPO as on November 30, 2026 is Rs. 13.6759. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "3c99fd3f8cb17487",
-   "time": "2026-12-01T07:00:00+05:30",
-   "headline": "Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financial Services"
-   ],
-   "impact": 0,
-   "confidence": 90,
-   "category": "Mutual Fund NAV",
-   "action": "",
-   "reason": [
-    "Routine NAV declaration for a mutual fund scheme.",
-    "No direct impact on the listed asset management company's stock."
-   ],
-   "risks": [],
-   "plain": "A mutual fund scheme published its daily net asset value update for investors.",
-   "why": "Routine disclosures of fund values are regular operations and do not change the parent company's stock value.",
-   "check": "",
-   "original": "Nippon Life India Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on November 30, 2026 is Rs. 39.6185. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "8fc2b7d716d39d05",
-   "time": "2026-12-01T07:00:00+05:30",
-   "headline": "Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financial Services"
-   ],
-   "impact": 0,
-   "confidence": 90,
-   "category": "Mutual Fund NAV",
-   "action": "",
-   "reason": [
-    "Routine NAV declaration for a mutual fund scheme.",
-    "No direct impact on the listed asset management company's stock."
-   ],
-   "risks": [],
-   "plain": "A mutual fund scheme published its daily net asset value update for investors.",
-   "why": "Routine disclosures of fund values are regular operations and do not change the parent company's stock value.",
-   "check": "",
-   "original": "Nippon Life India Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on November 30, 2026 is Rs. 13.729. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "3a610bd6035e4b50",
-   "time": "2026-12-01T07:00:00+05:30",
-   "headline": "Reliance Mutual Fund - Reliance Int. Fund - QIF - SII - RP- DP - RO",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financial Services"
-   ],
-   "impact": 0,
-   "confidence": 90,
-   "category": "Mutual Fund NAV",
-   "action": "",
-   "reason": [
-    "Routine NAV declaration for a mutual fund scheme.",
-    "No direct impact on the listed asset management company's stock."
-   ],
-   "risks": [],
-   "plain": "A mutual fund scheme published its daily net asset value update for investors.",
-   "why": "Routine disclosures of fund values are regular operations and do not change the parent company's stock value.",
-   "check": "",
-   "original": "Nippon Life India Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Reliance Mutual Fund - Reliance Int. Fund - QIF - SII - RP- DP - RO as on November 30, 2026 is Rs. 13.6759. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
