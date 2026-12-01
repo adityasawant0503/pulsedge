@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-01T11:00+05:30",
+ "updated": "2026-12-01T11:16+05:30",
  "nifty50": {
   "updated": "2026-11-26",
   "symbols": [
@@ -298,6 +298,22 @@
    "updated": "2026-12-01T09:49+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "TECHM": {
+   "summary": "Tech Mahindra shares recently fell sharply in a broader market drop. A stronger Indian rupee and a broader sector decline also weighed on the company's stock.",
+   "why": "Sudden price drops and currency shifts can affect the value of your investments and overall portfolio. Understanding these pressures helps you track how external factors impact your shares.",
+   "upside": "The broader IT sector index has shown some gains over the last five sessions.",
+   "downside": "Further strength in the rupee or continued market sell-offs could trigger deeper drops for the stock.",
+   "watch": [
+    "Movements in the Indian rupee against the US dollar",
+    "Broader stock market trends and sector performance",
+    "Daily share price action"
+   ],
+   "about": "Tech Mahindra Ltd. is an information technology company and one of India's 50 largest listed companies.",
+   "basis": "527a103bc677",
+   "items": 4,
+   "updated": "2026-12-01T11:16+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "AXISBANK": {
    "summary": "Axis Bank has seen mixed analyst signals: a Jefferies note suggests the stock could rise, while the bank has cut its profit margin guidance and hinted at flat margins this quarter. The financial sector index has been modestly higher recently.",
    "why": "Margin guidance affects the bank's earnings growth, which directly impacts shareholder returns.",
@@ -313,22 +329,6 @@
    "items": 3,
    "updated": "2026-12-01T10:01+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "TECHM": {
-   "summary": "Tech Mahindra shares fell sharply, dropping about 50% in a single day and were among the top losers when the market slumped. The stock is on a watchlist, but no material news has been reported.",
-   "why": "The sharp fall can affect the value of shareholders' holdings and may reflect concerns about the company's fundamentals.",
-   "upside": "The IT sector has been gaining, up 2.1% in the last session and 6.8% over five sessions, which could support the stock.",
-   "downside": "The 50% drop in a day raises concerns that the company's fundamentals might be weak.",
-   "watch": [
-    "Next price movement of Tech Mahindra",
-    "Overall market trend and any further sector rally",
-    "Any new company announcements or earnings reports"
-   ],
-   "about": "Tech Mahindra Ltd. is an information technology company.",
-   "basis": "799ec413785e",
-   "items": 3,
-   "updated": "2026-12-01T10:45+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "INDIGO": {
    "summary": "Indigo Paints Limited is holding a board meeting to consider its first-ever share buyback. Following this news, the company's shares rallied by 8 percent.",
@@ -505,6 +505,22 @@
    "updated": "2026-12-01T10:15+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "BPCL": {
+   "summary": "Bharat Petroleum Corporation Ltd. (BPCL) has announced a change in its top management team and is planning a ₹1.27‑trillion refinery project that will involve raising over ₹82,000 crore in debt and seeking a strategic partner to invest ₹44,330 crore.",
+   "why": "The new leadership could alter the company’s strategy, while the large debt and capital‑intensive refinery project may affect BPCL’s cash flow and profitability, impacting shareholders.",
+   "upside": "A strategic partner’s investment could provide needed capital and support the refinery expansion.",
+   "downside": "The high debt load could strain cash flows and increase debt‑servicing pressure.",
+   "watch": [
+    "Progress of the management transition and any new strategic direction.",
+    "Details of the ₹82,000 crore debt issuance and its impact on liquidity.",
+    "Finalization of the strategic partner’s investment and its terms."
+   ],
+   "about": "BPCL is a state‑owned oil and gas company operating in India.",
+   "basis": "595a989716dd",
+   "items": 4,
+   "updated": "2026-12-01T11:16+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "MCX": {
    "summary": "MCX shares recently hit a new high, joining a group of Nifty 500 stocks that reached peak levels. At the same time, gold and silver prices on the exchange have fallen sharply over the last three months due to a stronger dollar and higher interest rates.",
    "why": "MCX earns money from trading activity, so large price swings in commodities like gold can increase the volume of trades and potentially boost its revenue. However, if prices stay low for a long time, trading activity might slow down.",
@@ -552,22 +568,6 @@
    "items": 4,
    "updated": "2026-11-30T11:16+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "BPCL": {
-   "summary": "BPCL announced a plan to build a new refinery in Andhra Pradesh, which will cost over ₹82,000 crore. The company intends to raise this money through debt and by bringing in a strategic partner who may invest ₹44,330 crore.",
-   "why": "This large spending plan could affect the company's cash flow and profit levels in the near term, which directly impacts the value of its shares.",
-   "upside": "A strategic partner is expected to join the project, which could bring in significant investment and support the expansion.",
-   "downside": "Taking on such a large amount of debt could strain the company's finances and make it harder to manage cash flow.",
-   "watch": [
-    "How much debt BPCL actually raises for the project",
-    "Whether a strategic partner is officially confirmed",
-    "How the stock price reacts to the high spending news"
-   ],
-   "about": "BPCL is a state-owned company in the oil, gas, and fuel sector.",
-   "basis": "0c46927c4c31",
-   "items": 3,
-   "updated": "2026-12-01T10:15+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "HAL": {
    "summary": "PulsEdge flagged that Hindustan Aeronautics Ltd. announced changes in its key management or directors, while the defence sector surged, pushing HAL to a 52‑week high. Analysts also listed HAL among short‑term picks, drawing momentum traders.",
@@ -665,19 +665,19 @@
    "model": "qwen/qwen3.8-27b"
   },
   "OIL": {
-   "summary": "Oil India Ltd. (OIL) has announced changes in its senior management. Oil prices are fluctuating, with recent declines that could affect the company’s revenue. The Oil & Gas sector index moved +0.5% in the last session and -0.4% over five sessions.",
-   "why": "Oil price movements directly influence OIL’s earnings, and a change in leadership could alter the company’s operational direction.",
-   "upside": "New leadership could bring operational changes that might benefit the company.",
-   "downside": "Oil price declines could reduce revenue, and uncertainty during the leadership transition may impact performance.",
+   "summary": "Oil India announced it will acquire new, not‑yet‑formed companies. Oil prices are fluctuating, with recent drops and rises affecting the sector.",
+   "why": "The acquisition could change the company’s growth and risk profile, while oil price swings can impact its earnings.",
+   "upside": "If the new acquisitions add value, the company could grow.",
+   "downside": "If the acquisitions dilute ownership or oil prices fall, earnings could suffer.",
    "watch": [
-    "Leadership changes announced by OIL",
-    "Recent oil price movements and their impact on revenue",
-    "Sector index performance and OPEC+ supply decisions"
+    "Details of the acquisition (structure, funding)",
+    "Oil price movements in the global market",
+    "Rupee strength and its effect on margins"
    ],
-   "about": "",
-   "basis": "c02cc09948a9",
-   "items": 16,
-   "updated": "2026-12-01T10:45+05:30",
+   "about": "Oil India Ltd. is an Indian oil and gas company.",
+   "basis": "53210cc7342e",
+   "items": 17,
+   "updated": "2026-12-01T11:16+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "BSOFT": {
@@ -809,20 +809,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "SOLARINDS": {
-   "summary": "Solar Industries India Ltd. is drawing attention as India's domestic defence sector experiences a boom driven by rising manufacturing execution and strong order pipelines. Meanwhile, related industry updates involve clean energy investments and general business announcements.",
-   "why": "Broader sector trends and major company updates can influence how investors view the stock and impact market sentiment.",
-   "upside": "Strong order pipelines and growing attention on the domestic defence sector could attract fresh capital.",
-   "downside": "High valuations in the defence sector leave little room for disappointing earnings.",
+   "summary": "PulsEdge flagged that Solar Industries is gaining attention as part of a broader rise in India's defence manufacturing sector. The company is also a major player in the chemicals industry, which is seeing increased investment in clean energy projects by its peers.",
+   "why": "For a shareholder, this matters because growing interest in the defence sector could lead to more capital flowing into the company's stock. Additionally, the company's presence in chemicals links it to the wider industrial trends in India.",
+   "upside": "The expanding defence sector could drive new business opportunities and investor interest in the company.",
+   "downside": "High valuations in the defence sector mean that any disappointing financial results could lead to a significant drop in the share price.",
    "watch": [
-    "Details on the Acme Solar key business update",
-    "Progress on clean energy and power project investments",
-    "Execution of manufacturing orders in the defence sector"
+    "Updates on the company's defence sector order pipeline",
+    "Financial results to see if they match high market expectations",
+    "General trends in the Indian chemicals and defence industries"
    ],
-   "about": "",
-   "basis": "56e5231cf815",
-   "items": 4,
-   "updated": "2026-12-01T11:00+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "Solar Industries India Ltd. is a company in the chemicals sector that is also involved in defence manufacturing.",
+   "basis": "bf2f29b6ba23",
+   "items": 5,
+   "updated": "2026-12-01T11:16+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "ENGINERSIN": {
    "summary": "Engineers India Ltd. is part of the Nifty 500 index of large Indian companies. Recently, related developments involved winning new contracts for engineering work and industrial piping.",
@@ -841,20 +841,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "SYRMA": {
-   "summary": "Syrma SGS Technology Ltd. says it expects sales to grow about 35% each year for the next two to three years.",
-   "why": "Shareholders watch growth forecasts because they signal potential earnings expansion.",
-   "upside": "If the company hits the 35% annual growth, revenue and profit could rise sharply.",
-   "downside": "The growth targets are aspirational and may not be achieved.",
+   "summary": "Syrma SGS Technology leaders recently stated they expect sales to grow by 35 percent every year over the next two to three years. Meanwhile, the stock showed rising momentum indicators like the RSI, which can point to short-term buying interest.",
+   "why": "These updates matter because ambitious growth targets and shifting momentum can directly impact how the market views the company's future value.",
+   "upside": "If the company hits its growth targets, the business could expand rapidly.",
+   "downside": "However, growth targets are aspirational and momentum can reverse quickly.",
    "watch": [
-    "Quarterly sales growth versus the 35% target",
-    "Any updated guidance from management",
-    "Overall demand trends in the capital goods sector"
+    "Whether sales grow at the expected rate",
+    "Changes in stock momentum indicators",
+    "Company business updates"
    ],
    "about": "",
-   "basis": "fac758cbc1b4",
-   "items": 1,
-   "updated": "2026-11-30T10:30+05:30",
-   "model": "openai/gpt-oss-120b"
+   "basis": "4d14c75b1b06",
+   "items": 2,
+   "updated": "2026-12-01T11:16+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "CLEAN": {
    "summary": "Gujarat Alkalies and Chemicals has signed a deal to buy a 26% stake in Clean Max Enviro Energy Solutions. This move is part of a plan to build a 138 MW wind and solar power project in Gujarat.",
@@ -969,35 +969,35 @@
    "model": "openai/gpt-oss-120b"
   },
   "ICICIBANK": {
-   "summary": "ICICI Bank has announced a new five-year partnership to offer virtual card platforms to its corporate customers and made a new allotment of securities to raise capital. Meanwhile, the bank has drawn attention from global fund managers and investment firms featuring it in long-term stock lists.",
-   "why": "These updates matter because new corporate service deals, capital-raising activities, and backing from major international investors can shape the bank's market reputation and operations.",
-   "upside": "Inclusion in curated long-term stock lists and confidence from big global investors could bring positive attention from retail and institutional investors.",
-   "downside": "Issuing new shares can dilute existing holdings, and the new virtual card deal may have a negligible financial impact relative to the bank's total income.",
+   "summary": "PulsEdge noted that ICICI Bank hit a 52-week high and showed a strong upward chart pattern, though it also recently acted as a top drag when the broader market fell. The bank has signed a five-year deal to offer virtual card services to corporate customers and gained attention from global investors.",
+   "why": "For shareholders, these events highlight a mix of strong price momentum and new digital offerings, alongside the risk that broader market swings or shifting sentiment could reverse these gains.",
+   "upside": "Buyers have been very active, and strong price strength could lead to further short-term upside if market momentum continues.",
+   "downside": "The stock can act as a drag when the overall market drops, and technical patterns or momentum can fail quickly if market sentiment shifts.",
    "watch": [
-    "How effectively the newly raised capital is used by the bank",
-    "The actual adoption rate and revenue contribution of the new virtual card platform",
-    "Broader macroeconomic conditions affecting the financial services sector"
+    "Broader market direction and whether major stocks like this continue to pull indices down or recover.",
+    "The rollout and adoption of the new virtual card platform for corporate customers.",
+    "Changes in market sentiment that could affect current price momentum."
    ],
    "about": "ICICI Bank Ltd. is a major financial services company and one of India's 50 largest listed companies.",
-   "basis": "31a7890e7ced",
-   "items": 4,
-   "updated": "2026-11-30T15:01+05:30",
+   "basis": "51c2ae41abd8",
+   "items": 7,
+   "updated": "2026-12-01T11:16+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "INFY": {
-   "summary": "Infosys recently appeared on lists as a top short-term stock pick by analysts. At the same time, the company's stock closed below a key long-term price average, known as the 200 DMA.",
-   "why": "This matters because positive analyst views can attract buyer attention, while falling below a long-term average can signal that an upward trend is weakening.",
-   "upside": "Positive notes from analysts could help attract more buying interest in the short term.",
-   "downside": "Trading below the 200 DMA could mean the long-term upward trend is weakening.",
+   "summary": "Infosys recently saw its stock price fall alongside the broader market, making it one of the top drags on major indexes. At the same time, the stock closed below a key long-term price average, while some analysts listed it as a short-term pick.",
+   "why": "When a major company's stock falls and trades below its long-term average, it can signal a weakening trend that pulls down the wider market. However, differing analyst opinions mean sentiment could swing either way.",
+   "upside": "Positive analyst picks could attract fresh buying interest, and the broader IT sector has shown recent gains.",
+   "downside": "Trading below its long-term price average may signal a weakening upward trend for the stock.",
    "watch": [
-    "Whether the stock moves back above its 200 DMA",
-    "Broader market sentiment for IT stocks",
-    "Any new analyst reports or company updates"
+    "Whether the stock recovers above its long-term price average",
+    "Broader stock market and IT sector movements",
+    "Overall economic data updates"
    ],
-   "about": "Infosys Ltd. is a major information technology company in India.",
-   "basis": "24e97aac43c1",
-   "items": 2,
-   "updated": "2026-11-30T19:21+05:30",
+   "about": "Infosys Ltd. is an information technology company and one of India's 50 largest listed firms.",
+   "basis": "81363bbeaa83",
+   "items": 3,
+   "updated": "2026-12-01T11:16+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "TMCV": {
