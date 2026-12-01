@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-01T11:16+05:30",
+ "updated": "2026-12-01T11:30+05:30",
  "nifty50": {
   "updated": "2026-11-26",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "Larsen & Toubro won a big contract worth up to 150 billion rupees, boosting its future earnings. Max Healthcare is buying land for two large hospitals, expanding its reach. Tata Sons’ listing plans sent Tata group stocks higher, while Indigo Paints is considering a share buyback. Banks and realty indices were the strongest, and foreign funds added more long positions.",
+  "summary": "L&T secured a huge contract worth up to 150 billion rupees, boosting its earnings outlook. MTAR Technologies jumped 20% after a new SpaceX‑Bloom deal, but the stock has already risen sharply in the past year. Tata Sons’ listing plans lifted Tata Investment and Tata Chemicals, while Indigo Paints is weighing a share buyback. Oil prices may rise from Middle East tensions and Delhi could raise liquor duties, affecting related businesses.",
   "themes": [
-   "New contracts lift earnings",
-   "Healthcare expansion",
-   "IPO plans affect related stocks"
+   "Big contracts and expansion",
+   "Stock volatility from big news",
+   "Regulatory and geopolitical impacts"
   ],
   "watch": [
-   "Indigo Paints board meeting on Dec 4 for buyback",
-   "Progress on Tata Sons listing",
-   "Oil price moves from Middle East conflict"
+   "MTAR Technologies may correct after its recent rally",
+   "Tata Sons listing progress could trigger further moves",
+   "Decision on imported solar cells could boost domestic solar makers"
   ],
   "date": "2026-12-01",
-  "basis": "151f6a088578",
-  "updated": "2026-12-01T10:45+05:30",
+  "basis": "59d154b59034",
+  "updated": "2026-12-01T11:30+05:30",
   "model": "openai/gpt-oss-20b",
-  "items": 53
+  "items": 80
  },
  "stocks": {
   "LT": {
@@ -409,6 +409,22 @@
    "updated": "2026-11-30T10:00+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "SOLARINDS": {
+   "summary": "Solar Industries India Ltd. has been highlighted in a defence sector report, drawing attention to the company. The focus comes as India’s defence industry gains momentum. The report suggests that Solar Industries could attract investor interest.",
+   "why": "The company’s mention in a defence‑sector spotlight may signal increased demand for its products and potential capital inflows for shareholders.",
+   "upside": "Potential capital inflow due to heightened defence sector focus.",
+   "downside": "High valuations in the defence sector may leave little room for disappointing earnings.",
+   "watch": [
+    "Defence sector focus on Solar Industries",
+    "Potential capital inflow into the company",
+    "Valuation concerns"
+   ],
+   "about": "Solar Industries India Ltd. operates in the chemicals sector.",
+   "basis": "3fbc1c5a3c93",
+   "items": 6,
+   "updated": "2026-12-01T11:30+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "CCL": {
    "summary": "CCL Products has raised its sales volume growth guidance for fiscal year 2027 to 15-20 percent, up from its earlier forecast of 10-15 percent. The company has also set a volume growth target of 15 percent for fiscal year 2028.",
    "why": "Higher sales expectations can impact the company's value, but investors must consider whether the current stock price already reflects this optimism.",
@@ -505,37 +521,53 @@
    "updated": "2026-12-01T10:15+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "BPCL": {
-   "summary": "Bharat Petroleum Corporation Ltd. (BPCL) has announced a change in its top management team and is planning a ₹1.27‑trillion refinery project that will involve raising over ₹82,000 crore in debt and seeking a strategic partner to invest ₹44,330 crore.",
-   "why": "The new leadership could alter the company’s strategy, while the large debt and capital‑intensive refinery project may affect BPCL’s cash flow and profitability, impacting shareholders.",
-   "upside": "A strategic partner’s investment could provide needed capital and support the refinery expansion.",
-   "downside": "The high debt load could strain cash flows and increase debt‑servicing pressure.",
+  "MCX": {
+   "summary": "Gold prices have fallen sharply due to a stronger dollar and fears of higher interest rates, which could lower trading activity on MCX. At the same time, MCX was listed among Nifty 500 stocks that hit new highs, suggesting some positive market sentiment.",
+   "why": "MCX earns most of its revenue from the volume of trades it handles; when precious metal prices drop, traders may trade less, affecting the company’s earnings.",
+   "upside": "A rebound in gold or silver prices could lift trading volumes and improve MCX’s revenue.",
+   "downside": "Continued declines in precious metal prices could keep trading volumes low and hurt MCX’s earnings.",
    "watch": [
-    "Progress of the management transition and any new strategic direction.",
-    "Details of the ₹82,000 crore debt issuance and its impact on liquidity.",
-    "Finalization of the strategic partner’s investment and its terms."
+    "Trend of gold and silver prices in the next few days",
+    "Trading volume figures on MCX",
+    "Movement of the Financials sector index"
    ],
-   "about": "BPCL is a state‑owned oil and gas company operating in India.",
-   "basis": "595a989716dd",
-   "items": 4,
-   "updated": "2026-12-01T11:16+05:30",
+   "about": "MCX is a commodity exchange that facilitates trading in commodities such as gold and silver.",
+   "basis": "17819fa43413",
+   "items": 5,
+   "updated": "2026-12-01T11:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "MCX": {
-   "summary": "MCX shares recently hit a new high, joining a group of Nifty 500 stocks that reached peak levels. At the same time, gold and silver prices on the exchange have fallen sharply over the last three months due to a stronger dollar and higher interest rates.",
-   "why": "MCX earns money from trading activity, so large price swings in commodities like gold can increase the volume of trades and potentially boost its revenue. However, if prices stay low for a long time, trading activity might slow down.",
-   "upside": "Recent sharp drops and rebounds in gold and silver prices have increased trading activity, which is the main source of MCX's income.",
-   "downside": "If gold and silver prices continue to fall or remain unstable, it could reduce overall trading volumes on the exchange.",
+  "BPCL": {
+   "summary": "BPCL announced a change in its top management team. It also revealed plans to raise ₹82,326 crore in debt for a new refinery and is seeking a strategic partner. These moves have caused the stock to dip about 2%.",
+   "why": "Shareholders should note that new leadership could alter the company's strategy, while the large debt raise may affect future profitability.",
+   "upside": "A strategic partner could bring investment and expertise to the refinery project.",
+   "downside": "The high debt could strain cash flows and increase debt servicing pressure.",
    "watch": [
-    "Whether gold and silver prices stabilize or continue to fluctuate.",
-    "Changes in global interest rates and the strength of the US dollar.",
-    "Overall trading volumes on the MCX platform."
+    "Leadership transition and its impact on strategy",
+    "Debt levels and refinancing risk",
+    "Progress on securing a strategic partner for the refinery"
    ],
-   "about": "MCX is a commodity exchange where people trade contracts on goods like gold, silver, and other raw materials.",
-   "basis": "e3ecea25168a",
+   "about": "Bharat Petroleum Corporation Ltd. is a state-owned oil and gas company that operates in the petroleum sector.",
+   "basis": "fbdb1abb97a5",
+   "items": 5,
+   "updated": "2026-12-01T11:30+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "HEGAM": {
+   "summary": "HEG Advanced Materials Ltd. (HEGAM) announced a non‑binding memorandum of understanding (MoU) with Replus Engitech and EKA Mobility to supply power components for around 9,000 electric buses and trucks. The announcement has attracted attention as it could open new business in the growing electric‑vehicle sector. The stock also saw a 15% jump after a small promoter purchase, but the rally may not be sustained.",
+   "why": "For shareholders, the MoU signals potential expansion into a high‑growth market, while the recent price move reflects promoter confidence but is limited by the small stake size.",
+   "upside": "The MoU could lead to future orders and boost sales in the electric‑vehicle supply chain.",
+   "downside": "MoUs are non‑binding and may not convert into actual orders; the small promoter stake may not sustain the recent price rally.",
+   "watch": [
+    "Progress of the MoU into binding contracts and actual orders",
+    "Any further promoter share purchases or disclosures",
+    "Market reaction to the MoU announcement"
+   ],
+   "about": "HEG Advanced Materials Ltd. is a capital goods company listed on NSE.",
+   "basis": "072f7b4143a6",
    "items": 4,
-   "updated": "2026-12-01T10:15+05:30",
-   "model": "qwen/qwen3.8-27b"
+   "updated": "2026-12-01T11:30+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "TATASTEEL": {
    "summary": "Tata Steel shares are seeing high activity as retail traders make leveraged bets during a market selloff. Investors are also watching closely ahead of important board meetings involving a potential business deal.",
@@ -584,6 +616,22 @@
    "items": 3,
    "updated": "2026-11-30T15:45+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "M&M": {
+   "summary": "Mahindra & Mahindra reported November tractor sales of 40,592 units, down from 44,048 units a year earlier. Its auto sales rose to 105,624 units versus 92,670 units last year, but fell short of the 115,200 unit estimate.",
+   "why": "The figures show how demand for the company’s farm equipment and passenger vehicles is changing, which can affect its earnings and share price.",
+   "upside": "",
+   "downside": "",
+   "watch": [
+    "Quarterly earnings release for the next period",
+    "Auto sector performance and any changes in consumer demand",
+    "Revised analyst estimates for vehicle sales"
+   ],
+   "about": "Mahindra & Mahindra is an Indian company that designs and manufactures automobiles and auto components.",
+   "basis": "87cb32b0a57c",
+   "items": 2,
+   "updated": "2026-12-01T11:30+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "HYUNDAI": {
    "summary": "Hyundai Motor India sold 70,550 cars in November 2026, a 5.6% increase. This result suggests strong customer demand for the company's vehicles.",
@@ -808,22 +856,6 @@
    "updated": "2026-11-30T17:47+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "SOLARINDS": {
-   "summary": "PulsEdge flagged that Solar Industries is gaining attention as part of a broader rise in India's defence manufacturing sector. The company is also a major player in the chemicals industry, which is seeing increased investment in clean energy projects by its peers.",
-   "why": "For a shareholder, this matters because growing interest in the defence sector could lead to more capital flowing into the company's stock. Additionally, the company's presence in chemicals links it to the wider industrial trends in India.",
-   "upside": "The expanding defence sector could drive new business opportunities and investor interest in the company.",
-   "downside": "High valuations in the defence sector mean that any disappointing financial results could lead to a significant drop in the share price.",
-   "watch": [
-    "Updates on the company's defence sector order pipeline",
-    "Financial results to see if they match high market expectations",
-    "General trends in the Indian chemicals and defence industries"
-   ],
-   "about": "Solar Industries India Ltd. is a company in the chemicals sector that is also involved in defence manufacturing.",
-   "basis": "bf2f29b6ba23",
-   "items": 5,
-   "updated": "2026-12-01T11:16+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
   "ENGINERSIN": {
    "summary": "Engineers India Ltd. is part of the Nifty 500 index of large Indian companies. Recently, related developments involved winning new contracts for engineering work and industrial piping.",
    "why": "New contracts can bring in more work and potential future income for the company.",
@@ -1001,20 +1033,35 @@
    "model": "gemini-flash-lite-latest"
   },
   "TMCV": {
-   "summary": "Tata Motors shares recently closed below a key long-term price average, a technical sign that the upward trend may be weakening. At the same time, the stock is in focus because the Tata Sons board is meeting to discuss future plans for the group.",
-   "why": "These events matter because a weakening trend can pressure share prices, while board decisions could change ownership or leadership, directly affecting the company's direction.",
-   "upside": "Strong fundamental news could override the negative technical signal and support the share price.",
-   "downside": "The board meeting decisions may be postponed, limiting any immediate positive impact, or the long-term trend may continue to weaken.",
+   "summary": "Tata Motors Ltd. is drawing attention as the Tata Sons board approves listing plans for several group companies. At the same time, the stock recently closed below a key long-term price average.",
+   "why": "Listing plans can change investor interest, while a drop below a long-term average may signal a weakening upward trend.",
+   "upside": "The approved listing plans could boost investor interest in the company.",
+   "downside": "The listing plans could be delayed or altered, and technical signals might point to a weakening trend.",
    "watch": [
-    "Outcomes of the Tata Sons board meeting",
-    "Whether the stock recovers above the 200-day moving average",
-    "Any announcements regarding ownership or leadership changes"
+    "Updates on the Tata Sons listing plans",
+    "Stock movement relative to its long-term price average"
    ],
-   "about": "",
-   "basis": "b19f0f5e04a5",
+   "about": "Tata Motors Ltd. is a company in the capital goods sector and part of the Nifty 500 index.",
+   "basis": "261844901460",
+   "items": 3,
+   "updated": "2026-12-01T11:30+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "TATAPOWER": {
+   "summary": "Tata Power shares are in focus after the Tata Sons board approved listing plans for several group companies. Meanwhile, the company's renewable energy branch recently gave an order for high-pass filters to a smaller equipment maker.",
+   "why": "Listing plans from the parent group can change investor interest and market attention on the stock. Such corporate updates often keep shareholders watching for the next steps.",
+   "upside": "The official listing plans could move forward successfully and boost overall investor interest in the company.",
+   "downside": "These listing plans could face delays or changes.",
+   "watch": [
+    "Updates on the Tata Sons listing plans",
+    "Progress on renewable energy orders and projects",
+    "Sector trends in the energy market"
+   ],
+   "about": "Tata Power Co. Ltd. is a power sector company included in India's Nifty 500 index.",
+   "basis": "e8054e7f6973",
    "items": 2,
-   "updated": "2026-11-30T09:15+05:30",
-   "model": "qwen/qwen3.8-27b"
+   "updated": "2026-12-01T11:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "ONGC": {
    "summary": "Oil & Natural Gas Corporation Ltd. recently awarded two rig contracts to a service provider. This shows the company is actively spending on and working on its oil projects.",
