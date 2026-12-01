@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T10:44:40+05:30",
+ "updated": "2026-12-01T10:45:41+05:30",
  "items": [
   {
    "id": "a1c9329134a0f022",
@@ -46,6 +46,54 @@
      "prev": 918.9,
      "move": 0.63,
      "at": "2026-12-01T10:44:40+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "e9fe75cb35df6498",
+   "time": "2026-12-01T10:43:01+05:30",
+   "headline": "Afcons Infrastructure share price jumps 13%, gains 10% in a month: Can the stock sustain its gains? Key levels to watch",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/afcons-infrastructure-share-price-jumps-13-gains-10-in-a-month-can-the-stock-sustain-its-gains-key-levels-to-watch-11796100516414.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "AFCONS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Construction",
+    "Infrastructure"
+   ],
+   "impact": 50,
+   "confidence": 60,
+   "category": "Market Action",
+   "action": "Watch for follow-through above the opening range rather than chasing the initial jump.",
+   "reason": [
+    "Stock rose sharply following reports of Tata Sons listing plans for a related group entity.",
+    "Momentum is driven by market speculation rather than direct company earnings."
+   ],
+   "risks": [
+    "Prices that jump on sudden news can reverse quickly if rumors are unconfirmed.",
+    "Chasing high momentum increases the risk of buying near a short-term peak."
+   ],
+   "plain": "Afcons Infrastructure shares jumped thirteen percent following news about a related business group's potential stock market listing plans.",
+   "why": "Sudden price jumps driven by news can quickly reverse, making it important to understand if the underlying business value has actually changed.",
+   "check": "Look at whether the trading volume remains high throughout the day or quickly fades away.",
+   "original": "Afcons Infrastructure shares rose nearly 13% amid reported Tata Sons plans to submit a listing implementation plan and explore liquidity measures for the Shapoorji Pallonji Group. Investor sentiment was also supported by ₹3,469 crore in new contracts.",
+   "latency": 160.9,
+   "lane": "fast",
+   "quotes": {
+    "AFCONS": {
+     "px": 241.2,
+     "prev": 215.97,
+     "move": 11.68,
+     "at": "2026-12-01T10:45:41+05:30",
      "delay": 900
     }
    }
@@ -2752,33 +2800,6 @@
    "why": "Routine disclosures of fund valuations do not affect the earnings or stock price of the fund manager.",
    "check": "",
    "original": "HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Mutual Fund - HDFC NIFTY Smallcap 250 ETF as on November 30, 2026 is Rs. 180.76. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "d5da85969267ebb8",
-   "time": "2026-12-01T07:00:00+05:30",
-   "headline": "HDFC Mutual Fund - HDFC FMP - Series 46 Plan 3 - DOQ - IDCW",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "NAV Update",
-   "action": "",
-   "reason": [
-    "Routine NAV announcement.",
-    "No impact on listed stock valuation."
-   ],
-   "risks": [],
-   "plain": "A fixed maturity mutual fund plan updated its daily net asset value.",
-   "why": "This is a standard regulatory update for a specific fund scheme and holds no news for equity investors.",
-   "check": "",
-   "original": "HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Mutual Fund - HDFC FMP - Series 46 Plan 3 - DOQ - IDCW as on November 30, 2026 is Rs. 10.0993. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
