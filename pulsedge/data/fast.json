@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T12:04:10+05:30",
+ "updated": "2026-12-01T12:08:11+05:30",
  "items": [
   {
    "id": "58fe0ff79def73c3",
@@ -162,6 +162,37 @@
    }
   },
   {
+   "id": "c8e10e9a971eab34",
+   "time": "2026-12-01T11:55:51+05:30",
+   "headline": "Matangi Rubber IPO fully subscribed within an hour; should you bid?",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/matangi-rubber-ipo-fully-subscribed-within-an-hour-should-you-bid-126120100342_1.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "SME IPO"
+   ],
+   "impact": 20,
+   "confidence": 50,
+   "category": "IPO",
+   "action": "",
+   "reason": [
+    "IPO review and subscription news for an unlisted SME."
+   ],
+   "risks": [
+    "SME IPO liquidity risks."
+   ],
+   "plain": "An upcoming small company public offering received fast subscription interest from investors.",
+   "why": "It shows high early demand, but does not affect already listed major stocks.",
+   "check": "",
+   "original": "Matangi Rubber IPO review: Master Capital has recommended investors to consider the IPO as a potential long term investment opportunity.",
+   "latency": 740.7,
+   "lane": "fast"
+  },
+  {
    "id": "6b90108532a53810",
    "time": "2026-12-01T11:55:00+05:30",
    "headline": "Aeroflex Enterprises Limited",
@@ -295,6 +326,52 @@
    "original": "Dodla Dairy Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
    "latency": 85.7,
    "lane": "fast"
+  },
+  {
+   "id": "9aced6ef005cc319",
+   "time": "2026-12-01T11:51:59+05:30",
+   "headline": "Hindustan Aeronautics share price surges 10% in 2 days; hits over 2-yr high",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/hindustan-aeronautics-share-price-surges-10-in-2-days-hits-over-2-year-high-126120100318_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "HAL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Defense"
+   ],
+   "impact": 50,
+   "confidence": 70,
+   "category": "Price Action",
+   "action": "Watch for consolidation after recent sharp gains before considering entry.",
+   "reason": [
+    "Stock surged 10% in 2 days hitting a 2-year high.",
+    "Reflects strong momentum in defense sector."
+   ],
+   "risks": [
+    "Overbought conditions could lead to short-term profit booking."
+   ],
+   "plain": "A major defense company's share price jumped significantly over two days to reach a multi-year high.",
+   "why": "Rapid price increases can sometimes reverse quickly if early investors decide to lock in profits.",
+   "check": "Look at whether trading volumes remain high as the price continues to move.",
+   "original": "The stock price of HAL hit an over two-year high of ₹5,423.10, and has bounced back 56% from its 52-week low of ₹3,479.20 touched on March 30, 2026.",
+   "latency": 972.7,
+   "lane": "fast",
+   "quotes": {
+    "HAL": {
+     "px": 5326.5,
+     "prev": 5274.2,
+     "move": 0.99,
+     "at": "2026-12-01T12:08:11+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "ca1b54de2e8956f3",
@@ -2797,84 +2874,6 @@
    "original": "COMMERCIAL LPG PRICES IN DELHI HIKED BY ₹20 TO ₹2,840 AND XTRALITE CYLINDERS BY ₹10, WHILE DOMESTIC LPG PRICES REMAIN UNCHANGED.",
    "latency": 70.1,
    "lane": "fast"
-  },
-  {
-   "id": "f5e7bb0ca0570330",
-   "time": "2026-12-01T10:35:30+05:30",
-   "headline": "Sundrop Brands Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/Kavita_Sundrop_01122026103521_IntimationofNewspaperPublicationregardingSpecialWindow01122026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "FMCG"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Corporate Action",
-   "action": "No action required for this routine administrative update.",
-   "reason": [
-    "Routine filing regarding physical share transfer window."
-   ],
-   "risks": [],
-   "plain": "The company announced a specific time for people to convert their paper share certificates into digital form.",
-   "why": "This is a standard administrative task for the company and does not change the business or the stock price.",
-   "check": "",
-   "original": "Sundrop Brands Limited has informed the Exchange about Copy of Newspaper Publication regarding special window for transfer and dematerialization of physical securities pursuant to SEBI Circular dated January 30, 2026. |SUBJECT: Copy of Newspaper Publication",
-   "latency": 101.9,
-   "lane": "fast"
-  },
-  {
-   "id": "a9c0e1954ae04e8c",
-   "time": "2026-12-01T10:34:14+05:30",
-   "headline": "L&T: CO WINS MEGA CONTRACT VALUED BETWEEN 100B TO 150B RUPEES",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10433",
-   "section": "news",
-   "call": "buy",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "LT",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Capital Goods",
-    "Infrastructure"
-   ],
-   "impact": 85,
-   "confidence": 90,
-   "category": "Order Win",
-   "action": "Watch for follow-through buying in the upcoming sessions.",
-   "reason": [
-    "Secured a mega contract worth 100B to 150B rupees.",
-    "Significant order inflow boosts revenue visibility."
-   ],
-   "risks": [
-    "Execution delays could weigh on margins.",
-    "Broad market downturn might cap gains."
-   ],
-   "plain": "Larsen & Toubro has won a massive new contract worth up to 150 billion rupees.",
-   "why": "Large orders boost the company's future earnings and show strong demand for its engineering services.",
-   "check": "Look at the company's official exchange filing for details on project timelines and execution deadlines.",
-   "original": "L&T: CO WINS MEGA CONTRACT VALUED BETWEEN 100B TO 150B RUPEES",
-   "latency": 60.3,
-   "lane": "fast",
-   "checked": "confirmed by a second AI check",
-   "quotes": {
-    "LT": {
-     "px": 4180.1,
-     "prev": 4200.0,
-     "move": -0.47,
-     "at": "2026-12-01T10:35:14+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
