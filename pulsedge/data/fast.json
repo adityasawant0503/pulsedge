@@ -1,7 +1,36 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T15:37:20+05:30",
+ "updated": "2026-12-01T15:39:13+05:30",
  "items": [
+  {
+   "id": "94ccbac74fa64b1e",
+   "time": "2026-12-01T15:38:09+05:30",
+   "headline": "Euro zone inflation eases from three-year high — but rate hike still looms",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+   "section": "global",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Global Macro"
+   ],
+   "impact": 10,
+   "confidence": 90,
+   "category": "Global Economy",
+   "action": "",
+   "reason": [
+    "International inflation and rate hike news with no direct company-level impact in India."
+   ],
+   "risks": [],
+   "plain": "Inflation in Europe eased slightly, but central banks may still raise interest rates due to ongoing energy shocks.",
+   "why": "It affects global markets, but Indian stock prices are primarily driven by domestic factors and local earnings.",
+   "check": "",
+   "original": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+   "latency": 64.2,
+   "lane": "fast"
+  },
   {
    "id": "379af5b54b4766ad",
    "time": "2026-12-01T15:36:09+05:30",
@@ -2565,47 +2594,6 @@
    "original": "The stock opened at ₹781.95 apiece on NSE today, as compared to previous close of ₹772.10 on Monday and touched an intraday high of ₹898.70 on December 1.",
    "latency": 71.3,
    "lane": "fast"
-  },
-  {
-   "id": "f29f1ecf9d46d770",
-   "time": "2026-12-01T14:02:46+05:30",
-   "headline": "InvITs seek return to 70% bank borrowing limit",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/invits-borrowing-limit-rbi-70-percent-assets-bharat-invit-association-11796102539126.html",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "BANKINDIA",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "The Bharat InvIT Association has approached the Reserve Bank of India, as the bank borrowing cap could weaken InvITs’ bargaining power in the debt market and raise their overall borrowing costs.",
-   "latency": 240.3,
-   "lane": "fast",
-   "quotes": {
-    "BANKINDIA": {
-     "px": 166.09,
-     "prev": 163.78,
-     "move": 1.41,
-     "at": "2026-12-01T14:06:46+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
