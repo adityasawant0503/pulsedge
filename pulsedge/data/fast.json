@@ -1,7 +1,59 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T12:16:41+05:30",
+ "updated": "2026-12-01T12:18:09+05:30",
  "items": [
+  {
+   "id": "2dd26a510c80129b",
+   "time": "2026-12-01T12:16:24+05:30",
+   "headline": "Oil & Natural Gas Corporation Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/ONGC_01122026121609_seniormgt01122026SD.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "ONGC",
+     "direction": "up"
+    },
+    {
+     "symbol": "OIL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Oil & Natural Gas Corporation Limited has informed the Exchange about Change in Senior Management |SUBJECT: General Updates",
+   "latency": 105.4,
+   "lane": "fast",
+   "quotes": {
+    "ONGC": {
+     "px": 225.55,
+     "prev": 223.4,
+     "move": 0.96,
+     "at": "2026-12-01T12:18:09+05:30",
+     "delay": 900
+    },
+    "OIL": {
+     "px": 440.7,
+     "prev": 449.1,
+     "move": -1.87,
+     "at": "2026-12-01T12:18:09+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "5bf102f67274fa6a",
    "time": "2026-12-01T12:15:43+05:30",
@@ -2735,38 +2787,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "0c5d0b06d29905f4",
-   "time": "2026-12-01T11:01:42+05:30",
-   "headline": "Akanksha Power and Infrastructure Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/AKANKSHAPOWER_01122026110131_Disclosure01122026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Infrastructure"
-   ],
-   "impact": 10,
-   "confidence": 50,
-   "category": "Corporate Announcement",
-   "action": "No specific action required as the company is not in the candidate list.",
-   "reason": [
-    "Company is not in the provided candidate symbol list.",
-    "Order bagging is routine for infrastructure firms unless material size is specified."
-   ],
-   "risks": [
-    "Lack of order value details makes impact assessment impossible."
-   ],
-   "plain": "A power infrastructure company announced it received new work orders.",
-   "why": "It is a routine business update for a company not in your watchlist.",
-   "check": "",
-   "original": "Akanksha Power and Infrastructure Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
-   "latency": 238.4,
-   "lane": "fast"
   }
  ]
 }
