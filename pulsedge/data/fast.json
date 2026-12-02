@@ -1,7 +1,34 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T13:50:28+05:30",
+ "updated": "2026-12-02T13:52:53+05:30",
  "items": [
+  {
+   "id": "8f61d39cd77d35c4",
+   "time": "2026-12-02T13:50:50+05:30",
+   "headline": "Topaz 04 2026",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/content/debt/WDM/TOPAZ2026_02122026135040_TOPAZ_Intimation.pdf",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Corporate Actions",
+   "action": "",
+   "reason": [
+    "Routine record date filing with no company name specified."
+   ],
+   "risks": [],
+   "plain": "A company announced a record date update for its corporate actions.",
+   "why": "This is a routine administrative update that does not affect stock prices.",
+   "check": "",
+   "original": "Record Date Updates |SUBJECT: Record Date Updates",
+   "latency": 123.9,
+   "lane": "fast"
+  },
   {
    "id": "6f5bcba09fd1384f",
    "time": "2026-12-02T13:49:36+05:30",
@@ -27,6 +54,33 @@
    "check": "",
    "original": "RUSSIAN ATTACK ON BUS STATION IN UKRAINE'S CITY OF KHARKIV KILLS 3 PEOPLE",
    "latency": 52.3,
+   "lane": "fast"
+  },
+  {
+   "id": "5c58c1ac42133b44",
+   "time": "2026-12-02T13:49:07+05:30",
+   "headline": "Arabian Petroleum Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/ARABIAN_02122026134900_Intimation_for_Transcript.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 10,
+   "confidence": 80,
+   "category": "Earnings/Concall",
+   "action": "",
+   "reason": [
+    "Transcript submission for analyst meet; usually contains no new material price-sensitive information."
+   ],
+   "risks": [],
+   "plain": "The company published the transcript of its recent meeting with financial analysts.",
+   "why": "Transcripts provide details on past performance and management outlook but rarely cause sudden price moves.",
+   "check": "",
+   "original": "Arabian Petroleum Limited has informed the Exchange about Transcript |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+   "latency": 226.9,
    "lane": "fast"
   },
   {
@@ -104,6 +158,79 @@
    "original": "DIAMOND POWER INFRA: CO RECEIVES ORDER WORTH 2314 CR RS FROM ADANI ENERGY",
    "latency": 42.3,
    "lane": "fast"
+  },
+  {
+   "id": "9ad1697aa821c47c",
+   "time": "2026-12-02T13:47:43+05:30",
+   "headline": "Shrenik Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/CIRP_15331_WebXMLFile_20261202_134742359.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 20,
+   "confidence": 90,
+   "category": "Insolvency",
+   "action": "",
+   "reason": [
+    "Routine intimation regarding Corporate Insolvency Resolution Process."
+   ],
+   "risks": [],
+   "plain": "Shrenik Limited shared an update regarding its ongoing corporate insolvency resolution process.",
+   "why": "Insolvency proceedings are critical legal matters, but routine meeting intimations add no immediate trading catalyst.",
+   "check": "",
+   "original": "SHRENIK LIMITED has informed the Exchange about Corporate Insolvency Resolution Process for the event related to Prior or Post-facto intimation of the meetings of Committee of Creditors |SUBJECT: Corporate Insolvency Resolution Process-XBRL",
+   "latency": 310.9,
+   "lane": "fast"
+  },
+  {
+   "id": "139e16fe41cf00d6",
+   "time": "2026-12-02T13:46:37+05:30",
+   "headline": "Diamond Power Infrastructure Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/DIACABS_02122026134334_cover.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "ADANIENSOL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Power"
+   ],
+   "impact": 55,
+   "confidence": 75,
+   "category": "Orders",
+   "action": "Watch for follow-through in trading volume following the order announcement.",
+   "reason": [
+    "Diamond Power received an order via MoU from Adani Energy Solutions.",
+    "Positive business development for the companies involved."
+   ],
+   "risks": [
+    "MoUs can sometimes take time to convert into firm revenue."
+   ],
+   "plain": "A power infrastructure company received a new business order through a memorandum of understanding.",
+   "why": "New orders help boost future revenue expectations and can draw positive attention from investors.",
+   "check": "Look at whether the company provides details on the financial size of this order.",
+   "original": "Diamond Power Infrastructure Limited has informed the Exchange about Receiving of order from Adani Energy Solutions Limited through Memorandum of Understanding (MOU) dated December 2 , 2026 |SUBJECT: Bagging/Receiving of orders/contracts",
+   "latency": 376.9,
+   "lane": "fast",
+   "quotes": {
+    "ADANIENSOL": {
+     "px": 1356.0,
+     "prev": 1340.5,
+     "move": 1.16,
+     "at": "2026-12-02T13:52:53+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "6f29f97d5f9c1dce",
@@ -2472,144 +2599,6 @@
    "original": "Senores Pharmaceuticals Limited has informed the Exchange that Apnar Pharma Private Limited, Subsidiary Company has received Establishment Inspection Report from United States Food and Drug Administration |SUBJECT: General Updates",
    "latency": 106.4,
    "lane": "fast"
-  },
-  {
-   "id": "58becbefffca75e3",
-   "time": "2026-12-02T12:06:14+05:30",
-   "headline": "Wall Street mourns the demise of Warren Buffett: Bill Gates, Tim Cook & others pay tribute",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-mourns-the-demise-of-warren-buffett-bill-gates-tim-cook-amp-others-pay-tribute/slideshow/136363211.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Global business leaders and prominent investors paid tribute to Warren Buffett following his death at 96, remembering his investment acumen, integrity and mentorship. Bill Gates, Tim Cook, Jamie Dimon, Michael Burry and Ray Dalio recalled his influence on their lives and careers.",
-   "latency": 2323.0,
-   "lane": "fast"
-  },
-  {
-   "id": "0cb11dd2bce2bf6a",
-   "time": "2026-12-02T12:04:05+05:30",
-   "headline": "AWL Agri Business Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/NOTICE_OF_SHAREHOLDERS_MEETINGS_19826_WebXMLFile_20261202_120404086.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "AWL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 5,
-   "confidence": 90,
-   "category": "Corporate Action",
-   "action": "Ignore routine postal ballot notices.",
-   "reason": [
-    "Standard administrative filing for shareholder meeting via postal ballot.",
-    "No immediate financial impact on business operations."
-   ],
-   "risks": [],
-   "plain": "The company sent a notice to shareholders for voting on corporate decisions through a postal ballot.",
-   "why": "This is a routine administrative process that does not immediately change the value of your investment.",
-   "check": "",
-   "original": "AWL AGRI BUSINESS LIMITED has informed the Exchange about Notice of Shareholders Meeting for Postal Ballot |SUBJECT: Notice Of Shareholders Meetings-XBRL",
-   "latency": 176.8,
-   "lane": "fast"
-  },
-  {
-   "id": "4d9911a7448e03ad",
-   "time": "2026-12-02T12:04:05+05:30",
-   "headline": "EQUITAS SMALL FINANCE BANK: COUNTRY HEAD OF BRANCH BANKING & LIABILITIES, MURALI VAIDYANATHAN, RESIGNS TO PURSUE PERSONAL CAREER ASPIRATIONS; RESIGNATION EFFECTIVE AS PER COMPETENT AUTHORITY'S APPROVAL.",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10567",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "down",
-   "tickers": [],
-   "sectors": [
-    "Banking"
-   ],
-   "impact": 35,
-   "confidence": 60,
-   "category": "Management",
-   "action": "Watch for any further senior management exits before reacting.",
-   "reason": [
-    "Resignation of the Country Head of Branch Banking and Liabilities.",
-    "Loss of senior leadership in a key retail banking division."
-   ],
-   "risks": [
-    "Potential disruption in retail deposit growth strategy."
-   ],
-   "plain": "A senior banking executive running branch operations and deposits has resigned to pursue other career goals.",
-   "why": "Changes in top leadership can sometimes slow down business growth or create uncertainty in a key division.",
-   "check": "Look for announcements about who will take over the role and if more executives leave.",
-   "original": "EQUITAS SMALL FINANCE BANK: COUNTRY HEAD OF BRANCH BANKING & LIABILITIES, MURALI VAIDYANATHAN, RESIGNS TO PURSUE PERSONAL CAREER ASPIRATIONS; RESIGNATION EFFECTIVE AS PER COMPETENT AUTHORITY'S APPROVAL.",
-   "latency": 23.3,
-   "lane": "fast"
-  },
-  {
-   "id": "2466ccaf7e0bdd47",
-   "time": "2026-12-02T12:03:17+05:30",
-   "headline": "TVS MOTOR COMPANY LIMITED: LAUNCHES NEW TVS IQUBE WITH SEGMENT-FIRST ANDROID AUTO CONNECTIVITY; FEATURES INCLUDE 5.3 KWH BATTERY, 212 KM RANGE, AND ADVANCED SMARTXONNECT TECHNOLOGY.",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10566",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "TVSMOTOR",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Automobile"
-   ],
-   "impact": 40,
-   "confidence": 65,
-   "category": "Product Launch",
-   "action": "Watch for monthly sales volume data to gauge customer response.",
-   "reason": [
-    "Launch of an upgraded electric scooter model with higher range and advanced features.",
-    "Strengthens product portfolio in the competitive electric vehicle segment."
-   ],
-   "risks": [
-    "Intense competition in the electric two-wheeler market might pressure margins."
-   ],
-   "plain": "The company launched a new electric scooter version with a longer battery range and smart connectivity features.",
-   "why": "New product launches in the growing electric vehicle market can help boost sales and market share.",
-   "check": "Check upcoming sales numbers to see if customers are buying the new model.",
-   "original": "TVS MOTOR COMPANY LIMITED: LAUNCHES NEW TVS IQUBE WITH SEGMENT-FIRST ANDROID AUTO CONNECTIVITY; FEATURES INCLUDE 5.3 KWH BATTERY, 212 KM RANGE, AND ADVANCED SMARTXONNECT TECHNOLOGY.",
-   "latency": 71.3,
-   "lane": "fast",
-   "quotes": {
-    "TVSMOTOR": {
-     "px": 4423.8,
-     "prev": 4371.0,
-     "move": 1.21,
-     "at": "2026-12-02T12:04:28+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
