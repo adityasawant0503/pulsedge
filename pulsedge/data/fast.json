@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T10:11:58+05:30",
+ "updated": "2026-12-02T10:17:58+05:30",
  "items": [
   {
    "id": "10d30ade7d5d1fd2",
@@ -127,6 +127,54 @@
    "lane": "fast"
   },
   {
+   "id": "d7cb69c691cb78c8",
+   "time": "2026-12-02T10:04:34+05:30",
+   "headline": "India bonds fall as Treasury selloff adds to caution before RBI decision",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-fall-as-treasury-selloff-adds-to-caution-before-rbi-decision/articleshow/136358616.cms",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "BANKINDIA",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Banking",
+    "Bonds"
+   ],
+   "impact": 40,
+   "confidence": 60,
+   "category": "macro",
+   "action": "Monitor RBI policy cues for potential pressure on bank valuations.",
+   "reason": [
+    "Bond selloffs often signal rising interest rate expectations.",
+    "Higher rates can compress bank margins and valuations."
+   ],
+   "risks": [
+    "RBI may cut rates, reversing the negative sentiment.",
+    "Global bond volatility may not translate to Indian equities."
+   ],
+   "plain": "Indian government bonds fell in early trading, mirroring a drop in US bonds.",
+   "why": "Falling bonds often mean rising interest rates, which can make borrowing costlier for banks and businesses.",
+   "check": "Check the RBI's upcoming policy statement for hints on future interest rates.",
+   "original": "Indian government bonds experienced a decline in early trading, reflecting a similar selloff in US Treasuries. This selloff has raised investor caution ahead of the upcoming Reserve Bank of India's policy decision. Analysts are increasingly suggesting a larger-than-usual interest rate hike in respon",
+   "latency": 804.6,
+   "lane": "fast",
+   "quotes": {
+    "BANKINDIA": {
+     "px": 163.73,
+     "prev": 165.2,
+     "move": -0.89,
+     "at": "2026-12-02T10:17:58+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
    "id": "6dfa13f070bceae9",
    "time": "2026-12-02T10:04:24+05:30",
    "headline": "Aether Industries Limited",
@@ -154,6 +202,49 @@
    "check": "",
    "original": "In accordance with Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, we herewith intimate that M/s. NSE Sustainability Ratings and Analytics Limited has issued the following rating on the ESG aspects of the Company, as annexed. |SUBJECT: General Updates",
    "latency": 123.7,
+   "lane": "fast"
+  },
+  {
+   "id": "a7195ba3723f4cd9",
+   "time": "2026-12-02T09:54:28+05:30",
+   "headline": "HAL, SAIL among 10 PSU stocks that saw biggest rise in govt holding in Q2. How many do you own?",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/hal-sail-among-10-psu-stocks-that-saw-biggest-rise-in-govt-holding-in-q2-how-many-do-you-own/slideshow/136358570.cms",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "HAL",
+     "direction": "up"
+    },
+    {
+     "symbol": "SAIL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "PSU",
+    "Defense",
+    "Metals"
+   ],
+   "impact": 10,
+   "confidence": 30,
+   "category": "filing",
+   "action": "No immediate action required; this is a routine quarterly disclosure.",
+   "reason": [
+    "Increase in government holding is a standard quarterly update.",
+    "No new operational or financial information is provided."
+   ],
+   "risks": [
+    "None significant for short-term trading."
+   ],
+   "plain": "The government increased its share ownership in several public sector companies last quarter.",
+   "why": "This is a routine record of ownership changes and does not change the companies' business performance.",
+   "check": "",
+   "original": "The Government of India's (GOI) share of the total value of companies listed on the NSE declined to 8.39% as of September 30, 2026, from 8.88% as of June 30, 2026.",
+   "latency": 1410.6,
    "lane": "fast"
   },
   {
@@ -1054,6 +1145,43 @@
    "why": "No specific company news, so it doesn’t affect individual share holdings.",
    "check": "",
    "original": "Sensex Today | Stock Market LIVE Updates Wednesday: In the broader markets, the Nifty MidCap 100 fell 0.2 per cent, while the Nifty SmallCap rose 0.12 per cent",
+   "lane": "fast"
+  },
+  {
+   "id": "10a8a75ccf430331",
+   "time": "2026-12-02T07:30:49+05:30",
+   "headline": "Stock Market Live Updates: Sensex tanks over 1,000 pts, Nifty below 25,650; Kotak Bank, TCS slip up to 2%",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-lenskart-share-price-02-december-2026/liveblog/136354615.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "TCS",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "IT",
+    "Banking"
+   ],
+   "impact": 50,
+   "confidence": 80,
+   "category": "market_colour",
+   "action": "Observe if the market stabilizes or continues to decline in the next session.",
+   "reason": [
+    "This is a live market update describing current price movements.",
+    "No new fundamental news is introduced."
+   ],
+   "risks": [
+    "Market sentiment may worsen if the decline continues."
+   ],
+   "plain": "The stock market fell significantly, with major companies like TCS and Kotak Bank dropping in value.",
+   "why": "This describes what is happening right now in the market, not a new reason for the drop.",
+   "check": "Look at the broader market index to see if the fall is widespread or specific to a few stocks.",
+   "original": "Stock Market Live Updates: Sensex tanks over 1,000 pts, Nifty below 25,650; Kotak Bank, TCS slip up to 2%",
    "lane": "fast"
   },
   {
@@ -2520,107 +2648,6 @@
    "check": "",
    "original": "Jindal Stainless Limited has informed the Exchange of ESG Rating under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. |SUBJECT: General Updates",
    "latency": 259.5,
-   "lane": "fast"
-  },
-  {
-   "id": "a6d49f2aaa1d93da",
-   "time": "2026-12-01T15:19:52+05:30",
-   "headline": "M&M shares tank 4%, turn top Sensex loser after Nov auto sales disappoint",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/m-m-shares-tank-4-turn-top-sensex-loser-after-nov-auto-sales-disappoint-126120100652_1.html",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "M&M",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Auto"
-   ],
-   "impact": 65,
-   "confidence": 80,
-   "category": "Earnings/Sales",
-   "action": "Watch for support levels near recent lows before considering entry.",
-   "reason": [
-    "Nov auto sales missed market expectations.",
-    "Stock reacted negatively, becoming a top loser on the index."
-   ],
-   "risks": [
-    "Broader market weakness could extend losses.",
-    "Demand slowdown might affect upcoming quarters."
-   ],
-   "plain": "Mahindra and Mahindra shares fell after its November vehicle sales failed to meet market expectations.",
-   "why": "Weaker sales data can signal lower revenue growth, prompting short-term selling by investors who expected better numbers.",
-   "check": "Check upcoming monthly sales reports to see if demand recovers.",
-   "original": "Following the sales data, M&M shares hit the day's low of ₹3,352 on the BSE, down 4.20 per cent.",
-   "latency": 149.3,
-   "lane": "fast",
-   "quotes": {
-    "M&M": {
-     "px": 3401.0,
-     "prev": 3500.0,
-     "move": -2.83,
-     "at": "2026-12-01T15:22:21+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "a93176059add29d9",
-   "time": "2026-12-01T15:18:54+05:30",
-   "headline": "Suven Life Sciences Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/SUVEN_01122026151639_suvenseintimation01122026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 95,
-   "category": "Corporate Action",
-   "action": "",
-   "reason": [
-    "Routine administrative filing regarding registrar address change."
-   ],
-   "risks": [],
-   "plain": "A company updated its official registrar and share transfer agent office address.",
-   "why": "This is a routine administrative update that has no impact on the company's business or stock price.",
-   "check": "",
-   "original": "Suven Life Sciences Limited has informed the Exchange about Change In Corporate Office Address Of The Company'S Registrar And Share Transfer Agent |SUBJECT: General Updates",
-   "latency": 57.1,
-   "lane": "fast"
-  },
-  {
-   "id": "11a4198cec0872dc",
-   "time": "2026-12-01T15:18:10+05:30",
-   "headline": "EIH Associated Hotels Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/EIHAHOTELS_01122026151747_EIHASTXspecialwindow1122026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 95,
-   "category": "Corporate Action",
-   "action": "",
-   "reason": [
-    "Standard newspaper publication filing required by regulations."
-   ],
-   "risks": [],
-   "plain": "The company published a notice in the newspaper as required by regulatory rules.",
-   "why": "Newspaper publication filings are standard compliance procedures and do not affect business operations or share value.",
-   "check": "",
-   "original": "EIH Associated Hotels Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
-   "latency": 101.1,
    "lane": "fast"
   }
  ]
