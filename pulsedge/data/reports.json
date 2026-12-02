@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-02T14:00+05:30",
+ "updated": "2026-12-02T14:16+05:30",
  "nifty50": {
   "updated": "2026-12-02",
   "symbols": [
@@ -266,6 +266,22 @@
    "items": 3,
    "updated": "2026-12-01T10:30+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "BPCL": {
+   "summary": "BPCL announced a major expansion plan for a new refinery in Andhra Pradesh, which involves raising significant debt and seeking a strategic partner. At the same time, the company is facing regulatory questions about potential asset sales and has recently changed its top management team.",
+   "why": "These changes could significantly alter the company's financial health and future growth, as high borrowing costs and leadership transitions create uncertainty for shareholders.",
+   "upside": "A successful partnership with a strategic investor could provide the necessary funding and expertise to make the new refinery profitable.",
+   "downside": "Rising global oil prices are squeezing profit margins, while the large debt required for the new project could strain the company's cash flow.",
+   "watch": [
+    "Clarification from the exchange regarding the potential sale of refinery stakes",
+    "Details on the new management team's priorities and plans",
+    "Global crude oil price movements"
+   ],
+   "about": "Bharat Petroleum Corporation Ltd. is an Indian company in the oil, gas, and consumable fuels sector.",
+   "basis": "cfcf753aebe9",
+   "items": 6,
+   "updated": "2026-12-02T14:16+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "TATASTEEL": {
    "summary": "Tata Steel has revised its deal with APL Apollo and launched an open offer at ₹2,301.40 per share. The company also cancelled a previous plan to buy a smaller steel firm, which could reduce its spending needs.",
@@ -539,22 +555,6 @@
    "updated": "2026-12-02T13:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "BANKINDIA": {
-   "summary": "Bank of India has announced a credit rating update. The Financials sector index fell 0.8% in the last session but rose 2.4% over five sessions.",
-   "why": "A credit rating change can affect the bank’s borrowing costs and investor sentiment.",
-   "upside": "If the rating improves, the bank could borrow at lower rates.",
-   "downside": "If the rating stays unchanged or is downgraded, borrowing costs could rise.",
-   "watch": [
-    "Upcoming RBI decision on interest rates",
-    "Movement in Indian government bonds",
-    "Any further credit rating announcements"
-   ],
-   "about": "Bank of India is a major Indian bank in the financial services sector.",
-   "basis": "3fe6c6bb2e9e",
-   "items": 13,
-   "updated": "2026-12-02T13:46+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "MCX": {
    "summary": "MCX is seeing a drop in gold prices, which may reduce trading activity on its platform. The company is part of the Nifty 500 and its sector index has slipped 0.8% in the last session but gained 2.4% over five sessions.",
    "why": "Shareholders should note that lower commodity prices can affect MCX's revenue from transaction fees.",
@@ -569,22 +569,6 @@
    "basis": "bb922e69eb1e",
    "items": 6,
    "updated": "2026-12-02T12:30+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
-  "BPCL": {
-   "summary": "BPCL is exploring a sale of up to 40% of its Andhra refinery and is in talks with Saudi Aramco to sell 20%. The company has also announced a change in its top management team and a new ₹1.27‑trillion refinery project that will raise ₹82,326 crore in debt and seek a strategic partner to invest ₹44,330 crore.",
-   "why": "These moves could change BPCL’s asset base, debt profile and future earnings, directly affecting shareholders’ returns.",
-   "upside": "A partnership investment of ₹44,330 crore could bring capital and expertise to the new refinery.",
-   "downside": "High debt levels and uncertainty about the final terms of the stake sale could strain cash flows.",
-   "watch": [
-    "Result of the stake sale and partnership negotiations",
-    "Impact of the new refinery on BPCL’s debt and cash flow",
-    "How the new management team shapes future strategy"
-   ],
-   "about": "Bharat Petroleum Corporation Ltd. is a state‑owned oil and gas company that operates refineries and fuels distribution.",
-   "basis": "2d9a08130e59",
-   "items": 5,
-   "updated": "2026-12-02T13:15+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "URBANCO": {
@@ -1112,6 +1096,22 @@
    "updated": "2026-11-30T19:21+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "BANKINDIA": {
+   "summary": "Bank of India announced a credit rating update, while the broader financial sector saw its index fall 0.8% in the last session but rise 2.4% over five sessions. At the same time, Indian government bond movements and anticipation of the RBI’s policy decision are influencing borrowing costs for banks.",
+   "why": "A rating change can affect the bank’s cost of funds, and shifts in bond yields or RBI rates directly impact its lending profitability.",
+   "upside": "If the rating remains stable or improves, the bank could maintain lower funding costs.",
+   "downside": "A downgrade or higher interest rates from bond sell‑offs could raise funding costs and pressure earnings.",
+   "watch": [
+    "RBI’s upcoming policy decision on rates",
+    "Any change in Bank of India’s credit rating",
+    "Trend in the Financials sector index and bond yields"
+   ],
+   "about": "Bank of India is a commercial bank offering a range of banking and financial services across India.",
+   "basis": "44280f81ace8",
+   "items": 12,
+   "updated": "2026-12-02T14:16+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "TMCV": {
    "summary": "Tata Motors reported commercial vehicle sales of 42,028 units in November, which was slightly below the estimated 42,300 units. The company also issued a press release with corporate updates, though the immediate strategic direction remains unclear.",
    "why": "These sales figures and corporate announcements provide insight into the company's current performance and future plans, which can influence how investors view its stability.",
@@ -1461,6 +1461,22 @@
    "basis": "bd3d4fa219bd",
    "items": 2,
    "updated": "2026-12-01T12:00+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "REDINGTON": {
+   "summary": "Redington Ltd. recently won an international partner award from AWS for its technology services. Industry awards highlight strong business partnerships.",
+   "why": "This matters because company recognitions show business strength, though they have a minor direct impact on stock prices.",
+   "upside": "Winning international awards can help strengthen the company's industry reputation and partnerships.",
+   "downside": "Such awards rarely translate to immediate revenue gains.",
+   "watch": [
+    "Future technology service announcements",
+    "Updates on AWS partnerships",
+    "Company press releases"
+   ],
+   "about": "",
+   "basis": "55079c5e5d73",
+   "items": 2,
+   "updated": "2026-12-02T14:16+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "KALYANKJIL": {
