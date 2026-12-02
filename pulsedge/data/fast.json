@@ -1,7 +1,37 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T12:50:34+05:30",
+ "updated": "2026-12-02T12:51:28+05:30",
  "items": [
+  {
+   "id": "65562ce9e52abca4",
+   "time": "2026-12-02T12:50:31+05:30",
+   "headline": "Endurance Technologies Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_14314_WebXMLFile_20261202_125029811.xml",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Auto Ancillaries"
+   ],
+   "impact": 5,
+   "confidence": 90,
+   "category": "Corporate Governance",
+   "action": "",
+   "reason": [
+    "Routine intimation of analyst or institutional investor meet.",
+    "No price-sensitive information or financial results disclosed in the filing."
+   ],
+   "risks": [],
+   "plain": "The company shared a routine schedule of upcoming meetings with financial analysts and institutional investors.",
+   "why": "These meetings usually cover previously shared information and rarely cause immediate stock price movements.",
+   "check": "",
+   "original": "Endurance Technologies Limited has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
+   "latency": 57.2,
+   "lane": "fast"
+  },
   {
    "id": "5ed0bc6c3ed8cabc",
    "time": "2026-12-02T12:49:41+05:30",
@@ -2500,53 +2530,6 @@
    "original": "Fifteen Nifty Smallcap 250 companies with market caps above Rs 25,000 crore are trading over 20% below their 52-week highs. Cholamandalam Financial Holdings leads the decline.",
    "latency": 1833.2,
    "lane": "fast"
-  },
-  {
-   "id": "05cbda5e3012f1c7",
-   "time": "2026-12-02T11:04:56+05:30",
-   "headline": "Emcure Pharma shares tank 5% as promoters plan stake sales via open market",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/emcure-pharma-shares-tank-5-as-promoters-plan-stake-sales-via-open-market-126120200288_1.html",
-   "section": "news",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "EMCURE",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Pharma"
-   ],
-   "impact": 65,
-   "confidence": 80,
-   "category": "Promoter Stake Sale",
-   "action": "Monitor volume and support levels as promoter selling pressure may weigh on the stock.",
-   "reason": [
-    "Promoters plan to sell up to 2.87% of equity, creating direct supply pressure.",
-    "Such announcements often trigger immediate negative sentiment and price discovery."
-   ],
-   "risks": [
-    "Further selling could push the stock lower if demand is weak.",
-    "Market-wide weakness could amplify the drop."
-   ],
-   "plain": "The main owners of the company plan to sell a small part of their shares.",
-   "why": "More shares for sale can make the price drop because there are more sellers than buyers.",
-   "check": "Look at how much of the stock is being sold in the first hour.",
-   "original": "Emcure Pharma promoters plan to sell up to 2.87 per cent of the total issued and paid-up equity share capital, aggregating to 54,36,510 shares.",
-   "latency": 212.6,
-   "lane": "fast",
-   "quotes": {
-    "EMCURE": {
-     "px": 2244.7,
-     "prev": 2352.3,
-     "move": -4.57,
-     "at": "2026-12-02T11:08:28+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
