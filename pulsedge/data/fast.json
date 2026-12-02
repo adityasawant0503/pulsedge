@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T12:22:59+05:30",
+ "updated": "2026-12-02T12:23:27+05:30",
  "items": [
+  {
+   "id": "dce209c59b14b56a",
+   "time": "2026-12-02T12:22:42+05:30",
+   "headline": "MCX Gold rates crash from ₹1.8 lakh in Jan to ₹1.25 lakh/10 gms. Can it fall below ₹1 lakh? What 50 yrs of history say?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/commodities/mcx-gold-rates-crash-from-1-8-lakh-in-jan-to-1-25-lakh-10-gms-can-it-fall-below-1-lakh-what-50-yrs-of-history-say-11796179908032.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "MCX",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "MCX gold has fallen nearly 31% from its January 2026 record, prompting concerns it could slip below ₹1 lakh per 10 grams. Analysts say that scenario is possible but not the immediate base case, citing global gold prices, the US dollar, Treasury yields, Fed policy and the rupee as key drivers.",
+   "latency": 45.0,
+   "lane": "fast",
+   "quotes": {
+    "MCX": {
+     "px": 3917.8,
+     "prev": 3990.0,
+     "move": -1.81,
+     "at": "2026-12-02T12:23:27+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "50404ecc2b3c1d4b",
    "time": "2026-12-02T12:15:25+05:30",
@@ -2563,36 +2604,6 @@
    "check": "",
    "original": "Grand Continent Hotels Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
    "latency": 347.1,
-   "lane": "fast"
-  },
-  {
-   "id": "871d15b045ffb9bc",
-   "time": "2026-12-02T10:11:29+05:30",
-   "headline": "Sensex plunges 1,200 points intraday, Nifty below 25,650: 5 reasons",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/sensex-plunges-1-000-points-intraday-nifty-below-25-650-5-reasons-126120200221_1.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [],
-   "sectors": [
-    "Market"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Market Colour",
-   "action": "No specific action required for individual stocks based on this general market update.",
-   "reason": [
-    "General market decline due to profit booking after a rally.",
-    "No specific company or sector news mentioned."
-   ],
-   "risks": [],
-   "plain": "The overall stock market went down significantly during the day.",
-   "why": "This is a general market move, not specific news about any single company.",
-   "check": "",
-   "original": "Deepesh Sarawagi of Choice Broking said that some profit-booking pressure is seen in the markets after a strong rally over the past weeks.",
-   "latency": 3419.6,
    "lane": "fast"
   }
  ]
