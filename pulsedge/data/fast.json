@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T20:00:01+05:30",
+ "updated": "2026-12-02T20:01:15+05:30",
  "items": [
   {
    "id": "0eacc3515246623d",
@@ -66,6 +66,38 @@
    "check": "Look at the stock price movement in the first hour of trading.",
    "original": "Resilient Asset Management plans to offload a 1.98% stake in Paytm, with proceeds going to Antfin. Sharma's direct holding will remain unchanged.",
    "latency": 65.6,
+   "lane": "fast"
+  },
+  {
+   "id": "803b7099e4061760",
+   "time": "2026-12-02T19:55:00+05:30",
+   "headline": "RBI invites public comments on the Draft “Reserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026”",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BANKINDIA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Macro",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "RBI invites public comments on the Draft “Reserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026”",
+   "latency": 375.6,
    "lane": "fast"
   },
   {
@@ -2391,33 +2423,6 @@
    "why": "No listed company is clearly affected.",
    "check": "",
    "original": "Notice of attachment of Bank account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS8741C)",
-   "latency": 1.2,
-   "lane": "fast"
-  },
-  {
-   "id": "b99627b389a199cb",
-   "time": "2026-12-02T18:00:08+05:30",
-   "headline": "Appeal No. 7170 of 2026 filed by Ashok Kumar Jain",
-   "source": "SEBI",
-   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7170-of-2026-filed-by-ashok-kumar-jain_82621.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Appeal No. 7170 of 2026 filed by Ashok Kumar Jain",
    "latency": 1.2,
    "lane": "fast"
   }
