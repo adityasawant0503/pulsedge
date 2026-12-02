@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T15:14:32+05:30",
+ "updated": "2026-12-02T15:17:03+05:30",
  "items": [
+  {
+   "id": "cb01ac095296be25",
+   "time": "2026-12-02T15:17:01+05:30",
+   "headline": "Small-cap stock under ₹50 hits 20% upper circuit despite stock market crash; Do you own?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-under-50-bhatia-communications-retail-hits-20-upper-circuit-despite-stock-market-crash-do-you-o-11796201187675.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Financial Services"
+   ],
+   "impact": 10,
+   "confidence": 90,
+   "category": "Market Action",
+   "action": "",
+   "reason": [
+    "Generic small-cap stock movement report with no specific ticker identified from the text snippet.",
+    "Market commentary on random upper circuits should be ignored."
+   ],
+   "risks": [
+    "High volatility in low-priced stocks."
+   ],
+   "plain": "An unnamed small-cap stock surged significantly despite a broader market downturn.",
+   "why": "Reports on random low-priced stocks jumping without clear fundamental catalysts are often noise.",
+   "check": "",
+   "original": "Small-cap stock under ₹50: The small-cap stock opened at ₹40.45 apiece on BSE today, as compared to previous close of ₹38.57 on Tuesday and touched an intraday high of ₹46.28 on December 2.",
+   "latency": 1.7,
+   "lane": "fast"
+  },
   {
    "id": "9960e3e116a6dded",
    "time": "2026-12-02T15:13:43+05:30",
@@ -1520,6 +1552,37 @@
    }
   },
   {
+   "id": "972cb7a04d2f5509",
+   "time": "2026-12-02T13:40:00+05:30",
+   "headline": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64102",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 10,
+   "confidence": 95,
+   "category": "Economy",
+   "action": "",
+   "reason": [
+    "Routine government Treasury Bill auction results.",
+    "No direct impact on individual listed equities."
+   ],
+   "risks": [
+    "Changes in short-term yields reflect systemic liquidity conditions."
+   ],
+   "plain": "The central bank released the latest auction results and yields for short-term government treasury bills.",
+   "why": "This is routine government borrowing data that rarely moves individual stock prices directly.",
+   "check": "",
+   "original": "T-Bill 91-Day 182-Day 364-Day I. Total Face Value Notified ₹8,000 Crore ₹8,000 Crore ₹7,000 Crore II. Cut-off Price (₹) and Implicit Yield at Cut-Off Price 98.5000 (YTM: 6.1081%) 96.7946 (YTM: 6.6413%) 93.6974 (YTM: 6.7450%) III. Total Face Value Accepted ₹8,000 Crore ₹8,000 Crore ₹7,000 Crore Ajit ",
+   "lane": "fast"
+  },
+  {
    "id": "318ec60538ef1a9a",
    "time": "2026-12-02T13:37:59+05:30",
    "headline": "Brokerages turn positive on APL Apollo after Tata Steel recasts deal",
@@ -2562,97 +2625,6 @@
    "original": "CarTrade Tech Limited has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
    "latency": 90.7,
    "lane": "fast"
-  },
-  {
-   "id": "6dc1508a3b79513a",
-   "time": "2026-12-02T12:57:59+05:30",
-   "headline": "Urban Enviro Waste Management Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_PARA_B_21662_WebXMLFile_20261202_125758017.xml",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "URBANCO",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 60,
-   "confidence": 70,
-   "category": "Order Win",
-   "action": "Watch for follow-through in trading volume over the next few sessions.",
-   "reason": [
-    "New order win indicates business growth.",
-    "Positive sentiment for small-cap stock."
-   ],
-   "risks": [
-    "Execution delays or size of the order may not be material enough."
-   ],
-   "plain": "The waste management company has successfully secured a new business contract.",
-   "why": "New orders can boost future revenue and improve investor confidence in the company's growth.",
-   "check": "Look at the company's announcements for details on the size and timeline of the order.",
-   "original": "URBAN ENVIRO WASTE MANAGEMENT LIMITED has informed the Exchange about Bagging/Receiving of orders/contracts (Sub-para 4-Para B) |SUBJECT: Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
-   "latency": 149.7,
-   "lane": "fast",
-   "quotes": {
-    "URBANCO": {
-     "px": 186.36,
-     "prev": 182.58,
-     "move": 2.07,
-     "at": "2026-12-02T13:00:28+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "3ac02d13e6adb6b6",
-   "time": "2026-12-02T12:56:08+05:30",
-   "headline": "TEJAS NETWORKS: CO. ANNOUNCES SUCCESSFUL DEPLOYMENT OF HIGH-CAPACITY OPTICAL TRANSPORT SOLUTION ON TELECOM EGYPT NETWORK; SOLUTION VALIDATED FOR 400 GBPS PERFORMANCE; SUPPORTS EGYPT'S DIGITAL TRANSFORMATION INITIATIVES.",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10573",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "TEJASNET",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Telecom"
-   ],
-   "impact": 55,
-   "confidence": 70,
-   "category": "business",
-   "action": "Watch for follow-through in international order wins.",
-   "reason": [
-    "Successful deployment of high-capacity optical transport solution on Telecom Egypt network.",
-    "Validated for 400 Gbps performance, showcasing technical capabilities."
-   ],
-   "risks": [
-    "Execution risks in international projects.",
-    "Foreign exchange fluctuations."
-   ],
-   "plain": "The company successfully deployed a high-speed optical transport network solution for Telecom Egypt.",
-   "why": "It highlights the company's technical capability to execute large international projects, which could help win more global business.",
-   "check": "Look for announcements of similar international contracts in the upcoming quarters.",
-   "original": "TEJAS NETWORKS: CO. ANNOUNCES SUCCESSFUL DEPLOYMENT OF HIGH-CAPACITY OPTICAL TRANSPORT SOLUTION ON TELECOM EGYPT NETWORK; SOLUTION VALIDATED FOR 400 GBPS PERFORMANCE; SUPPORTS EGYPT'S DIGITAL TRANSFORMATION INITIATIVES.",
-   "latency": 50.3,
-   "lane": "fast",
-   "quotes": {
-    "TEJASNET": {
-     "px": 438.15,
-     "prev": 450.35,
-     "move": -2.71,
-     "at": "2026-12-02T12:56:58+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
