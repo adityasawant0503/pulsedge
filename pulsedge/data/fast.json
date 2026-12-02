@@ -1,7 +1,104 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T20:31:32+05:30",
+ "updated": "2026-12-02T20:34:03+05:30",
  "items": [
+  {
+   "id": "8dcf4e5836f1b34d",
+   "time": "2026-12-02T20:30:40+05:30",
+   "headline": "JSW Cement Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/CIM_24286_WebXMLFile_20261202_203039258.xml",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "JSWCEMENT",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Cement"
+   ],
+   "impact": 10,
+   "confidence": 80,
+   "category": "Corporate Governance",
+   "action": "",
+   "reason": [
+    "Routine disclosure regarding change in key personnel or auditors."
+   ],
+   "risks": [],
+   "plain": "The company reported routine changes in its leadership team and key management positions.",
+   "why": "Board level changes rarely trigger immediate stock movements unless the outgoing member was critical to operations.",
+   "check": "",
+   "original": "JSW CEMENT LIMITED has informed the Exchange about Change in Directors/KMP/SMP/Auditor/RTA |SUBJECT: Change in Directors/KMP/SMP/Auditor/RTA",
+   "latency": 203.1,
+   "lane": "fast"
+  },
+  {
+   "id": "27579bd34fdf2e44",
+   "time": "2026-12-02T20:28:03+05:30",
+   "headline": "Astec LifeSciences Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/content/debt/WDM/ASTEC_02122026202738_NSEREDEMPTIONCP201.pdf",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 5,
+   "confidence": 90,
+   "category": "Debt",
+   "action": "",
+   "reason": [
+    "Routine confirmation of debt servicing and interest payment."
+   ],
+   "risks": [],
+   "plain": "The company confirmed successful payment of interest and principal on its borrowings.",
+   "why": "Timely debt servicing is a normal operational requirement and does not create new investment opportunities.",
+   "check": "",
+   "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
+   "latency": 360.1,
+   "lane": "fast"
+  },
+  {
+   "id": "c784fdef4b009927",
+   "time": "2026-12-02T20:27:08+05:30",
+   "headline": "Devyani International Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/DEVYANI_02122026201953_Intimation_DSC.pdf",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "DEVYANI",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Consumer Services"
+   ],
+   "impact": 40,
+   "confidence": 60,
+   "category": "Rumour Verification",
+   "action": "Watch for official clarifications regarding market speculations.",
+   "reason": [
+    "Company is responding to market rumors as per regulatory requirements."
+   ],
+   "risks": [
+    "Clarifications can sometimes lead to unexpected volatility."
+   ],
+   "plain": "The company issued a clarification regarding recent market rumors about its business operations.",
+   "why": "Unverified market rumors can cause short-term price swings until the company provides official clarity.",
+   "check": "Look for official statements from the company to confirm or deny the circulating rumors.",
+   "original": "Devyani International Limited has informed the Exchange about Rumour Verification - Regulation 30(11) |SUBJECT: Rumour Verification - Regulation 30(11)",
+   "latency": 415.1,
+   "lane": "fast"
+  },
   {
    "id": "05f93450c0e8a4a4",
    "time": "2026-12-02T20:18:35+05:30",
@@ -2328,92 +2425,6 @@
    "check": "Look for company statements on what the newly raised funds will be used for.",
    "original": "Jubilant Ingrevia Limited has informed the Exchange about issue of Securities |SUBJECT: Issue of Securities",
    "latency": 170.4,
-   "lane": "fast"
-  },
-  {
-   "id": "9879909efdf93e18",
-   "time": "2026-12-02T18:07:19+05:30",
-   "headline": "VOLTAS: CO EXEC SAYS PRICE INCREASE GIVEN SUSTAINED INFLATIONARY PRESSURES IN CRITICAL COMPONENTS",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10602",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "VOLTAS",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "VOLTAS: CO EXEC SAYS PRICE INCREASE GIVEN SUSTAINED INFLATIONARY PRESSURES IN CRITICAL COMPONENTS",
-   "latency": 79.4,
-   "lane": "fast"
-  },
-  {
-   "id": "97a4b45915f3d1ca",
-   "time": "2026-12-02T18:07:12+05:30",
-   "headline": "Dhampur Sugar Mills Limited",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Significant movement in price has been observed in Dhampur Sugar Mills Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written to the company. The resp",
-   "latency": 56.4,
-   "lane": "fast"
-  },
-  {
-   "id": "2df46b83819db299",
-   "time": "2026-12-02T18:04:44+05:30",
-   "headline": "Shaival Reality Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/SHAIVAL_02122026180423_covering_letter.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Shaival Reality Limited has informed the Exchange regarding Cessation of Mrs RINKAL MAULIK JASANI as Independent Director of the company w.e.f. September 30, 2026. -REVISED ANNOUNCEMENT |SUBJECT: Cessation",
-   "latency": 85.2,
    "lane": "fast"
   }
  ]
