@@ -1,7 +1,43 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-01T15:59:45+05:30",
+ "updated": "2026-12-02T08:17:12+05:30",
  "items": [
+  {
+   "id": "fb9230b5176edffd",
+   "time": "2026-12-02T08:15:05+05:30",
+   "headline": "Top stocks to watch today: Tata Steel, APL Apollo Tubes, Emcure Pharma, Paytm, IDFC First Bank in focus on 2 December",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-apl-apollo-tubes-emcure-pharma-paytm-idfc-first-bank-in-focus-on-2-december-11796177658478.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Metals",
+    "Pharma",
+    "Fintech",
+    "Banking"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Market Round-up",
+   "action": "Monitor the opening 15 minutes for sector-specific divergence from the broader market gap-down.",
+   "reason": [
+    "This is a general market preview listing stocks in focus rather than reporting specific new corporate news.",
+    "The primary driver is macro (crude oil) and market sentiment, not company-specific fundamentals."
+   ],
+   "risks": [
+    "High volatility expected due to crude oil prices near $95.",
+    "Gift Nifty signals a gap-down open, increasing intraday risk."
+   ],
+   "plain": "Stocks are expected to open lower today because oil prices are high and market indicators look weak.",
+   "why": "This is a general market forecast, not news about a specific company, so it does not change the long-term value of any single stock.",
+   "check": "Watch how the overall market index moves in the first 15 minutes of trading.",
+   "original": "Indian equities are set for a weak Wednesday open as crude oil nears $95 a barrel and Gift Nifty signals a gap down. The Sensex and Nifty fell in the previous session. Corporate updates include energy contracts, acquisitions, stake sales, fundraising and new manufacturing approvals.",
+   "latency": 127.6,
+   "lane": "fast"
+  },
   {
    "id": "8cdd2288fdfb203d",
    "time": "2026-12-01T15:58:34+05:30",
@@ -2426,54 +2462,6 @@
    "original": "Prostarm Info Systems Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
    "latency": 140.6,
    "lane": "fast"
-  },
-  {
-   "id": "525b8b47b95e4720",
-   "time": "2026-12-01T14:41:05+05:30",
-   "headline": "HEG Advanced Materials shares hit 20% upper circuit, gains 49% in 2026: What's brewing behind the rally? What's next?",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/heg-advanced-materials-shares-hit-20-upper-circuit-gains-49-in-2026-whats-brewing-behind-the-rally-whats-next-11796114494000.html",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "HEGAM",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Auto Ancillaries",
-    "EV"
-   ],
-   "impact": 75,
-   "confidence": 85,
-   "category": "Corporate Development",
-   "action": "Watch for follow-through momentum after the upper circuit.",
-   "reason": [
-    "Subsidiary Replus Engitech signed an MoU with EKA Mobility for battery supply.",
-    "Potential for significant business growth in the EV supply chain."
-   ],
-   "risks": [
-    "MoUs are non-binding agreements and may not convert to firm orders.",
-    "Stock has already seen a sharp rally."
-   ],
-   "plain": "A company subsidiary signed an agreement to potentially supply electric vehicle batteries.",
-   "why": "This partnership could boost future revenue, but since the stock price has already surged, wait to see if the deal leads to actual orders.",
-   "check": "Look for updates on whether this agreement turns into a formal, binding contract.",
-   "original": "HEG Advanced Materials shares hit the 20% upper circuit after subsidiary Replus Engitech signed an MoU with EKA Mobility to explore supplying up to 3 GWh of batteries in FY28. The proposed partnership could support about 9,000 electric buses and commercial vehicles.&nbsp;",
-   "latency": 188.0,
-   "lane": "fast",
-   "quotes": {
-    "HEGAM": {
-     "px": 332.85,
-     "prev": 277.37,
-     "move": 20.0,
-     "at": "2026-12-01T14:44:12+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
