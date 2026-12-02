@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T12:16:32+05:30",
+ "updated": "2026-12-02T12:21:58+05:30",
  "items": [
   {
    "id": "50404ecc2b3c1d4b",
@@ -28,6 +28,78 @@
    "check": "",
    "original": "J.K.Shah Commerce Education Limited has informed the Exchange regarding 'Intimation regarding Change in Corporate Identification Number'. |SUBJECT: Updates",
    "latency": 67.2,
+   "lane": "fast"
+  },
+  {
+   "id": "de7316f8d7db12fd",
+   "time": "2026-12-02T12:13:00+05:30",
+   "headline": "Vodafone Idea: Nomura upgrades stock to 'buy' on these 3 key triggers",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/vodafone-idea-nomura-upgrades-stock-to-buy-on-these-3-key-triggers-126120200368_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "IDEA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Telecom"
+   ],
+   "impact": 60,
+   "confidence": 70,
+   "category": "Brokerage Rating",
+   "action": "Watch for follow-through buying after the broker upgrade.",
+   "reason": [
+    "Nomura upgraded the stock to 'buy' citing network capex, tariff hikes, and fund-raising plans."
+   ],
+   "risks": [
+    "Broker reports can sometimes trigger short-term volatility without lasting fundamental change."
+   ],
+   "plain": "A major brokerage upgraded the telecom company's stock rating, expecting better network investments and higher mobile service rates.",
+   "why": "Broker upgrades can attract new buyers, but it is important to see if the company actually delivers on debt and subscriber growth.",
+   "check": "Watch if trading volumes remain high over the next few sessions.",
+   "original": "Nomura's bullish view on Vodafone Idea is supported by three main levers: network capex, which may arrest subscriber loss; tariff hike; and debt raise.",
+   "latency": 538.9,
+   "lane": "fast",
+   "quotes": {
+    "IDEA": {
+     "px": 11.68,
+     "prev": 11.83,
+     "move": -1.27,
+     "at": "2026-12-02T12:21:58+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "43c2d522dc5901b9",
+   "time": "2026-12-02T12:11:25+05:30",
+   "headline": "Urban Company up 51% from Oct low, nears new high; what's behind the rally?",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/urban-company-up-51-from-oct-low-nears-new-high-what-s-behind-the-rally-126120200366_1.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "Market Roundup",
+   "action": "",
+   "reason": [
+    "The article discusses a stock that has already rallied significantly, which falls under past price movement."
+   ],
+   "risks": [],
+   "plain": "A company's share price rose significantly recently, trading well above its previous share sale price.",
+   "why": "This is a report on past price movements rather than new business information, so it is safe to skip.",
+   "check": "",
+   "original": "Share price of Urban Company hit a 52-week high of ₹190.70 on Wednesday, quoting higher than its QIP issue price of ₹156 per share.",
+   "latency": 633.9,
    "lane": "fast"
   },
   {
@@ -2522,78 +2594,6 @@
    "original": "Deepesh Sarawagi of Choice Broking said that some profit-booking pressure is seen in the markets after a strong rally over the past weeks.",
    "latency": 3419.6,
    "lane": "fast"
-  },
-  {
-   "id": "277c430bf0cefc8a",
-   "time": "2026-12-02T10:11:20+05:30",
-   "headline": "Sensex plunges 1,000 points intraday, Nifty below 25,650: 5 reasons",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/sensex-plunges-1-000-points-intraday-nifty-below-25-650-5-reasons-126120200221_1.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "macro",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "The market fell sharply, with the main index dropping about 1,000 points.",
-   "why": "No specific company is mentioned, so it doesn't affect individual stocks directly.",
-   "check": "",
-   "original": "Deepesh Sarawagi of Choice Broking said that some profit-booking pressure is seen in the markets after a strong rally over the past weeks.",
-   "latency": 637.8,
-   "lane": "fast"
-  },
-  {
-   "id": "10d30ade7d5d1fd2",
-   "time": "2026-12-02T10:10:41+05:30",
-   "headline": "MARICO: CO SAYS TARGETS DOUBLE DIGIT EBITDA MARGIN IN FY27",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10549",
-   "section": "news",
-   "call": "watch",
-   "horizon": "positional",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "MARICO",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "FMCG"
-   ],
-   "impact": 40,
-   "confidence": 60,
-   "category": "Guidance",
-   "action": "Monitor quarterly results to see if EBITDA margins are trending toward the stated target.",
-   "reason": [
-    "Management targets double-digit EBITDA margin in FY27.",
-    "Indicates focus on cost efficiency and pricing power."
-   ],
-   "risks": [
-    "Target is for next fiscal year, not immediate.",
-    "Execution risk in achieving margin expansion."
-   ],
-   "plain": "The company says it aims to improve its profit margins significantly in the next year.",
-   "why": "Higher margins mean more profit per product sold, which is good for long-term value.",
-   "check": "Look at the latest quarterly report to see if margins are already rising.",
-   "original": "MARICO: CO SAYS TARGETS DOUBLE DIGIT EBITDA MARGIN IN FY27",
-   "latency": 77.1,
-   "lane": "fast",
-   "quotes": {
-    "MARICO": {
-     "px": 931.9,
-     "prev": 942.7,
-     "move": -1.15,
-     "at": "2026-12-02T10:11:58+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
