@@ -1,7 +1,40 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T08:47:41+05:30",
+ "updated": "2026-12-02T08:52:40+05:30",
  "items": [
+  {
+   "id": "ff30a9a65d57ba17",
+   "time": "2026-12-02T08:50:56+05:30",
+   "headline": "Man Industries (India) Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/MANINDS_02122026084810_MIIL_Order_annoucement_Rs1200_cr_02122026.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "Chemicals"
+   ],
+   "impact": 0,
+   "confidence": 0,
+   "category": "Routine Filing",
+   "action": "No specific action required for this routine disclosure.",
+   "reason": [
+    "No listed company symbol provided in the candidate list.",
+    "Order bagging announcements are often routine and lack specific materiality details in the headline."
+   ],
+   "risks": [
+    "Potential overreaction if the order size is not disclosed.",
+    "Market may ignore if the order is from a non-strategic client."
+   ],
+   "plain": "A company reported that it received new business orders.",
+   "why": "This is a standard update that does not provide enough detail to judge its importance.",
+   "check": "",
+   "original": "Man Industries (India) Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
+   "latency": 104.7,
+   "lane": "fast"
+  },
   {
    "id": "40ff294bd3196b19",
    "time": "2026-12-02T08:45:16+05:30",
@@ -2429,32 +2462,6 @@
    "check": "",
    "original": "Best Gautam Adani stock to buy: Experts believe Adani Group shares are rising despite trading at higher valuations, but investors with high risk appetite are still ready to bet on these shares",
    "latency": 165.7,
-   "lane": "fast"
-  },
-  {
-   "id": "5b848239781d32c8",
-   "time": "2026-12-01T14:45:00+05:30",
-   "headline": "Result of Yield/Price Based Auction of State Government Securities",
-   "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64091",
-   "section": "macro",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "Macro",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Sr. No State/UT Amount to be raised (₹ Crore) Amount Accepted (₹ Crore) Cut off Price (₹)/ Yield (%) Tenor (Year) 1. Andhra Pradesh 1000 1000 96.42/8.0497 Re-issue of 7.51% Andhra Pradesh SGS 2036, issued on July 15, 2026 1000 1000 94.79/8.1047 Re-issue of 7.64% Andhra Pradesh SGS 2056, issued on Au",
    "lane": "fast"
   }
  ]
