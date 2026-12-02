@@ -1,7 +1,55 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T09:21:41+05:30",
+ "updated": "2026-12-02T09:37:59+05:30",
  "items": [
+  {
+   "id": "54fa86bfee5cf9c3",
+   "time": "2026-12-02T09:20:55+05:30",
+   "headline": "Swiggy among 4 Nifty500 stocks flashing RSI Trending Up signals",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-among-4-nifty500-stocks-flashing-rsi-trending-up-signals/slideshow/136357632.cms",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "SWIGGY",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Food Delivery",
+    "Technology"
+   ],
+   "impact": 30,
+   "confidence": 40,
+   "category": "technical_signal",
+   "action": "Monitor if the stock holds above the 50 RSI level to confirm momentum.",
+   "reason": [
+    "RSI crossing above 50 suggests short-term buying pressure is increasing.",
+    "Technical signals are probabilistic and do not guarantee price movement."
+   ],
+   "risks": [
+    "Momentum can reverse quickly if volume is low.",
+    "Technical indicators lag behind actual price action."
+   ],
+   "plain": "A technical indicator suggests the stock's buying momentum is getting stronger.",
+   "why": "It hints at potential short-term upward movement, but it is not a guarantee of profit.",
+   "check": "Look at the trading volume to see if buyers are actually participating.",
+   "original": "The signal is triggered when a stock's RSI crosses above 50 from below, indicating strengthening price momentum. The Relative Strength Index (RSI) is a technical indicator widely used by traders to assess a stock's price momentum and trend strength.",
+   "latency": 1024.1,
+   "lane": "fast",
+   "quotes": {
+    "SWIGGY": {
+     "px": 191.61,
+     "prev": 192.37,
+     "move": -0.4,
+     "at": "2026-12-02T09:37:59+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "1272a68a88dd37ff",
    "time": "2026-12-02T09:20:21+05:30",
@@ -415,6 +463,43 @@
    "why": "Overall market weakness may affect many stocks, but without a specific company focus it's general market movement.",
    "check": "",
    "original": "Sensex Today | Stock Market LIVE Updates Wednesday: In the broader markets, the Nifty MidCap 100 fell 0.2 per cent, while the Nifty SmallCap rose 0.12 per cent",
+   "lane": "fast"
+  },
+  {
+   "id": "86d6a7424c34a3cf",
+   "time": "2026-12-02T07:30:49+05:30",
+   "headline": "Stock Market Live Updates: Sensex tanks over 800 pts, Nifty below 25,700; Kotak Bank, TCS slip up to 2%",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-lenskart-share-price-02-december-2026/liveblog/136354615.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "TCS",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "IT Services",
+    "Banking"
+   ],
+   "impact": 20,
+   "confidence": 50,
+   "category": "market_colour",
+   "action": "No specific action required as this is general market movement.",
+   "reason": [
+    "This is a live blog summary of broad market decline.",
+    "No new company-specific information is provided for TCS."
+   ],
+   "risks": [
+    "Broad market drops can affect all stocks regardless of individual news."
+   ],
+   "plain": "The overall stock market fell significantly today, dragging down major companies.",
+   "why": "This is general market news, not specific to one company, so it does not change individual stock analysis.",
+   "check": "",
+   "original": "Stock Market Live Updates: Sensex tanks over 800 pts, Nifty below 25,700; Kotak Bank, TCS slip up to 2%",
    "lane": "fast"
   },
   {
@@ -2468,60 +2553,6 @@
    "check": "",
    "original": "Capacite Infraprojects Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
    "latency": 40.4,
-   "lane": "fast"
-  },
-  {
-   "id": "2be8d40ceb81fb2a",
-   "time": "2026-12-01T15:00:51+05:30",
-   "headline": "LCC Projects Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/LCCPROJECTS_01122026150037_Reg_30_Change_of__SMP_01122026_SIGNED.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 10,
-   "confidence": 90,
-   "category": "management_change",
-   "action": "",
-   "reason": [
-    "Routine appointment of a Chief Operating Officer."
-   ],
-   "risks": [],
-   "plain": "The company announced the appointment of a new Chief Operating Officer.",
-   "why": "Management changes at this level are routine operational updates and rarely cause immediate stock price movements.",
-   "check": "",
-   "original": "LCC Projects Limited has informed the Exchange regarding Appointment of Mr Neeraj Kumar Mishra as Chief Operating Officer (COO) of the company w.e.f. December 01, 2026. |SUBJECT: Appointment",
-   "latency": 150.4,
-   "lane": "fast"
-  },
-  {
-   "id": "e89e6f7b20293c56",
-   "time": "2026-12-01T14:59:44+05:30",
-   "headline": "COSMO FIRST LIMITED",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/COSMOFILMS_01122026145930_Intimation_VP-IT.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 10,
-   "confidence": 90,
-   "category": "management_change",
-   "action": "",
-   "reason": [
-    "Routine personnel appointment."
-   ],
-   "risks": [],
-   "plain": "The company reported a new personnel appointment to the stock exchange.",
-   "why": "Standard administrative updates regarding personnel do not directly affect the company's financial performance or valuation.",
-   "check": "",
-   "original": "COSMO FIRST LIMITED has informed the Exchange regarding Appointment of Ms. Sonia Swami as Other of the company w.e.f. December 01, 2026. |SUBJECT: Appointment",
-   "latency": 217.4,
    "lane": "fast"
   }
  ]
