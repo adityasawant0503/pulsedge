@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-02T16:00+05:30",
+ "updated": "2026-12-02T16:30+05:30",
  "nifty50": {
   "updated": "2026-12-02",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "The Indian stock market saw a sharp decline with major indices dropping and all sectors trading lower. Amid the broader market fall, several companies announced major new business orders and supply agreements. At the same time, rising crude oil prices and large stake sales by promoter-linked entities weighed on specific stocks.",
+  "summary": "The Indian market opened lower, with the Sensex and Nifty falling over 1,000 points and all sectors in the red. Several companies announced big orders – ITI Limited, Diamond Power Infrastructure and Man Industries – which could lift future earnings if delivered on time. Steel Exchange India’s promoter raised its stake to almost 49%, showing confidence but also adding debt risk. Crude‑sensitive stocks slipped as oil prices topped $96, and Paytm fell after a large shareholder sold shares.",
   "themes": [
-   "Major new business orders and supply agreements for infrastructure and industrial firms",
-   "Sharp market-wide sell-off and falling indices across all sectors",
-   "Rising crude oil prices and stakeholder share sales putting pressure on specific stocks"
+   "Large orders signal future earnings potential",
+   "Market volatility and sell‑off",
+   "Promoter confidence and debt risk"
   ],
   "watch": [
-   "Further movements in global crude oil prices",
-   "Execution progress on newly announced large orders and supply agreements",
-   "Potential additional stake sales by major shareholders"
+   "Execution of big orders for ITI, Diamond Power, Man Industries",
+   "Further promoter share sales or debt financing",
+   "Oil price movements affecting crude‑sensitive stocks"
   ],
   "date": "2026-12-02",
-  "basis": "09db8ea4850f",
-  "updated": "2026-12-02T15:30+05:30",
-  "model": "gemini-flash-lite-latest",
-  "items": 127
+  "basis": "dddffb8752c1",
+  "updated": "2026-12-02T16:30+05:30",
+  "model": "openai/gpt-oss-20b",
+  "items": 157
  },
  "stocks": {
   "TEJASNET": {
@@ -123,6 +123,22 @@
    "updated": "2026-12-01T13:46+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "MAXHEALTH": {
+   "summary": "Max Healthcare is announcing plans to add many more beds and build new hospitals in Kanpur and Bangalore, targeting 14,094 beds by FY32.",
+   "why": "Shareholders should note that expansion could boost future earnings but may strain cash flow.",
+   "upside": "Expansion could increase capacity and revenue.",
+   "downside": "Capital expenditure could pressure cash flow and delays could affect timelines.",
+   "watch": [
+    "Progress on 14,094 bed expansion target",
+    "Completion of Kanpur and Bangalore hospitals",
+    "Impact of capital spend on cash flow"
+   ],
+   "about": "Max Healthcare Institute Ltd. is a hospital chain expanding its capacity across India.",
+   "basis": "fc7935565b9c",
+   "items": 4,
+   "updated": "2026-12-02T16:30+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "ITI": {
    "summary": "ITI Ltd. recently secured a major business order worth nearly 285 crore rupees from a power transmission corporation. This large contract adds to the company's workload in the telecommunication sector.",
    "why": "Winning big contracts is important because it can boost future revenue and earnings for the company.",
@@ -137,22 +153,6 @@
    "basis": "966b60d5fe3f",
    "items": 3,
    "updated": "2026-12-02T16:00+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "MAXHEALTH": {
-   "summary": "Max Healthcare Institute is expanding its capacity by planning new hospitals in Kanpur and Bangalore. The hospital chain is investing heavily to build these facilities and add hundreds of new beds.",
-   "why": "Adding more beds helps the company reach more patients and grow its business over time. However, building new infrastructure requires a lot of money and carries the risk of delays.",
-   "upside": "Expanding into new cities allows the company to increase its capacity and potentially earn more money in the future.",
-   "downside": "High spending on new projects may impact short-term cash flow, and delays in setting up the infrastructure could pose challenges.",
-   "watch": [
-    "Progress on the new hospitals in Kanpur and Bangalore",
-    "Updates on capacity additions and construction timelines",
-    "Impact of high capital spending on cash flow"
-   ],
-   "about": "Max Healthcare Institute Ltd. is a major hospital chain operating in the healthcare sector.",
-   "basis": "6d0388b8bf19",
-   "items": 3,
-   "updated": "2026-12-01T13:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "ADANIENSOL": {
@@ -172,36 +172,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "WELCORP": {
-   "summary": "Welspun Corp has signed several contracts with Saudi Aramco through its associate East Pipes Integrated Company and has reported a recent credit rating update.",
-   "why": "The contracts could lift revenue, while the rating change can affect the company’s financing costs.",
-   "upside": "Successful execution and timely payments from the Aramco projects could boost earnings.",
-   "downside": "Project delays, payment issues or a rating downgrade could pressure earnings and increase borrowing costs.",
+   "summary": "Welspun Corp's associate company in Saudi Arabia has signed multiple contracts with Saudi Aramco. These large agreements involve supplying products for major energy projects.",
+   "why": "This matters because big contracts with a major oil producer can boost the company's revenue and improve its overall business outlook.",
+   "upside": "Securing these major contracts could lead to higher earnings and stronger market standing.",
+   "downside": "Project delays or payment issues could negatively affect the company's earnings.",
    "watch": [
     "Progress on the Saudi Aramco contracts",
-    "Details of the credit rating change",
-    "Any payment or settlement updates from Aramco"
+    "Any updates on project timelines",
+    "Associate company performance"
    ],
-   "about": "Welspun Corp Ltd is a capital‑goods firm that manufactures industrial products.",
-   "basis": "c3aeffedbc6e",
-   "items": 2,
-   "updated": "2026-12-01T19:21+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
-  "ITC": {
-   "summary": "ITC's shares have risen as its hotel arm saw a rally and a major stake sale, while an analyst highlighted the stock. The FMCG sector also posted modest gains.",
-   "why": "The cash from the BAT stake sale could strengthen ITC's balance sheet, and a strong hotel segment may boost earnings.",
-   "upside": "The cash infusion and hotel performance could support the share price if not fully priced in yet.",
-   "downside": "The market may have already accounted for the stake sale and analyst comments may not reflect underlying fundamentals.",
-   "watch": [
-    "Further movement in ITC hotel share price",
-    "How ITC deploys cash from the BAT stake sale",
-    "Broader FMCG sector index trends"
-   ],
-   "about": "ITC is a leading Indian FMCG company with businesses in cigarettes, packaged foods and hotels.",
-   "basis": "b80a32cc65f8",
-   "items": 3,
-   "updated": "2026-12-01T15:15+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "Welspun Corp Ltd. is a capital goods company that is part of India's Nifty 500 index.",
+   "basis": "ff28bf896af5",
+   "items": 1,
+   "updated": "2026-12-02T16:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "MTARTECH": {
    "summary": "MTAR Technologies shares jumped about 33% in one week following unconfirmed reports of a partnership between SpaceX and Bloom Energy. The stock exchange has asked the company to clarify these media reports, which have caused significant price volatility.",
@@ -236,36 +220,36 @@
    "model": "gemini-flash-lite-latest"
   },
   "TATACHEM": {
-   "summary": "Tata Chemicals announced an update on its official credit rating, and its shares jumped sharply after Tata Sons approved plans to list several group companies, including Tata Chemicals, on the stock market.",
-   "why": "The rating update signals how cheaply the company can borrow, while the rally reflects investor excitement that could affect the share price.",
-   "upside": "If the Tata Sons listing proceeds smoothly, it could attract more investors and support the share price.",
-   "downside": "The recent surge may be short‑lived and could lead to a correction, especially if the listing timeline is unclear.",
+   "summary": "PulsEdge flagged: Tata Chemicals announced an update on its official credit rating and saw its shares jump after news of Tata Sons’ listing plans.",
+   "why": "PulsEdge flagged: Shareholders may see changes in borrowing costs and market sentiment that affect the company’s financial flexibility.",
+   "upside": "PulsEdge flagged: A credit rating affirmation could lower borrowing costs for the company.",
+   "downside": "PulsEdge flagged: The share price rally may correct if the listing timeline for Tata Sons remains unclear.",
    "watch": [
-    "Any change or reaffirmation in Tata Chemicals' credit rating",
-    "Progress and timeline of the Tata Sons IPO and related group listings",
-    "Share price movement after the recent rally"
+    "PulsEdge flagged: Details of the credit rating update and any changes in rating level.",
+    "PulsEdge flagged: Progress and timeline of Tata Sons’ stock market listing.",
+    "PulsEdge flagged: Subsequent share price movements following the rally."
    ],
-   "about": "Tata Chemicals Ltd. manufactures and sells chemicals and related products.",
-   "basis": "816824ee483a",
-   "items": 4,
-   "updated": "2026-12-01T11:45+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "PulsEdge flagged: Tata Chemicals Ltd. is a chemical company.",
+   "basis": "2d49e6d4eaf0",
+   "items": 3,
+   "updated": "2026-12-02T16:30+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "TATAINVEST": {
-   "summary": "Tata Investment shares jumped up to about 10‑13% after Tata Sons announced approval to list several group companies, sparking a rally in Tata group stocks. The boost comes amid a broader rise in the Financials index, which gained 2.5% in the last session.",
-   "why": "Shareholders see sharp price moves tied to the Tata Sons listing news, which could affect the stock’s near‑term value.",
-   "upside": "If the Tata Sons listing proceeds smoothly and attracts investors, Tata Investment could see further price appreciation.",
-   "downside": "The rally may be short‑lived if the listing timeline remains unclear, raising the risk of a price correction.",
+   "summary": "Tata Investment Corporation shares recently surged up to 13 percent following approval for the parent company, Tata Sons, to move forward with stock market listing plans. This rally reflects high market interest as companies holding shares in Tata Sons often experience heavy price swings during such developments.",
+   "why": "This matters to shareholders because major group events can cause sudden and large movements in the value of their holdings.",
+   "upside": "The listing plans could continue to attract strong investor confidence and support the company's market position.",
+   "downside": "The recent price surge might be short-lived and increase the risk of a correction if the listing timeline remains unclear.",
    "watch": [
-    "Tata Sons listing timeline",
-    "Clarification on Tata Investment’s own share issuance plans",
-    "Financials sector performance"
+    "Updates on the Tata Sons stock market listing timeline",
+    "Further price swings in Tata group shares",
+    "Overall movement in the Financial Services sector"
    ],
-   "about": "Tata Investment Corporation Ltd. is a financial services company that invests in equities and other securities.",
-   "basis": "7b967b3c9df9",
-   "items": 3,
-   "updated": "2026-12-01T10:30+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "Tata Investment Corporation Ltd. is a financial services company included in the Nifty 500 index.",
+   "basis": "a26660781ef8",
+   "items": 2,
+   "updated": "2026-12-02T16:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "TATASTEEL": {
    "summary": "Tata Steel has revised its deal with APL Apollo and launched an open offer at ₹2,301.40 per share. The company also cancelled a previous plan to buy a smaller steel firm, which could reduce its spending needs.",
@@ -315,38 +299,6 @@
    "updated": "2026-12-02T14:45+05:30",
    "model": "openai/gpt-oss-120b"
   },
-  "TECHM": {
-   "summary": "Tech Mahindra shares fell about 3% in recent trading as the broader Indian stock market declined. The drop was influenced by a stronger Indian rupee, which reduces the value of the company's earnings from overseas.",
-   "why": "If you own these shares, their value has decreased in the short term due to market-wide selling and currency effects. This highlights how changes in the rupee's value can impact the profits of companies that earn money in foreign currencies.",
-   "upside": "The company remains a major player in the IT sector, and the sector index has shown a 4.5% gain over the last five sessions, suggesting some underlying strength.",
-   "downside": "If the rupee continues to strengthen against the dollar, it could lead to further declines in the stock price as expected profits drop.",
-   "watch": [
-    "Movement of the Indian rupee against the US dollar",
-    "Overall performance of the Nifty IT sector index",
-    "General stock market sentiment and global cues"
-   ],
-   "about": "Tech Mahindra is an Information Technology company and one of India's 50 largest listed firms.",
-   "basis": "57776e486e43",
-   "items": 4,
-   "updated": "2026-12-02T09:30+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
-  "BAJAJ-AUTO": {
-   "summary": "Bajaj Auto released its sales numbers for November 2026, reporting total sales of 454,935 units compared to 453,273 units the previous year, which was below market estimates. At the same time, the company's shares dropped about 3 percent amid a broader market sell-off where the Sensex ended lower.",
-   "why": "Sales figures show how well the company is selling its products, which affects future profits, and broader market drops can temporarily affect the stock price.",
-   "upside": "The auto sector index showed a positive gain of 1.9 percent in the last session.",
-   "downside": "A sales miss or negative market sentiment could lead to further short-term price declines.",
-   "watch": [
-    "Future monthly sales numbers",
-    "Overall stock market sentiment",
-    "Sector index movements"
-   ],
-   "about": "Bajaj Auto Ltd. is an automobile and auto components company that is one of India's 50 largest listed companies.",
-   "basis": "f59158663b84",
-   "items": 3,
-   "updated": "2026-12-01T16:00+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "RADICO": {
    "summary": "Radico Khaitan is facing possible new Delhi liquor rules that could raise taxes and tighten licensing, while the state also plans to expand premium brands. The regulatory outlook is the main focus of recent news.",
    "why": "Shareholders need to watch because higher duties or stricter licensing could cut earnings, while premium‑brand expansion could boost growth.",
@@ -380,20 +332,20 @@
    "model": "openai/gpt-oss-20b"
   },
   "OIL": {
-   "summary": "Oil India Ltd. (OIL) is a listed company in the Oil Gas & Consumable Fuels sector. Recent news highlights rising oil prices, which could benefit the company. The sector index has dipped slightly in the last session but gained over five sessions.",
-   "why": "Higher oil prices could improve the company's earnings, but the effect depends on its cost structure.",
-   "upside": "Higher oil prices could improve earnings.",
-   "downside": "Falling oil prices could reverse gains.",
+   "summary": "Oil India Ltd. has been affected by recent movements in global oil prices, which jumped about 5 percent due to supply disruptions and rising demand. At the same time, the Indian rupee recently hit a near two-week low.",
+   "why": "This matters because changes in oil prices and currency rates can influence the earnings and supply dynamics of oil companies.",
+   "upside": "Higher oil prices could potentially improve earnings for the company.",
+   "downside": "Global price volatility and falling oil prices could reverse any gains.",
    "watch": [
-    "Brent crude price movements",
-    "US crude futures",
-    "Middle East supply disruptions and demand rebound"
+    "Global oil price movements",
+    "Supply disruptions in the Middle East",
+    "Rupee and currency trends"
    ],
    "about": "",
-   "basis": "381e097260d0",
-   "items": 18,
-   "updated": "2026-12-02T16:00+05:30",
-   "model": "openai/gpt-oss-20b"
+   "basis": "b92b1dceb11f",
+   "items": 16,
+   "updated": "2026-12-02T16:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "M&M": {
    "summary": "Mahindra & Mahindra shares fell after November vehicle and tractor sales missed market expectations. Production was also temporarily slowed by festive holidays, planned maintenance, and worker absences.",
@@ -571,6 +523,22 @@
    "updated": "2026-12-02T12:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "TECHM": {
+   "summary": "Tech Mahindra's stock recently faced heavy selling pressure as part of a broader market drop and a 2% fall in the Nifty IT index. The stronger Indian rupee weighed on sentiment, impacting IT companies that earn in US dollars.",
+   "why": "Broader market declines and currency shifts can quickly affect the share price of major companies, altering the immediate value of an investor's portfolio.",
+   "upside": "The sector index still shows a positive move over the last five sessions, indicating potential resilience.",
+   "downside": "Further strength in the rupee or ongoing broader market sell-offs could trigger deeper losses.",
+   "watch": [
+    "The movement of the Indian rupee against the US dollar",
+    "Performance of the Nifty IT sector index",
+    "Broader stock market trends and direction"
+   ],
+   "about": "Tech Mahindra Ltd. is one of India's 50 largest listed companies operating in the information technology sector.",
+   "basis": "78c2ec768f05",
+   "items": 3,
+   "updated": "2026-12-02T16:30+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "IDEA": {
    "summary": "Vodafone Idea recently received an upgrade from a major brokerage expecting better network investments and higher mobile service rates. At the same time, a partner company secured a new work order from a major telecom service provider.",
    "why": "This matters because broker upgrades and new business orders can shift investor interest, but the company still needs to prove itself on debt and subscriber growth.",
@@ -602,22 +570,6 @@
    "items": 2,
    "updated": "2026-12-02T14:45+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "URBANCO": {
-   "summary": "Ultratopcolux sold Urban Company shares worth Rs 122 crore in a block deal. Meanwhile, Urban Enviro Waste Management Limited secured a new business contract.",
-   "why": "Large share sales by existing investors can add selling pressure, while new contracts can boost future revenue and investor confidence.",
-   "upside": "New orders can boost future revenue and improve investor confidence in the company's growth.",
-   "downside": "Execution delays or the size of the order may not be material enough, and large share sales could add selling pressure.",
-   "watch": [
-    "Future business contract announcements",
-    "Further share sales by major holders",
-    "Overall stock price movement"
-   ],
-   "about": "",
-   "basis": "501a90e9a68d",
-   "items": 2,
-   "updated": "2026-12-02T15:30+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "TCS": {
    "summary": "Tata Consultancy Services Ltd. shares fell up to 2% as the wider Indian stock market dropped sharply. This decline happened because of general market weakness rather than a specific event at the company.",
@@ -665,6 +617,21 @@
    "items": 2,
    "updated": "2026-12-01T10:30+05:30",
    "model": "qwen/qwen3.8-27b"
+  },
+  "URBANCO": {
+   "summary": "Urban Company Ltd. is seeing attention after headlines regarding a waste management firm named Urban Enviro Waste Management Limited. That separate company recently secured a new business contract.",
+   "why": "This news matters because new orders can boost future revenue and improve investor confidence in a company's growth.",
+   "upside": "New business contracts have the potential to boost future revenue.",
+   "downside": "Execution delays or a small order size could limit the positive impact.",
+   "watch": [
+    "Future NSE announcements",
+    "Updates on the new business contract"
+   ],
+   "about": "",
+   "basis": "b58ea475c290",
+   "items": 1,
+   "updated": "2026-12-02T16:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "BOSCHLTD": {
    "summary": "Bosch announced a stock split and bonus issue alongside strong sales growth, but profit margins remain under pressure and there is a risk of profit booking after recent price surges.",
@@ -889,6 +856,22 @@
    "updated": "2026-12-02T06:30+05:30",
    "model": "qwen/qwen3.8-27b"
   },
+  "BAJAJ-AUTO": {
+   "summary": "Bajaj Auto Ltd. reported total sales of 454,935 units for November 2026, compared to 453,273 units in the same month last year. This figure came in below market estimates of 510,000 units.",
+   "why": "Sales numbers show how well a company is selling its products, which affects future profits and can influence share prices.",
+   "upside": "Sales grew slightly compared to the same month last year.",
+   "downside": "Missing market sales estimates could lead to a short-term drop in the share price.",
+   "watch": [
+    "Future monthly sales figures",
+    "Broader movement in the auto sector index",
+    "Company press releases on product demand"
+   ],
+   "about": "Bajaj Auto Ltd. is an automobile and auto components company that is one of India's 50 largest listed companies.",
+   "basis": "2821f24b2f58",
+   "items": 2,
+   "updated": "2026-12-02T16:30+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "ACMESOLAR": {
    "summary": "ACME Solar Holdings Ltd. has announced a key business update to the exchange. The details of the update are not fully visible, so its impact is uncertain.",
    "why": "Shareholders should note that the update could influence the company's future performance.",
@@ -1096,22 +1079,6 @@
    "updated": "2026-12-02T15:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "TMCV": {
-   "summary": "Tata Motors reported commercial vehicle sales of 42,028 units in November, which was slightly below the estimated 42,300 units. The company also issued a press release with corporate updates, though the immediate strategic direction remains unclear.",
-   "why": "These sales figures and corporate announcements provide insight into the company's current performance and future plans, which can influence how investors view its stability.",
-   "upside": "Tata Sons has approved plans to list several group companies, which may increase investor interest in the sector.",
-   "downside": "The November commercial vehicle sales came in slightly lower than market estimates, and the company's near-term strategic direction is currently unclear.",
-   "watch": [
-    "Future updates on the listing plans for Tata group companies.",
-    "Clarification on the company's strategic direction from upcoming announcements.",
-    "Monthly sales data to see if the slight dip in November sales continues."
-   ],
-   "about": "",
-   "basis": "926beb96401d",
-   "items": 4,
-   "updated": "2026-12-02T08:30+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
   "LTTS": {
    "summary": "L&T Technology Services has unveiled a new digital twin platform for multiple organs, powered by NVIDIA. This platform integrates medical scans and data to help with advanced clinical planning.",
    "why": "New product rollouts can help the company attract clients and boost revenues if they gain good market traction. However, launching a new product does not guarantee immediate revenue.",
@@ -1192,37 +1159,21 @@
    "updated": "2026-12-01T13:15+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "ICICIBANK": {
-   "summary": "ICICI Bank recently showed a strong upward movement pattern on price charts, suggesting high buyer activity. At the same time, the stock acted as a top drag in a falling broader market.",
-   "why": "This matters because heavy selling in major companies can pull down the wider market, while strong chart patterns can attract short-term attention.",
-   "upside": "Buyers could remain active and drive further short-term price increases if positive momentum continues.",
-   "downside": "The stock could face continued pressure if overall market sentiment remains negative or if technical patterns fail.",
+  "TMCV": {
+   "summary": "Tata Motors reported commercial vehicle sales of 42,028 units in November, which was slightly below the estimated 42,300 units. The company also issued a press release with corporate updates, though the immediate strategic direction remains unclear.",
+   "why": "These sales figures and corporate announcements provide insight into the company's current performance and future plans, which can influence how investors view its stability.",
+   "upside": "Tata Sons has approved plans to list several group companies, which may increase investor interest in the sector.",
+   "downside": "The November commercial vehicle sales came in slightly lower than market estimates, and the company's near-term strategic direction is currently unclear.",
    "watch": [
-    "Broader market direction and Sensex or Nifty movements",
-    "Whether the strong chart pattern leads to sustained buying",
-    "Sector performance for financial services"
+    "Future updates on the listing plans for Tata group companies.",
+    "Clarification on the company's strategic direction from upcoming announcements.",
+    "Monthly sales data to see if the slight dip in November sales continues."
    ],
-   "about": "ICICI Bank Ltd. is a major financial services company and one of India's 50 largest listed companies.",
-   "basis": "076b1da1cf4a",
-   "items": 3,
-   "updated": "2026-12-02T15:30+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "INFY": {
-   "summary": "Infosys Ltd. (INFY) is one of India's 50 largest listed companies in the IT sector. Recent headlines show a brokerage firm recommending it as a technical pick, and the stock was among those dragging the market down when the Sensex fell.",
-   "why": "Its performance can influence the broader market and investor sentiment, especially since it is a key component of the Nifty 50 index.",
-   "upside": "Potential upside if the technical patterns cited by the brokerage hold true.",
-   "downside": "Risk of falling further if the broader market continues to decline.",
-   "watch": [
-    "Brokerage recommendation for buying based on chart patterns",
-    "Sensex drop with Infosys among top drags",
-    "IT sector index moved -0.5% in the last session and +4.5% over five sessions"
-   ],
-   "about": "Infosys Ltd. is a major IT services company.",
-   "basis": "ccb9c164d743",
-   "items": 2,
-   "updated": "2026-12-02T13:46+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "",
+   "basis": "926beb96401d",
+   "items": 4,
+   "updated": "2026-12-02T08:30+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "UCOBANK": {
    "summary": "UCO Bank has reported a notice of strike by banking employee unions, which could temporarily affect its operations. The broader financial sector index fell 0.8% in the last session but rose 2.4% over five sessions.",
@@ -1367,22 +1318,6 @@
    "updated": "2026-12-02T08:45+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "TATAPOWER": {
-   "summary": "Tata Power shares are in focus after the Tata Sons board approved listing plans for several group companies. Meanwhile, the company's renewable energy branch recently gave an order for high-pass filters to a smaller equipment maker.",
-   "why": "Listing plans from the parent group can change investor interest and market attention on the stock. Such corporate updates often keep shareholders watching for the next steps.",
-   "upside": "The official listing plans could move forward successfully and boost overall investor interest in the company.",
-   "downside": "These listing plans could face delays or changes.",
-   "watch": [
-    "Updates on the Tata Sons listing plans",
-    "Progress on renewable energy orders and projects",
-    "Sector trends in the energy market"
-   ],
-   "about": "Tata Power Co. Ltd. is a power sector company included in India's Nifty 500 index.",
-   "basis": "e8054e7f6973",
-   "items": 2,
-   "updated": "2026-12-01T11:30+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "IOB": {
    "summary": "Indian Overseas Bank is facing an upcoming employee strike. The bank has issued a notice to warn customers about this planned work stoppage.",
    "why": "A strike can slow down routine branch banking services for a day or two and disrupt daily business flow. This may affect the bank's short-term operational efficiency and performance.",
@@ -1398,22 +1333,6 @@
    "items": 2,
    "updated": "2026-12-02T15:30+05:30",
    "model": "gemini-flash-lite-latest"
-  },
-  "GRASIM": {
-   "summary": "Grasim Industries recently bought shares in a large block deal, while Aditya Birla Capital sold a portion of its holdings. This transaction involved a value of ₹799 crore and took place over the last few days.",
-   "why": "For shareholders, this indicates that Grasim is increasing its stake in the company, which can signal internal confidence, though the immediate effect on the stock price may be limited.",
-   "upside": "The company's decision to buy more shares could support the stock price by showing management confidence.",
-   "downside": "The large sale by Aditya Birla Capital might create selling pressure, although analysts note the deal may not significantly affect prices.",
-   "watch": [
-    "Any further announcements regarding the block deal details",
-    "Market reaction to the transaction in the coming days",
-    "Other recent news affecting the construction materials sector"
-   ],
-   "about": "Grasim Industries operates in the construction materials sector and is one of India's 50 largest listed companies.",
-   "basis": "d09c49ec375e",
-   "items": 2,
-   "updated": "2026-12-02T08:45+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "INDIANB": {
    "summary": "Indian Bank recently held a committee meeting to discuss plans for raising fresh capital. The bank is part of the Nifty 500, which includes India's 500 largest listed companies. Meanwhile, its sector index for Financials moved up by 2.5% in the last session.",
@@ -1510,21 +1429,6 @@
    "updated": "2026-12-01T14:31+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "BHARTIARTL": {
-   "summary": "Bharti Airtel added 2.62 million new mobile users in October, slightly fewer than the 2.7 million added in September. Meanwhile, market analysts recently included the company in a list of stock recommendations.",
-   "why": "Tracking user growth helps you see how well the company is attracting and keeping customers. Analyst picks can also bring extra attention to the stock.",
-   "upside": "Steady additions of new mobile users show the company continues to grow its customer base.",
-   "downside": "User additions slowed slightly in October compared to the previous month.",
-   "watch": [
-    "Monthly mobile user additions",
-    "Future analyst recommendations and market sentiment"
-   ],
-   "about": "Bharti Airtel Ltd. is a telecommunication company and one of India's 50 largest listed firms.",
-   "basis": "44b4b482afc1",
-   "items": 2,
-   "updated": "2026-12-02T13:15+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "BRIGADE": {
    "summary": "Brigade Enterprises announced it will host a Bengaluru Sustainability Summit in 2027 with the Karnataka government. This event is part of the company's broader realty activities.",
    "why": "For shareholders, this highlights the company's focus on sustainability and brand building, though it does not immediately change its financial results.",
@@ -1541,20 +1445,21 @@
    "updated": "2026-12-02T08:45+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "OBEROIRLTY": {
-   "summary": "Oberoi Realty has recently appeared in daily stock picks and recommendations shared by analysts. Meanwhile, its sector index, Realty, has seen positive movement over the last session and five sessions.",
-   "why": "Analyst recommendations can bring short-term attention to a stock, though they do not change the underlying business fundamentals.",
-   "upside": "Positive momentum in the broader realty sector could provide a favorable backdrop for the company.",
-   "downside": "Analyst recommendations often lead to short-lived interest and can see rapid mean-reversion.",
+  "ITC": {
+   "summary": "ITC's shares have risen as its hotel arm saw a rally and a major stake sale, while an analyst highlighted the stock. The FMCG sector also posted modest gains.",
+   "why": "The cash from the BAT stake sale could strengthen ITC's balance sheet, and a strong hotel segment may boost earnings.",
+   "upside": "The cash infusion and hotel performance could support the share price if not fully priced in yet.",
+   "downside": "The market may have already accounted for the stake sale and analyst comments may not reflect underlying fundamentals.",
    "watch": [
-    "Further analyst reports and daily stock picks",
-    "Performance of the Nifty Realty sector index"
+    "Further movement in ITC hotel share price",
+    "How ITC deploys cash from the BAT stake sale",
+    "Broader FMCG sector index trends"
    ],
-   "about": "Oberoi Realty Ltd. is a real estate development company operating in the realty sector.",
-   "basis": "35126247d7cd",
-   "items": 2,
-   "updated": "2026-12-01T13:00+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "ITC is a leading Indian FMCG company with businesses in cigarettes, packaged foods and hotels.",
+   "basis": "b80a32cc65f8",
+   "items": 3,
+   "updated": "2026-12-01T15:15+05:30",
+   "model": "openai/gpt-oss-120b"
   }
  }
 }
