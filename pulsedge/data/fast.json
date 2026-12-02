@@ -1,7 +1,44 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T18:30:11+05:30",
+ "updated": "2026-12-02T18:31:09+05:30",
  "items": [
+  {
+   "id": "c63464bf190cb141",
+   "time": "2026-12-02T18:29:53+05:30",
+   "headline": "Hexaware Technologies Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/HEXAWARETECH_02122026182939_MBQ_Netherlands_Intimation_Final.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "HEXT",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "IT Services"
+   ],
+   "impact": 5,
+   "confidence": 90,
+   "category": "Corporate Action",
+   "action": "No immediate trading action required; monitor for any unusual volume spikes.",
+   "reason": [
+    "Liquidation of a step-down subsidiary is a routine administrative cleanup.",
+    "Unlikely to have material financial impact on the parent company's core operations."
+   ],
+   "risks": [
+    "Potential minor accounting adjustments in the next quarterly report."
+   ],
+   "plain": "The company is formally closing down a small, indirect subsidiary unit.",
+   "why": "This is a standard housekeeping task that does not change the main business or earnings.",
+   "check": "Check the next quarterly report for any small accounting changes.",
+   "original": "voluntaryliquidation of a Step-down Subsidiary Company |SUBJECT: Disclosure of material issue",
+   "latency": 76.7,
+   "lane": "fast"
+  },
   {
    "id": "3bd6df19cc291916",
    "time": "2026-12-02T18:25:54+05:30",
@@ -2324,33 +2361,6 @@
    "why": "Routine filings are intended for administrative record-keeping.",
    "check": "",
    "original": "DSP Asset Managers Private Limited has informed the Exchange that the Net Asset Value (per unit) of DSP Mutual Fund - DSP Nifty 50 Equal Weight ETF as on December 01, 2026 is Rs. 357.0903. |SUBJECT: Declaration of NAV",
-   "latency": 164.6,
-   "lane": "fast"
-  },
-  {
-   "id": "4032c675baf4a676",
-   "time": "2026-12-02T17:34:00+05:30",
-   "headline": "DSP Mutual Fund - DSP Nifty 50 ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Mutual Funds",
-   "action": "",
-   "reason": [
-    "Routine NAV disclosure."
-   ],
-   "risks": [],
-   "plain": "The benchmark index exchange-traded fund published its daily net asset value.",
-   "why": "Standard updates on fund pricing do not affect market trends.",
-   "check": "",
-   "original": "NIFTYADD : DSP Asset Managers Private Limited has informed the Exchange that the Net Asset Value (per unit) of DSP Mutual Fund - DSP Nifty 50 ETF as on December 01, 2026 is Rs. 273.323. |SUBJECT: Declaration of NAV",
    "latency": 164.6,
    "lane": "fast"
   }
