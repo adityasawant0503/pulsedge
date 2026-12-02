@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T19:00:11+05:30",
+ "updated": "2026-12-02T19:02:42+05:30",
  "items": [
   {
    "id": "4f2a55ecf1d65bc7",
@@ -42,6 +42,34 @@
    "check": "Look at the company's total debt levels in their upcoming quarterly financial results.",
    "original": "BRIGADE ENTERPRISES: CO ISSUES ₹200 CRORE COMMERCIAL PAPER TO FEDERAL BANK AT 8.17% DISCOUNTING RATE, WITH 365-DAY TENURE AND MATURITY ON DECEMBER 2, 2027",
    "latency": 36.3,
+   "lane": "fast"
+  },
+  {
+   "id": "aa54cd7f86cc97c5",
+   "time": "2026-12-02T18:59:16+05:30",
+   "headline": "MPS Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/MPSLIMITED_02122026185830_Stock_Exchange_Disclosure.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 10,
+   "confidence": 80,
+   "category": "Management",
+   "action": "",
+   "reason": [
+    "Routine appointment of a Chief Technology Officer.",
+    "Typically has no immediate material impact on share price."
+   ],
+   "risks": [],
+   "plain": "A company appointed a new Chief Technology Officer to lead its technology team.",
+   "why": "Senior management changes are routine updates and rarely cause immediate shifts in stock prices.",
+   "check": "",
+   "original": "MPS Limited has informed the Exchange regarding Appointment of Mr Ramneek Thukral as Chief Technology Officer of the company w.e.f. December 02, 2026. |SUBJECT: Appointment",
+   "latency": 206.4,
    "lane": "fast"
   },
   {
@@ -2367,43 +2395,6 @@
    "check": "",
    "original": "Brooks Laboratories Limited has informed the Exchange about Rejection of Section 9 IBC Petition filed by KNAV Corporate Finance |SUBJECT: Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
    "latency": 116.0,
-   "lane": "fast"
-  },
-  {
-   "id": "dbf3c2b4eff82c38",
-   "time": "2026-12-02T17:36:05+05:30",
-   "headline": "IDBI Bank Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/MANESHJ_02122026173024_SE_NoticeofStrike_02122026.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "IDBI",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Banking"
-   ],
-   "impact": 30,
-   "confidence": 70,
-   "category": "Corporate Governance",
-   "action": "Watch for service disruptions or updates regarding the strike.",
-   "reason": [
-    "Bank strikes can temporarily disrupt operations and customer service.",
-    "Sentiment may be slightly negative due to potential business impact."
-   ],
-   "risks": [
-    "The strike might be called off at the last minute."
-   ],
-   "plain": "The bank has informed the exchange about a proposed employee strike.",
-   "why": "Strikes can disrupt normal banking operations and customer services, which may briefly affect business output.",
-   "check": "Look for updates on whether negotiations resolve the strike before the proposed date.",
-   "original": "IDBI Bank Limited has informed the Exchange about Notice of proposed Bank strike |SUBJECT: General Updates",
-   "latency": 39.6,
    "lane": "fast"
   }
  ]
