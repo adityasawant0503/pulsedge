@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T14:01:09+05:30",
+ "updated": "2026-12-02T14:01:40+05:30",
  "items": [
+  {
+   "id": "30d8371fd19ca3be",
+   "time": "2026-12-02T14:00:51+05:30",
+   "headline": "Redington Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/Abhinandhanan_02122026140024_Press_realse_AWS_SE.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "REDINGTON",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Redington Limited has informed the Exchange regarding a press release titled \"Redington Limited Awarded a 2026 AWS Partner Award\". |SUBJECT: Press Release",
+   "latency": 49.1,
+   "lane": "fast",
+   "quotes": {
+    "REDINGTON": {
+     "px": 315.45,
+     "prev": 319.1,
+     "move": -1.14,
+     "at": "2026-12-02T14:01:40+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "2d8325d231757728",
    "time": "2026-12-02T13:55:05+05:30",
@@ -2577,39 +2618,6 @@
    "check": "",
    "original": "Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
    "latency": 94.9,
-   "lane": "fast"
-  },
-  {
-   "id": "45291f4faa43f3a4",
-   "time": "2026-12-02T12:08:38+05:30",
-   "headline": "GAIL (India) Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/DEVIKA_02122026120755_communication.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "GAIL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 5,
-   "confidence": 90,
-   "category": "Corporate Action",
-   "action": "",
-   "reason": [
-    "Routine statutory publication of notices in newspapers.",
-    "No new financial data or operational updates."
-   ],
-   "risks": [],
-   "plain": "The company published a routine statutory notice in newspapers as required by regulations.",
-   "why": "This is a compliance formality and does not contain any new business or financial updates.",
-   "check": "",
-   "original": "GAIL (India) Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
-   "latency": 474.2,
    "lane": "fast"
   }
  ]
