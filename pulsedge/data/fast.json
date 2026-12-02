@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T11:29:28+05:30",
+ "updated": "2026-12-02T11:32:27+05:30",
  "items": [
+  {
+   "id": "c6fbc1540cd1a4b3",
+   "time": "2026-12-02T11:31:13+05:30",
+   "headline": "DPSC Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/CIRP_2743_WebXMLFile_20261202_113112094.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Utilities"
+   ],
+   "impact": 0,
+   "confidence": 0,
+   "category": "Corporate Action",
+   "action": "No specific action required for listed investors.",
+   "reason": [
+    "No listed company symbol provided in the candidate list.",
+    "Routine insolvency filing for an unlisted entity."
+   ],
+   "risks": [
+    "Potential contagion to sector peers if widespread."
+   ],
+   "plain": "A power company filed paperwork about a legal process to resolve its debts.",
+   "why": "This company is not listed on the stock exchange, so it does not directly affect your shares.",
+   "check": "",
+   "original": "DPSC LIMITED has informed the Exchange about Corporate Insolvency Resolution Process for the event related to Prior or Post-facto intimation of the meetings of Committee of Creditors |SUBJECT: Corporate Insolvency Resolution Process-XBRL",
+   "latency": 74.9,
+   "lane": "fast"
+  },
   {
    "id": "ecf4111ee448e151",
    "time": "2026-12-02T11:25:46+05:30",
@@ -2637,43 +2669,6 @@
    "why": "This describes what is happening right now in the market, not a new reason for the drop.",
    "check": "Look at the broader market index to see if the fall is widespread or specific to a few stocks.",
    "original": "Stock Market Live Updates: Sensex tanks over 1,000 pts, Nifty below 25,650; Kotak Bank, TCS slip up to 2%",
-   "lane": "fast"
-  },
-  {
-   "id": "86d6a7424c34a3cf",
-   "time": "2026-12-02T07:30:49+05:30",
-   "headline": "Stock Market Live Updates: Sensex tanks over 800 pts, Nifty below 25,700; Kotak Bank, TCS slip up to 2%",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-lenskart-share-price-02-december-2026/liveblog/136354615.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "TCS",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "IT Services",
-    "Banking"
-   ],
-   "impact": 20,
-   "confidence": 50,
-   "category": "market_colour",
-   "action": "No specific action required as this is general market movement.",
-   "reason": [
-    "This is a live blog summary of broad market decline.",
-    "No new company-specific information is provided for TCS."
-   ],
-   "risks": [
-    "Broad market drops can affect all stocks regardless of individual news."
-   ],
-   "plain": "The overall stock market fell significantly today, dragging down major companies.",
-   "why": "This is general market news, not specific to one company, so it does not change individual stock analysis.",
-   "check": "",
-   "original": "Stock Market Live Updates: Sensex tanks over 800 pts, Nifty below 25,700; Kotak Bank, TCS slip up to 2%",
    "lane": "fast"
   }
  ]
