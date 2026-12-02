@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T15:45:32+05:30",
+ "updated": "2026-12-02T15:47:02+05:30",
  "items": [
   {
    "id": "f479e69b28a70127",
@@ -177,6 +177,37 @@
    "check": "Open the source and read what the company actually said.",
    "original": "SANSERA ENGINEERING LIMITED has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
    "latency": 119.3,
+   "lane": "fast"
+  },
+  {
+   "id": "ac4d8bffd73285e2",
+   "time": "2026-12-02T15:41:12+05:30",
+   "headline": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "IT",
+    "Metals"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: AI and chips, China and metals",
+   "action": "Check how these sectors open",
+   "reason": [
+    "AI and chips news usually moves Indian IT, Metals",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about AI and chips abroad often moves Indian IT, Metals shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\"",
+   "latency": 350.6,
    "lane": "fast"
   },
   {
@@ -2547,33 +2578,6 @@
    "check": "",
    "original": "Optimystix Entertainment India Limited has informed the Exchange regarding 'This is further to the disclosure dated November 25, 2026 made by the Company. We wish to inform you that the management of the Company interacted with the investor / Analysts in Mumbai at Investor Conference organised by co",
    "latency": 79.7,
-   "lane": "fast"
-  },
-  {
-   "id": "ff00f77dea339aed",
-   "time": "2026-12-02T13:34:56+05:30",
-   "headline": "Marsons Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/MARSONS_02122026133432_Final_Notice_of_EGM_Final.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Corporate Governance",
-   "action": "",
-   "reason": [
-    "Routine notice for shareholder meeting."
-   ],
-   "risks": [],
-   "plain": "A company announced a date to hold a meeting with its shareholders.",
-   "why": "General meetings are routine administrative updates and rarely change share prices immediately.",
-   "check": "",
-   "original": "Marsons Limited has informed the Exchange regarding Notice of Extraordinary General Meeting to be held on December 24, 2026 |SUBJECT: Shareholders meeting",
-   "latency": 34.8,
    "lane": "fast"
   }
  ]
