@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T11:39:57+05:30",
+ "updated": "2026-12-02T11:40:27+05:30",
  "items": [
   {
    "id": "725c2bc699a00984",
@@ -139,6 +139,38 @@
    "check": "",
    "original": "DPSC LIMITED has informed the Exchange about Corporate Insolvency Resolution Process for the event related to Prior or Post-facto intimation of the meetings of Committee of Creditors |SUBJECT: Corporate Insolvency Resolution Process-XBRL",
    "latency": 74.9,
+   "lane": "fast"
+  },
+  {
+   "id": "26a8027606870abd",
+   "time": "2026-12-02T11:30:14+05:30",
+   "headline": "Gold price rises on MCX despite global weakness; silver trades lower",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/commodities/gold-price-rises-on-mcx-despite-global-weakness-silver-trades-lower-126120200321_1.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Commodities"
+   ],
+   "impact": 0,
+   "confidence": 0,
+   "category": "market_colour",
+   "action": "No specific stock action required; monitor commodity-linked equities if you hold them.",
+   "reason": [
+    "MCX is an exchange, not a listed stock on NSE.",
+    "General price updates for gold and silver do not directly impact specific NSE equities."
+   ],
+   "risks": [
+    "Misinterpreting exchange data as stock news."
+   ],
+   "plain": "Gold prices went up in India while silver prices went down, even though global markets were weak.",
+   "why": "This is just a price update for raw materials, not news about a specific company's business or earnings.",
+   "check": "",
+   "original": "In the domestic market, gold futures on the Multi Commodity Exchange (MCX) were trading near ₹1,25,050 per 10 gram, while silver futures were trading near ₹1,53,050 per kg",
+   "latency": 613.1,
    "lane": "fast"
   },
   {
@@ -2681,35 +2713,6 @@
    "risks": [],
    "plain": "The Sensex fell about 600 points while APL Apollo’s shares rose over 5%.",
    "why": "Overall market weakness may affect many stocks, but without a specific company focus it's general market movement.",
-   "check": "",
-   "original": "Sensex Today | Stock Market LIVE Updates Wednesday: In the broader markets, the Nifty MidCap 100 fell 0.2 per cent, while the Nifty SmallCap rose 0.12 per cent",
-   "lane": "fast"
-  },
-  {
-   "id": "cdb4246537f54c2c",
-   "time": "2026-12-02T08:03:27+05:30",
-   "headline": "Stock Market LIVE: Sensex at day's low, tanks 1,000 pts; Nifty below 25,600",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [],
-   "sectors": [
-    "Market"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Market Colour",
-   "action": "No specific action required for individual stocks based on this live market update.",
-   "reason": [
-    "Live blog update on index levels.",
-    "No new fundamental information or specific stock impact."
-   ],
-   "risks": [],
-   "plain": "The main stock market index is at its lowest point for the day.",
-   "why": "This is just a real-time status update, not a new event affecting specific companies.",
    "check": "",
    "original": "Sensex Today | Stock Market LIVE Updates Wednesday: In the broader markets, the Nifty MidCap 100 fell 0.2 per cent, while the Nifty SmallCap rose 0.12 per cent",
    "lane": "fast"
