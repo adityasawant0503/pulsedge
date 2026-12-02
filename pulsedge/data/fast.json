@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T12:13:59+05:30",
+ "updated": "2026-12-02T12:14:28+05:30",
  "items": [
   {
    "id": "a38f30d4f37c07ed",
@@ -270,6 +270,39 @@
    "check": "Check the expected timeline for product launch in South America.",
    "original": "SHILPA MEDICARE: CO'S SHILPA BIOLOGICALS LICENSES ITS FIRST ADC BIOSIMILAR TO CRISTÁLIA FOR BRAZIL, LATIN AMERICA’S LARGEST PHARMA MARKET",
    "latency": 48.9,
+   "lane": "fast"
+  },
+  {
+   "id": "700ab252eb126bbf",
+   "time": "2026-12-02T12:02:18+05:30",
+   "headline": "Rupee retreats to near 93/USD on outflows, partial return of oil refiners' dollar demand",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/forex/rupee-retreats-to-near-93/usd-on-outflows-partial-return-of-oil-refiners-dollar-demand/articleshow/136362277.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Oil & Gas",
+    "Banking"
+   ],
+   "impact": 30,
+   "confidence": 60,
+   "category": "Currency",
+   "action": "Watch currency trends for broader import cost pressures.",
+   "reason": [
+    "Rupee depreciation driven by foreign outflows and oil demand.",
+    "Broad macroeconomic news with indirect impact on specific stocks."
+   ],
+   "risks": [
+    "Continued capital outflows could pressure domestic equities."
+   ],
+   "plain": "The Indian rupee weakened against the US dollar due to foreign investments leaving and high oil demand.",
+   "why": "A weaker rupee can increase import costs for oil companies and impact the wider economy.",
+   "check": "Watch the daily exchange rate movements.",
+   "original": "The Indian rupee has dipped near 93 to the dollar due to shifts in portfolio investments by foreign players. With state-run oil refiners back in the market, the demand for dollars surged. After hitting an eight-month peak, the rupee fell nearly 0.5%. Analysts are now anticipating a significant rate ",
+   "latency": 731.0,
    "lane": "fast"
   },
   {
@@ -2572,54 +2605,6 @@
    "original": "Warren Buffett top 10 investing lessons: One of the most important investing lessons that Oracle of Omaha followed through his life while investing in stocks was not mixing price and value of a share",
    "latency": 174.9,
    "lane": "fast"
-  },
-  {
-   "id": "d7cb69c691cb78c8",
-   "time": "2026-12-02T10:04:34+05:30",
-   "headline": "India bonds fall as Treasury selloff adds to caution before RBI decision",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-fall-as-treasury-selloff-adds-to-caution-before-rbi-decision/articleshow/136358616.cms",
-   "section": "macro",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "BANKINDIA",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Banking",
-    "Bonds"
-   ],
-   "impact": 40,
-   "confidence": 60,
-   "category": "macro",
-   "action": "Monitor RBI policy cues for potential pressure on bank valuations.",
-   "reason": [
-    "Bond selloffs often signal rising interest rate expectations.",
-    "Higher rates can compress bank margins and valuations."
-   ],
-   "risks": [
-    "RBI may cut rates, reversing the negative sentiment.",
-    "Global bond volatility may not translate to Indian equities."
-   ],
-   "plain": "Indian government bonds fell in early trading, mirroring a drop in US bonds.",
-   "why": "Falling bonds often mean rising interest rates, which can make borrowing costlier for banks and businesses.",
-   "check": "Check the RBI's upcoming policy statement for hints on future interest rates.",
-   "original": "Indian government bonds experienced a decline in early trading, reflecting a similar selloff in US Treasuries. This selloff has raised investor caution ahead of the upcoming Reserve Bank of India's policy decision. Analysts are increasingly suggesting a larger-than-usual interest rate hike in respon",
-   "latency": 804.6,
-   "lane": "fast",
-   "quotes": {
-    "BANKINDIA": {
-     "px": 163.73,
-     "prev": 165.2,
-     "move": -0.89,
-     "at": "2026-12-02T10:17:58+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
