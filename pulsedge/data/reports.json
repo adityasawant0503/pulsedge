@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-02T15:15+05:30",
+ "updated": "2026-12-02T15:30+05:30",
  "nifty50": {
   "updated": "2026-12-02",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "The Indian stock market saw a sharp sell-off, with major indices dropping significantly and all sectors trading lower. Amidst this downturn, several companies secured large supply orders and manufacturing expansions, while rising oil prices and promoter share sales weighed on specific stocks. PulsEdge flagged that such market-wide declines affect almost all listed investments, requiring caution.",
+  "summary": "The Indian stock market saw a sharp decline with major indices dropping and all sectors trading lower. Amid the broader market fall, several companies announced major new business orders and supply agreements. At the same time, rising crude oil prices and large stake sales by promoter-linked entities weighed on specific stocks.",
   "themes": [
-   "Major market-wide sell-off and falling indices",
-   "Large supply and infrastructure orders for companies",
-   "Promoter stake sales and rising crude oil prices"
+   "Major new business orders and supply agreements for infrastructure and industrial firms",
+   "Sharp market-wide sell-off and falling indices across all sectors",
+   "Rising crude oil prices and stakeholder share sales putting pressure on specific stocks"
   ],
   "watch": [
    "Further movements in global crude oil prices",
-   "Execution progress on newly announced large supply orders",
-   "Potential additional promoter stake sales and market sentiment"
+   "Execution progress on newly announced large orders and supply agreements",
+   "Potential additional stake sales by major shareholders"
   ],
   "date": "2026-12-02",
-  "basis": "19e9b3c73eab",
-  "updated": "2026-12-02T14:45+05:30",
+  "basis": "09db8ea4850f",
+  "updated": "2026-12-02T15:30+05:30",
   "model": "gemini-flash-lite-latest",
-  "items": 115
+  "items": 127
  },
  "stocks": {
   "TEJASNET": {
@@ -154,6 +154,22 @@
    "items": 2,
    "updated": "2026-12-02T14:00+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "ITI": {
+   "summary": "PulsEdge flagged that ITI Ltd. has secured a new business order worth over Rs 258 crore. The order could boost the company's future earnings, but execution delays may affect revenue realization.",
+   "why": "Shareholders care because the order can increase earnings and potentially lift the company's valuation, while any delay could dampen those expectations.",
+   "upside": "If ITI executes the order on schedule, revenue and profit could rise more than currently anticipated.",
+   "downside": "Execution delays could postpone or reduce the expected revenue from the order.",
+   "watch": [
+    "Progress on delivering the Rs 258 crore order",
+    "Any additional order wins or contract announcements",
+    "Updates from the company on revenue guidance or execution timelines"
+   ],
+   "about": "ITI Ltd. is a telecommunications company listed in the Nifty 500.",
+   "basis": "ee09b8cf37df",
+   "items": 1,
+   "updated": "2026-12-02T15:30+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "WELCORP": {
    "summary": "Welspun Corp has signed several contracts with Saudi Aramco through its associate East Pipes Integrated Company and has reported a recent credit rating update.",
@@ -395,22 +411,6 @@
    "updated": "2026-12-01T15:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "SOLARINDS": {
-   "summary": "PulsEdge noted recent news about solar and clean energy policy decisions and business updates involving companies in the sector. The government is expected to announce a decision on imported solar cells, and various firms are making moves in clean energy projects.",
-   "why": "This news matters because policy changes on imports and new renewable projects can affect demand and growth in the solar sector.",
-   "upside": "Restricting imported solar cells could lead to higher demand for Indian-made products.",
-   "downside": "The government may continue allowing imports, which would remove the potential boost for local makers.",
-   "watch": [
-    "The government's final decision on imported solar cells",
-    "Updates on new clean energy projects and contracts",
-    "Company business announcements"
-   ],
-   "about": "",
-   "basis": "0c8a74dbadf4",
-   "items": 5,
-   "updated": "2026-12-01T16:00+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "PAYTM": {
    "summary": "Paytm shares fell about 5% after news of a promoter‑linked entity selling nearly 2% stake in a block deal. The sale is part of a larger trend of big investors offloading shares in the company.",
    "why": "Shareholders may see dilution and short‑term price pressure as large stakes are sold.",
@@ -491,6 +491,22 @@
    "updated": "2026-12-02T11:31+05:30",
    "model": "qwen/qwen3.8-27b"
   },
+  "SOLARINDS": {
+   "summary": "PulsEdge noted recent updates involving the solar and renewable energy sector, including an upcoming government decision on imported solar cells and business updates from industry participants. Solar Industries India Ltd. is part of the Nifty 500 index of India's largest listed companies.",
+   "why": "News affecting the broader solar and renewable energy sector can influence market sentiment and industry conditions for companies linked to the space.",
+   "upside": "If the government restricts imported solar cells, domestic makers could see higher demand for their products.",
+   "downside": "The government may continue allowing imports, which would remove the potential boost for local makers.",
+   "watch": [
+    "The government's final decision on imported solar cells",
+    "Further business updates from solar and energy companies",
+    "Overall sector demand trends"
+   ],
+   "about": "Solar Industries India Ltd. operates in the chemicals sector and is listed among India's 500 largest companies.",
+   "basis": "5ca9cfb64f25",
+   "items": 3,
+   "updated": "2026-12-02T15:30+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "CCL": {
    "summary": "CCL Products has raised its sales volume growth guidance for fiscal year 2027 to 15-20 percent, up from its earlier forecast of 10-15 percent. The company has also set a volume growth target of 15 percent for fiscal year 2028.",
    "why": "Higher sales expectations can impact the company's value, but investors must consider whether the current stock price already reflects this optimism.",
@@ -555,22 +571,6 @@
    "updated": "2026-12-02T12:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "URBANCO": {
-   "summary": "Urban Company Ltd. recently saw a shareholder sell shares worth Rs 122 crore in a large block deal. Meanwhile, news and regulatory updates have touched on different entities, including a waste management contract and RBI guidelines for urban co-operative banks.",
-   "why": "Large share sales by existing investors can increase the number of shares available to be traded, which sometimes affects market prices. Staying informed helps you understand what is moving the stock.",
-   "upside": "New orders and clearer rules in the broader sector could potentially support future growth and confidence.",
-   "downside": "Large share sales might create selling pressure, and new regulations could turn out to be stricter than expected.",
-   "watch": [
-    "Any further large block deals or share sales by major investors.",
-    "Updates on how new regulatory guidelines impact the sector.",
-    "Company announcements regarding future business orders."
-   ],
-   "about": "Urban Company Ltd. operates in the consumer services sector and is part of the Nifty 500 index.",
-   "basis": "7b3122aa148f",
-   "items": 3,
-   "updated": "2026-12-02T13:15+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "NYKAA": {
    "summary": "FSN E-Commerce Ventures Ltd (Nykaa) has completed the acquisition of an 82% stake in Simply Nam Beauty Private Limited. The deal expands Nykaa’s footprint into new beauty product segments, but integration could be challenging.",
    "why": "Shareholders care because the acquisition could drive long‑term growth, while execution risks may affect earnings.",
@@ -586,6 +586,22 @@
    "items": 2,
    "updated": "2026-12-02T14:45+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "URBANCO": {
+   "summary": "Ultratopcolux sold Urban Company shares worth Rs 122 crore in a block deal. Meanwhile, Urban Enviro Waste Management Limited secured a new business contract.",
+   "why": "Large share sales by existing investors can add selling pressure, while new contracts can boost future revenue and investor confidence.",
+   "upside": "New orders can boost future revenue and improve investor confidence in the company's growth.",
+   "downside": "Execution delays or the size of the order may not be material enough, and large share sales could add selling pressure.",
+   "watch": [
+    "Future business contract announcements",
+    "Further share sales by major holders",
+    "Overall stock price movement"
+   ],
+   "about": "",
+   "basis": "501a90e9a68d",
+   "items": 2,
+   "updated": "2026-12-02T15:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "TCS": {
    "summary": "Tata Consultancy Services Ltd. shares fell up to 2% as the wider Indian stock market dropped sharply. This decline happened because of general market weakness rather than a specific event at the company.",
@@ -936,22 +952,6 @@
    "updated": "2026-12-01T11:00+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "JAINREC": {
-   "summary": "Jain Resource Recycling Ltd. has announced that its wholly-owned subsidiary, Jain Green Technologies Private Limited, has started commercial production of busbar, which is a new type of electrical product. Meanwhile, its sector index, Metals, went up by 0.9% in the last session but dropped by 2.3% over five sessions.",
-   "why": "Starting a new product line can lead to more sales and profits in the future for current shareholders, but it also comes with risks.",
-   "upside": "Commercial production of the new electrical product could lead to future sales and profit growth.",
-   "downside": "The company faces execution risk in scaling up its new production.",
-   "watch": [
-    "Progress on scaling up production of the new busbar product",
-    "Performance of the Metals sector index",
-    "Future exchange announcements from the company"
-   ],
-   "about": "Jain Resource Recycling Ltd. operates in the Metals & Mining sector and is part of the Nifty 500 index of India's largest listed companies.",
-   "basis": "5b931fc70815",
-   "items": 1,
-   "updated": "2026-11-30T17:47+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "DABUR": {
    "summary": "Dabur India has announced several changes, including new directors and auditor, an acquisition agreement, a CEO change at its overseas subsidiary, and an amalgamation with Sesa Care Private Ltd. These moves are being closely watched for their impact on the company's growth and governance.",
    "why": "Board and leadership changes can affect how the company is run, while the acquisition and merger could alter future earnings and growth prospects.",
@@ -1032,22 +1032,6 @@
    "updated": "2026-12-01T15:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "CLEAN": {
-   "summary": "Gujarat Alkalies and Chemicals has signed a deal to buy a 26% stake in Clean Max Enviro Energy Solutions. This move is part of a plan to build a 138 MW wind and solar power project in Gujarat.",
-   "why": "This matters because it shows a major industry player is investing in the company's energy arm, which could lead to new income from power sales.",
-   "upside": "The project could create a steady new source of income from selling electricity.",
-   "downside": "There is a risk that the project may face delays or technical problems during construction.",
-   "watch": [
-    "Updates on the construction progress of the wind and solar plant.",
-    "Official announcements regarding the completion of the power project.",
-    "Any changes in the partnership structure between the two companies."
-   ],
-   "about": "",
-   "basis": "731e2e82168b",
-   "items": 2,
-   "updated": "2026-11-30T19:21+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
   "SHRIPISTON": {
    "summary": "SPR Auto Technologies has announced an agreement to acquire another company. This news came out while the broader auto sector index saw a slight decline in recent trading sessions.",
    "why": "Acquisitions can change a company's size and financial health, which directly affects the value of its shares. Investors need to understand if this deal adds value or creates financial pressure.",
@@ -1096,37 +1080,21 @@
    "updated": "2026-12-01T11:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "CLEANMAX": {
-   "summary": "Clean Max Enviro Energy Solutions Ltd. has entered into a share purchase agreement with Gujarat Alkalies and Chemicals Limited to set up a captive wind‑solar hybrid power project. The deal was announced in a recent NSE announcement. The company’s sector index, Energy, gained 1.6% in the last session and 0.5% over five sessions.",
-   "why": "The new hybrid project could provide long‑term income for the company, signalling investment in future growth. Shareholders may see benefits if the project is successfully executed.",
-   "upside": "Successful completion of the wind‑solar hybrid project could create long‑term revenue streams.",
-   "downside": "There is execution risk associated with building the hybrid project, which could delay or increase costs.",
-   "watch": [
-    "Execution progress of the wind‑solar hybrid project",
-    "Details of the share purchase agreement with Gujarat Alkalies and Chemicals",
-    "Performance of the Energy sector index"
-   ],
-   "about": "Clean Max Enviro Energy Solutions Ltd. is a power company.",
-   "basis": "d95650b44ce7",
-   "items": 1,
-   "updated": "2026-11-30T19:21+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "BANKINDIA": {
-   "summary": "Bank of India announced a credit rating update, while the broader financial sector saw its index fall 0.8% in the last session but rise 2.4% over five sessions. At the same time, Indian government bond movements and anticipation of the RBI’s policy decision are influencing borrowing costs for banks.",
-   "why": "A rating change can affect the bank’s cost of funds, and shifts in bond yields or RBI rates directly impact its lending profitability.",
-   "upside": "If the rating remains stable or improves, the bank could maintain lower funding costs.",
-   "downside": "A downgrade or higher interest rates from bond sell‑offs could raise funding costs and pressure earnings.",
+   "summary": "Bank of India recently announced a credit rating update, while broader financial markets reacted to bond market movements and a central bank policy meeting. Additionally, employee strikes at another banking institution and currency shifts have kept the financial sector in focus.",
+   "why": "For shareholders, credit rating changes and shifting interest rates can directly influence the bank's borrowing costs and overall profitability.",
+   "upside": "Unexpected policy shifts from the central bank or a quick resolution to banking sector disruptions could improve market sentiment.",
+   "downside": "A prolonged bank strike could temporarily disrupt operations and affect customer trust.",
    "watch": [
-    "RBI’s upcoming policy decision on rates",
-    "Any change in Bank of India’s credit rating",
-    "Trend in the Financials sector index and bond yields"
+    "Updates on the bank's credit rating",
+    "Upcoming decisions and announcements from the central bank",
+    "Broader bond market and interest rate trends"
    ],
-   "about": "Bank of India is a commercial bank offering a range of banking and financial services across India.",
-   "basis": "44280f81ace8",
-   "items": 12,
-   "updated": "2026-12-02T14:16+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "",
+   "basis": "cbe7addcc638",
+   "items": 11,
+   "updated": "2026-12-02T15:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "TMCV": {
    "summary": "Tata Motors reported commercial vehicle sales of 42,028 units in November, which was slightly below the estimated 42,300 units. The company also issued a press release with corporate updates, though the immediate strategic direction remains unclear.",
@@ -1143,22 +1111,6 @@
    "items": 4,
    "updated": "2026-12-02T08:30+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "ICICIBANK": {
-   "summary": "ICICI Bank’s stock showed a strong upward price pattern (White Marubozu) while the broader market fell, and the shares recently reached a 52‑week high.",
-   "why": "Shareholders may see short‑term price moves from the buying momentum, but the stock is also vulnerable to broader market declines.",
-   "upside": "If the buying pressure behind the White Marubozu pattern persists, the share price could rise further in the short term.",
-   "downside": "A shift in market sentiment or a continued market sell‑off could erase the recent gains.",
-   "watch": [
-    "Durability of the White Marubozu pattern",
-    "Overall Sensex/Nifty movement",
-    "Financials sector index trend"
-   ],
-   "about": "ICICI Bank Ltd. is a leading Indian bank that provides a range of financial services.",
-   "basis": "f364b8593159",
-   "items": 4,
-   "updated": "2026-12-02T11:46+05:30",
-   "model": "openai/gpt-oss-120b"
   },
   "GLENMARK": {
    "summary": "Glenmark Pharmaceuticals has received a rating upgrade from Crisil to AA+/Stable for its long‑term bank facilities, and its stock showed a bullish White Marubozu pattern on the chart. The healthcare sector index dipped slightly last session but has risen over the past five sessions.",
@@ -1224,21 +1176,21 @@
    "updated": "2026-12-01T13:15+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "NCC": {
-   "summary": "NCC Ltd. has secured a ₹448.32 crore contract for its buildings division in November 2026. The company has also been mentioned on several daily watchlists, though that alone is not a material event.",
-   "why": "The new contract adds work that could increase the company’s earnings, which matters to shareholders who want to see higher profits.",
-   "upside": "If the construction project is completed on time, it could boost NCC’s revenue and profit margins.",
-   "downside": "Delays or cost overruns during the project could hurt the company’s earnings.",
+  "ICICIBANK": {
+   "summary": "ICICI Bank recently showed a strong upward movement pattern on price charts, suggesting high buyer activity. At the same time, the stock acted as a top drag in a falling broader market.",
+   "why": "This matters because heavy selling in major companies can pull down the wider market, while strong chart patterns can attract short-term attention.",
+   "upside": "Buyers could remain active and drive further short-term price increases if positive momentum continues.",
+   "downside": "The stock could face continued pressure if overall market sentiment remains negative or if technical patterns fail.",
    "watch": [
-    "Progress reports on the November 2026 building contract",
-    "Any price reaction to the contract news",
-    "Further contract announcements or updates"
+    "Broader market direction and Sensex or Nifty movements",
+    "Whether the strong chart pattern leads to sustained buying",
+    "Sector performance for financial services"
    ],
-   "about": "NCC Ltd. is a construction company that builds buildings.",
-   "basis": "5f0211666aa7",
+   "about": "ICICI Bank Ltd. is a major financial services company and one of India's 50 largest listed companies.",
+   "basis": "076b1da1cf4a",
    "items": 3,
-   "updated": "2026-12-02T14:45+05:30",
-   "model": "openai/gpt-oss-20b"
+   "updated": "2026-12-02T15:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "INFY": {
    "summary": "Infosys Ltd. (INFY) is one of India's 50 largest listed companies in the IT sector. Recent headlines show a brokerage firm recommending it as a technical pick, and the stock was among those dragging the market down when the Sensex fell.",
@@ -1351,22 +1303,6 @@
    "updated": "2026-12-01T15:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "INDHOTEL": {
-   "summary": "Indian Hotels shares are rallying, up to 5% higher, and the company has announced a change in its top management team.",
-   "why": "Share price moves and new leadership can affect how the company performs and how shareholders see its future.",
-   "upside": "A new management team could bring fresh strategies that improve the company’s performance.",
-   "downside": "Uncertainty about the new leaders’ direction could lead to instability or mixed results.",
-   "watch": [
-    "The extent of the share rally and any further price movement",
-    "Details of the new management team and their plans",
-    "Any subsequent performance reports or earnings releases"
-   ],
-   "about": "",
-   "basis": "a3adfe8284f4",
-   "items": 2,
-   "updated": "2026-12-01T15:15+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "PERSISTENT": {
    "summary": "Persistent Systems has launched a new engineering program with Microsoft Foundry to speed up work. Its sector index has also seen recent gains in the market.",
    "why": "New technical services and partnerships can help the company win more business.",
@@ -1431,21 +1367,21 @@
    "updated": "2026-12-01T11:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "DIVISLAB": {
-   "summary": "Divi's Laboratories Ltd. (DIVISLAB) has reached a 52‑week high, riding a broader rally in the healthcare sector and the overall market. The stock was also named in a broker’s top‑three picks list, though this does not indicate a fundamental change.",
-   "why": "Share price strength may attract short‑term interest, but it is largely driven by market momentum rather than company fundamentals.",
-   "upside": "The recent 52‑week high suggests short‑term upside if the rally continues.",
-   "downside": "Momentum could reverse quickly, causing a pullback in price.",
+  "IOB": {
+   "summary": "Indian Overseas Bank is facing an upcoming employee strike. The bank has issued a notice to warn customers about this planned work stoppage.",
+   "why": "A strike can slow down routine branch banking services for a day or two and disrupt daily business flow. This may affect the bank's short-term operational efficiency and performance.",
+   "upside": "",
+   "downside": "Prolonged strikes can lead to a loss of customer trust and revenue.",
    "watch": [
-    "52‑week high status",
-    "overall market and healthcare sector rally",
-    "broker top‑pick recommendation"
+    "Updates on the employee strike notice",
+    "Branch service availability during the strike",
+    "Short-term operational performance"
    ],
-   "about": "",
-   "basis": "2baa447e5e71",
+   "about": "Indian Overseas Bank is a public sector bank that operates in the financial services sector.",
+   "basis": "b49f5264abdc",
    "items": 2,
-   "updated": "2026-12-01T11:45+05:30",
-   "model": "openai/gpt-oss-20b"
+   "updated": "2026-12-02T15:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "GRASIM": {
    "summary": "Grasim Industries recently bought shares in a large block deal, while Aditya Birla Capital sold a portion of its holdings. This transaction involved a value of ₹799 crore and took place over the last few days.",
@@ -1493,6 +1429,21 @@
    "basis": "bd3d4fa219bd",
    "items": 2,
    "updated": "2026-12-01T12:00+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "NCC": {
+   "summary": "NCC Ltd. is a construction company listed on the Nifty 500. Recently, a senior official at the company has stepped down from their role, and the stock has also been featured on market watchlists.",
+   "why": "Leadership changes can sometimes affect how a company is run, and being watched by the market means investors are paying attention to its price movement.",
+   "upside": "",
+   "downside": "There is a potential for short-term volatility if the recent resignation is linked to a dispute or regulatory issue.",
+   "watch": [
+    "Any further news regarding the leadership resignation",
+    "How the stock price reacts following its watchlist mentions"
+   ],
+   "about": "NCC Ltd. is a construction company.",
+   "basis": "d8af161e2281",
+   "items": 3,
+   "updated": "2026-12-02T15:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "REDINGTON": {
