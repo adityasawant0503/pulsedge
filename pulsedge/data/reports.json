@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-02T15:45+05:30",
+ "updated": "2026-12-02T16:00+05:30",
  "nifty50": {
   "updated": "2026-12-02",
   "symbols": [
@@ -123,6 +123,22 @@
    "updated": "2026-12-01T13:46+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "ITI": {
+   "summary": "ITI Ltd. recently secured a major business order worth nearly 285 crore rupees from a power transmission corporation. This large contract adds to the company's workload in the telecommunication sector.",
+   "why": "Winning big contracts is important because it can boost future revenue and earnings for the company.",
+   "upside": "Securing large orders can improve investor confidence in the company's growth potential.",
+   "downside": "Delays in executing the order could defer or impact the expected revenue realization.",
+   "watch": [
+    "Progress on executing the KPTCL order",
+    "Updates on future business contracts",
+    "Company revenue reports"
+   ],
+   "about": "ITI Ltd. is a telecommunication company included in the Nifty 500 index of India's largest listed companies.",
+   "basis": "966b60d5fe3f",
+   "items": 3,
+   "updated": "2026-12-02T16:00+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "MAXHEALTH": {
    "summary": "Max Healthcare Institute is expanding its capacity by planning new hospitals in Kanpur and Bangalore. The hospital chain is investing heavily to build these facilities and add hundreds of new beds.",
    "why": "Adding more beds helps the company reach more patients and grow its business over time. However, building new infrastructure requires a lot of money and carries the risk of delays.",
@@ -138,22 +154,6 @@
    "items": 3,
    "updated": "2026-12-01T13:00+05:30",
    "model": "gemini-flash-lite-latest"
-  },
-  "ITI": {
-   "summary": "ITI Ltd. secured a major order worth nearly 285 crore rupees from a power transmission corporation and earlier won another order of over 258 crore rupees. The wins are expected to lift future revenue potential.",
-   "why": "Large contracts can boost earnings and may improve investor confidence in the company’s growth prospects.",
-   "upside": "On‑time execution of the new orders could translate into a significant revenue uplift.",
-   "downside": "Delays in executing the contracts could push back revenue recognition and affect earnings.",
-   "watch": [
-    "Progress on the 285 crore order execution",
-    "Updates on revenue recognition from the new contracts",
-    "Any additional order wins or cancellations"
-   ],
-   "about": "ITI Ltd. is a telecommunications company.",
-   "basis": "5a7ee53172c0",
-   "items": 2,
-   "updated": "2026-12-02T15:45+05:30",
-   "model": "openai/gpt-oss-120b"
   },
   "ADANIENSOL": {
    "summary": "Adani Energy Solutions signed a massive supply agreement with Diamond Power Infrastructure for conductors worth over two thousand crore rupees. This agreement pushes the total outstanding orders for its partner to a very high level.",
@@ -283,6 +283,22 @@
    "updated": "2026-12-02T14:00+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "INDIGO": {
+   "summary": "InterGlobe Aviation shares fell about 3% as the market dropped, with the airline’s domestic traffic showing a 6.4% decline in Q3FY27 so far.",
+   "why": "Shareholders see the price move because the market slump and weaker passenger volumes can affect the company’s earnings.",
+   "upside": "",
+   "downside": "Lower domestic traffic and continued market weakness could keep the share price under pressure.",
+   "watch": [
+    "Overall market trend (Sensex and Nifty levels)",
+    "Domestic air traffic figures for Q3FY27 and beyond",
+    "Any airline‑specific operational or regulatory updates"
+   ],
+   "about": "InterGlobe Aviation Ltd. operates as an airline.",
+   "basis": "55429631c894",
+   "items": 6,
+   "updated": "2026-12-02T16:00+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "BPCL": {
    "summary": "BPCL’s stock fell after crude oil prices rose above $96, raising its input costs. The company also announced a management change, a huge new refinery project, and regulators are probing reports of a possible stake sale in its Andhra refinery.",
    "why": "Higher crude prices can squeeze profit margins, while the big refinery spend may increase debt and affect cash flow. A stake sale could reshape the company’s earnings profile.",
@@ -297,22 +313,6 @@
    "basis": "b5b1d6c7032b",
    "items": 5,
    "updated": "2026-12-02T14:45+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
-  "INDIGO": {
-   "summary": "InterGlobe Aviation's shares are under pressure as the broader market fell sharply, with the Sensex plunging and the stock among the top losers. Domestic passenger traffic has declined 6.4% in Q3FY27 so far, indicating weaker demand.",
-   "why": "Lower passenger volumes can hurt the airline's revenue, and a market sell‑off can pull the stock down further.",
-   "upside": "If domestic traffic rebounds or overall market sentiment improves, the stock could recover.",
-   "downside": "Continued weak traffic or a prolonged market downturn could keep pressure on the share price.",
-   "watch": [
-    "Domestic passenger traffic trends in the coming months",
-    "Broad market moves such as Sensex/Nifty performance",
-    "Any airline‑specific updates on capacity or cost measures"
-   ],
-   "about": "InterGlobe Aviation runs IndiGo, India's largest low‑cost airline.",
-   "basis": "54596fb951c4",
-   "items": 5,
-   "updated": "2026-12-02T12:15+05:30",
    "model": "openai/gpt-oss-120b"
   },
   "TECHM": {
@@ -380,19 +380,19 @@
    "model": "openai/gpt-oss-20b"
   },
   "OIL": {
-   "summary": "Oil India shares are reacting to recent rises in global oil prices. Higher prices could lift earnings but also bring higher input costs.",
-   "why": "Shareholders may see their holdings affected by oil price swings and currency movements that influence the company's profitability.",
+   "summary": "Oil India Ltd. (OIL) is a listed company in the Oil Gas & Consumable Fuels sector. Recent news highlights rising oil prices, which could benefit the company. The sector index has dipped slightly in the last session but gained over five sessions.",
+   "why": "Higher oil prices could improve the company's earnings, but the effect depends on its cost structure.",
    "upside": "Higher oil prices could improve earnings.",
-   "downside": "Falling oil prices or higher input costs could hurt earnings.",
+   "downside": "Falling oil prices could reverse gains.",
    "watch": [
-    "Oil price trend (Brent, US crude)",
-    "Currency movement (rupee, dollar purchases rule)",
-    "RBI policy on oil PSU dollar buying"
+    "Brent crude price movements",
+    "US crude futures",
+    "Middle East supply disruptions and demand rebound"
    ],
-   "about": "Oil India Ltd. is an Indian oil company.",
-   "basis": "38db59623c66",
-   "items": 17,
-   "updated": "2026-12-02T13:46+05:30",
+   "about": "",
+   "basis": "381e097260d0",
+   "items": 18,
+   "updated": "2026-12-02T16:00+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "M&M": {
@@ -571,6 +571,22 @@
    "updated": "2026-12-02T12:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "IDEA": {
+   "summary": "Vodafone Idea recently received an upgrade from a major brokerage expecting better network investments and higher mobile service rates. At the same time, a partner company secured a new work order from a major telecom service provider.",
+   "why": "This matters because broker upgrades and new business orders can shift investor interest, but the company still needs to prove itself on debt and subscriber growth.",
+   "upside": "Better network investments and higher mobile service rates could improve the company's financial standing.",
+   "downside": "New contract sizes may not be large enough to significantly boost revenue, and broker reports can cause short-term volatility.",
+   "watch": [
+    "Whether the new partner work order is large enough to boost revenue",
+    "Progress on debt reduction and subscriber growth",
+    "Actual delivery on network investments and mobile rate hikes"
+   ],
+   "about": "Vodafone Idea Ltd. is a telecommunication company included in India's Nifty 500 index.",
+   "basis": "664f0f74bc5b",
+   "items": 2,
+   "updated": "2026-12-02T16:00+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "NYKAA": {
    "summary": "FSN E-Commerce Ventures Ltd (Nykaa) has completed the acquisition of an 82% stake in Simply Nam Beauty Private Limited. The deal expands Nykaa’s footprint into new beauty product segments, but integration could be challenging.",
    "why": "Shareholders care because the acquisition could drive long‑term growth, while execution risks may affect earnings.",
@@ -649,22 +665,6 @@
    "items": 2,
    "updated": "2026-12-01T10:30+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "IDEA": {
-   "summary": "Vodafone Idea recently received an upgrade from a major brokerage due to expectations of better network investments and higher mobile service rates. The telecommunication company is part of the Nifty 500 index.",
-   "why": "Broker upgrades can attract new buyers and cause short-term stock price swings.",
-   "upside": "Better network investments and higher mobile service rates could improve the company's business.",
-   "downside": "Broker reports can sometimes trigger short-term volatility without lasting fundamental change.",
-   "watch": [
-    "Whether the company delivers on debt reduction",
-    "Subscriber growth numbers",
-    "Actual network investments and rate changes"
-   ],
-   "about": "Vodafone Idea Ltd. is a telecommunication company operating in India.",
-   "basis": "a9c71bc31b03",
-   "items": 1,
-   "updated": "2026-12-02T12:45+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "BOSCHLTD": {
    "summary": "Bosch announced a stock split and bonus issue alongside strong sales growth, but profit margins remain under pressure and there is a risk of profit booking after recent price surges.",
@@ -825,6 +825,22 @@
    "updated": "2026-12-01T10:45+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "MOTHERSON": {
+   "summary": "PulsEdge flagged that Samvardhana Motherson International Limited announced the sale of a business unit or subsidiary. At the same time, its wider auto sector index dropped in recent trading sessions.",
+   "why": "Selling a part of the business can change the company's income and focus. This directly affects its overall value for people who own its shares.",
+   "upside": "",
+   "downside": "The company faces a potential loss of revenue from the sold unit.",
+   "watch": [
+    "Details about the business unit or subsidiary being sold",
+    "Updates on the company's income and focus after the sale",
+    "Overall movement of the auto sector index"
+   ],
+   "about": "Samvardhana Motherson International Ltd. is a company in the automobile and auto components sector.",
+   "basis": "ab803a84efcc",
+   "items": 2,
+   "updated": "2026-12-02T16:00+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "COFORGE": {
    "summary": "Coforge has launched a new AI‑agent development platform powered by Nuuron. An analyst from Kotak Neo has recommended buying the stock. The IT sector index moved slightly down in the last session but up over five sessions.",
    "why": "The launch could boost sales if customers adopt the platform, and the analyst recommendation may influence investor sentiment.",
@@ -953,20 +969,20 @@
    "model": "qwen/qwen3.8-27b"
   },
   "BSE": {
-   "summary": "BSE Ltd. disclosed its ESG rating and is noted as a major listed company in the Nifty 50. The broader financial sector index fell 0.8% in the last session but rose 2.4% over the past five sessions.",
-   "why": "The ESG rating may influence investor sentiment, especially for those focused on sustainability.",
-   "upside": "A strong ESG rating could draw more ESG‑focused investors to the stock.",
-   "downside": "If the ESG rating is later downgraded, it could hurt investor confidence.",
+   "summary": "PulsEdge noted that BSE shares recently dropped about 3% alongside a wider market decline. The company also secured listing approval for a 150 crore NCD issue by Pace Digitek and disclosed its ESG rating.",
+   "why": "This matters to shareholders because market-wide selling can put short-term pressure on the share price, while routine business disclosures and approvals shape the company's ongoing updates.",
+   "upside": "Securing listing approvals for corporate debt issues shows ongoing business activity on the exchange.",
+   "downside": "Further market weakness could push the share price lower.",
    "watch": [
-    "Any change to BSE’s ESG rating",
-    "Impact of Pace Digitek’s ₹150 crore NCD listing on BSE’s trading activity",
-    "Trend of the Financials sector index"
+    "Overall market direction and Sensex movements",
+    "Future updates on ESG ratings",
+    "New listings and debt issue approvals on the exchange"
    ],
-   "about": "BSE Ltd. operates India’s oldest stock exchange, providing trading, clearing and market data services.",
-   "basis": "429491e2bea6",
-   "items": 5,
-   "updated": "2026-12-02T15:45+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "BSE Ltd. is one of India's 50 largest listed companies operating in the financial services sector.",
+   "basis": "f8534139f5bd",
+   "items": 6,
+   "updated": "2026-12-02T16:00+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "DABUR": {
    "summary": "Dabur India has announced several changes, including new directors and auditor, an acquisition agreement, a CEO change at its overseas subsidiary, and an amalgamation with Sesa Care Private Ltd. These moves are being closely watched for their impact on the company's growth and governance.",
@@ -999,22 +1015,6 @@
    "items": 4,
    "updated": "2026-12-02T12:30+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "MARICO": {
-   "summary": "Marico said it is targeting double‑digit EBITDA margins in FY27 and expects stronger rural demand and higher volumes next year. It also announced an allotment of new securities, which could increase the share count. The FMCG sector index was flat today but up 2.7% over the last five sessions.",
-   "why": "Higher margins and rural sales growth could boost profits, while the securities issue may dilute existing shareholders.",
-   "upside": "If Marico meets its margin and volume targets, profitability could improve.",
-   "downside": "The new securities allotment could dilute current holdings and put pressure on the share price.",
-   "watch": [
-    "Progress on FY27 double‑digit margin target",
-    "Rural demand and volume trends in FY27",
-    "Details and size of the securities allotment"
-   ],
-   "about": "Marico is a fast moving consumer goods (FMCG) company in India.",
-   "basis": "85162ec50a6c",
-   "items": 3,
-   "updated": "2026-12-02T10:15+05:30",
-   "model": "openai/gpt-oss-120b"
   },
   "GROWW": {
    "summary": "Billionbrains Garage Ventures Ltd., known as Groww, saw its share price rise about 42% in 2026 and close near ₹224.44. The company also overtook Zerodha in NSE F&O (Futures and Options, a type of advanced trading) trader count.",
@@ -1111,6 +1111,22 @@
    "items": 4,
    "updated": "2026-12-02T08:30+05:30",
    "model": "qwen/qwen3.8-27b"
+  },
+  "LTTS": {
+   "summary": "L&T Technology Services has unveiled a new digital twin platform for multiple organs, powered by NVIDIA. This platform integrates medical scans and data to help with advanced clinical planning.",
+   "why": "New product rollouts can help the company attract clients and boost revenues if they gain good market traction. However, launching a new product does not guarantee immediate revenue.",
+   "upside": "Successful market adoption of the new platform could help the company win more business in the future.",
+   "downside": "There is execution risk involved in these new multi-organ solutions.",
+   "watch": [
+    "Client adoption of the new platform",
+    "Updates on revenue from the NVIDIA-powered technology",
+    "Movement in the broader IT sector index"
+   ],
+   "about": "L&T Technology Services is an engineering services company part of India's Nifty 500 index.",
+   "basis": "1d98b9a376cc",
+   "items": 3,
+   "updated": "2026-12-02T16:00+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "GLENMARK": {
    "summary": "Glenmark Pharmaceuticals has received a rating upgrade from Crisil to AA+/Stable for its long‑term bank facilities, and its stock showed a bullish White Marubozu pattern on the chart. The healthcare sector index dipped slightly last session but has risen over the past five sessions.",
@@ -1240,6 +1256,22 @@
    "updated": "2026-12-02T10:46+05:30",
    "model": "qwen/qwen3.8-27b"
   },
+  "MARICO": {
+   "summary": "Marico reports that demand in rural areas is strong and expects to sell more products in the next fiscal year. The company also aims to achieve double-digit EBITDA margins, which means improving its profit margins significantly.",
+   "why": "This matters because higher margins and strong village sales mean the business is healthy and making more profit per product sold.",
+   "upside": "If rural demand and company targets hold up, sales and profitability could increase in FY27.",
+   "downside": "Rural demand can be unpredictable due to weather or crop cycles, and the profit targets are set for next year rather than immediately.",
+   "watch": [
+    "Rural sales performance",
+    "Progress toward the FY27 profit margin target",
+    "Changes in product sales volume"
+   ],
+   "about": "Marico Ltd. is a fast-moving consumer goods company included in the Nifty 500 index.",
+   "basis": "bb35373fc51f",
+   "items": 2,
+   "updated": "2026-12-02T16:00+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "FIRSTCRY": {
    "summary": "FirstCry is a major backer of Swara Baby, a company launching a public offering in the baby hygiene market. Recent reports highlight that Swara Baby has strong growth but shrinking profit margins.",
    "why": "As a key investor, FirstCry's stock value may be influenced by how well Swara Baby performs in its public offering.",
@@ -1271,22 +1303,6 @@
    "items": 2,
    "updated": "2026-12-02T08:30+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "ABCAPITAL": {
-   "summary": "Aditya Birla Capital recently saw a large block deal where a promoter group sold shares, alongside a divestment of Global Depositary Receipts (GDRs). These large transactions are drawing attention to the company's stock.",
-   "why": "Big share sales by promoters can change how much of the company they own and might impact how other investors feel about the stock.",
-   "upside": "",
-   "downside": "The recent share sales and divestments could put downward pressure on the stock price or negatively affect investor sentiment.",
-   "watch": [
-    "Any further block deals or large share transactions",
-    "Updates on the promoter group's GDR divestment",
-    "Overall movement in the financial services sector"
-   ],
-   "about": "Aditya Birla Capital Ltd. is a financial services company included in the Nifty 500 index.",
-   "basis": "56dd5fd74575",
-   "items": 2,
-   "updated": "2026-12-02T13:30+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "SAILIFE": {
    "summary": "Sai Life Sciences Limited recently updated the stock exchange about the status of its production operations. The company has announced the commencement of commercial production for selling products to customers.",
@@ -1413,22 +1429,6 @@
    "basis": "042624abaf8b",
    "items": 2,
    "updated": "2026-12-01T15:46+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "CGPOWER": {
-   "summary": "CG Power and Industrial Solutions Ltd. has recently announced a change in its management team along with the resignation of a key director or manager. These updates point to shifting leadership at the capital goods company.",
-   "why": "Management changes can alter the company's strategic direction and affect its performance over time. Shareholders may face uncertainty while new leaders settle in.",
-   "upside": "",
-   "downside": "The company could face operational disruption during the leadership transition and a potential loss of strategic oversight.",
-   "watch": [
-    "Further announcements regarding the new management team",
-    "Updates on who will replace the resigned director or manager",
-    "Any signs of operational disruption during the transition"
-   ],
-   "about": "CG Power and Industrial Solutions Ltd. operates in the capital goods sector and is among India's 500 largest listed companies.",
-   "basis": "bd3d4fa219bd",
-   "items": 2,
-   "updated": "2026-12-01T12:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "NCC": {
