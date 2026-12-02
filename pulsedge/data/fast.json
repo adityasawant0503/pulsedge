@@ -1,7 +1,78 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T12:59:58+05:30",
+ "updated": "2026-12-02T13:00:28+05:30",
  "items": [
+  {
+   "id": "3ebd91f3f01b17bd",
+   "time": "2026-12-02T12:58:58+05:30",
+   "headline": "Cartrade Tech Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_19458_WebXMLFile_20261202_125857491.xml",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Corporate Action",
+   "action": "",
+   "reason": [
+    "Routine securities allotment filing."
+   ],
+   "risks": [],
+   "plain": "The company has issued new securities as part of its capital alteration process.",
+   "why": "Routine capital changes usually have a neutral immediate impact on day-to-day share prices.",
+   "check": "",
+   "original": "CarTrade Tech Limited has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
+   "latency": 90.7,
+   "lane": "fast"
+  },
+  {
+   "id": "6dc1508a3b79513a",
+   "time": "2026-12-02T12:57:59+05:30",
+   "headline": "Urban Enviro Waste Management Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_PARA_B_21662_WebXMLFile_20261202_125758017.xml",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "URBANCO",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 60,
+   "confidence": 70,
+   "category": "Order Win",
+   "action": "Watch for follow-through in trading volume over the next few sessions.",
+   "reason": [
+    "New order win indicates business growth.",
+    "Positive sentiment for small-cap stock."
+   ],
+   "risks": [
+    "Execution delays or size of the order may not be material enough."
+   ],
+   "plain": "The waste management company has successfully secured a new business contract.",
+   "why": "New orders can boost future revenue and improve investor confidence in the company's growth.",
+   "check": "Look at the company's announcements for details on the size and timeline of the order.",
+   "original": "URBAN ENVIRO WASTE MANAGEMENT LIMITED has informed the Exchange about Bagging/Receiving of orders/contracts (Sub-para 4-Para B) |SUBJECT: Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
+   "latency": 149.7,
+   "lane": "fast",
+   "quotes": {
+    "URBANCO": {
+     "px": 186.36,
+     "prev": 182.58,
+     "move": 2.07,
+     "at": "2026-12-02T13:00:28+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "3ac02d13e6adb6b6",
    "time": "2026-12-02T12:56:08+05:30",
@@ -2438,78 +2509,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "bcd7c7c9ac83bf79",
-   "time": "2026-12-02T11:12:03+05:30",
-   "headline": "UCO Bank",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/UCOBANK_02122026111155_NSEBSESTRIKE.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "UCOBANK",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Banking"
-   ],
-   "impact": 40,
-   "confidence": 60,
-   "category": "company",
-   "action": "Watch for updates on strike resolution and any impact on earnings",
-   "reason": [
-    "Potential disruption to banking operations",
-    "Union action may affect profitability"
-   ],
-   "risks": [
-    "Strike could be prolonged",
-    "Management may quickly resolve dispute"
-   ],
-   "plain": "UCO Bank announced a possible strike by employee unions.",
-   "why": "A strike could disrupt banking services and hurt earnings, so shareholders should stay alert.",
-   "check": "Look for updates on the strike's progress and any management statements.",
-   "original": "UCO Bank has informed the Exchange regarding 'Notice of Strike by AIBEA, BEFI and AIBOA'. |SUBJECT: Updates",
-   "latency": 213.8,
-   "lane": "fast",
-   "quotes": {
-    "UCOBANK": {
-     "px": 24.71,
-     "prev": 24.74,
-     "move": -0.12,
-     "at": "2026-12-02T11:15:36+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "bf747c5a760b4b19",
-   "time": "2026-12-02T11:11:38+05:30",
-   "headline": "JSW Steel Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/jessydenny_02122026111126_stock_exchange_-anaylst_meeting.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "regulatory",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "The company announced an upcoming analyst and institutional investor meeting.",
-   "why": "It’s a routine notice that doesn’t affect the company’s fundamentals or share price.",
-   "check": "",
-   "original": "JSW Steel Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "latency": 50.8,
-   "lane": "fast"
   }
  ]
 }
