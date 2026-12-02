@@ -1,7 +1,54 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T11:03:28+05:30",
+ "updated": "2026-12-02T11:07:57+05:30",
  "items": [
+  {
+   "id": "856d2ac9154fb85a",
+   "time": "2026-12-02T11:07:17+05:30",
+   "headline": "ADANI ENTERPRISES: GQG STAKE IN CO DROPS TO 3.35% FROM 3.54% EARLIER",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/10554",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "ADANIENT",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Conglomerate"
+   ],
+   "impact": 20,
+   "confidence": 40,
+   "category": "Shareholding",
+   "action": "Monitor for any immediate selling pressure in the opening minutes.",
+   "reason": [
+    "Foreign institutional investor reduced stake slightly.",
+    "Small reduction may signal mild negative sentiment."
+   ],
+   "risks": [
+    "Reduction is minor and may not impact price significantly.",
+    "Could be part of routine portfolio rebalancing."
+   ],
+   "plain": "A major foreign investor slightly reduced their ownership in the company.",
+   "why": "A small drop in ownership might make some traders cautious, but it is not a major change.",
+   "check": "Check if the stock price reacts in the first hour of trading.",
+   "original": "ADANI ENTERPRISES: GQG STAKE IN CO DROPS TO 3.35% FROM 3.54% EARLIER",
+   "latency": 40.4,
+   "lane": "fast",
+   "quotes": {
+    "ADANIENT": {
+     "px": 2597.2,
+     "prev": 2618.0,
+     "move": -0.79,
+     "at": "2026-12-02T11:07:57+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "e71a8d9e3c64c929",
    "time": "2026-12-02T11:01:52+05:30",
@@ -2577,33 +2624,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "EMCURE PHARMACEUTICALS: CO PROMOTER GROUP TO SELL UP TO 54.36 LAKH SHARES (2.87% STAKE) FROM DEC 2-18 TO ACHIEVE MINIMUM PUBLIC SHAREHOLDING REQUIREMENT; PROMOTER STAKE TO DECLINE FROM 77.82% TO 74.95%",
    "latency": 87.0,
-   "lane": "fast"
-  },
-  {
-   "id": "89f8f9c5ab66e54c",
-   "time": "2026-12-01T15:50:58+05:30",
-   "headline": "Dhara Rail Projects Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/DHARA_01122026154854_NSE_Transcript_Intimation.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Dhara Rail Projects Limited has informed the Exchange about Transcript of Earning call dated 27th November, 2026 |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "latency": 106.0,
    "lane": "fast"
   }
  ]
