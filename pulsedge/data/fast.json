@@ -1,7 +1,54 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T11:12:28+05:30",
+ "updated": "2026-12-02T11:15:36+05:30",
  "items": [
+  {
+   "id": "bcd7c7c9ac83bf79",
+   "time": "2026-12-02T11:12:03+05:30",
+   "headline": "UCO Bank",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/UCOBANK_02122026111155_NSEBSESTRIKE.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "UCOBANK",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 40,
+   "confidence": 60,
+   "category": "company",
+   "action": "Watch for updates on strike resolution and any impact on earnings",
+   "reason": [
+    "Potential disruption to banking operations",
+    "Union action may affect profitability"
+   ],
+   "risks": [
+    "Strike could be prolonged",
+    "Management may quickly resolve dispute"
+   ],
+   "plain": "UCO Bank announced a possible strike by employee unions.",
+   "why": "A strike could disrupt banking services and hurt earnings, so shareholders should stay alert.",
+   "check": "Look for updates on the strike's progress and any management statements.",
+   "original": "UCO Bank has informed the Exchange regarding 'Notice of Strike by AIBEA, BEFI and AIBOA'. |SUBJECT: Updates",
+   "latency": 213.8,
+   "lane": "fast",
+   "quotes": {
+    "UCOBANK": {
+     "px": 24.71,
+     "prev": 24.74,
+     "move": -0.12,
+     "at": "2026-12-02T11:15:36+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "bf747c5a760b4b19",
    "time": "2026-12-02T11:11:38+05:30",
@@ -2625,34 +2672,6 @@
    "check": "",
    "original": "Nahar Capital and Financial Services Limited has informed the Exchange regarding 'DEMAT REPORT FOR THE MONTH OF NOVEMBER 2026'. |SUBJECT: Updates",
    "latency": 79.1,
-   "lane": "fast"
-  },
-  {
-   "id": "1113ec44e163a246",
-   "time": "2026-12-01T15:56:21+05:30",
-   "headline": "SUNDARAM HOME FINANCE LIMITED",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/content/debt/WDM/GSUNDARARAJAN_01122026155550_01122026.pdf",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 90,
-   "category": "Corporate Action",
-   "action": "",
-   "reason": [
-    "Routine record date update for an unlisted subsidiary or related entity.",
-    "No direct impact on listed equities."
-   ],
-   "risks": [],
-   "plain": "A home finance company announced a record date for a corporate action.",
-   "why": "This notice is a routine administrative update and does not affect the stock prices of listed companies.",
-   "check": "",
-   "original": "Record Date Updates |SUBJECT: Record Date Updates",
-   "latency": 113.8,
    "lane": "fast"
   }
  ]
