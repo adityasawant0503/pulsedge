@@ -1,7 +1,79 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T13:00:58+05:30",
+ "updated": "2026-12-02T13:03:58+05:30",
  "items": [
+  {
+   "id": "f0d4cf139616f3dd",
+   "time": "2026-12-02T13:03:29+05:30",
+   "headline": "Mercury Ev-Tech Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/MERCURYEV_02122026130309_Mercury_Disclosure.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 90,
+   "category": "Corporate Actions",
+   "action": "",
+   "reason": [
+    "Routine insider trading disclosure with no immediate price impact."
+   ],
+   "risks": [],
+   "plain": "A company insider shared a routine ownership update as required by market rules.",
+   "why": "This is standard administrative paperwork that does not change the company's business value or earnings.",
+   "check": "",
+   "original": "Mercury Ev-Tech Limited has informed the Exchange regarding 'Disclosure under Regulation 7(2)(a) of SEBI (Prohibition of Insider Trading) Regulations, 2015'. |SUBJECT: Updates",
+   "latency": 29.6,
+   "lane": "fast"
+  },
+  {
+   "id": "38b8c18011d5fe79",
+   "time": "2026-12-02T13:01:40+05:30",
+   "headline": "Fortis 01 2026",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/content/debt/WDM/Fortis2026_02122026130130_FORTIES_NSE_RECORD_DATE.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "FORTIS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Healthcare"
+   ],
+   "impact": 40,
+   "confidence": 80,
+   "category": "Corporate Actions",
+   "action": "Watch for stock price adjustment around the record date.",
+   "reason": [
+    "Record date updates are important for corporate actions like dividends or interest payments."
+   ],
+   "risks": [
+    "Share price often adjusts automatically on the ex-date."
+   ],
+   "plain": "The company announced a record date to determine which shareholders qualify for a corporate action.",
+   "why": "Investors need to hold the shares by this date to be eligible for the upcoming corporate benefit.",
+   "check": "Check the official calendar for the exact ex-date and payment details.",
+   "original": "Record Date Updates |SUBJECT: Record Date Updates",
+   "latency": 138.6,
+   "lane": "fast",
+   "quotes": {
+    "FORTIS": {
+     "px": 804.5,
+     "prev": 825.2,
+     "move": -2.51,
+     "at": "2026-12-02T13:03:58+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "3ebd91f3f01b17bd",
    "time": "2026-12-02T12:58:58+05:30",
@@ -2429,86 +2501,6 @@
    "original": "L&T: CO WINS MAJOR CONTRACT VALUED BETWEEN 50B TO 100B RUPEES",
    "latency": 35.8,
    "lane": "fast"
-  },
-  {
-   "id": "b3deea90a553a787",
-   "time": "2026-12-02T11:20:42+05:30",
-   "headline": "This multibagger small-cap stock rallies 12% today on heavy volumes; soars over 300% in 5 years. Do you own?",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/this-multibagger-small-cap-stock-rallies-12-today-on-heavy-volumes-soars-over-300-in-5-years-do-you-own-11796189869688.html",
-   "section": "news",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [],
-   "sectors": [
-    "Electricals"
-   ],
-   "impact": 30,
-   "confidence": 40,
-   "category": "stock",
-   "action": "Watch for follow‑through above today’s high",
-   "reason": [
-    "Strong buying pressure observed",
-    "No clear catalyst beyond volume"
-   ],
-   "risks": [
-    "Could be a short‑term speculative bounce",
-    "Volume may fade quickly"
-   ],
-   "plain": "Techno Electric shares jumped over 12% on heavy trading volume.",
-   "why": "Price moved sharply without clear news, so it may be a short‑term trade.",
-   "check": "Look at the next day’s volume and price action for confirmation.",
-   "original": "Techno Electric shares surged as much as 12.3% on heavy trading, with more than 62 lakh shares changing hands. Investor interest followed a 52% rise in quarterly net profit, a 31% increase in revenue and an order book of about ₹1.01 lakh crore.",
-   "latency": 78.2,
-   "lane": "fast"
-  },
-  {
-   "id": "7dd48474bf659b52",
-   "time": "2026-12-02T11:16:45+05:30",
-   "headline": "MTAR Technologies share price surges 33% in one week; here's why",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/mtar-technologies-share-price-surges-33-in-1-week-here-s-why-126120200281_1.html",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "MTARTECH",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Technology"
-   ],
-   "impact": 50,
-   "confidence": 40,
-   "category": "stock",
-   "action": "Watch for an official announcement from MTAR or its partners",
-   "reason": [
-    "Stock rose on unverified deal rumors",
-    "Confirmation needed"
-   ],
-   "risks": [
-    "Deal may not materialise",
-    "Price could fall on disappointment"
-   ],
-   "plain": "MTAR Technologies' shares jumped about a third after rumors of a SpaceX‑Bloom Energy partnership.",
-   "why": "If the partnership is real it could boost the company, but it’s unconfirmed and the rally may reverse.",
-   "check": "Check for a press release from MTAR or the mentioned partners.",
-   "original": "In the past two trading days, MTAR's stock price surged 28% amid reports of SpaceX-Bloom Energy deal.",
-   "latency": 315.2,
-   "lane": "fast",
-   "quotes": {
-    "MTARTECH": {
-     "px": 7394.0,
-     "prev": 7047.5,
-     "move": 4.92,
-     "at": "2026-12-02T11:22:00+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
