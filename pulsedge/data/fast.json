@@ -1,7 +1,54 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T09:47:30+05:30",
+ "updated": "2026-12-02T09:49:56+05:30",
  "items": [
+  {
+   "id": "b0288a2207ac4be2",
+   "time": "2026-12-02T09:46:45+05:30",
+   "headline": "APL Apollo share price jumps 5%, Tata Steel down 1% as deal revised: Should you buy the stocks to buy after the U-turn?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/apl-apollo-share-price-jumps-5-tata-steel-down-1-as-deal-revised-should-you-buy-the-stocks-to-buy-after-the-uturn-11796184348367.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "TATASTEEL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Metals"
+   ],
+   "impact": 60,
+   "confidence": 70,
+   "category": "M&A Update",
+   "action": "Monitor Tata Steel for stabilization as the deal revision removes immediate capital outflow pressure.",
+   "reason": [
+    "Scrapping the acquisition reduces Tata Steel's immediate financial burden and regulatory risk.",
+    "The news is a U-turn from a previously announced deal, creating short-term volatility but potentially positive for Tata Steel's balance sheet."
+   ],
+   "risks": [
+    "Market may view the cancellation as a sign of strategic indecision.",
+    "APL Apollo's stock movement is not directly actionable here as it is not in the candidate list."
+   ],
+   "plain": "Tata Steel canceled its plan to buy a smaller steel company, which reduces its spending needs.",
+   "why": "This is good for Tata Steel owners because it saves money and avoids potential legal or financial headaches from the deal.",
+   "check": "Look at Tata Steel's stock price stability in the coming days to see if the market agrees.",
+   "original": "Tata Steel has scrapped its proposed ₹28,000-crore acquisition of APL Apollo’s downstream businesses and reduced its planned promoter stake purchase, easing concerns about debt, dilution and returns. It will continue its strategic investment and open offer.&nbsp;",
+   "latency": 191.8,
+   "lane": "fast",
+   "quotes": {
+    "TATASTEEL": {
+     "px": 161.15,
+     "prev": 163.02,
+     "move": -1.15,
+     "at": "2026-12-02T09:49:56+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "2c58b981a028c1ce",
    "time": "2026-12-02T09:43:55+05:30",
@@ -2530,33 +2577,6 @@
    "check": "",
    "original": "Sundram Fasteners Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
    "latency": 73.2,
-   "lane": "fast"
-  },
-  {
-   "id": "b98cd4aa2647c997",
-   "time": "2026-12-01T15:10:44+05:30",
-   "headline": "Deepak Fertilizers and Petrochemicals Corporation Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/DEEPAKFERT_01122026150748_SE_Intimation_01122026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Deepak Fertilizers And Petrochemicals Corporation Limited has informed the Exchange about Copy of Newspaper Publication under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Opening of Special Window for Transfer and Dematerialisation of Physical Secur",
-   "latency": 96.2,
    "lane": "fast"
   }
  ]
