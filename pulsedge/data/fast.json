@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T11:35:28+05:30",
+ "updated": "2026-12-02T11:35:57+05:30",
  "items": [
   {
    "id": "c6fbc1540cd1a4b3",
@@ -59,6 +59,39 @@
    "check": "",
    "original": "Allegiant Air is adding Amazon Leo in-flight Wi-Fi, the last of the major U.S. carriers to pick an internet provider.",
    "latency": 327.0,
+   "lane": "fast"
+  },
+  {
+   "id": "5ef7904dcc717aa4",
+   "time": "2026-12-02T11:30:00+05:30",
+   "headline": "Result of the Second Overnight Variable Rate Repo (VRR) auction held on December 02, 2026",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64100",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Liquidity",
+   "action": "Monitor broader market sentiment for any unusual volatility in banking stocks.",
+   "reason": [
+    "Routine daily liquidity operation by the central bank.",
+    "No specific company or sector-specific shock indicated."
+   ],
+   "risks": [
+    "Sudden liquidity tightness could affect short-term rates.",
+    "Market may overreact to minor deviations in auction results."
+   ],
+   "plain": "The central bank conducted its regular daily borrowing auction to manage cash in the banking system.",
+   "why": "This is a standard daily procedure that does not usually change the value of specific companies.",
+   "check": "Look at the overall market index to see if there is any unusual movement.",
+   "original": "Result of the Second Overnight Variable Rate Repo (VRR) auction held on December 02, 2026",
+   "latency": 357.7,
    "lane": "fast"
   },
   {
@@ -2627,38 +2660,6 @@
    "why": "Broad market moves affect many stocks, but without company specifics there’s no direct action needed.",
    "check": "",
    "original": "Sensex Today | Stock Market LIVE Updates Wednesday: In the broader markets, the Nifty MidCap 100 fell 0.2 per cent, while the Nifty SmallCap rose 0.12 per cent",
-   "lane": "fast"
-  },
-  {
-   "id": "81f45e145692cc97",
-   "time": "2026-12-02T07:30:49+05:30",
-   "headline": "Stock Market Live Updates: Sensex tanks over 1,200 pts, Nifty below 25,600; all sectors in red",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-lenskart-share-price-02-december-2026/liveblog/136354615.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [],
-   "sectors": [
-    "Market"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "market_colour",
-   "action": "No specific stock action; observe broader market sentiment.",
-   "reason": [
-    "General market decline without specific company news.",
-    "No new fundamental information provided."
-   ],
-   "risks": [
-    "Market volatility may affect all stocks.",
-    "Lack of specific catalysts makes direction uncertain."
-   ],
-   "plain": "The stock market fell significantly today, with major indices dropping sharply.",
-   "why": "This is a general market update, not news about a specific company, so it does not change individual stock fundamentals.",
-   "check": "",
-   "original": "Stock Market Live Updates: Sensex tanks over 1,200 pts, Nifty below 25,600; all sectors in red",
    "lane": "fast"
   }
  ]
