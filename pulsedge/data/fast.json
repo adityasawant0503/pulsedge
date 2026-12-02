@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T11:07:57+05:30",
+ "updated": "2026-12-02T11:08:28+05:30",
  "items": [
   {
    "id": "856d2ac9154fb85a",
@@ -45,6 +45,53 @@
      "prev": 2618.0,
      "move": -0.79,
      "at": "2026-12-02T11:07:57+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "05cbda5e3012f1c7",
+   "time": "2026-12-02T11:04:56+05:30",
+   "headline": "Emcure Pharma shares tank 5% as promoters plan stake sales via open market",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/emcure-pharma-shares-tank-5-as-promoters-plan-stake-sales-via-open-market-126120200288_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "EMCURE",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Pharma"
+   ],
+   "impact": 65,
+   "confidence": 80,
+   "category": "Promoter Stake Sale",
+   "action": "Monitor volume and support levels as promoter selling pressure may weigh on the stock.",
+   "reason": [
+    "Promoters plan to sell up to 2.87% of equity, creating direct supply pressure.",
+    "Such announcements often trigger immediate negative sentiment and price discovery."
+   ],
+   "risks": [
+    "Further selling could push the stock lower if demand is weak.",
+    "Market-wide weakness could amplify the drop."
+   ],
+   "plain": "The main owners of the company plan to sell a small part of their shares.",
+   "why": "More shares for sale can make the price drop because there are more sellers than buyers.",
+   "check": "Look at how much of the stock is being sold in the first hour.",
+   "original": "Emcure Pharma promoters plan to sell up to 2.87 per cent of the total issued and paid-up equity share capital, aggregating to 54,36,510 shares.",
+   "latency": 212.6,
+   "lane": "fast",
+   "quotes": {
+    "EMCURE": {
+     "px": 2244.7,
+     "prev": 2352.3,
+     "move": -4.57,
+     "at": "2026-12-02T11:08:28+05:30",
      "delay": 900
     }
    }
@@ -876,6 +923,36 @@
    "check": "",
    "original": "Grand Continent Hotels Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
    "latency": 347.1,
+   "lane": "fast"
+  },
+  {
+   "id": "871d15b045ffb9bc",
+   "time": "2026-12-02T10:11:29+05:30",
+   "headline": "Sensex plunges 1,200 points intraday, Nifty below 25,650: 5 reasons",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/sensex-plunges-1-000-points-intraday-nifty-below-25-650-5-reasons-126120200221_1.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Market"
+   ],
+   "impact": 0,
+   "confidence": 0,
+   "category": "Market Colour",
+   "action": "No specific action required for individual stocks based on this general market update.",
+   "reason": [
+    "General market decline due to profit booking after a rally.",
+    "No specific company or sector news mentioned."
+   ],
+   "risks": [],
+   "plain": "The overall stock market went down significantly during the day.",
+   "why": "This is a general market move, not specific news about any single company.",
+   "check": "",
+   "original": "Deepesh Sarawagi of Choice Broking said that some profit-booking pressure is seen in the markets after a strong rally over the past weeks.",
+   "latency": 3419.6,
    "lane": "fast"
   },
   {
@@ -2048,6 +2125,35 @@
    "lane": "fast"
   },
   {
+   "id": "cdb4246537f54c2c",
+   "time": "2026-12-02T08:03:27+05:30",
+   "headline": "Stock Market LIVE: Sensex at day's low, tanks 1,000 pts; Nifty below 25,600",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Market"
+   ],
+   "impact": 0,
+   "confidence": 0,
+   "category": "Market Colour",
+   "action": "No specific action required for individual stocks based on this live market update.",
+   "reason": [
+    "Live blog update on index levels.",
+    "No new fundamental information or specific stock impact."
+   ],
+   "risks": [],
+   "plain": "The main stock market index is at its lowest point for the day.",
+   "why": "This is just a real-time status update, not a new event affecting specific companies.",
+   "check": "",
+   "original": "Sensex Today | Stock Market LIVE Updates Wednesday: In the broader markets, the Nifty MidCap 100 fell 0.2 per cent, while the Nifty SmallCap rose 0.12 per cent",
+   "lane": "fast"
+  },
+  {
    "id": "54796587af2d422b",
    "time": "2026-12-02T08:03:19+05:30",
    "headline": "Stock Market LIVE: Sensex at day's low, tanks 1,100 pts; Nifty below 25,600",
@@ -2529,101 +2635,6 @@
    "check": "",
    "original": "UK SELLS GBP4.75 BLN 4.625% 2032S B/C 3.25X (PREV 4.19X) AVG YIELD 4.944% (PREV 4.847%)",
    "latency": 11.2,
-   "lane": "fast"
-  },
-  {
-   "id": "1873243824ace6c7",
-   "time": "2026-12-01T15:54:26+05:30",
-   "headline": "Sanghvi Movers Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_1741_WebXMLFile_20261201_155424786.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 5,
-   "confidence": 95,
-   "category": "Investor Relations",
-   "action": "",
-   "reason": [
-    "Routine intimation of analyst and institutional investor meetings."
-   ],
-   "risks": [],
-   "plain": "The company scheduled a routine meeting with financial analysts and institutional investors.",
-   "why": "Investor meetings are standard communication exercises and typically do not involve new material disclosures.",
-   "check": "",
-   "original": "SANGHVI MOVERS LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
-   "latency": 197.8,
-   "lane": "fast"
-  },
-  {
-   "id": "8e625b2cf85912ea",
-   "time": "2026-12-01T15:52:38+05:30",
-   "headline": "Delhi to tighten liquor licensing, expand premium brands; United Spirits, Radico Khaitan among stocks to watch",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/delhi-to-tighten-liquor-licensing-expand-premium-brands-united-spirits-radico-khaitan-among-stocks-to-watch-11796119174222.html",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "RADICO",
-     "direction": "up"
-    },
-    {
-     "symbol": "UNITDSPR",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Delhi’s draft liquor policy, reportedly set for cabinet consideration on 1 December, proposes higher excise duties, tighter licensing rules and the closure of about 100 outlets near schools, colleges, other educational institutions and religious sites.",
-   "latency": 184.2,
-   "lane": "fast"
-  },
-  {
-   "id": "e34f1bf360150898",
-   "time": "2026-12-01T15:51:17+05:30",
-   "headline": "EMCURE PHARMACEUTICALS: CO PROMOTER GROUP TO SELL UP TO 54.36 LAKH SHARES (2.87% STAKE) FROM DEC 2-18 TO ACHIEVE MINIMUM PUBLIC SHAREHOLDING REQUIREMENT; PROMOTER STAKE TO DECLINE FROM 77.82% TO 74.95%",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10483",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "EMCURE",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "EMCURE PHARMACEUTICALS: CO PROMOTER GROUP TO SELL UP TO 54.36 LAKH SHARES (2.87% STAKE) FROM DEC 2-18 TO ACHIEVE MINIMUM PUBLIC SHAREHOLDING REQUIREMENT; PROMOTER STAKE TO DECLINE FROM 77.82% TO 74.95%",
-   "latency": 87.0,
    "lane": "fast"
   }
  ]
