@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T12:08:01+05:30",
+ "updated": "2026-12-02T12:08:28+05:30",
  "items": [
   {
    "id": "fcb9da37e201c4b7",
@@ -34,6 +34,35 @@
    "check": "Look for upcoming defence budget announcements or official tenders issued to local manufacturers.",
    "original": "INDIA PLANS TO HAVE 230 SHIPS, 500 PLANES IN NAVY BY 2040",
    "latency": 19.2,
+   "lane": "fast"
+  },
+  {
+   "id": "760c196738041f5b",
+   "time": "2026-12-02T12:06:42+05:30",
+   "headline": "Senores Pharmaceuticals Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/SENORES_02122026120446_IntimationUSFDA.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Pharmaceuticals"
+   ],
+   "impact": 0,
+   "confidence": 50,
+   "category": "Regulatory",
+   "action": "",
+   "reason": [
+    "Subsidiary received inspection report, but company is unlisted."
+   ],
+   "risks": [],
+   "plain": "A pharmaceutical company's subsidiary received an inspection report from regulators.",
+   "why": "The company is not listed on the stock exchange, so this has no direct impact on public shareholders.",
+   "check": "",
+   "original": "Senores Pharmaceuticals Limited has informed the Exchange that Apnar Pharma Private Limited, Subsidiary Company has received Establishment Inspection Report from United States Food and Drug Administration |SUBJECT: General Updates",
+   "latency": 106.4,
    "lane": "fast"
   },
   {
@@ -2588,49 +2617,6 @@
    "check": "",
    "original": "In accordance with Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, we herewith intimate that M/s. NSE Sustainability Ratings and Analytics Limited has issued the following rating on the ESG aspects of the Company, as annexed. |SUBJECT: General Updates",
    "latency": 123.7,
-   "lane": "fast"
-  },
-  {
-   "id": "a7195ba3723f4cd9",
-   "time": "2026-12-02T09:54:28+05:30",
-   "headline": "HAL, SAIL among 10 PSU stocks that saw biggest rise in govt holding in Q2. How many do you own?",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/hal-sail-among-10-psu-stocks-that-saw-biggest-rise-in-govt-holding-in-q2-how-many-do-you-own/slideshow/136358570.cms",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "positional",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "HAL",
-     "direction": "up"
-    },
-    {
-     "symbol": "SAIL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "PSU",
-    "Defense",
-    "Metals"
-   ],
-   "impact": 10,
-   "confidence": 30,
-   "category": "filing",
-   "action": "No immediate action required; this is a routine quarterly disclosure.",
-   "reason": [
-    "Increase in government holding is a standard quarterly update.",
-    "No new operational or financial information is provided."
-   ],
-   "risks": [
-    "None significant for short-term trading."
-   ],
-   "plain": "The government increased its share ownership in several public sector companies last quarter.",
-   "why": "This is a routine record of ownership changes and does not change the companies' business performance.",
-   "check": "",
-   "original": "The Government of India's (GOI) share of the total value of companies listed on the NSE declined to 8.39% as of September 30, 2026, from 8.88% as of June 30, 2026.",
-   "latency": 1410.6,
    "lane": "fast"
   }
  ]
