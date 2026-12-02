@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-02T12:57:28+05:30",
+ "updated": "2026-12-02T12:57:59+05:30",
  "items": [
   {
    "id": "3ac02d13e6adb6b6",
@@ -45,6 +45,81 @@
      "prev": 450.35,
      "move": -2.71,
      "at": "2026-12-02T12:56:58+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "7bf98447417200a6",
+   "time": "2026-12-02T12:54:48+05:30",
+   "headline": "Hindustan Petroleum Corporation Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/content/debt/WDM/MJHPCL_02122026125442_Record_Date.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Energy"
+   ],
+   "impact": 10,
+   "confidence": 90,
+   "category": "Corporate Action",
+   "action": "",
+   "reason": [
+    "Routine record date update with no new fundamental information."
+   ],
+   "risks": [],
+   "plain": "The company issued a routine record date update for its shareholders.",
+   "why": "Record dates are administrative updates that do not change the underlying value of the company.",
+   "check": "",
+   "original": "Record Date Updates |SUBJECT: Record Date Updates",
+   "latency": 191.2,
+   "lane": "fast"
+  },
+  {
+   "id": "0706b5257ed066f8",
+   "time": "2026-12-02T12:52:40+05:30",
+   "headline": "Piramal Pharma Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/PIRAMALPHARMA_02122026125230_SignedSE.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "PPLPHARMA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Healthcare"
+   ],
+   "impact": 65,
+   "confidence": 80,
+   "category": "Expansion",
+   "action": "Watch for management commentary on revenue timelines from the new capacity.",
+   "reason": [
+    "API manufacturing capacity expansion points to future revenue growth.",
+    "Material update under Regulation 30 regarding business operations."
+   ],
+   "risks": [
+    "Execution delays or regulatory hurdles in facility scaling."
+   ],
+   "plain": "The pharma company is expanding its manufacturing capacity for active pharmaceutical ingredients.",
+   "why": "Increased production capacity can lead to higher sales and revenue growth in the future if demand remains strong.",
+   "check": "Look for updates on when the expanded facility is expected to start commercial production.",
+   "original": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - API manufacturing capacity expansion at the Company s manufacturing facility located at Digwal, Telangana, India |SUBJECT: Capacity addition",
+   "latency": 319.2,
+   "lane": "fast",
+   "quotes": {
+    "PPLPHARMA": {
+     "px": 248.0,
+     "prev": 249.42,
+     "move": -0.57,
+     "at": "2026-12-02T12:57:59+05:30",
      "delay": 900
     }
    }
@@ -2435,102 +2510,6 @@
    "original": "JSW Steel Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
    "latency": 50.8,
    "lane": "fast"
-  },
-  {
-   "id": "0e4af900cb064dbb",
-   "time": "2026-12-02T11:09:13+05:30",
-   "headline": "JSL INDUSTRIES: CO WINS ORDER WORTH RUPEES 21 CR",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10555",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "JSL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Construction"
-   ],
-   "impact": 30,
-   "confidence": 80,
-   "category": "news",
-   "action": "Watch for earnings update and order execution details",
-   "reason": [
-    "Kept at Watch: Order size likely not material for JSL",
-    "Order adds to revenue pipeline",
-    "May improve quarterly earnings"
-   ],
-   "risks": [
-    "Order could be delayed or cancelled",
-    "Impact may be limited if order size is small relative to revenue"
-   ],
-   "plain": "JSL Industries secured a new order worth 21 crore rupees.",
-   "why": "This could increase the company's revenue and profit, potentially lifting its share price.",
-   "check": "Look for the company's next earnings release or order fulfillment updates.",
-   "original": "JSL INDUSTRIES: CO WINS ORDER WORTH RUPEES 21 CR",
-   "latency": 46.4,
-   "lane": "fast",
-   "checked": "Order size likely not material for JSL",
-   "quotes": {
-    "JSL": {
-     "px": 715.15,
-     "prev": 734.2,
-     "move": -2.59,
-     "at": "2026-12-02T11:10:00+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "856d2ac9154fb85a",
-   "time": "2026-12-02T11:07:17+05:30",
-   "headline": "ADANI ENTERPRISES: GQG STAKE IN CO DROPS TO 3.35% FROM 3.54% EARLIER",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10554",
-   "section": "news",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "ADANIENT",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Conglomerate"
-   ],
-   "impact": 20,
-   "confidence": 40,
-   "category": "Shareholding",
-   "action": "Monitor for any immediate selling pressure in the opening minutes.",
-   "reason": [
-    "Foreign institutional investor reduced stake slightly.",
-    "Small reduction may signal mild negative sentiment."
-   ],
-   "risks": [
-    "Reduction is minor and may not impact price significantly.",
-    "Could be part of routine portfolio rebalancing."
-   ],
-   "plain": "A major foreign investor slightly reduced their ownership in the company.",
-   "why": "A small drop in ownership might make some traders cautious, but it is not a major change.",
-   "check": "Check if the stock price reacts in the first hour of trading.",
-   "original": "ADANI ENTERPRISES: GQG STAKE IN CO DROPS TO 3.35% FROM 3.54% EARLIER",
-   "latency": 40.4,
-   "lane": "fast",
-   "quotes": {
-    "ADANIENT": {
-     "px": 2597.2,
-     "prev": 2618.0,
-     "move": -0.79,
-     "at": "2026-12-02T11:07:57+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
