@@ -1,31 +1,64 @@
 {
- "updated": "2026-12-03T18:32:24+05:30",
+ "updated": "2026-12-03T19:04:18+05:30",
  "summary": {
-  "calls": 3157,
-  "scored_calls": 1775,
+  "calls": 3164,
+  "scored_calls": 1776,
   "d1": {
-   "scored": 1516,
-   "hits": 696,
-   "hit_rate": 46,
-   "avg_return": 0.01
+   "scored": 1624,
+   "hits": 758,
+   "hit_rate": 47,
+   "avg_return": 0.03
   },
   "d5": {
-   "scored": 1004,
-   "hits": 462,
+   "scored": 1101,
+   "hits": 504,
    "hit_rate": 46,
    "avg_return": -0.24
   },
-  "avg_abs_move_1d": 1.77,
-  "news_day_move": 1.08,
+  "avg_abs_move_1d": 1.74,
+  "news_day_move": 1.05,
   "after_alert_move": {
-   "n": 566,
-   "avg": 0.23
+   "n": 617,
+   "avg": 0.22
   },
   "since": "2026-10-26"
  },
  "method": "Entry is the first NSE close after the news reached readers (15 minutes after it came out); 1D and 5D are the closes 1 and 5 sessions later. Only AI calls with an up/down direction count towards the hit rate.",
  "source": "NSE end-of-day bhavcopy",
  "calls": [
+  {
+   "id": "ef9c299121ea192b",
+   "symbol": "BANKINDIA",
+   "time": "2026-12-03T18:35:00+05:30",
+   "call": "watch",
+   "dir": "up",
+   "scored": true,
+   "source": "RBI",
+   "headline": "RBI issues Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 on Voluntary transition of Small Finance Banks to Universal Banks",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64112"
+  },
+  {
+   "id": "3c36dfaf8131eafb",
+   "symbol": "OIL",
+   "time": "2026-12-03T18:33:01+05:30",
+   "call": "watch",
+   "dir": null,
+   "scored": false,
+   "source": "NSE Announcements",
+   "headline": "Kirloskar Oil Engines Limited: Kirloskar Oil Engines Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
+   "url": "https://nsearchives.nseindia.com/corporate/KIRLOSENG_03122026183240_SEDisclosure-3Dec2026.pdf"
+  },
+  {
+   "id": "ae4f799de11b3df1",
+   "symbol": "COROMANDEL",
+   "time": "2026-12-03T18:29:37+05:30",
+   "call": "watch",
+   "dir": null,
+   "scored": false,
+   "source": "NSE Announcements",
+   "headline": "Coromandel International Limited: Coromandel International Limited has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital a",
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_268_WebXMLFile_20261203_182936273.xml"
+  },
   {
    "id": "9498854478d52f3b",
    "symbol": "HSCL",
@@ -366,7 +399,11 @@
    "alert_px": 412.45,
    "alert_move": -0.06,
    "alert_at": "2026-12-03T15:05:20+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 411.5,
+   "news_day": -0.29,
+   "after_alert": -0.23
   },
   {
    "id": "bb73eee7d14e06c6",
@@ -381,7 +418,11 @@
    "alert_px": 825.15,
    "alert_move": 0.87,
    "alert_at": "2026-12-03T15:05:20+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 828.45,
+   "news_day": 1.28,
+   "after_alert": 0.4
   },
   {
    "id": "3c551bde5ab86383",
@@ -396,7 +437,11 @@
    "alert_px": 709.75,
    "alert_move": -2.79,
    "alert_at": "2026-12-03T15:09:50+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 712.2,
+   "news_day": -2.45,
+   "after_alert": 0.35
   },
   {
    "id": "3c551bde5ab86383",
@@ -411,7 +456,11 @@
    "alert_px": 5073.2,
    "alert_move": 1.4,
    "alert_at": "2026-12-03T15:09:50+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 5078.3,
+   "news_day": 1.5,
+   "after_alert": 0.1
   },
   {
    "id": "060eb74136b1388f",
@@ -426,7 +475,11 @@
    "alert_px": 2351.5,
    "alert_move": -1.23,
    "alert_at": "2026-12-03T14:53:22+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 2374.0,
+   "news_day": -0.29,
+   "after_alert": 0.96
   },
   {
    "id": "6fd3c59b6199207d",
@@ -441,7 +494,11 @@
    "alert_px": 2351.2,
    "alert_move": -1.25,
    "alert_at": "2026-12-03T14:52:22+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 2374.0,
+   "news_day": -0.29,
+   "after_alert": 0.97
   },
   {
    "id": "ff7ff3c2fc8455ca",
@@ -456,7 +513,11 @@
    "alert_px": 1629.1,
    "alert_move": 0.48,
    "alert_at": "2026-12-03T14:06:51+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 1607.7,
+   "news_day": -0.84,
+   "after_alert": -1.31
   },
   {
    "id": "ff7ff3c2fc8455ca",
@@ -471,7 +532,11 @@
    "alert_px": 3248.1,
    "alert_move": -1.55,
    "alert_at": "2026-12-03T14:06:51+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 3249.6,
+   "news_day": -1.51,
+   "after_alert": 0.05
   },
   {
    "id": "fafce3f287815d58",
@@ -486,7 +551,11 @@
    "alert_px": 326.55,
    "alert_move": -0.02,
    "alert_at": "2026-12-03T14:15:42+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 327.0,
+   "news_day": 0.12,
+   "after_alert": 0.14
   },
   {
    "id": "d79c3d523a3c5a47",
@@ -501,7 +570,11 @@
    "alert_px": 326.4,
    "alert_move": -0.06,
    "alert_at": "2026-12-03T14:04:54+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 327.0,
+   "news_day": 0.12,
+   "after_alert": 0.18
   },
   {
    "id": "830522c151ded577",
@@ -516,7 +589,11 @@
    "alert_px": 254.08,
    "alert_move": 2.68,
    "alert_at": "2026-12-03T14:15:42+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 252.55,
+   "news_day": 2.06,
+   "after_alert": -0.6
   },
   {
    "id": "2d136d7fa67317aa",
@@ -531,7 +608,11 @@
    "alert_px": 311.3,
    "alert_move": 1.65,
    "alert_at": "2026-12-03T14:01:46+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 310.45,
+   "news_day": 1.37,
+   "after_alert": -0.27
   },
   {
    "id": "729ab4672695b4f6",
@@ -546,7 +627,11 @@
    "alert_px": 221.38,
    "alert_move": -6.47,
    "alert_at": "2026-12-03T13:38:46+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 225.4,
+   "news_day": -4.77,
+   "after_alert": 1.82
   },
   {
    "id": "817880f782e55d48",
@@ -561,7 +646,11 @@
    "alert_px": 1353.7,
    "alert_move": -0.41,
    "alert_at": "2026-12-03T13:19:16+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 1364.2,
+   "news_day": 0.36,
+   "after_alert": 0.78
   },
   {
    "id": "b9c807110a30cd1d",
@@ -576,7 +665,11 @@
    "alert_px": 1163.0,
    "alert_move": -3.14,
    "alert_at": "2026-12-03T13:15:46+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 1205.0,
+   "news_day": 0.36,
+   "after_alert": 3.61
   },
   {
    "id": "54e4ec5d812930f0",
@@ -591,7 +684,11 @@
    "alert_px": 1844.6,
    "alert_move": 0.8,
    "alert_at": "2026-12-03T12:45:30+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 1878.4,
+   "news_day": 2.64,
+   "after_alert": 1.83
   },
   {
    "id": "3cd8656c8509b6e3",
@@ -606,7 +703,11 @@
    "alert_px": 1843.1,
    "alert_move": 0.72,
    "alert_at": "2026-12-03T12:35:18+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 1878.4,
+   "news_day": 2.64,
+   "after_alert": 1.92
   },
   {
    "id": "2cb30315e3bb25bf",
@@ -621,7 +722,11 @@
    "alert_px": 857.65,
    "alert_move": -0.06,
    "alert_at": "2026-12-03T12:29:46+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 862.0,
+   "news_day": 0.45,
+   "after_alert": 0.51
   },
   {
    "id": "bb2a7907b9230422",
@@ -636,7 +741,11 @@
    "alert_px": 1829.1,
    "alert_move": 0.49,
    "alert_at": "2026-12-03T12:45:30+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 1828.2,
+   "news_day": 0.45,
+   "after_alert": -0.05
   },
   {
    "id": "20118d73af304868",
@@ -651,7 +760,25 @@
    "alert_px": 1829.0,
    "alert_move": 0.49,
    "alert_at": "2026-12-03T12:35:18+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 1828.2,
+   "news_day": 0.45,
+   "after_alert": -0.04
+  },
+  {
+   "id": "2f9ae8ca46f6b93a",
+   "symbol": "TECHM",
+   "time": "2026-12-03T12:22:01+05:30",
+   "call": "watch",
+   "dir": null,
+   "scored": false,
+   "source": "ET Markets",
+   "headline": "Tech Mahindra Share Price Live Updates: Tech Mahindra Stock Price History",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tech-mahindra-share-price-live-03-dec-2026/liveblog/136405827.cms",
+   "entry_date": "2026-12-03",
+   "entry": 896.0,
+   "news_day": -1.16
   },
   {
    "id": "1a8c4d998096dac1",
@@ -666,7 +793,25 @@
    "alert_px": 1318.6,
    "alert_move": 7.57,
    "alert_at": "2026-12-03T12:21:47+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 1320.4,
+   "news_day": 7.72,
+   "after_alert": 0.14
+  },
+  {
+   "id": "03ef6eee07f71cb2",
+   "symbol": "NESTLEIND",
+   "time": "2026-12-03T12:19:24+05:30",
+   "call": "watch",
+   "dir": null,
+   "scored": false,
+   "source": "ET Markets",
+   "headline": "Nestle India Share Price Live Updates: Nestle India Stock Price History",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/nestle-india-share-price-live-03-dec-2026/liveblog/136405663.cms",
+   "entry_date": "2026-12-03",
+   "entry": 1290.0,
+   "news_day": 0.26
   },
   {
    "id": "e3033b1dd5673edc",
@@ -681,7 +826,11 @@
    "alert_px": 713.05,
    "alert_move": -2.34,
    "alert_at": "2026-12-03T12:15:31+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 712.2,
+   "news_day": -2.45,
+   "after_alert": -0.12
   },
   {
    "id": "ea995def40991d0e",
@@ -696,7 +845,11 @@
    "alert_px": 2022.0,
    "alert_move": -1.37,
    "alert_at": "2026-12-03T12:11:17+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 2053.9,
+   "news_day": 0.19,
+   "after_alert": 1.58
   },
   {
    "id": "12c3c2354a22e889",
@@ -711,7 +864,11 @@
    "alert_px": 311.55,
    "alert_move": 1.73,
    "alert_at": "2026-12-03T12:11:17+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 310.45,
+   "news_day": 1.37,
+   "after_alert": -0.35
   },
   {
    "id": "cfe5111baf7c67b3",
@@ -726,7 +883,11 @@
    "alert_px": 196.72,
    "alert_move": -7.12,
    "alert_at": "2026-12-03T12:08:17+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 193.57,
+   "news_day": -8.61,
+   "after_alert": -1.6
   },
   {
    "id": "4eb7f9204dae9aa0",
@@ -741,7 +902,11 @@
    "alert_px": 1320.3,
    "alert_move": -1.1,
    "alert_at": "2026-12-03T11:56:36+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 1322.2,
+   "news_day": -0.96,
+   "after_alert": 0.14
   },
   {
    "id": "51ed1bf14a671846",
@@ -756,7 +921,11 @@
    "alert_px": 2102.0,
    "alert_move": -1.62,
    "alert_at": "2026-12-03T11:53:37+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 2115.8,
+   "news_day": -0.97,
+   "after_alert": 0.66
   },
   {
    "id": "f288760d8178ed98",
@@ -771,7 +940,11 @@
    "alert_px": 1830.3,
    "alert_move": 0.56,
    "alert_at": "2026-12-03T12:00:34+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 1828.2,
+   "news_day": 0.45,
+   "after_alert": -0.11
   },
   {
    "id": "f5e24aa6fa3b0ec3",
@@ -786,7 +959,11 @@
    "alert_px": 556.45,
    "alert_move": -0.47,
    "alert_at": "2026-12-03T11:41:12+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 566.95,
+   "news_day": 1.4,
+   "after_alert": 1.89
   },
   {
    "id": "ad1ad86648de52c9",
@@ -801,7 +978,11 @@
    "alert_px": 1302.8,
    "alert_move": 1.04,
    "alert_at": "2026-12-03T11:24:10+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 1302.1,
+   "news_day": 0.98,
+   "after_alert": -0.05
   },
   {
    "id": "e2c5f8ce4cbf90ab",
@@ -816,7 +997,11 @@
    "alert_px": 300.8,
    "alert_move": -0.89,
    "alert_at": "2026-12-03T11:22:07+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 299.0,
+   "news_day": -1.48,
+   "after_alert": -0.6
   },
   {
    "id": "42554a37a73d8966",
@@ -831,7 +1016,11 @@
    "alert_px": 1777.9,
    "alert_move": 2.35,
    "alert_at": "2026-12-03T11:16:40+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 1760.0,
+   "news_day": 1.32,
+   "after_alert": -1.01
   },
   {
    "id": "39cf83c9eed230c8",
@@ -846,7 +1035,11 @@
    "alert_px": 690.65,
    "alert_move": -2.86,
    "alert_at": "2026-12-03T11:52:08+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 690.0,
+   "news_day": -2.95,
+   "after_alert": -0.09
   },
   {
    "id": "39cf83c9eed230c8",
@@ -861,7 +1054,11 @@
    "alert_px": 6186.5,
    "alert_move": 0.06,
    "alert_at": "2026-12-03T11:52:08+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 6148.0,
+   "news_day": -0.57,
+   "after_alert": -0.62
   },
   {
    "id": "e2ff26038b5e7790",
@@ -876,7 +1073,11 @@
    "alert_px": 1121.1,
    "alert_move": 0.7,
    "alert_at": "2026-12-03T11:30:36+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 1127.9,
+   "news_day": 1.31,
+   "after_alert": 0.61
   },
   {
    "id": "8271f87f524733b7",
@@ -891,7 +1092,11 @@
    "alert_px": 1119.9,
    "alert_move": 0.59,
    "alert_at": "2026-12-03T11:09:09+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 1127.9,
+   "news_day": 1.31,
+   "after_alert": 0.71
   },
   {
    "id": "76d1256d207cff28",
@@ -906,7 +1111,11 @@
    "alert_px": 1120.2,
    "alert_move": 0.62,
    "alert_at": "2026-12-03T11:06:08+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 1127.9,
+   "news_day": 1.31,
+   "after_alert": 0.69
   },
   {
    "id": "2f28d9617ddefdd5",
@@ -921,7 +1130,11 @@
    "alert_px": 1121.1,
    "alert_move": 0.7,
    "alert_at": "2026-12-03T11:30:36+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 1127.9,
+   "news_day": 1.31,
+   "after_alert": 0.61
   },
   {
    "id": "4814e3508ecd1602",
@@ -936,7 +1149,11 @@
    "alert_px": 707.8,
    "alert_move": -0.86,
    "alert_at": "2026-12-03T11:01:59+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 710.65,
+   "news_day": -0.46,
+   "after_alert": 0.4
   },
   {
    "id": "4814e3508ecd1602",
@@ -951,7 +1168,11 @@
    "alert_px": 410.3,
    "alert_move": -0.89,
    "alert_at": "2026-12-03T11:01:59+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 407.5,
+   "news_day": -1.57,
+   "after_alert": -0.68
   },
   {
    "id": "9675a4bf22930ac4",
@@ -966,7 +1187,11 @@
    "alert_px": 411.55,
    "alert_move": -0.59,
    "alert_at": "2026-12-03T10:47:08+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 407.5,
+   "news_day": -1.57,
+   "after_alert": -0.98
   },
   {
    "id": "9675a4bf22930ac4",
@@ -981,7 +1206,11 @@
    "alert_px": 707.75,
    "alert_move": -0.87,
    "alert_at": "2026-12-03T10:47:08+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 710.65,
+   "news_day": -0.46,
+   "after_alert": 0.41
   },
   {
    "id": "528c5effcd6914a4",
@@ -996,7 +1225,11 @@
    "alert_px": 708.0,
    "alert_move": -0.83,
    "alert_at": "2026-12-03T10:30:31+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 710.65,
+   "news_day": -0.46,
+   "after_alert": 0.37
   },
   {
    "id": "528c5effcd6914a4",
@@ -1011,7 +1244,11 @@
    "alert_px": 412.1,
    "alert_move": -0.46,
    "alert_at": "2026-12-03T10:30:31+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 407.5,
+   "news_day": -1.57,
+   "after_alert": -1.12
   },
   {
    "id": "b454f1b58f8d703c",
@@ -1026,7 +1263,11 @@
    "alert_px": 179.99,
    "alert_move": 0.74,
    "alert_at": "2026-12-03T10:30:31+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 178.45,
+   "news_day": -0.12,
+   "after_alert": -0.86
   },
   {
    "id": "324ee64f49d1a9bb",
@@ -1041,7 +1282,11 @@
    "alert_px": 179.8,
    "alert_move": 0.63,
    "alert_at": "2026-12-03T10:30:05+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 178.45,
+   "news_day": -0.12,
+   "after_alert": -0.75
   },
   {
    "id": "17c60528a585b53b",
@@ -1056,7 +1301,11 @@
    "alert_px": 201.32,
    "alert_move": -4.95,
    "alert_at": "2026-12-03T10:21:05+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 193.57,
+   "news_day": -8.61,
+   "after_alert": -3.85
   },
   {
    "id": "33c4ae04b3183b2d",
@@ -1071,7 +1320,39 @@
    "alert_px": 254.05,
    "alert_move": 2.67,
    "alert_at": "2026-12-03T10:22:07+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 252.55,
+   "news_day": 2.06,
+   "after_alert": -0.59
+  },
+  {
+   "id": "743155796a848537",
+   "symbol": "JSWSTEEL",
+   "time": "2026-12-03T10:04:11+05:30",
+   "call": "watch",
+   "dir": null,
+   "scored": false,
+   "source": "ET Markets",
+   "headline": "JSW Steel Share Price Highlights: JSW Steel Stock Price History",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/jsw-steel-stock-price-livestock-price-today-live-updates-03-dec-2026/liveblog/136401108.cms",
+   "entry_date": "2026-12-03",
+   "entry": 1318.3,
+   "news_day": -0.32
+  },
+  {
+   "id": "c2c233443f33a00d",
+   "symbol": "HINDALCO",
+   "time": "2026-12-03T10:04:11+05:30",
+   "call": "watch",
+   "dir": null,
+   "scored": false,
+   "source": "ET Markets",
+   "headline": "Hindalco Share Price Highlights: Hindalco Stock Price History",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hindalco-stock-price-live-updates-03-dec-2026/liveblog/136401107.cms",
+   "entry_date": "2026-12-03",
+   "entry": 914.25,
+   "news_day": -0.78
   },
   {
    "id": "ddabf8525d67425d",
@@ -1082,7 +1363,10 @@
    "scored": true,
    "source": "ET Markets",
    "headline": "UltraTech Cement Share Price Live Updates: Rumour verification - Regulation 30(11)",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ultratech-cem-share-price-today-live-03-dec-2026/liveblog/136401072.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ultratech-cem-share-price-today-live-03-dec-2026/liveblog/136401072.cms",
+   "entry_date": "2026-12-03",
+   "entry": 12223.0,
+   "news_day": -1.43
   },
   {
    "id": "d9e77146f01671d6",
@@ -1097,7 +1381,11 @@
    "alert_px": 1846.0,
    "alert_move": 2.98,
    "alert_at": "2026-12-03T10:00:33+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 1830.0,
+   "news_day": 2.09,
+   "after_alert": -0.87
   },
   {
    "id": "54a66ea0c463fcae",
@@ -1112,7 +1400,11 @@
    "alert_px": 4051.3,
    "alert_move": 3.09,
    "alert_at": "2026-12-03T11:04:08+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 4070.0,
+   "news_day": 3.56,
+   "after_alert": 0.46
   },
   {
    "id": "b94a399545939d69",
@@ -1123,7 +1415,10 @@
    "scored": true,
    "source": "ET Markets",
    "headline": "Gold gains 1.5%, silver climbs 2.5% on MCX ahead of Fed rate decision, US payrolls data: Gold Silver Rates Live Updates",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-3rd-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136399953.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-3rd-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136399953.cms",
+   "entry_date": "2026-12-03",
+   "entry": 4070.0,
+   "news_day": 3.56
   },
   {
    "id": "c0585c2d252873d9",
@@ -1138,7 +1433,11 @@
    "alert_px": 1721.5,
    "alert_move": 0.12,
    "alert_at": "2026-12-03T09:15:32+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 1745.2,
+   "news_day": 1.38,
+   "after_alert": 1.38
   },
   {
    "id": "ba063ad19cb1a465",
@@ -1153,7 +1452,11 @@
    "alert_px": 12063.0,
    "alert_move": -1.2,
    "alert_at": "2026-12-03T09:15:32+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 12368.0,
+   "news_day": 2.53,
+   "after_alert": 2.53
   },
   {
    "id": "e481f40aed135f73",
@@ -1168,7 +1471,11 @@
    "alert_px": 1721.5,
    "alert_move": 0.12,
    "alert_at": "2026-12-03T09:15:32+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 1745.2,
+   "news_day": 1.38,
+   "after_alert": 1.38
   },
   {
    "id": "aea58deb84afde6d",
@@ -1183,7 +1490,11 @@
    "alert_px": 12063.0,
    "alert_move": -1.2,
    "alert_at": "2026-12-03T09:15:32+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 12368.0,
+   "news_day": 2.53,
+   "after_alert": 2.53
   },
   {
    "id": "6c859c7a45cf7b30",
@@ -1198,7 +1509,11 @@
    "alert_px": 559.1,
    "alert_move": -1.42,
    "alert_at": "2026-12-03T09:15:32+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 566.95,
+   "news_day": 1.4,
+   "after_alert": 1.4
   },
   {
    "id": "17ab98dd0cd4f941",
@@ -1209,7 +1524,10 @@
    "scored": true,
    "source": "ET Markets",
    "headline": "Negative breakout: 5 stocks close below their 200 DMA",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-5-stocks-close-below-their-200-dma/slideshow/136399491.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-5-stocks-close-below-their-200-dma/slideshow/136399491.cms",
+   "entry_date": "2026-12-03",
+   "entry": 413.4,
+   "news_day": 0.13
   },
   {
    "id": "17ab98dd0cd4f941",
@@ -1220,7 +1538,10 @@
    "scored": true,
    "source": "ET Markets",
    "headline": "Negative breakout: 5 stocks close below their 200 DMA",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-5-stocks-close-below-their-200-dma/slideshow/136399491.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-5-stocks-close-below-their-200-dma/slideshow/136399491.cms",
+   "entry_date": "2026-12-03",
+   "entry": 373.95,
+   "news_day": 0.66
   },
   {
    "id": "c58b7766631ba1a6",
@@ -1231,7 +1552,10 @@
    "scored": true,
    "source": "Mint Markets",
    "headline": "Top stocks to watch today: BSE, Jio Platforms, Paytm, NTPC, Meesho, Lenskart and 11 others in focus on 3 December",
-   "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-bse-jio-platforms-paytm-ntpc-meesho-lenskart-and-11-others-in-focus-on-3-december-11796264763951.html"
+   "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-bse-jio-platforms-paytm-ntpc-meesho-lenskart-and-11-others-in-focus-on-3-december-11796264763951.html",
+   "entry_date": "2026-12-03",
+   "entry": 4078.6,
+   "news_day": 2.74
   },
   {
    "id": "1454ad1d1df09655",
@@ -1246,7 +1570,11 @@
    "alert_px": 3048.3,
    "alert_move": -2.05,
    "alert_at": "2026-12-03T12:30:31+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 3037.8,
+   "news_day": -2.38,
+   "after_alert": -0.34
   },
   {
    "id": "1454ad1d1df09655",
@@ -1261,7 +1589,11 @@
    "alert_px": 12091.0,
    "alert_move": -2.49,
    "alert_at": "2026-12-03T12:30:31+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 12223.0,
+   "news_day": -1.43,
+   "after_alert": 1.09
   },
   {
    "id": "848bdc74cd144495",
@@ -1272,7 +1604,10 @@
    "scored": true,
    "source": "Business Standard",
    "headline": "Oil extends rally as fresh attacks on Hormuz shipments raise supply fears",
-   "url": "https://www.business-standard.com/markets/commodities/oil-extends-rally-as-fresh-attacks-on-hormuz-shipments-raise-supply-fears-126120201364_1.html"
+   "url": "https://www.business-standard.com/markets/commodities/oil-extends-rally-as-fresh-attacks-on-hormuz-shipments-raise-supply-fears-126120201364_1.html",
+   "entry_date": "2026-12-03",
+   "entry": 437.7,
+   "news_day": 0.18
   },
   {
    "id": "f8d2c54d0f0e7946",
@@ -1283,7 +1618,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Cyient Limited: Cyient Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
-   "url": "https://nsearchives.nseindia.com/corporate/CYIENT_03122026072614_Reg30BaggingOfOrdersSigned.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/CYIENT_03122026072614_Reg30BaggingOfOrdersSigned.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 1320.4,
+   "news_day": 7.72
   },
   {
    "id": "25cd193a287f4181",
@@ -1294,7 +1632,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Cyient Limited",
-   "url": "https://nsearchives.nseindia.com/corporate/CYIENT_03122026072614_Reg30BaggingOfOrdersSigned.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/CYIENT_03122026072614_Reg30BaggingOfOrdersSigned.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 1320.4,
+   "news_day": 7.72
   },
   {
    "id": "0e54df2a11229ab2",
@@ -1305,7 +1646,10 @@
    "scored": true,
    "source": "ET Markets",
    "headline": "Global Market Today: Asian stocks post modest gains, oil advances",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-post-modest-gains-oil-advances/articleshow/136396125.cms"
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-post-modest-gains-oil-advances/articleshow/136396125.cms",
+   "entry_date": "2026-12-03",
+   "entry": 437.7,
+   "news_day": 0.18
   },
   {
    "id": "20949e824cea8de5",
@@ -1316,7 +1660,10 @@
    "scored": true,
    "source": "ET Markets",
    "headline": "Why Warren Buffett largely stayed away from India's booming economy",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-legacy-one-visit-the-paytm-loss-and-ajit-jain/articleshow/136395704.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-legacy-one-visit-the-paytm-loss-and-ajit-jain/articleshow/136395704.cms",
+   "entry_date": "2026-12-03",
+   "entry": 1762.0,
+   "news_day": 0.86
   },
   {
    "id": "f80e298dfb560e79",
@@ -1327,7 +1674,10 @@
    "scored": true,
    "source": "CNBC World Markets",
    "headline": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
-   "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html"
+   "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
+   "entry_date": "2026-12-03",
+   "entry": 437.7,
+   "news_day": 0.18
   },
   {
    "id": "1afc86a97776c88e",
@@ -1338,7 +1688,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Krishna Institute of Medical Sciences Limited: KRISHNA INSTITUTE OF MEDICAL SCIENCES LIMITED has informed the Exchange regarding Acquisition (including agreemen",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_19312_WebXMLFile_20261203_001913428.xml"
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_19312_WebXMLFile_20261203_001913428.xml",
+   "entry_date": "2026-12-03",
+   "entry": 781.8,
+   "news_day": 0.99
   },
   {
    "id": "995c9b3faad1afd7",
@@ -1349,7 +1702,10 @@
    "scored": true,
    "source": "Business Standard",
    "headline": "Benchmarks slide nearly 1% amid rising oil prices; Sensex declines 850 pts",
-   "url": "https://www.business-standard.com/markets/news/benchmarks-slide-nearly-1-amid-rising-oil-prices-sensex-declines-850-pts-126120201326_1.html"
+   "url": "https://www.business-standard.com/markets/news/benchmarks-slide-nearly-1-amid-rising-oil-prices-sensex-declines-850-pts-126120201326_1.html",
+   "entry_date": "2026-12-03",
+   "entry": 437.7,
+   "news_day": 0.18
   },
   {
    "id": "1a8df36e911a645b",
@@ -1360,7 +1716,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Vodafone Idea Limited: Vodafone Idea Limited has informed the Exchange about Credit Rating |SUBJECT: Credit Rating",
-   "url": "https://nsearchives.nseindia.com/corporate/IDEA_02122026221849_SEIntimationICRA02122026Signed.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/IDEA_02122026221849_SEIntimationICRA02122026Signed.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 11.9,
+   "news_day": 2.23
   },
   {
    "id": "28ac9aacba688790",
@@ -1371,7 +1730,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Crompton Greaves Consumer Electricals Limited: Crompton Greaves Consumer Electricals Limited has informed the Exchange about Resignation of Director/KMP/SMP |SU",
-   "url": "https://nsearchives.nseindia.com/corporate/CROMPTON_ROID_105525_KMP_Doc.zip"
+   "url": "https://nsearchives.nseindia.com/corporate/CROMPTON_ROID_105525_KMP_Doc.zip",
+   "entry_date": "2026-12-03",
+   "entry": 193.57,
+   "news_day": -8.61
   },
   {
    "id": "a177e763e5820454",
@@ -1382,7 +1744,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Tata Steel Limited: Tata Steel Limited has informed the Exchange about Resignation of Director/KMP/SMP |SUBJECT: Resignation of Director/KMP/SMP",
-   "url": "https://nsearchives.nseindia.com/corporate/TATASTEEL_ROID_105523_KMP_Doc.zip"
+   "url": "https://nsearchives.nseindia.com/corporate/TATASTEEL_ROID_105523_KMP_Doc.zip",
+   "entry_date": "2026-12-03",
+   "entry": 161.0,
+   "news_day": -0.25
   },
   {
    "id": "d4b7f3ee9d3e46d5",
@@ -1393,7 +1758,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Crompton Greaves Consumer Electricals Limited: Crompton Greaves Consumer Electricals Limited has informed the Exchange regarding Cessation of Mr Kaleeswaran as ",
-   "url": "https://nsearchives.nseindia.com/corporate/Crompton123_02122026221424_ChangeinKMP-KA.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/Crompton123_02122026221424_ChangeinKMP-KA.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 193.57,
+   "news_day": -8.61
   },
   {
    "id": "d9a097af8bf39e38",
@@ -1404,7 +1772,10 @@
    "scored": true,
    "source": "RedBox Global India",
    "headline": "SHAKTI PUMPS (INDIA): CO SECURES ₹471.85 CRORE EMPANELMENT FROM MAHARASHTRA STATE ELECTRICITY DISTRIBUTION COMPANY FOR 20,000 SOLAR WATER PUMPS, EXECUTION WITHI",
-   "url": "https://t.me/Indiaredboxglobal/10620"
+   "url": "https://t.me/Indiaredboxglobal/10620",
+   "entry_date": "2026-12-03",
+   "entry": 20550.0,
+   "news_day": 1.23
   },
   {
    "id": "bd77101405426389",
@@ -1415,7 +1786,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Shakti Pumps (India) Limited: Shakti Pumps (India) Limited has informed the Exchange that the Company has received a Letter of Empanelment from Maharashtra Stat",
-   "url": "https://nsearchives.nseindia.com/corporate/SHAKTIPUMP_02122026220354_LetterofAwardfromMSEDCL.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/SHAKTIPUMP_02122026220354_LetterofAwardfromMSEDCL.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 20550.0,
+   "news_day": 1.23
   },
   {
    "id": "238c7c631d9a2ddf",
@@ -1426,7 +1800,10 @@
    "scored": true,
    "source": "Business Standard",
    "headline": "BSE gets Sebi's approval to launch derivatives on MSCI India index",
-   "url": "https://www.business-standard.com/markets/news/bse-gets-sebi-s-approval-to-launch-derivatives-on-msci-india-index-126120201363_1.html"
+   "url": "https://www.business-standard.com/markets/news/bse-gets-sebi-s-approval-to-launch-derivatives-on-msci-india-index-126120201363_1.html",
+   "entry_date": "2026-12-03",
+   "entry": 4078.6,
+   "news_day": 2.74
   },
   {
    "id": "d86a0384d3934dda",
@@ -1437,7 +1814,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "NTPC Limited: NTPC Limited has informed the Exchange regarding a press release dated December 02, 2026, titled \"NTPC Signs Landmark Technical Services and Suppo",
-   "url": "https://nsearchives.nseindia.com/corporate/NTPC_02122026214025_02122026_Press_Release__1_.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/NTPC_02122026214025_02122026_Press_Release__1_.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 326.3,
+   "news_day": 0.4
   },
   {
    "id": "ee2386344771cf76",
@@ -1448,7 +1828,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Indian Bank: Indian Bank has informed the Exchange about Assignment of fresh rating to Bank s proposed additional AT 1 Perpetual Bonds of Rs.1500 Crore over and",
-   "url": "https://nsearchives.nseindia.com/corporate/INDIANB_02122026213237_SE_Credit_Rating0212026.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/INDIANB_02122026213237_SE_Credit_Rating0212026.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 905.6,
+   "news_day": -1.67
   },
   {
    "id": "ad93db032f0e0dc5",
@@ -1459,7 +1842,10 @@
    "scored": true,
    "source": "ET Markets",
    "headline": "Govt clears urban infrastructure projects worth Rs 6,100 crore across six states",
-   "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/govt-clears-urban-infrastructure-projects-worth-rs-6100-crore-across-six-states/articleshow/136382715.cms"
+   "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/govt-clears-urban-infrastructure-projects-worth-rs-6100-crore-across-six-states/articleshow/136382715.cms",
+   "entry_date": "2026-12-03",
+   "entry": 195.89,
+   "news_day": 5.85
   },
   {
    "id": "b8b028ef53972386",
@@ -1470,7 +1856,10 @@
    "scored": true,
    "source": "ET Markets",
    "headline": "Market Trading Guide: Trent among 3 stocks to buy on Thursday for healthy returns",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-trent-among-3-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136382493.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-trent-among-3-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136382493.cms",
+   "entry_date": "2026-12-03",
+   "entry": 3445.0,
+   "news_day": -0.14
   },
   {
    "id": "d6db44ed43fa542b",
@@ -1481,7 +1870,10 @@
    "scored": true,
    "source": "RedBox Global India",
    "headline": "ETERNAL: CO LAUNCHES ENTERPRISE AI PLATFORM 'ETHER' GLOBALLY; 5,000+ APPS, WORKFLOWS AND AGENTS ALREADY BUILT INTERNALLY, WITH ONE FINANCE APP SAVING $200,000 A",
-   "url": "https://t.me/Indiaredboxglobal/10612"
+   "url": "https://t.me/Indiaredboxglobal/10612",
+   "entry_date": "2026-12-03",
+   "entry": 375.95,
+   "news_day": 0.63
   },
   {
    "id": "1a38c8d890b95af4",
@@ -1492,7 +1884,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Tata Steel Limited: Tata Steel Limited has informed the Exchange about change in Management |SUBJECT: Change in Management",
-   "url": "https://nsearchives.nseindia.com/corporate/NIDHIFADNAVIS_02122026202628_BSENSE.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/NIDHIFADNAVIS_02122026202628_BSENSE.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 161.0,
+   "news_day": -0.25
   },
   {
    "id": "e7931472e39cf84a",
@@ -1503,7 +1898,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Devyani International Limited: Devyani International Limited has informed the Exchange about Rumour Verification - Regulation 30(11) |SUBJECT: Rumour Verificati",
-   "url": "https://nsearchives.nseindia.com/corporate/DEVYANI_02122026201953_Intimation_DSC.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/DEVYANI_02122026201953_Intimation_DSC.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 123.71,
+   "news_day": -2.17
   },
   {
    "id": "c784fdef4b009927",
@@ -1514,7 +1912,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Devyani International Limited",
-   "url": "https://nsearchives.nseindia.com/corporate/DEVYANI_02122026201953_Intimation_DSC.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/DEVYANI_02122026201953_Intimation_DSC.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 123.71,
+   "news_day": -2.17
   },
   {
    "id": "19e83c52f59c67ca",
@@ -1525,7 +1926,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Karur Vysya Bank Limited: Karur Vysya Bank Limited has informed the Exchange about General Updates - Strike call given by the All India Bank Employees' Associat",
-   "url": "https://nsearchives.nseindia.com/corporate/KARURVYSYA_02122026200110_Strike_Call_DSC.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/KARURVYSYA_02122026200110_Strike_Call_DSC.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 332.0,
+   "news_day": -5.87
   },
   {
    "id": "1851469cc72eb8af",
@@ -1536,7 +1940,10 @@
    "scored": true,
    "source": "Mint Markets",
    "headline": "Paytm stake sale: Vijay Shekhar Sharma's Resilient to offload 1.98% in block deal as Antfin continues to pare exposure",
-   "url": "https://www.livemint.com/market/paytm-stake-sale-vijay-shekhar-sharma-resilient-to-offload-1-98-per-cent-in-block-deal-antfin-continues-to-pare-exposure-11796217367047.html"
+   "url": "https://www.livemint.com/market/paytm-stake-sale-vijay-shekhar-sharma-resilient-to-offload-1-98-per-cent-in-block-deal-antfin-continues-to-pare-exposure-11796217367047.html",
+   "entry_date": "2026-12-03",
+   "entry": 1762.0,
+   "news_day": 0.86
   },
   {
    "id": "803b7099e4061760",
@@ -1547,7 +1954,10 @@
    "scored": false,
    "source": "RBI",
    "headline": "RBI invites public comments on the Draft “Reserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026”",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107"
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
+   "entry_date": "2026-12-03",
+   "entry": 160.98,
+   "news_day": -2.35
   },
   {
    "id": "4447669d2273c669",
@@ -1558,7 +1968,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "IIFL Capital Services Limited: Buyback |SUBJECT: Buyback",
-   "url": "https://nsearchives.nseindia.com/content/debt/WDM/IIFLSEC_02122026195053_RedemptionICSL.pdf"
+   "url": "https://nsearchives.nseindia.com/content/debt/WDM/IIFLSEC_02122026195053_RedemptionICSL.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 549.95,
+   "news_day": -0.62
   },
   {
    "id": "ae5dd9c45beb30fc",
@@ -1569,7 +1982,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "CCL Products (India) Limited: Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform that ",
-   "url": "https://nsearchives.nseindia.com/corporate/CCL_02122026194019_Credit_Rating_December_2026.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/CCL_02122026194019_Credit_Rating_December_2026.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 962.55,
+   "news_day": 3.63
   },
   {
    "id": "b7bb69809c12e580",
@@ -1580,7 +1996,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "JSW Energy Limited: JSW Energy Limited has informed the Exchange about reaffirmation and assignment of Credit Rating |SUBJECT: General Updates",
-   "url": "https://nsearchives.nseindia.com/corporate/KRUTIKAJSWEL_02122026193600_Letter_to_BSENSE_02122026.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/KRUTIKAJSWEL_02122026193600_Letter_to_BSENSE_02122026.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 500.9,
+   "news_day": 0.68
   },
   {
    "id": "e3fdedc86f4c4006",
@@ -1591,7 +2010,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "RBL Bank Limited: RBL Bank Limited has informed the Exchange about strikes/lockouts/disturbances |SUBJECT: Strikes/Lockouts/Disturbances",
-   "url": "https://nsearchives.nseindia.com/corporate/RBLBANK_02122026192938_Strike_Intimation_02122026Signed.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/RBLBANK_02122026192938_Strike_Intimation_02122026Signed.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 390.0,
+   "news_day": -1.29
   },
   {
    "id": "cb7f74ec39872cad",
@@ -1602,7 +2024,10 @@
    "scored": true,
    "source": "RedBox Global India",
    "headline": "CANARA BANK: CO REDEEMS ₹1,500 CRORE BASEL III AT1 BONDS THROUGH CALL OPTION AND PAYS ₹120.75 CRORE INTEREST ON DECEMBER 2, 2026",
-   "url": "https://t.me/Indiaredboxglobal/10609"
+   "url": "https://t.me/Indiaredboxglobal/10609",
+   "entry_date": "2026-12-03",
+   "entry": 128.38,
+   "news_day": -1.89
   },
   {
    "id": "95ff7b1a7ebceb70",
@@ -1613,7 +2038,10 @@
    "scored": true,
    "source": "Mint Markets",
    "headline": "Why Varun Beverages shares will remain in focus on Thursday, December 3? Buy or sell? Check target price, stock returns",
-   "url": "https://www.livemint.com/market/stock-market-news/why-varun-beverages-shares-will-remain-in-focus-on-thursday-december-3-buy-or-sell-check-target-price-stock-returns-11796216812287.html"
+   "url": "https://www.livemint.com/market/stock-market-news/why-varun-beverages-shares-will-remain-in-focus-on-thursday-december-3-buy-or-sell-check-target-price-stock-returns-11796216812287.html",
+   "entry_date": "2026-12-03",
+   "entry": 427.2,
+   "news_day": 0.39
   },
   {
    "id": "3f17aad4d6a28f1b",
@@ -1624,7 +2052,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Gallantt Ispat Limited: Gallantt Ispat Limited has informed the Exchange about General Updates - Revised intimation regarding recommencement of commercial opera",
-   "url": "https://nsearchives.nseindia.com/corporate/GALLANTT_02122026190736_Gallantt_02122026.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/GALLANTT_02122026190736_Gallantt_02122026.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 541.3,
+   "news_day": -0.06
   },
   {
    "id": "0c471f1592fb5741",
@@ -1635,7 +2066,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Gallantt Ispat Limited",
-   "url": "https://nsearchives.nseindia.com/corporate/GALLANTT_02122026190736_Gallantt_02122026.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/GALLANTT_02122026190736_Gallantt_02122026.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 541.3,
+   "news_day": -0.06
   },
   {
    "id": "1f0087d8e8f4401f",
@@ -1646,7 +2080,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "FSN E-Commerce Ventures Limited: FSN E COMMERCE VENTURES LIMITED has informed the Exchange regarding Update-Acquisition/Scheme/Sale/Disposal-XBRL |SUBJECT: Upda",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_19825_WebXMLFile_20261202_185516434.xml"
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_19825_WebXMLFile_20261202_185516434.xml",
+   "entry_date": "2026-12-03",
+   "entry": 365.0,
+   "news_day": 1.28
   },
   {
    "id": "621ca2d8a7fc1ef6",
@@ -1657,7 +2094,10 @@
    "scored": false,
    "source": "RedBox Global India",
    "headline": "SATISH RAMANLAL MEHTA SOLD 1.4 MLN SHARES IN EMCURE PHARMACEUTICALS VIA BULK DEAL ON BSE AT 2,244.22 RUPEES/SHR",
-   "url": "https://t.me/Indiaredboxglobal/10605"
+   "url": "https://t.me/Indiaredboxglobal/10605",
+   "entry_date": "2026-12-03",
+   "entry": 4078.6,
+   "news_day": 2.74
   },
   {
    "id": "621ca2d8a7fc1ef6",
@@ -1668,7 +2108,10 @@
    "scored": false,
    "source": "RedBox Global India",
    "headline": "SATISH RAMANLAL MEHTA SOLD 1.4 MLN SHARES IN EMCURE PHARMACEUTICALS VIA BULK DEAL ON BSE AT 2,244.22 RUPEES/SHR",
-   "url": "https://t.me/Indiaredboxglobal/10605"
+   "url": "https://t.me/Indiaredboxglobal/10605",
+   "entry_date": "2026-12-03",
+   "entry": 2223.7,
+   "news_day": -0.17
   },
   {
    "id": "d784d41aa2e59119",
@@ -1679,7 +2122,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Brigade Enterprises Limited: Brigade Enterprises Limited has informed the Exchange regarding a press release dated December 02, 2026, titled \"Brigade Group and ",
-   "url": "https://nsearchives.nseindia.com/corporate/BRIGADE_02122026184434_40PressReleaseIFCBrigade.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/BRIGADE_02122026184434_40PressReleaseIFCBrigade.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 612.25,
+   "news_day": -0.27
   },
   {
    "id": "fcb23a35a45f4e02",
@@ -1690,7 +2136,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Kotak Mahindra Bank Limited: Kotak Mahindra Bank Limited has informed the Exchange about Change in Senior Management Personnel |SUBJECT: General Updates",
-   "url": "https://nsearchives.nseindia.com/corporate/KMBLOMKAR_02122026183630_SEIntimation02122026.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/KMBLOMKAR_02122026183630_SEIntimation02122026.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 517.35,
+   "news_day": -0.39
   },
   {
    "id": "2613f8c796bf483e",
@@ -1701,7 +2150,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "One 97 Communications Limited: One 97 Communications Limited has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fun",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_19784_WebXMLFile_20261202_183636785.xml"
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_19784_WebXMLFile_20261202_183636785.xml",
+   "entry_date": "2026-12-03",
+   "entry": 1762.0,
+   "news_day": 0.86
   },
   {
    "id": "4b3aebec65976190",
@@ -1712,7 +2164,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "One 97 Communications Limited: One 97 Communications Limited has informed the Exchange about the update on Block Market Trade by Resilient in Paytm shares; econ",
-   "url": "https://nsearchives.nseindia.com/corporate/PAYTM_02122026183608_SEDisclosureNRCESOPAllotmentandUpdateonBlockMarketTradesd.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/PAYTM_02122026183608_SEDisclosureNRCESOPAllotmentandUpdateonBlockMarketTradesd.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 1762.0,
+   "news_day": 0.86
   },
   {
    "id": "daa34bdcb8c0a683",
@@ -1723,7 +2178,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Brigade Enterprises Limited: Brigade Enterprises Limited has informed the Exchange about Material Information- Allotment of securities by Wholly owned subsidiar",
-   "url": "https://nsearchives.nseindia.com/corporate/BRIGADE_02122026183431_39IntimationforallotmenttosecuritiestoIFC.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/BRIGADE_02122026183431_39IntimationforallotmenttosecuritiestoIFC.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 612.25,
+   "news_day": -0.27
   },
   {
    "id": "62ca07305bc7e395",
@@ -1734,7 +2192,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "One 97 Communications Limited: One 97 Communications Limited has informed the Exchange regarding Disclosure under Regulation 30 of the SEBI (Listing Obligations",
-   "url": "https://nsearchives.nseindia.com/corporate/PAYTM_02122026183207_SEDisclosureNRCESOPAllotmentandUpdateonBlockMarketTradesd.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/PAYTM_02122026183207_SEDisclosureNRCESOPAllotmentandUpdateonBlockMarketTradesd.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 1762.0,
+   "news_day": 0.86
   },
   {
    "id": "f46a72350d63d85a",
@@ -1745,7 +2206,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Hexaware Technologies Limited: voluntaryliquidation of a Step-down Subsidiary Company |SUBJECT: Disclosure of material issue",
-   "url": "https://nsearchives.nseindia.com/corporate/HEXAWARETECH_02122026182939_MBQ_Netherlands_Intimation_Final.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/HEXAWARETECH_02122026182939_MBQ_Netherlands_Intimation_Final.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 476.75,
+   "news_day": -0.55
   },
   {
    "id": "c489a06f998eb704",
@@ -1756,7 +2220,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "InterGlobe Aviation Limited: InterGlobe Aviation Limited has informed the Exchange about Action(s) taken or orders passed |SUBJECT: Action(s) taken or orders pa",
-   "url": "https://nsearchives.nseindia.com/corporate/Indigo1_02122026181502_Disclosure_DGCAorders.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/Indigo1_02122026181502_Disclosure_DGCAorders.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 5499.0,
+   "news_day": 0.53
   },
   {
    "id": "ae31505584788a31",
@@ -1767,7 +2234,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "InterGlobe Aviation Limited",
-   "url": "https://nsearchives.nseindia.com/corporate/Indigo1_02122026181502_Disclosure_DGCAorders.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/Indigo1_02122026181502_Disclosure_DGCAorders.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 5499.0,
+   "news_day": 0.53
   },
   {
    "id": "76128e4829d8150d",
@@ -1778,7 +2248,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Jubilant Ingrevia Limited: Issue of Securities |SUBJECT: Issue of Securities",
-   "url": "https://nsearchives.nseindia.com/content/debt/WDM/JUBLINGREA_02122026181647_Intimation_of_Issue_of_CP.pdf"
+   "url": "https://nsearchives.nseindia.com/content/debt/WDM/JUBLINGREA_02122026181647_Intimation_of_Issue_of_CP.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 607.5,
+   "news_day": 3.35
   },
   {
    "id": "92ba48ec1fb266df",
@@ -1789,7 +2262,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Jubilant Ingrevia Limited",
-   "url": "https://nsearchives.nseindia.com/corporate/JUBLINGREA_02122026180811_Intimation_of_Issue_of_CP.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/JUBLINGREA_02122026180811_Intimation_of_Issue_of_CP.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 607.5,
+   "news_day": 3.35
   },
   {
    "id": "9879909efdf93e18",
@@ -1800,7 +2276,10 @@
    "scored": false,
    "source": "RedBox Global India",
    "headline": "VOLTAS: CO EXEC SAYS PRICE INCREASE GIVEN SUSTAINED INFLATIONARY PRESSURES IN CRITICAL COMPONENTS",
-   "url": "https://t.me/Indiaredboxglobal/10602"
+   "url": "https://t.me/Indiaredboxglobal/10602",
+   "entry_date": "2026-12-03",
+   "entry": 1214.3,
+   "news_day": 2.27
   },
   {
    "id": "2c957b33f5755883",
@@ -1811,7 +2290,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Techno Electric & Engineering Company Limited: Significant increase in volume has been observed in Techno Electric & Engineering Company Limited. The Exchange, ",
-   "url": ""
+   "url": "",
+   "entry_date": "2026-12-03",
+   "entry": 990.8,
+   "news_day": 1.24
   },
   {
    "id": "14ba6538deb2096a",
@@ -1822,7 +2304,10 @@
    "scored": false,
    "source": "NSE Announcements",
    "headline": "Techno Electric & Engineering Company Limited",
-   "url": ""
+   "url": "",
+   "entry_date": "2026-12-03",
+   "entry": 990.8,
+   "news_day": 1.24
   },
   {
    "id": "00657b92078040ba",
@@ -1833,7 +2318,10 @@
    "scored": false,
    "source": "NSE Announcements",
    "headline": "ICICI Life Insurance Limited",
-   "url": "https://nsearchives.nseindia.com/content/debt/WDM/ICICIPRULI_02122026180224_SE_Intimation_under_Regulation_30_and_51_signed.pdf"
+   "url": "https://nsearchives.nseindia.com/content/debt/WDM/ICICIPRULI_02122026180224_SE_Intimation_under_Regulation_30_and_51_signed.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 478.5,
+   "news_day": -2.13
   },
   {
    "id": "69e0bad678e7e7c6",
@@ -1844,7 +2332,10 @@
    "scored": true,
    "source": "RedBox Global India",
    "headline": "AIA ENGINEERING: CO FACES KOLKATA COMMERCIAL COURT INJUNCTION RESTRICTING MANUFACTURE AND SALE OF MILL LINER MOULD PRODUCTS ALLEGEDLY USING TEGA INDUSTRIES’ PRO",
-   "url": "https://t.me/Indiaredboxglobal/10601"
+   "url": "https://t.me/Indiaredboxglobal/10601",
+   "entry_date": "2026-12-03",
+   "entry": 3249.6,
+   "news_day": -1.51
   },
   {
    "id": "69e0bad678e7e7c6",
@@ -1855,7 +2346,10 @@
    "scored": true,
    "source": "RedBox Global India",
    "headline": "AIA ENGINEERING: CO FACES KOLKATA COMMERCIAL COURT INJUNCTION RESTRICTING MANUFACTURE AND SALE OF MILL LINER MOULD PRODUCTS ALLEGEDLY USING TEGA INDUSTRIES’ PRO",
-   "url": "https://t.me/Indiaredboxglobal/10601"
+   "url": "https://t.me/Indiaredboxglobal/10601",
+   "entry_date": "2026-12-03",
+   "entry": 1607.7,
+   "news_day": -0.84
   },
   {
    "id": "33a9b5b928863638",
@@ -1866,7 +2360,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Indian Bank: Indian Bank has informed the Exchange about strikes/lockouts/disturbances |SUBJECT: Strikes/Lockouts/Disturbances",
-   "url": "https://nsearchives.nseindia.com/corporate/INDIANB_02122026174557_SE_Strike_02122026.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/INDIANB_02122026174557_SE_Strike_02122026.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 905.6,
+   "news_day": -1.67
   },
   {
    "id": "e22c3007e1838a06",
@@ -1877,7 +2374,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "AIA Engineering Limited: AIA Engineering Limited has informed the Exchange about Action(s) initiated or orders passed |SUBJECT: Action(s) initiated or orders pa",
-   "url": "https://nsearchives.nseindia.com/corporate/AIAENG_02122026174227_IntimationtoSE.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/AIAENG_02122026174227_IntimationtoSE.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 3249.6,
+   "news_day": -1.51
   },
   {
    "id": "52ab460e2f63a93e",
@@ -1888,7 +2388,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Punjab National Bank: Punjab National Bank has informed the Exchange about Notice of Strike |SUBJECT: General Updates",
-   "url": "https://nsearchives.nseindia.com/corporate/pnb2_02122026173828_Intimation_Strike_02122026_DS.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/pnb2_02122026173828_Intimation_Strike_02122026_DS.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 145.7,
+   "news_day": -2.76
   },
   {
    "id": "3b3da4b3fb9b50c1",
@@ -1899,7 +2402,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "IDBI Bank Limited: IDBI Bank Limited has informed the Exchange about Notice of proposed Bank strike |SUBJECT: General Updates",
-   "url": "https://nsearchives.nseindia.com/corporate/MANESHJ_02122026173024_SE_NoticeofStrike_02122026.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/MANESHJ_02122026173024_SE_NoticeofStrike_02122026.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 75.31,
+   "news_day": -0.74
   },
   {
    "id": "dbf3c2b4eff82c38",
@@ -1910,7 +2416,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "IDBI Bank Limited",
-   "url": "https://nsearchives.nseindia.com/corporate/MANESHJ_02122026173024_SE_NoticeofStrike_02122026.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/MANESHJ_02122026173024_SE_NoticeofStrike_02122026.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 75.31,
+   "news_day": -0.74
   },
   {
    "id": "dd50b46d57733d75",
@@ -1921,7 +2430,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "BSE Limited: BSE Limited has informed the Exchange regarding 'SEBI Approval for Launch of Derivative Contracts on MSCI BSE India Index'. |SUBJECT: Updates",
-   "url": "https://nsearchives.nseindia.com/corporate/BSE1_02122026172921_NSEIntimation.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/BSE1_02122026172921_NSEIntimation.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 4078.6,
+   "news_day": 2.74
   },
   {
    "id": "56c18ed979239139",
@@ -1932,7 +2444,10 @@
    "scored": true,
    "source": "Mint Markets",
    "headline": "US-based FPI GQG Partners trims stake in Adani Enterprises to 3.35% by offloading 2,674,700 company shares. Details here",
-   "url": "https://www.livemint.com/market/stock-market-news/usbased-fpi-gqg-partners-trims-stake-in-adani-enterprises-to-3-35-by-offloading-2-674-700-company-shares-details-here-11796210739792.html"
+   "url": "https://www.livemint.com/market/stock-market-news/usbased-fpi-gqg-partners-trims-stake-in-adani-enterprises-to-3-35-by-offloading-2-674-700-company-shares-details-here-11796210739792.html",
+   "entry_date": "2026-12-03",
+   "entry": 2601.0,
+   "news_day": -0.34
   },
   {
    "id": "af30c60db3537140",
@@ -1943,7 +2458,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Fortis Healthcare Limited: FORTIS HEALTHCARE LIMITED has informed the Exchange about Board Meeting to be held on 07-Dec-2026 to consider and approve Fund raisin",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2587_WebXMLFile_20261202_172001868.xml"
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2587_WebXMLFile_20261202_172001868.xml",
+   "entry_date": "2026-12-03",
+   "entry": 872.75,
+   "news_day": 8.28
   },
   {
    "id": "740e406e0988f998",
@@ -1954,7 +2472,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Narayana Hrudayalaya Ltd.: Narayana Hrudayalaya Ltd. has informed the Exchange about Amalgamation/Merger - Filing of the Order of the Hon ble National Company L",
-   "url": "https://nsearchives.nseindia.com/corporate/Narayana_02122026170652_SEINTIMATIONDISCLOSUREOFMERGERORDER.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/Narayana_02122026170652_SEINTIMATIONDISCLOSUREOFMERGERORDER.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 2051.5,
+   "news_day": 3.53
   },
   {
    "id": "6f1bb674d1fde304",
@@ -1965,7 +2486,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Narayana Hrudayalaya Ltd.",
-   "url": "https://nsearchives.nseindia.com/corporate/Narayana_02122026170652_SEINTIMATIONDISCLOSUREOFMERGERORDER.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/Narayana_02122026170652_SEINTIMATIONDISCLOSUREOFMERGERORDER.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 2051.5,
+   "news_day": 3.53
   },
   {
    "id": "11735d6806e305a9",
@@ -1976,7 +2500,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Physicswallah Limited",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_25642_WebXMLFile_20261202_170659373.xml"
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_25642_WebXMLFile_20261202_170659373.xml",
+   "entry_date": "2026-12-03",
+   "entry": 138.33,
+   "news_day": 1.33
   },
   {
    "id": "9b9a4c65c0a8e190",
@@ -1987,7 +2514,10 @@
    "scored": false,
    "source": "NSE Announcements",
    "headline": "Vardhman Textiles Limited",
-   "url": "https://nsearchives.nseindia.com/corporate/VTL_02122026165156_INTIMATION_sd.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/VTL_02122026165156_INTIMATION_sd.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 531.0,
+   "news_day": 1.39
   },
   {
    "id": "f9842a1b2acb33e3",
@@ -1998,7 +2528,10 @@
    "scored": false,
    "source": "RedBox Global India",
    "headline": "FORTIS HEALTHCARE: CO TO CONSIDER FUNDRAISING VIA BONDS, DEBENTURES, EQUITY SHARES OR OTHER SECURITIES",
-   "url": "https://t.me/Indiaredboxglobal/10596"
+   "url": "https://t.me/Indiaredboxglobal/10596",
+   "entry_date": "2026-12-03",
+   "entry": 872.75,
+   "news_day": 8.28
   },
   {
    "id": "0d85ce321128a765",
@@ -2009,7 +2542,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Bajaj Finance Limited: Bajaj Finance Limited has informed the Exchange about final approval received for establishment of Euro Medium Terms Note Programme (the ",
-   "url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_02122026164338_BSENSE_Intimation_MTN_-_Final_Approval_for_program_establishment.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_02122026164338_BSENSE_Intimation_MTN_-_Final_Approval_for_program_establishment.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 1091.1,
+   "news_day": 0.58
   },
   {
    "id": "617763d9a2a32341",
@@ -2020,7 +2556,10 @@
    "scored": false,
    "source": "NSE Announcements",
    "headline": "Bajaj Finance Limited",
-   "url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_02122026164338_BSENSE_Intimation_MTN_-_Final_Approval_for_program_establishment.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_02122026164338_BSENSE_Intimation_MTN_-_Final_Approval_for_program_establishment.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 1091.1,
+   "news_day": 0.58
   },
   {
    "id": "629a8ae554f07deb",
@@ -2031,7 +2570,10 @@
    "scored": false,
    "source": "NSE Announcements",
    "headline": "Horizon Industrial Parks Limited",
-   "url": "https://nsearchives.nseindia.com/corporate/HORIZON_02122026163253_HIPL.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/HORIZON_02122026163253_HIPL.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 955.95,
+   "news_day": -0.01
   },
   {
    "id": "d46e6ef69279ac64",
@@ -2042,7 +2584,10 @@
    "scored": false,
    "source": "ET Markets",
    "headline": "Rupee hits near two-week low on index rebalancing outflows, oil firms return",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-hits-near-two-week-low-on-index-rebalancing-outflows-oil-firms-return/articleshow/136370559.cms"
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-hits-near-two-week-low-on-index-rebalancing-outflows-oil-firms-return/articleshow/136370559.cms",
+   "entry_date": "2026-12-03",
+   "entry": 437.7,
+   "news_day": 0.18
   },
   {
    "id": "e82fea67efd3f1b7",
@@ -2053,7 +2598,10 @@
    "scored": false,
    "source": "RedBox Global India",
    "headline": "MAX HEALTHCARE INSTITUTE: CO TARGETS EXPANSION TO 14,094 BEDS BY FY32 FROM 6,024 CURRENTLY, WITH 8,070 ADDITIONS AND ESTIMATED OUTFLOW OF ₹12,682 CRORE",
-   "url": "https://t.me/Indiaredboxglobal/10592"
+   "url": "https://t.me/Indiaredboxglobal/10592",
+   "entry_date": "2026-12-03",
+   "entry": 1110.0,
+   "news_day": 5.92
   },
   {
    "id": "acb55db4e2dc60d2",
@@ -2064,7 +2612,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Mahindra & Mahindra Financial Services Limited",
-   "url": "https://nsearchives.nseindia.com/content/debt/WDM/Manish_02122026160330_CPRecorddateJan27.pdf"
+   "url": "https://nsearchives.nseindia.com/content/debt/WDM/Manish_02122026160330_CPRecorddateJan27.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 277.65,
+   "news_day": -1.99
   },
   {
    "id": "30b146f79a3085b3",
@@ -2075,7 +2626,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Firstsource Solutions Limited: Firstsource Solutions Limited has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fun",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_2535_WebXMLFile_20261202_160026246.xml"
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_2535_WebXMLFile_20261202_160026246.xml",
+   "entry_date": "2026-12-03",
+   "entry": 287.65,
+   "news_day": 5.6
   },
   {
    "id": "3c9e9e0cd452e909",
@@ -2086,7 +2640,10 @@
    "scored": false,
    "source": "NSE bulk & block deals",
    "headline": "Block deal: RESILIENT ASSET MANAGEMENT B V sold 126.8 lakh shares of One 97 Communications at ₹1,761.6 (₹2,233.1 cr)",
-   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals"
+   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+   "entry_date": "2026-12-03",
+   "entry": 1762.0,
+   "news_day": 0.86
   },
   {
    "id": "82806ad2a5fc1337",
@@ -2097,7 +2654,10 @@
    "scored": false,
    "source": "NSE bulk & block deals",
    "headline": "Block deal: SVF II MEERKAT DE LLC sold 735.0 lakh shares of Meesho at ₹256.0 (₹1,881.6 cr)",
-   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals"
+   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+   "entry_date": "2026-12-03",
+   "entry": 264.8,
+   "news_day": 2.36
   },
   {
    "id": "6ce9e7ecafa305f8",
@@ -2108,7 +2668,10 @@
    "scored": false,
    "source": "NSE bulk & block deals",
    "headline": "Block deal: SOCIETE GENERALE - ODI bought 30.9 lakh shares of One 97 Communications at ₹1,761.6 (₹544.2 cr)",
-   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals"
+   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+   "entry_date": "2026-12-03",
+   "entry": 1762.0,
+   "news_day": 0.86
   },
   {
    "id": "ec00d43df7acfa5d",
@@ -2119,7 +2682,10 @@
    "scored": false,
    "source": "NSE bulk & block deals",
    "headline": "Block deal: MOTILAL OSWAL MUTUAL FUND bought 156.2 lakh shares of Meesho at ₹256.0 (₹400.0 cr)",
-   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals"
+   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+   "entry_date": "2026-12-03",
+   "entry": 264.8,
+   "news_day": 2.36
   },
   {
    "id": "b0b625ab79711d02",
@@ -2130,7 +2696,10 @@
    "scored": false,
    "source": "NSE bulk & block deals",
    "headline": "Block deal: GOVERNMENT OF SINGAPORE bought 131.3 lakh shares of Meesho at ₹256.0 (₹336.1 cr)",
-   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals"
+   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+   "entry_date": "2026-12-03",
+   "entry": 264.8,
+   "news_day": 2.36
   },
   {
    "id": "893a1db29429c2a7",
@@ -2141,7 +2710,10 @@
    "scored": false,
    "source": "NSE bulk & block deals",
    "headline": "Block deal: GOLDMAN SACHS BANK EUROPE SE bought 18.3 lakh shares of One 97 Communications at ₹1,761.6 (₹322.6 cr)",
-   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals"
+   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+   "entry_date": "2026-12-03",
+   "entry": 1762.0,
+   "news_day": 0.86
   },
   {
    "id": "33019d8505c38c62",
@@ -2152,7 +2724,10 @@
    "scored": false,
    "source": "NSE bulk & block deals",
    "headline": "Bulk deal: SMALLCAP WORLD FUND INC sold 17.7 lakh shares of APL Apollo Tubes at ₹1,620.26 (₹286.9 cr)",
-   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals"
+   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+   "entry_date": "2026-12-03",
+   "entry": 1575.0,
+   "news_day": -2.78
   },
   {
    "id": "1d008b3f304f1af6",
@@ -2163,7 +2738,10 @@
    "scored": false,
    "source": "NSE bulk & block deals",
    "headline": "Bulk deal: PUSHPA RAJNIKANT MEHTA sold 10.8 lakh shares of Emcure Pharmaceuticals at ₹2,259.78 (₹243.7 cr)",
-   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals"
+   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+   "entry_date": "2026-12-03",
+   "entry": 2223.7,
+   "news_day": -0.17
   },
   {
    "id": "ffbf832dec352293",
@@ -2174,7 +2752,10 @@
    "scored": false,
    "source": "NSE bulk & block deals",
    "headline": "Block deal: SOCIETE GENERALE bought 93.0 lakh shares of Meesho at ₹256.0 (₹238.2 cr)",
-   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals"
+   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+   "entry_date": "2026-12-03",
+   "entry": 264.8,
+   "news_day": 2.36
   },
   {
    "id": "96760bdddf3a7ed2",
@@ -2185,7 +2766,10 @@
    "scored": false,
    "source": "NSE bulk & block deals",
    "headline": "Block deal: BNP PARIBAS FINANCIAL MARKETS - ODI bought 12.7 lakh shares of One 97 Communications at ₹1,761.6 (₹223.4 cr)",
-   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals"
+   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+   "entry_date": "2026-12-03",
+   "entry": 1762.0,
+   "news_day": 0.86
   },
   {
    "id": "96d6794794eb8e5c",
@@ -2196,7 +2780,10 @@
    "scored": false,
    "source": "NSE bulk & block deals",
    "headline": "Block deal: MY ASIAN OPPORTUNITIES MASTER FUND L.P. bought 10.4 lakh shares of One 97 Communications at ₹1,761.6 (₹184.1 cr)",
-   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals"
+   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+   "entry_date": "2026-12-03",
+   "entry": 1762.0,
+   "news_day": 0.86
   },
   {
    "id": "ff91dd777126e994",
@@ -2207,7 +2794,10 @@
    "scored": false,
    "source": "NSE bulk & block deals",
    "headline": "Block deal: KOTAK MAHINDRA MUTUAL FUND bought 8.5 lakh shares of One 97 Communications at ₹1,761.6 (₹149.9 cr)",
-   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals"
+   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+   "entry_date": "2026-12-03",
+   "entry": 1762.0,
+   "news_day": 0.86
   },
   {
    "id": "5c265e1aab0e72ae",
@@ -2218,7 +2808,10 @@
    "scored": false,
    "source": "NSE bulk & block deals",
    "headline": "Block deal: GOLDMAN SACHS INVESTMENTS MAURITIUS I LIMITED bought 7.5 lakh shares of One 97 Communications at ₹1,761.6 (₹132.7 cr)",
-   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals"
+   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+   "entry_date": "2026-12-03",
+   "entry": 1762.0,
+   "news_day": 0.86
   },
   {
    "id": "d36e7c3c2a143a82",
@@ -2229,7 +2822,10 @@
    "scored": false,
    "source": "NSE bulk & block deals",
    "headline": "Block deal: VIRIDIAN ASIA OPPORTUNITIES MASTER FUND bought 6.8 lakh shares of One 97 Communications at ₹1,761.6 (₹119.2 cr)",
-   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals"
+   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+   "entry_date": "2026-12-03",
+   "entry": 1762.0,
+   "news_day": 0.86
   },
   {
    "id": "9eb61363ba714efe",
@@ -2240,7 +2836,10 @@
    "scored": false,
    "source": "NSE bulk & block deals",
    "headline": "Block deal: BNP PARIBAS FINANCIAL MARKETS bought 45.0 lakh shares of Meesho at ₹256.0 (₹115.3 cr)",
-   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals"
+   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+   "entry_date": "2026-12-03",
+   "entry": 264.8,
+   "news_day": 2.36
   },
   {
    "id": "ee7e497234e4c4d1",
@@ -2251,7 +2850,10 @@
    "scored": false,
    "source": "NSE bulk & block deals",
    "headline": "Block deal: GOLDMAN SACHS BANK EUROPE SE bought 43.8 lakh shares of Meesho at ₹256.0 (₹112.2 cr)",
-   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals"
+   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+   "entry_date": "2026-12-03",
+   "entry": 264.8,
+   "news_day": 2.36
   },
   {
    "id": "8075d8967271de99",
@@ -2262,7 +2864,10 @@
    "scored": false,
    "source": "NSE bulk & block deals",
    "headline": "Block deal: MORGAN STANLEY ASIA SINGAPORE PTE bought 40.8 lakh shares of Meesho at ₹256.0 (₹104.5 cr)",
-   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals"
+   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+   "entry_date": "2026-12-03",
+   "entry": 264.8,
+   "news_day": 2.36
   },
   {
    "id": "659fe70019bfba74",
@@ -2273,7 +2878,10 @@
    "scored": false,
    "source": "NSE bulk & block deals",
    "headline": "Block deal: INVESCO MUTUAL FUND bought 39.1 lakh shares of Meesho at ₹256.0 (₹100.1 cr)",
-   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals"
+   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+   "entry_date": "2026-12-03",
+   "entry": 264.8,
+   "news_day": 2.36
   },
   {
    "id": "95d529e03fd98ffd",
@@ -2284,7 +2892,10 @@
    "scored": false,
    "source": "NSE bulk & block deals",
    "headline": "Block deal: TATA MUTUAL FUND bought 5.7 lakh shares of One 97 Communications at ₹1,761.6 (₹99.9 cr)",
-   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals"
+   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+   "entry_date": "2026-12-03",
+   "entry": 1762.0,
+   "news_day": 0.86
   },
   {
    "id": "b0210579e0a19c46",
@@ -2295,7 +2906,10 @@
    "scored": false,
    "source": "NSE bulk & block deals",
    "headline": "Block deal: ICICI PRUDENTIAL MUTUAL FUND bought 5.7 lakh shares of One 97 Communications at ₹1,761.6 (₹99.9 cr)",
-   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals"
+   "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+   "entry_date": "2026-12-03",
+   "entry": 1762.0,
+   "news_day": 0.86
   },
   {
    "id": "b5ca0f4f6ab50705",
@@ -2306,7 +2920,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Firstsource Solutions Limited: Firstsource Solutions Limited has informed the Exchange regarding of 937 Options. |SUBJECT: ESOP/ESOS/ESPS",
-   "url": "https://nsearchives.nseindia.com/corporate/FSL_02122026155910_Reg30ESOS2003ESOP2019_2nd_December_2026_signed.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/FSL_02122026155910_Reg30ESOS2003ESOP2019_2nd_December_2026_signed.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 287.65,
+   "news_day": 5.6
   },
   {
    "id": "4871519bc666385f",
@@ -2317,7 +2934,10 @@
    "scored": false,
    "source": "NSE Announcements",
    "headline": "Firstsource Solutions Limited",
-   "url": "https://nsearchives.nseindia.com/corporate/FSL_02122026155910_Reg30ESOS2003ESOP2019_2nd_December_2026_signed.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/FSL_02122026155910_Reg30ESOS2003ESOP2019_2nd_December_2026_signed.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 287.65,
+   "news_day": 5.6
   },
   {
    "id": "619228576b4e5ad5",
@@ -2328,7 +2948,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "UTI Asset Management Company Limited: UTI Asset Management Company Limited has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of C",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_18779_WebXMLFile_20261202_155714904.xml"
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_18779_WebXMLFile_20261202_155714904.xml",
+   "entry_date": "2026-12-03",
+   "entry": 843.15,
+   "news_day": 0.1
   },
   {
    "id": "af443603930b2428",
@@ -2339,7 +2962,10 @@
    "scored": false,
    "source": "RedBox Global India",
    "headline": "L&T TECHNOLOGY SERVICES: UNVEILS MULTI-ORGAN DIGITAL TWIN PLATFORM POWERED BY NVIDIA; SUPPORTS CRITICAL ORGANS INCLUDING BRAIN, LIVER, AND HEART; INTEGRATES CT,",
-   "url": "https://t.me/Indiaredboxglobal/10591"
+   "url": "https://t.me/Indiaredboxglobal/10591",
+   "entry_date": "2026-12-03",
+   "entry": 4358.8,
+   "news_day": -0.01
   },
   {
    "id": "441de60ff3f5a955",
@@ -2350,7 +2976,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "L&T Technology Services Limited: L&T Technology Services Limited has informed the Exchange regarding a press release dated December 02, 2026, titled \"L&T Techno",
-   "url": "https://nsearchives.nseindia.com/corporate/LTTS_02122026155008_LTTSPressRelease02122026SD.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/LTTS_02122026155008_LTTSPressRelease02122026SD.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 4358.8,
+   "news_day": -0.01
   },
   {
    "id": "6e15dd483378a683",
@@ -2361,7 +2990,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "L&T Technology Services Limited",
-   "url": "https://nsearchives.nseindia.com/corporate/LTTS_02122026155008_LTTSPressRelease02122026SD.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/LTTS_02122026155008_LTTSPressRelease02122026SD.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 4358.8,
+   "news_day": -0.01
   },
   {
    "id": "49fff379c50f6b8e",
@@ -2372,7 +3004,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Samvardhana Motherson International Limited: Samvardhana Motherson International Limited has informed the Exchange regarding Sale or disposal of unit(s)/divisio",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_1385_WebXMLFile_20261202_155224074.xml"
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_1385_WebXMLFile_20261202_155224074.xml",
+   "entry_date": "2026-12-03",
+   "entry": 167.2,
+   "news_day": -0.18
   },
   {
    "id": "3ec035ca684190f0",
@@ -2383,7 +3018,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Annu Projects Limited",
-   "url": "https://nsearchives.nseindia.com/corporate/ANNU2025_02122026154959_VodafoneAPLAnnouncementDec022026.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/ANNU2025_02122026154959_VodafoneAPLAnnouncementDec022026.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 11.9,
+   "news_day": 2.23
   },
   {
    "id": "61620a1dcf3a3a3e",
@@ -2394,7 +3032,10 @@
    "scored": false,
    "source": "NSE Announcements",
    "headline": "Raj Oil Mills Limited",
-   "url": "https://nsearchives.nseindia.com/corporate/rujjainkar_02122026154128_CML77705.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/rujjainkar_02122026154128_CML77705.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 437.7,
+   "news_day": 0.18
   },
   {
    "id": "6700b89e40df4426",
@@ -2405,7 +3046,10 @@
    "scored": false,
    "source": "RedBox Global India",
    "headline": "PACE DIGITEK: CO SECURES BSE LISTING APPROVAL FOR ₹150 CRORE NCD ISSUE AT 11.50% FIXED COUPON, WITH 30-MONTH TENURE AND QUARTERLY REPAYMENTS",
-   "url": "https://t.me/Indiaredboxglobal/10590"
+   "url": "https://t.me/Indiaredboxglobal/10590",
+   "entry_date": "2026-12-03",
+   "entry": 4078.6,
+   "news_day": 2.74
   },
   {
    "id": "0d6487d8e218e525",
@@ -2416,7 +3060,10 @@
    "scored": false,
    "source": "NSE Announcements",
    "headline": "Sansera Engineering Limited",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_19738_WebXMLFile_20261202_154131372.xml"
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_19738_WebXMLFile_20261202_154131372.xml",
+   "entry_date": "2026-12-03",
+   "entry": 5078.3,
+   "news_day": 1.5
   },
   {
    "id": "0c50d2e84de0c32d",
@@ -2427,7 +3074,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "ITI Limited",
-   "url": "https://nsearchives.nseindia.com/corporate/ITI_02122026153214_SE_Intimation_Press_Release_Signed.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/ITI_02122026153214_SE_Intimation_Press_Release_Signed.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 264.7,
+   "news_day": 0.91
   },
   {
    "id": "3172d80bcfd2c07b",
@@ -2438,7 +3088,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "ITI Limited: ITI Limited has informed the Exchange regarding a press release dated December 02, 2026, titled \"ITI Limited Wins Rs.284.93 Cr. Order from KPTCL\". ",
-   "url": "https://nsearchives.nseindia.com/corporate/ITI_02122026153214_SE_Intimation_Press_Release_Signed.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/ITI_02122026153214_SE_Intimation_Press_Release_Signed.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 264.7,
+   "news_day": 0.91
   },
   {
    "id": "90d33809c2b59197",
@@ -2449,7 +3102,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "NCC Limited: NCC Limited has informed the Exchange about change in Management-Resignation of Senior Management Personnel |SUBJECT: Change in Management",
-   "url": "https://nsearchives.nseindia.com/corporate/NCC_02122026153034_Ltr_to_SE_2Nov26.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/NCC_02122026153034_Ltr_to_SE_2Nov26.pdf",
+   "entry_date": "2026-12-03",
+   "entry": 126.03,
+   "news_day": -0.58
   },
   {
    "id": "56f8c8a86a92e9f2",
@@ -2460,7 +3116,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "NCC Limited: NCC Limited has informed the Exchange about Resignation of Director/KMP/SMP |SUBJECT: Resignation of Director/KMP/SMP",
-   "url": "https://nsearchives.nseindia.com/corporate/NCC_ROID_105494_KMP_Doc.zip"
+   "url": "https://nsearchives.nseindia.com/corporate/NCC_ROID_105494_KMP_Doc.zip",
+   "entry_date": "2026-12-03",
+   "entry": 126.03,
+   "news_day": -2.9
   },
   {
    "id": "395c88a8e54e6643",
@@ -2475,7 +3134,11 @@
    "alert_px": 258.7,
    "alert_move": -1.75,
    "alert_at": "2026-12-02T15:22:04+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 264.7,
+   "news_day": 0.53,
+   "after_alert": 2.32
   },
   {
    "id": "dd46277b9dc3ffad",
@@ -2486,7 +3149,10 @@
    "scored": true,
    "source": "NSE Announcements",
    "headline": "Jindal Supreme (India) Limited: JINDAL SUPREME (INDIA) LIMITED has informed the Exchange regarding Acquisition of to be incorporated companies |SUBJECT: Acquisi",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_27467_WebXMLFile_20261202_152042355.xml"
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_27467_WebXMLFile_20261202_152042355.xml",
+   "entry_date": "2026-12-03",
+   "entry": 3227.9,
+   "news_day": -2.18
   },
   {
    "id": "c6c51c884c22bdac",
@@ -2501,7 +3167,11 @@
    "alert_px": 1680.2,
    "alert_move": -2.9,
    "alert_at": "2026-12-02T15:18:32+05:30",
-   "alert_delay": 900
+   "alert_delay": 900,
+   "entry_date": "2026-12-03",
+   "entry": 1700.0,
+   "news_day": -1.76,
+   "after_alert": 1.18
   },
   {
    "id": "0eb2665ee059dbb1",
@@ -2515,7 +3185,9 @@
    "url": "https://nsearchives.nseindia.com/corporate/IOB_02122026150939_STRIKE_DISCLOSURE02122026.pdf",
    "entry_date": "2026-12-02",
    "entry": 30.73,
-   "news_day": -1.44
+   "news_day": -1.44,
+   "r1": -2.28,
+   "hit1": true
   },
   {
    "id": "bcce6d4c999d2228",
@@ -2534,7 +3206,9 @@
    "entry_date": "2026-12-02",
    "entry": 30.73,
    "news_day": -1.44,
-   "after_alert": -0.13
+   "after_alert": -0.13,
+   "r1": -2.28,
+   "hit1": false
   },
   {
    "id": "5cfef08fcaeb1774",
@@ -2553,7 +3227,9 @@
    "entry_date": "2026-12-02",
    "entry": 4298.2,
    "news_day": -1.44,
-   "after_alert": -0.12
+   "after_alert": -0.12,
+   "r1": -0.46,
+   "hit1": false
   },
   {
    "id": "58279ecabcb4ca02",
@@ -2572,7 +3248,9 @@
    "entry_date": "2026-12-02",
    "entry": 360.4,
    "news_day": 0.39,
-   "after_alert": -0.01
+   "after_alert": -0.01,
+   "r1": 1.28,
+   "hit1": true
   },
   {
    "id": "74e93c969c51e490",
@@ -2591,7 +3269,9 @@
    "entry_date": "2026-12-02",
    "entry": 360.4,
    "news_day": 0.39,
-   "after_alert": -0.03
+   "after_alert": -0.03,
+   "r1": 1.28,
+   "hit1": true
   },
   {
    "id": "e7a55475d72d01ae",
@@ -2610,7 +3290,9 @@
    "entry_date": "2026-12-02",
    "entry": 290.95,
    "news_day": -3.85,
-   "after_alert": -0.02
+   "after_alert": -0.02,
+   "r1": -0.1,
+   "hit1": true
   },
   {
    "id": "7596ebaf03082ca2",
@@ -2629,7 +3311,9 @@
    "entry_date": "2026-12-02",
    "entry": 314.4,
    "news_day": -1.47,
-   "after_alert": -0.54
+   "after_alert": -0.54,
+   "r1": 1.21,
+   "hit1": true
   },
   {
    "id": "30d8371fd19ca3be",
@@ -2648,7 +3332,8 @@
    "entry_date": "2026-12-02",
    "entry": 314.4,
    "news_day": -1.47,
-   "after_alert": -0.33
+   "after_alert": -0.33,
+   "r1": 1.21
   },
   {
    "id": "bdf890f79dbb5dea",
@@ -2667,7 +3352,9 @@
    "entry_date": "2026-12-02",
    "entry": 1359.3,
    "news_day": 1.4,
-   "after_alert": 0.3
+   "after_alert": 0.3,
+   "r1": 0.36,
+   "hit1": true
   },
   {
    "id": "139e16fe41cf00d6",
@@ -2686,7 +3373,9 @@
    "entry_date": "2026-12-02",
    "entry": 1359.3,
    "news_day": 1.4,
-   "after_alert": 0.24
+   "after_alert": 0.24,
+   "r1": 0.36,
+   "hit1": true
   },
   {
    "id": "0666f36c91d649cd",
@@ -2705,7 +3394,9 @@
    "entry_date": "2026-12-02",
    "entry": 161.4,
    "news_day": -0.99,
-   "after_alert": 0.06
+   "after_alert": 0.06,
+   "r1": -0.25,
+   "hit1": false
   },
   {
    "id": "318ec60538ef1a9a",
@@ -2724,7 +3415,9 @@
    "entry_date": "2026-12-02",
    "entry": 161.4,
    "news_day": -0.99,
-   "after_alert": 0.22
+   "after_alert": 0.22,
+   "r1": -0.25,
+   "hit1": false
   },
   {
    "id": "68bc9c2bee5658c5",
@@ -2743,7 +3436,9 @@
    "entry_date": "2026-12-02",
    "entry": 3450.0,
    "news_day": 3.76,
-   "after_alert": 0.16
+   "after_alert": 0.16,
+   "r1": -0.14,
+   "hit1": false
   },
   {
    "id": "091b4974be95c5e2",
@@ -2762,7 +3457,9 @@
    "entry_date": "2026-12-02",
    "entry": 2912.4,
    "news_day": -0.09,
-   "after_alert": 0.5
+   "after_alert": 0.5,
+   "r1": 0.67,
+   "hit1": true
   },
   {
    "id": "4dfa50c788f0148b",
@@ -2781,7 +3478,9 @@
    "entry_date": "2026-12-02",
    "entry": 2912.4,
    "news_day": -0.09,
-   "after_alert": 0.59
+   "after_alert": 0.59,
+   "r1": 0.67,
+   "hit1": true
   },
   {
    "id": "d57a43027fa9e994",
@@ -2800,7 +3499,9 @@
    "entry_date": "2026-12-02",
    "entry": 1156.0,
    "news_day": -1.76,
-   "after_alert": 0.51
+   "after_alert": 0.51,
+   "r1": -0.36,
+   "hit1": false
   },
   {
    "id": "d57a43027fa9e994",
@@ -2819,7 +3520,9 @@
    "entry_date": "2026-12-02",
    "entry": 325.0,
    "news_day": -0.72,
-   "after_alert": -0.63
+   "after_alert": -0.63,
+   "r1": 0.4,
+   "hit1": true
   },
   {
    "id": "7294ca1f4fc8db57",
@@ -2838,7 +3541,9 @@
    "entry_date": "2026-12-02",
    "entry": 2178.5,
    "news_day": -2.27,
-   "after_alert": -0.36
+   "after_alert": -0.36,
+   "r1": 2.11,
+   "hit1": true
   },
   {
    "id": "5bf38fd37b414807",
@@ -2857,7 +3562,9 @@
    "entry_date": "2026-12-02",
    "entry": 439.75,
    "news_day": -2.35,
-   "after_alert": 0.09
+   "after_alert": 0.09,
+   "r1": -0.69,
+   "hit1": false
   },
   {
    "id": "817c3c8be2713f28",
@@ -2876,7 +3583,9 @@
    "entry_date": "2026-12-02",
    "entry": 247.45,
    "news_day": -0.79,
-   "after_alert": -0.68
+   "after_alert": -0.68,
+   "r1": 2.06,
+   "hit1": true
   },
   {
    "id": "b4068e01fd65df70",
@@ -2895,7 +3604,8 @@
    "entry_date": "2026-12-02",
    "entry": 544.6,
    "news_day": 0.09,
-   "after_alert": 0.4
+   "after_alert": 0.4,
+   "r1": 0.36
   },
   {
    "id": "d456d162437028c8",
@@ -2914,7 +3624,8 @@
    "entry_date": "2026-12-02",
    "entry": 2050.0,
    "news_day": -2.26,
-   "after_alert": -0.43
+   "after_alert": -0.43,
+   "r1": 0.19
   },
   {
    "id": "1579893101305e99",
@@ -2933,7 +3644,8 @@
    "entry_date": "2026-12-02",
    "entry": 436.9,
    "news_day": -1.06,
-   "after_alert": 0.36
+   "after_alert": 0.36,
+   "r1": 0.18
   },
   {
    "id": "38b8c18011d5fe79",
@@ -2952,7 +3664,9 @@
    "entry_date": "2026-12-02",
    "entry": 806.0,
    "news_day": -2.33,
-   "after_alert": 0.19
+   "after_alert": 0.19,
+   "r1": 8.28,
+   "hit1": true
   },
   {
    "id": "21d1969c0439f872",
@@ -2971,7 +3685,9 @@
    "entry_date": "2026-12-02",
    "entry": 290.95,
    "news_day": -3.85,
-   "after_alert": -0.31
+   "after_alert": -0.31,
+   "r1": -0.1,
+   "hit1": false
   },
   {
    "id": "6dc1508a3b79513a",
@@ -2990,7 +3706,9 @@
    "entry_date": "2026-12-02",
    "entry": 185.06,
    "news_day": 1.36,
-   "after_alert": -0.7
+   "after_alert": -0.7,
+   "r1": 5.85,
+   "hit1": true
   },
   {
    "id": "3ac02d13e6adb6b6",
@@ -3009,7 +3727,9 @@
    "entry_date": "2026-12-02",
    "entry": 439.75,
    "news_day": -2.35,
-   "after_alert": 0.37
+   "after_alert": 0.37,
+   "r1": -0.69,
+   "hit1": false
   },
   {
    "id": "8d5bb48528435bc6",
@@ -3028,7 +3748,9 @@
    "entry_date": "2026-12-02",
    "entry": 247.45,
    "news_day": -0.79,
-   "after_alert": -0.24
+   "after_alert": -0.24,
+   "r1": 2.06,
+   "hit1": true
   },
   {
    "id": "0706b5257ed066f8",
@@ -3047,7 +3769,9 @@
    "entry_date": "2026-12-02",
    "entry": 247.45,
    "news_day": -0.79,
-   "after_alert": -0.22
+   "after_alert": -0.22,
+   "r1": 2.06,
+   "hit1": true
   },
   {
    "id": "2e11cf34a08635c7",
@@ -3066,7 +3790,9 @@
    "entry_date": "2026-12-02",
    "entry": 939.15,
    "news_day": -0.36,
-   "after_alert": 0.37
+   "after_alert": 0.37,
+   "r1": 3.18,
+   "hit1": false
   },
   {
    "id": "dce209c59b14b56a",
@@ -3085,7 +3811,8 @@
    "entry_date": "2026-12-02",
    "entry": 3930.0,
    "news_day": -1.5,
-   "after_alert": 0.31
+   "after_alert": 0.31,
+   "r1": 3.56
   },
   {
    "id": "de7316f8d7db12fd",
@@ -3104,7 +3831,9 @@
    "entry_date": "2026-12-02",
    "entry": 11.64,
    "news_day": -1.61,
-   "after_alert": -0.34
+   "after_alert": -0.34,
+   "r1": 2.23,
+   "hit1": true
   },
   {
    "id": "2466ccaf7e0bdd47",
@@ -3123,7 +3852,9 @@
    "entry_date": "2026-12-02",
    "entry": 4430.8,
    "news_day": 1.37,
-   "after_alert": 0.16
+   "after_alert": 0.16,
+   "r1": -0.92,
+   "hit1": false
   },
   {
    "id": "9380f52f8924b8b9",
@@ -3142,7 +3873,9 @@
    "entry_date": "2026-12-02",
    "entry": 4430.8,
    "news_day": 1.37,
-   "after_alert": 0.56
+   "after_alert": 0.56,
+   "r1": -0.92,
+   "hit1": false
   },
   {
    "id": "cbbf8098c7d15e2c",
@@ -3161,7 +3894,9 @@
    "entry_date": "2026-12-02",
    "entry": 1747.0,
    "news_day": -3.8,
-   "after_alert": 0.42
+   "after_alert": 0.42,
+   "r1": 0.86,
+   "hit1": false
   },
   {
    "id": "40d27496bbec9bd2",
@@ -3180,7 +3915,9 @@
    "entry_date": "2026-12-02",
    "entry": 1747.0,
    "news_day": -3.8,
-   "after_alert": 0.91
+   "after_alert": 0.91,
+   "r1": 0.86,
+   "hit1": false
   },
   {
    "id": "c055e1766334a6cc",
@@ -3199,7 +3936,9 @@
    "entry_date": "2026-12-02",
    "entry": 2063.0,
    "news_day": -0.91,
-   "after_alert": 0.39
+   "after_alert": 0.39,
+   "r1": 0.1,
+   "hit1": true
   },
   {
    "id": "b9d5d6629d66315e",
@@ -3218,7 +3957,9 @@
    "entry_date": "2026-12-02",
    "entry": 164.86,
    "news_day": -0.21,
-   "after_alert": 0.87
+   "after_alert": 0.87,
+   "r1": -2.35,
+   "hit1": true
   },
   {
    "id": "b9d5d6629d66315e",
@@ -3237,7 +3978,9 @@
    "entry_date": "2026-12-02",
    "entry": 33.54,
    "news_day": -1.03,
-   "after_alert": 0.42
+   "after_alert": 0.42,
+   "r1": -3.22,
+   "hit1": true
   },
   {
    "id": "0779670fcb027279",
@@ -3256,7 +3999,9 @@
    "entry_date": "2026-12-02",
    "entry": 164.86,
    "news_day": -0.21,
-   "after_alert": 0.97
+   "after_alert": 0.97,
+   "r1": -2.35,
+   "hit1": true
   },
   {
    "id": "7dd48474bf659b52",
@@ -3275,7 +4020,9 @@
    "entry_date": "2026-12-02",
    "entry": 7037.5,
    "news_day": -0.14,
-   "after_alert": -4.82
+   "after_alert": -4.82,
+   "r1": -0.16,
+   "hit1": false
   },
   {
    "id": "f7361b8e65c96f6f",
@@ -3294,7 +4041,9 @@
    "entry_date": "2026-12-02",
    "entry": 24.72,
    "news_day": -0.08,
-   "after_alert": -0.12
+   "after_alert": -0.12,
+   "r1": -2.02,
+   "hit1": true
   },
   {
    "id": "bcd7c7c9ac83bf79",
@@ -3313,7 +4062,9 @@
    "entry_date": "2026-12-02",
    "entry": 24.72,
    "news_day": -0.08,
-   "after_alert": 0.04
+   "after_alert": 0.04,
+   "r1": -2.02,
+   "hit1": true
   },
   {
    "id": "0e4af900cb064dbb",
@@ -3332,7 +4083,9 @@
    "entry_date": "2026-12-02",
    "entry": 713.95,
    "news_day": -2.76,
-   "after_alert": -0.17
+   "after_alert": -0.17,
+   "r1": -0.46,
+   "hit1": false
   },
   {
    "id": "856d2ac9154fb85a",
@@ -3351,7 +4104,9 @@
    "entry_date": "2026-12-02",
    "entry": 2610.0,
    "news_day": -0.31,
-   "after_alert": 0.49
+   "after_alert": 0.49,
+   "r1": -0.34,
+   "hit1": true
   },
   {
    "id": "05cbda5e3012f1c7",
@@ -3370,7 +4125,9 @@
    "entry_date": "2026-12-02",
    "entry": 2227.4,
    "news_day": -5.31,
-   "after_alert": -0.77
+   "after_alert": -0.77,
+   "r1": -0.17,
+   "hit1": true
   },
   {
    "id": "1856de292c9aa546",
@@ -3389,7 +4146,9 @@
    "entry_date": "2026-12-02",
    "entry": 411.0,
    "news_day": -1.56,
-   "after_alert": 0.31
+   "after_alert": 0.31,
+   "r1": -1.09,
+   "hit1": false
   },
   {
    "id": "665364a8e638f6a5",
@@ -3408,7 +4167,9 @@
    "entry_date": "2026-12-02",
    "entry": 7037.5,
    "news_day": -0.14,
-   "after_alert": -2.68
+   "after_alert": -2.68,
+   "r1": -0.16,
+   "hit1": false
   },
   {
    "id": "f2c9bcb097c12aef",
@@ -3427,7 +4188,9 @@
    "entry_date": "2026-12-02",
    "entry": 570.0,
    "news_day": 2.29,
-   "after_alert": 1.4
+   "after_alert": 1.4,
+   "r1": 0.4,
+   "hit1": true
   },
   {
    "id": "7c689c4fc905bf6e",
@@ -3446,7 +4209,9 @@
    "entry_date": "2026-12-02",
    "entry": 570.0,
    "news_day": 2.29,
-   "after_alert": 2.11
+   "after_alert": 2.11,
+   "r1": 0.4,
+   "hit1": true
   },
   {
    "id": "10d30ade7d5d1fd2",
@@ -3465,7 +4230,9 @@
    "entry_date": "2026-12-02",
    "entry": 925.0,
    "news_day": -1.88,
-   "after_alert": -0.74
+   "after_alert": -0.74,
+   "r1": 1.55,
+   "hit1": true
   },
   {
    "id": "85abf6ebe4002dad",
@@ -3484,7 +4251,9 @@
    "entry_date": "2026-12-02",
    "entry": 266.0,
    "news_day": -2.04,
-   "after_alert": -0.97
+   "after_alert": -0.97,
+   "r1": -0.38,
+   "hit1": false
   },
   {
    "id": "e831bdddd0abbd69",
@@ -3503,7 +4272,9 @@
    "entry_date": "2026-12-02",
    "entry": 925.0,
    "news_day": -1.88,
-   "after_alert": -0.84
+   "after_alert": -0.84,
+   "r1": 1.55,
+   "hit1": true
   },
   {
    "id": "d7cb69c691cb78c8",
@@ -3522,7 +4293,9 @@
    "entry_date": "2026-12-02",
    "entry": 164.86,
    "news_day": -0.21,
-   "after_alert": 0.69
+   "after_alert": 0.69,
+   "r1": -2.35,
+   "hit1": true
   },
   {
    "id": "20f1624d03dfa0e0",
@@ -3541,7 +4314,9 @@
    "entry_date": "2026-12-02",
    "entry": 1408.8,
    "news_day": -0.11,
-   "after_alert": 0.04
+   "after_alert": 0.04,
+   "r1": -0.09,
+   "hit1": true
   },
   {
    "id": "1aabacbcd41c256c",
@@ -3560,7 +4335,9 @@
    "entry_date": "2026-12-02",
    "entry": 161.4,
    "news_day": -0.99,
-   "after_alert": 0.04
+   "after_alert": 0.04,
+   "r1": -0.25,
+   "hit1": false
   },
   {
    "id": "b0288a2207ac4be2",
@@ -3579,7 +4356,9 @@
    "entry_date": "2026-12-02",
    "entry": 161.4,
    "news_day": -0.99,
-   "after_alert": 0.16
+   "after_alert": 0.16,
+   "r1": -0.25,
+   "hit1": false
   },
   {
    "id": "be665e6a0b024fed",
@@ -3598,7 +4377,9 @@
    "entry_date": "2026-12-02",
    "entry": 165.28,
    "news_day": -1.49,
-   "after_alert": -0.99
+   "after_alert": -0.99,
+   "r1": 5.66,
+   "hit1": true
   },
   {
    "id": "54fa86bfee5cf9c3",
@@ -3617,7 +4398,9 @@
    "entry_date": "2026-12-02",
    "entry": 193.02,
    "news_day": 0.34,
-   "after_alert": 0.74
+   "after_alert": 0.74,
+   "r1": -5.83,
+   "hit1": false
   },
   {
    "id": "1272a68a88dd37ff",
@@ -3636,7 +4419,9 @@
    "entry_date": "2026-12-02",
    "entry": 436.9,
    "news_day": -1.06,
-   "after_alert": -1.06
+   "after_alert": -1.06,
+   "r1": 0.18,
+   "hit1": true
   },
   {
    "id": "014ab3a2a3d5208e",
@@ -3655,7 +4440,9 @@
    "entry_date": "2026-12-02",
    "entry": 2912.4,
    "news_day": -0.09,
-   "after_alert": -0.09
+   "after_alert": -0.09,
+   "r1": 0.67,
+   "hit1": true
   },
   {
    "id": "014ab3a2a3d5208e",
@@ -3674,7 +4461,9 @@
    "entry_date": "2026-12-02",
    "entry": 497.5,
    "news_day": -1.53,
-   "after_alert": -1.53
+   "after_alert": -1.53,
+   "r1": 0.68,
+   "hit1": true
   },
   {
    "id": "090e629b25ddf259",
@@ -3693,7 +4482,9 @@
    "entry_date": "2026-12-02",
    "entry": 5470.0,
    "news_day": -3.08,
-   "after_alert": 0.16
+   "after_alert": 0.16,
+   "r1": 0.53,
+   "hit1": false
   },
   {
    "id": "090e629b25ddf259",
@@ -3712,7 +4503,9 @@
    "entry_date": "2026-12-02",
    "entry": 2522.3,
    "news_day": -3.92,
-   "after_alert": 0.22
+   "after_alert": 0.22,
+   "r1": -0.88,
+   "hit1": true
   },
   {
    "id": "958666812f0c8c42",
@@ -3726,7 +4519,9 @@
    "url": "https://www.business-standard.com/markets/news/stocks-to-watch-december-2-tata-steel-apl-apollo-paytm-emcure-pharma-eicher-cesc-126120200098_1.html",
    "entry_date": "2026-12-02",
    "entry": 5352.0,
-   "news_day": -1.8
+   "news_day": -1.8,
+   "r1": 0.15,
+   "hit1": false
   },
   {
    "id": "77b5f9dd999d104b",
@@ -3740,7 +4535,9 @@
    "url": "https://www.business-standard.com/markets/news/stocks-to-buy-today-nifty-bias-bullish-above-25-600-vinay-rajani-picks-bhel-ge-vernova-126120200090_1.html",
    "entry_date": "2026-12-02",
    "entry": 446.5,
-   "news_day": 0.03
+   "news_day": 0.03,
+   "r1": -0.16,
+   "hit1": false
   },
   {
    "id": "77b5f9dd999d104b",
@@ -3754,7 +4551,9 @@
    "url": "https://www.business-standard.com/markets/news/stocks-to-buy-today-nifty-bias-bullish-above-25-600-vinay-rajani-picks-bhel-ge-vernova-126120200090_1.html",
    "entry_date": "2026-12-02",
    "entry": 4340.0,
-   "news_day": -2.58
+   "news_day": -2.58,
+   "r1": 1.27,
+   "hit1": true
   },
   {
    "id": "cc2330273fefe5ed",
@@ -3773,7 +4572,9 @@
    "entry_date": "2026-12-02",
    "entry": 2522.3,
    "news_day": -3.92,
-   "after_alert": -3.92
+   "after_alert": -3.92,
+   "r1": -0.88,
+   "hit1": true
   },
   {
    "id": "44f04304fc123a1e",
@@ -3787,7 +4588,9 @@
    "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-lenskart-share-price-02-december-2026/liveblog/136354615.cms",
    "entry_date": "2026-12-02",
    "entry": 5470.0,
-   "news_day": -3.08
+   "news_day": -3.08,
+   "r1": 0.53,
+   "hit1": false
   },
   {
    "id": "44f04304fc123a1e",
@@ -3801,7 +4604,9 @@
    "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-lenskart-share-price-02-december-2026/liveblog/136354615.cms",
    "entry_date": "2026-12-02",
    "entry": 3970.0,
-   "news_day": -2.7
+   "news_day": -2.7,
+   "r1": 2.74,
+   "hit1": false
   },
   {
    "id": "6385288fc0ca0058",
@@ -3815,7 +4620,9 @@
    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-rises-for-fourth-day-on-data-oil-prices-jump/articleshow/136354065.cms",
    "entry_date": "2026-12-02",
    "entry": 436.9,
-   "news_day": -1.06
+   "news_day": -1.06,
+   "r1": 0.18,
+   "hit1": true
   },
   {
    "id": "dcdf238ed760647d",
@@ -3829,7 +4636,9 @@
    "url": "https://www.livemint.com/market/stock-market-news/data-patterns-axis-bank-jsw-steel-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11796173726609.html",
    "entry_date": "2026-12-02",
    "entry": 1408.8,
-   "news_day": -0.11
+   "news_day": -0.11,
+   "r1": -0.09,
+   "hit1": false
   },
   {
    "id": "dcdf238ed760647d",
@@ -3843,7 +4652,9 @@
    "url": "https://www.livemint.com/market/stock-market-news/data-patterns-axis-bank-jsw-steel-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11796173726609.html",
    "entry_date": "2026-12-02",
    "entry": 4370.0,
-   "news_day": -1.13
+   "news_day": -1.13,
+   "r1": 1.26,
+   "hit1": true
   },
   {
    "id": "02271a873336553c",
@@ -3857,7 +4668,9 @@
    "url": "https://t.me/Indiaredboxglobal/10535",
    "entry_date": "2026-12-02",
    "entry": 436.9,
-   "news_day": -1.06
+   "news_day": -1.06,
+   "r1": 0.18,
+   "hit1": true
   },
   {
    "id": "a09c325164b3e610",
@@ -3871,7 +4684,9 @@
    "url": "https://www.livemint.com/market/canadian-dollar-steadies-against-us-counterpart-as-oil-prices-jump-11796152698668.html",
    "entry_date": "2026-12-02",
    "entry": 436.9,
-   "news_day": -1.06
+   "news_day": -1.06,
+   "r1": 0.18,
+   "hit1": true
   },
   {
    "id": "c4ae9f3694e62e4d",
@@ -3885,7 +4700,9 @@
    "url": "https://t.me/Indiaredboxglobal/10532",
    "entry_date": "2026-12-02",
    "entry": 436.9,
-   "news_day": -1.06
+   "news_day": -1.06,
+   "r1": 0.18,
+   "hit1": true
   },
   {
    "id": "536e7adf0740dbf7",
@@ -3899,7 +4716,9 @@
    "url": "https://www.business-standard.com/markets/news/mtar-technologies-zooms-20-travelstack-tech-ipo-priced-at-166-175-share-126120101417_1.html",
    "entry_date": "2026-12-02",
    "entry": 7037.5,
-   "news_day": -0.14
+   "news_day": -0.14,
+   "r1": -0.16,
+   "hit1": false
   },
   {
    "id": "9b54ccfd3d4c26b9",
@@ -3913,7 +4732,9 @@
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-castrol-india-signature-global-among-4-stocks-to-buy-for-wednesday/slideshow/136339075.cms",
    "entry_date": "2026-12-02",
    "entry": 189.21,
-   "news_day": -1.23
+   "news_day": -1.23,
+   "r1": 0.47,
+   "hit1": true
   },
   {
    "id": "9b54ccfd3d4c26b9",
@@ -3927,7 +4748,9 @@
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-castrol-india-signature-global-among-4-stocks-to-buy-for-wednesday/slideshow/136339075.cms",
    "entry_date": "2026-12-02",
    "entry": 867.3,
-   "news_day": 0.69
+   "news_day": 0.69,
+   "r1": -0.98,
+   "hit1": false
   },
   {
    "id": "514562599629403f",
@@ -3941,7 +4764,9 @@
    "url": "https://t.me/Indiaredboxglobal/10524",
    "entry_date": "2026-12-02",
    "entry": 774.15,
-   "news_day": -1.21
+   "news_day": -1.21,
+   "r1": 0.99,
+   "hit1": false
   },
   {
    "id": "2064bef4cfbf0d4e",
@@ -3955,7 +4780,9 @@
    "url": "https://t.me/Indiaredboxglobal/10523",
    "entry_date": "2026-12-02",
    "entry": 136.51,
-   "news_day": -1.54
+   "news_day": -1.54,
+   "r1": 1.33,
+   "hit1": true
   },
   {
    "id": "2526c6587421f7eb",
@@ -3969,7 +4796,9 @@
    "url": "https://www.livemint.com/market/stock-market-news/block-deal-why-lenskart-shares-will-remain-in-focus-on-wednesday-december-2-check-details-stock-returns-11796135375462.html",
    "entry_date": "2026-12-02",
    "entry": 720.25,
-   "news_day": -1.13
+   "news_day": -1.13,
+   "r1": -1.09,
+   "hit1": true
   },
   {
    "id": "8283f8c94970202d",
@@ -3983,7 +4812,9 @@
    "url": "https://www.livemint.com/market/stock-market-news/lenskart-paytm-meesho-set-to-see-block-deals-worth-593-mn-as-investors-cashin-11796133273453.html",
    "entry_date": "2026-12-02",
    "entry": 720.25,
-   "news_day": -1.13
+   "news_day": -1.13,
+   "r1": -1.09,
+   "hit1": true
   },
   {
    "id": "8283f8c94970202d",
@@ -3997,7 +4828,9 @@
    "url": "https://www.livemint.com/market/stock-market-news/lenskart-paytm-meesho-set-to-see-block-deals-worth-593-mn-as-investors-cashin-11796133273453.html",
    "entry_date": "2026-12-02",
    "entry": 1747.0,
-   "news_day": -3.8
+   "news_day": -3.8,
+   "r1": 0.86,
+   "hit1": false
   },
   {
    "id": "7a16adf88a59ef62",
@@ -4011,7 +4844,9 @@
    "url": "https://www.livemint.com/market/stock-market-news/grasim-and-aditya-birla-capital-shares-in-focus-on-wednesday-after-799-crore-block-deal-check-details-stock-returns-11796132640001.html",
    "entry_date": "2026-12-02",
    "entry": 3112.0,
-   "news_day": -1.32
+   "news_day": -1.32,
+   "r1": -2.38,
+   "hit1": false
   },
   {
    "id": "7a16adf88a59ef62",
@@ -4025,7 +4860,9 @@
    "url": "https://www.livemint.com/market/stock-market-news/grasim-and-aditya-birla-capital-shares-in-focus-on-wednesday-after-799-crore-block-deal-check-details-stock-returns-11796132640001.html",
    "entry_date": "2026-12-02",
    "entry": 412.7,
-   "news_day": -1.97
+   "news_day": -1.97,
+   "r1": -0.29,
+   "hit1": true
   },
   {
    "id": "c14f7ca802428ec0",
@@ -4039,7 +4876,9 @@
    "url": "https://t.me/Indiaredboxglobal/10519",
    "entry_date": "2026-12-02",
    "entry": 125.59,
-   "news_day": -1.4
+   "news_day": -1.4,
+   "r1": -0.88,
+   "hit1": false
   },
   {
    "id": "c4c76f99831a3f09",
@@ -4053,7 +4892,9 @@
    "url": "https://t.me/Indiaredboxglobal/10516",
    "entry_date": "2026-12-02",
    "entry": 766.4,
-   "news_day": -0.84
+   "news_day": -0.84,
+   "r1": 0.69,
+   "hit1": true
   },
   {
    "id": "020bcf80316ce7ae",
@@ -4067,7 +4908,9 @@
    "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_20116_WebXMLFile_20261201_191026944.xml",
    "entry_date": "2026-12-02",
    "entry": 766.4,
-   "news_day": -0.84
+   "news_day": -0.84,
+   "r1": 0.69,
+   "hit1": true
   },
   {
    "id": "1aa79abe875231c3",
@@ -4081,7 +4924,9 @@
    "url": "https://www.livemint.com/market/commodities/brent-trades-around-92-bbl-amid-fresh-escalation-in-west-asia-commercial-lpg-up-rs-20-11796126222181.html",
    "entry_date": "2026-12-02",
    "entry": 436.9,
-   "news_day": -1.06
+   "news_day": -1.06,
+   "r1": 0.18,
+   "hit1": true
   },
   {
    "id": "27516570a575cb2d",
@@ -4095,7 +4940,9 @@
    "url": "https://nsearchives.nseindia.com/corporate/PAYTM_01122026190445_SEDisclosureDecember2026.pdf",
    "entry_date": "2026-12-02",
    "entry": 1747.0,
-   "news_day": -3.8
+   "news_day": -3.8,
+   "r1": 0.86,
+   "hit1": false
   },
   {
    "id": "3a24deab44b15cf8",
@@ -4109,7 +4956,9 @@
    "url": "https://nsearchives.nseindia.com/corporate/Priyeshjain_01122026185508_BSENSEIntimationBandhanapproval.pdf",
    "entry_date": "2026-12-02",
    "entry": 164.86,
-   "news_day": -0.21
+   "news_day": -0.21,
+   "r1": -2.35,
+   "hit1": false
   },
   {
    "id": "58448880b4c77f18",
@@ -4123,7 +4972,9 @@
    "url": "https://nsearchives.nseindia.com/corporate/team_bbodade_01122026184958_APLAPOLLO1.zip",
    "entry_date": "2026-12-02",
    "entry": 1620.0,
-   "news_day": 2.05
+   "news_day": 2.05,
+   "r1": -2.78,
+   "hit1": false
   },
   {
    "id": "44a3bde3170978b9",
@@ -4137,7 +4988,9 @@
    "url": "https://nsearchives.nseindia.com/corporate/WELCORP_01122026185110_SEDisclosureEPICOrdersigned.pdf",
    "entry_date": "2026-12-02",
    "entry": 2364.2,
-   "news_day": 0.1
+   "news_day": 0.1,
+   "r1": 0.92,
+   "hit1": true
   },
   {
    "id": "60d1232ffc104a96",
@@ -4151,7 +5004,9 @@
    "url": "https://nsearchives.nseindia.com/corporate/TATACAPITAL_01122026185022_SEIntimationRBIApprovalSigned.pdf",
    "entry_date": "2026-12-02",
    "entry": 341.0,
-   "news_day": -0.26
+   "news_day": -0.26,
+   "r1": 0.34,
+   "hit1": true
   },
   {
    "id": "183ac5949f289747",
@@ -4165,7 +5020,9 @@
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/varun-beverages-settles-disclosure-violation-case-with-sebi-pays-rs-22-lakh/articleshow/136332921.cms",
    "entry_date": "2026-12-02",
    "entry": 425.55,
-   "news_day": -1.52
+   "news_day": -1.52,
+   "r1": 0.39,
+   "hit1": true
   },
   {
    "id": "28ca8d7f14afc8d9",
@@ -4179,7 +5036,9 @@
    "url": "https://www.livemint.com/market/stock-market-news/big-development-on-tata-steel-apl-apollo-tubes-rs-28k-deal-how-news-will-impact-shares-stock-market-tomorrow-1st-dec-11796128377134.html",
    "entry_date": "2026-12-02",
    "entry": 1620.0,
-   "news_day": 2.05
+   "news_day": 2.05,
+   "r1": -2.78,
+   "hit1": true
   },
   {
    "id": "28ca8d7f14afc8d9",
@@ -4193,7 +5052,9 @@
    "url": "https://www.livemint.com/market/stock-market-news/big-development-on-tata-steel-apl-apollo-tubes-rs-28k-deal-how-news-will-impact-shares-stock-market-tomorrow-1st-dec-11796128377134.html",
    "entry_date": "2026-12-02",
    "entry": 161.4,
-   "news_day": -0.99
+   "news_day": -0.99,
+   "r1": -0.25,
+   "hit1": false
   },
   {
    "id": "04556ad73eb1c132",
@@ -4207,7 +5068,9 @@
    "url": "https://nsearchives.nseindia.com/corporate/PCBL_01122026181459_ESGRating.pdf",
    "entry_date": "2026-12-02",
    "entry": 266.15,
-   "news_day": -1.95
+   "news_day": -1.95,
+   "r1": -2.18,
+   "hit1": false
   },
   {
    "id": "4e698b5357bd1269",
@@ -4221,7 +5084,9 @@
    "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-inch-up-in-thin-trade-ahead-of-rbi-meet/articleshow/136331785.cms",
    "entry_date": "2026-12-02",
    "entry": 164.86,
-   "news_day": -0.21
+   "news_day": -0.21,
+   "r1": -2.35,
+   "hit1": false
   },
   {
    "id": "0df109876f94ae36",
@@ -4235,7 +5100,9 @@
    "url": "https://www.livemint.com/market/rupee-gives-up-8-month-high-as-rbi-asks-oil-psus-to-split-dollar-purchases-between-market-and-banks-11796126353631.html",
    "entry_date": "2026-12-02",
    "entry": 436.9,
-   "news_day": -1.06
+   "news_day": -1.06,
+   "r1": 0.18,
+   "hit1": true
   },
   {
    "id": "38406894aa70ebae",
@@ -4249,7 +5116,8 @@
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/eg-among-3-stocks-hitting-52-week-low-slipped-up-to-13-in-a-month/slideshow/136330665.cms",
    "entry_date": "2026-12-02",
    "entry": 3970.0,
-   "news_day": -2.7
+   "news_day": -2.7,
+   "r1": 2.74
   },
   {
    "id": "744473c3df99cc7b",
@@ -4263,7 +5131,9 @@
    "url": "https://www.livemint.com/market/stock-market-news/stock-to-buy-already-up-30-in-6-months-why-axis-securities-sees-more-rally-in-this-pharma-share-target-rationale-11796117468509.html",
    "entry_date": "2026-12-02",
    "entry": 445.8,
-   "news_day": 0.34
+   "news_day": 0.34,
+   "r1": 3.32,
+   "hit1": true
   },
   {
    "id": "a48ea1dd6275127c",
@@ -4277,7 +5147,8 @@
    "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
    "entry_date": "2026-12-02",
    "entry": 2182.6,
-   "news_day": 0.65
+   "news_day": 0.65,
+   "r1": 3.15
   },
   {
    "id": "0703b7eeeff2de77",
@@ -4291,7 +5162,8 @@
    "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
    "entry_date": "2026-12-02",
    "entry": 189.03,
-   "news_day": 0.55
+   "news_day": 0.55,
+   "r1": 6.26
   },
   {
    "id": "962a7a49a0a12a05",
@@ -4305,7 +5177,8 @@
    "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
    "entry_date": "2026-12-02",
    "entry": 2182.6,
-   "news_day": 0.65
+   "news_day": 0.65,
+   "r1": 3.15
   },
   {
    "id": "6a772d6685acc1ab",
@@ -4319,7 +5192,8 @@
    "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
    "entry_date": "2026-12-02",
    "entry": 2182.6,
-   "news_day": 0.65
+   "news_day": 0.65,
+   "r1": 3.15
   },
   {
    "id": "19ccb00d25dcf5f4",
@@ -4333,7 +5207,8 @@
    "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
    "entry_date": "2026-12-02",
    "entry": 2182.6,
-   "news_day": 0.65
+   "news_day": 0.65,
+   "r1": 3.15
   },
   {
    "id": "1cc8288cfff8c4bc",
@@ -4347,7 +5222,8 @@
    "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
    "entry_date": "2026-12-02",
    "entry": 523.95,
-   "news_day": -1.61
+   "news_day": -1.61,
+   "r1": -0.27
   },
   {
    "id": "8cdd2288fdfb203d",
@@ -4361,7 +5237,8 @@
    "url": "https://nsearchives.nseindia.com/corporate/HitachiEnergy_01122026155818_Letter.pdf",
    "entry_date": "2026-12-02",
    "entry": 32270.0,
-   "news_day": -2.65
+   "news_day": -2.65,
+   "r1": 1.33
   },
   {
    "id": "43b5594db33c3209",
@@ -4375,7 +5252,8 @@
    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-after-rbi-asks-oil-firms-to-partly-tap-market-for-dollars/articleshow/136325731.cms",
    "entry_date": "2026-12-02",
    "entry": 164.86,
-   "news_day": -0.21
+   "news_day": -0.21,
+   "r1": -2.35
   },
   {
    "id": "43b5594db33c3209",
@@ -4389,7 +5267,8 @@
    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-after-rbi-asks-oil-firms-to-partly-tap-market-for-dollars/articleshow/136325731.cms",
    "entry_date": "2026-12-02",
    "entry": 436.9,
-   "news_day": -1.06
+   "news_day": -1.06,
+   "r1": 0.18
   },
   {
    "id": "8e625b2cf85912ea",
@@ -4403,7 +5282,8 @@
    "url": "https://www.livemint.com/market/delhi-to-tighten-liquor-licensing-expand-premium-brands-united-spirits-radico-khaitan-among-stocks-to-watch-11796119174222.html",
    "entry_date": "2026-12-02",
    "entry": 4590.0,
-   "news_day": -0.17
+   "news_day": -0.17,
+   "r1": -0.11
   },
   {
    "id": "8e625b2cf85912ea",
@@ -4417,7 +5297,8 @@
    "url": "https://www.livemint.com/market/delhi-to-tighten-liquor-licensing-expand-premium-brands-united-spirits-radico-khaitan-among-stocks-to-watch-11796119174222.html",
    "entry_date": "2026-12-02",
    "entry": 1449.5,
-   "news_day": -1.06
+   "news_day": -1.06,
+   "r1": 0.03
   },
   {
    "id": "e34f1bf360150898",
@@ -4431,7 +5312,8 @@
    "url": "https://t.me/Indiaredboxglobal/10483",
    "entry_date": "2026-12-02",
    "entry": 2227.4,
-   "news_day": -5.31
+   "news_day": -5.31,
+   "r1": -0.17
   },
   {
    "id": "3c28c1298a6a8994",
@@ -4445,7 +5327,9 @@
    "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_334_WebXMLFile_20261201_154859731.xml",
    "entry_date": "2026-12-02",
    "entry": 1344.8,
-   "news_day": 5.01
+   "news_day": 5.01,
+   "r1": 2.05,
+   "hit1": true
   },
   {
    "id": "eadb9dfdfd7087b1",
@@ -4459,7 +5343,9 @@
    "url": "https://nsearchives.nseindia.com/corporate/EMCURE_01122026154456_EPLMPSIntimation01122026.pdf",
    "entry_date": "2026-12-02",
    "entry": 2227.4,
-   "news_day": -5.31
+   "news_day": -5.31,
+   "r1": -0.17,
+   "hit1": true
   },
   {
    "id": "325491e8aa3eedc7",
@@ -4473,7 +5359,8 @@
    "url": "https://nsearchives.nseindia.com/corporate/EMCURE_01122026154456_EPLMPSIntimation01122026.pdf",
    "entry_date": "2026-12-02",
    "entry": 2227.4,
-   "news_day": -5.31
+   "news_day": -5.31,
+   "r1": -0.17
   },
   {
    "id": "f914ab4eafd1b5bb",
@@ -4487,7 +5374,9 @@
    "url": "https://nsearchives.nseindia.com/corporate/SUNSEC_01122026154550_SEIntimationforresignationofSMP.pdf",
    "entry_date": "2026-12-02",
    "entry": 1895.5,
-   "news_day": -0.94
+   "news_day": -0.94,
+   "r1": 0.26,
+   "hit1": false
   },
   {
    "id": "6ff5b511c4ceb1ee",
@@ -4501,7 +5390,8 @@
    "url": "https://nsearchives.nseindia.com/corporate/SUNSEC_01122026154550_SEIntimationforresignationofSMP.pdf",
    "entry_date": "2026-12-02",
    "entry": 1895.5,
-   "news_day": -0.94
+   "news_day": -0.94,
+   "r1": 0.26
   },
   {
    "id": "3e96a57f36ba7508",
@@ -4515,7 +5405,9 @@
    "url": "https://nsearchives.nseindia.com/corporate/GETDIL1_01122026154102_GETDIntimationofchangeinCreditRatingNovember2026.pdf",
    "entry_date": "2026-12-02",
    "entry": 4340.0,
-   "news_day": -2.58
+   "news_day": -2.58,
+   "r1": 1.27,
+   "hit1": true
   },
   {
    "id": "f662cdbdede1caf1",
@@ -4529,7 +5421,9 @@
    "url": "https://nsearchives.nseindia.com/corporate/BSE1_01122026153327_NSEIntimation.pdf",
    "entry_date": "2026-12-02",
    "entry": 3970.0,
-   "news_day": -2.7
+   "news_day": -2.7,
+   "r1": 2.74,
+   "hit1": true
   },
   {
    "id": "efc735ed4c153c2a",
@@ -4543,7 +5437,8 @@
    "url": "https://nsearchives.nseindia.com/corporate/BRIGADE_01122026153134_37PressReleaseBengaluruSustainabilitySummit2027.pdf",
    "entry_date": "2026-12-02",
    "entry": 613.9,
-   "news_day": -0.87
+   "news_day": -0.87,
+   "r1": -0.27
   },
   {
    "id": "7f571821d6b8d244",
@@ -4557,7 +5452,9 @@
    "url": "https://nsearchives.nseindia.com/corporate/BRIGADE_01122026153134_37PressReleaseBengaluruSustainabilitySummit2027.pdf",
    "entry_date": "2026-12-02",
    "entry": 613.9,
-   "news_day": -0.87
+   "news_day": -0.87,
+   "r1": -0.27,
+   "hit1": false
   },
   {
    "id": "9ec96caa4422399a",
@@ -4576,7 +5473,8 @@
    "entry_date": "2026-12-02",
    "entry": 710.95,
    "news_day": 7.61,
-   "after_alert": 0.57
+   "after_alert": 0.57,
+   "r1": -2.95
   },
   {
    "id": "735e8fb5e3e4d992",
@@ -4595,7 +5493,9 @@
    "entry_date": "2026-12-02",
    "entry": 161.4,
    "news_day": -2.62,
-   "after_alert": -1.59
+   "after_alert": -1.59,
+   "r1": -0.25,
+   "hit1": false
   },
   {
    "id": "735e8fb5e3e4d992",
@@ -4614,7 +5514,9 @@
    "entry_date": "2026-12-02",
    "entry": 1620.0,
    "news_day": 1.01,
-   "after_alert": 3.14
+   "after_alert": 3.14,
+   "r1": -2.78,
+   "hit1": false
   },
   {
    "id": "4ce703ab009abbbd",
@@ -4628,7 +5530,9 @@
    "url": "https://nsearchives.nseindia.com/corporate/ASHOKLEYLAND_01122026152008_49salesvolumeNov2026PDF.pdf",
    "entry_date": "2026-12-02",
    "entry": 151.78,
-   "news_day": -0.29
+   "news_day": -0.29,
+   "r1": -0.96,
+   "hit1": false
   },
   {
    "id": "eda54402ee8309e4",
@@ -4647,7 +5551,9 @@
    "entry_date": "2026-12-02",
    "entry": 151.78,
    "news_day": -0.29,
-   "after_alert": 1.73
+   "after_alert": 1.73,
+   "r1": -0.96,
+   "hit1": false
   },
   {
    "id": "a6d49f2aaa1d93da",
@@ -4666,7 +5572,9 @@
    "entry_date": "2026-12-02",
    "entry": 3428.2,
    "news_day": -2.05,
-   "after_alert": 0.8
+   "after_alert": 0.8,
+   "r1": -1.09,
+   "hit1": true
   },
   {
    "id": "dff78f2bb9acacc5",
@@ -4685,7 +5593,8 @@
    "entry_date": "2026-12-02",
    "entry": 956.0,
    "news_day": -2.45,
-   "after_alert": -1.62
+   "after_alert": -1.62,
+   "r1": -0.01
   },
   {
    "id": "868c8f3fa2cac728",
@@ -14217,7 +15126,9 @@
    "entry": 5625.0,
    "news_day": -1.66,
    "r1": 0.62,
-   "hit1": true
+   "hit1": true,
+   "r5": -2.24,
+   "hit5": false
   },
   {
    "id": "6369ba163c7bb9cc",
@@ -14238,7 +15149,9 @@
    "news_day": -0.74,
    "after_alert": 0.13,
    "r1": 0.29,
-   "hit1": true
+   "hit1": true,
+   "r5": -5.53,
+   "hit5": false
   },
   {
    "id": "6369ba163c7bb9cc",
@@ -14259,7 +15172,9 @@
    "news_day": -2.28,
    "after_alert": -0.39,
    "r1": -0.15,
-   "hit1": false
+   "hit1": false,
+   "r5": -1.7,
+   "hit5": false
   },
   {
    "id": "b6ea3010b825fc4a",
@@ -14280,7 +15195,9 @@
    "news_day": 6.58,
    "after_alert": -1.96,
    "r1": -1.69,
-   "hit1": false
+   "hit1": false,
+   "r5": -2.59,
+   "hit5": false
   },
   {
    "id": "b6ea3010b825fc4a",
@@ -14301,7 +15218,9 @@
    "news_day": 8.72,
    "after_alert": -0.25,
    "r1": -1.93,
-   "hit1": false
+   "hit1": false,
+   "r5": -3.12,
+   "hit5": false
   },
   {
    "id": "642c66fc88e8eab8",
@@ -14322,7 +15241,9 @@
    "news_day": 5.45,
    "after_alert": -0.56,
    "r1": 3.09,
-   "hit1": true
+   "hit1": true,
+   "r5": 6.86,
+   "hit5": true
   },
   {
    "id": "f5c33c8c8c7106f8",
@@ -14343,7 +15264,9 @@
    "news_day": 0.82,
    "after_alert": 0.19,
    "r1": 1.07,
-   "hit1": false
+   "hit1": false,
+   "r5": 0.74,
+   "hit5": false
   },
   {
    "id": "523f326773e7742f",
@@ -14364,7 +15287,9 @@
    "news_day": -1.64,
    "after_alert": -0.26,
    "r1": -0.84,
-   "hit1": false
+   "hit1": false,
+   "r5": -0.81,
+   "hit5": false
   },
   {
    "id": "29e3862118dea04b",
@@ -14385,7 +15310,9 @@
    "news_day": -1.64,
    "after_alert": -0.17,
    "r1": -0.84,
-   "hit1": false
+   "hit1": false,
+   "r5": -0.81,
+   "hit5": false
   },
   {
    "id": "fbbe7cd885bbaba0",
@@ -14406,7 +15333,9 @@
    "news_day": 5.45,
    "after_alert": -0.14,
    "r1": 3.09,
-   "hit1": true
+   "hit1": true,
+   "r5": 6.86,
+   "hit5": true
   },
   {
    "id": "f020c5ee3814d5bd",
@@ -14427,7 +15356,9 @@
    "news_day": 1.37,
    "after_alert": -0.81,
    "r1": 1.84,
-   "hit1": false
+   "hit1": false,
+   "r5": 3.82,
+   "hit5": false
   },
   {
    "id": "419c6c1ef9b5e5df",
@@ -14448,7 +15379,9 @@
    "news_day": -2.91,
    "after_alert": 1.78,
    "r1": 3.55,
-   "hit1": true
+   "hit1": true,
+   "r5": 3.25,
+   "hit5": true
   },
   {
    "id": "16acbaa2772d66b1",
@@ -14469,7 +15402,9 @@
    "news_day": 5.45,
    "after_alert": 0.59,
    "r1": 3.09,
-   "hit1": true
+   "hit1": true,
+   "r5": 6.86,
+   "hit5": true
   },
   {
    "id": "757d8144d27dd8bd",
@@ -14490,7 +15425,9 @@
    "news_day": 6.53,
    "after_alert": 0.77,
    "r1": -0.6,
-   "hit1": false
+   "hit1": false,
+   "r5": -3.92,
+   "hit5": false
   },
   {
    "id": "a259d2dd7b4e00a4",
@@ -14511,7 +15448,9 @@
    "news_day": -2.91,
    "after_alert": -2.1,
    "r1": 3.55,
-   "hit1": false
+   "hit1": false,
+   "r5": 3.25,
+   "hit5": false
   },
   {
    "id": "a51e183820816768",
@@ -14532,7 +15471,9 @@
    "news_day": -2.91,
    "after_alert": -2.1,
    "r1": 3.55,
-   "hit1": false
+   "hit1": false,
+   "r5": 3.25,
+   "hit5": false
   },
   {
    "id": "00708ba11a31f25b",
@@ -14553,7 +15494,9 @@
    "news_day": 6.58,
    "after_alert": 3.2,
    "r1": -1.69,
-   "hit1": false
+   "hit1": false,
+   "r5": -2.59,
+   "hit5": false
   },
   {
    "id": "b266de3e9c01e0e5",
@@ -14574,7 +15517,9 @@
    "news_day": 3.96,
    "after_alert": 0.52,
    "r1": -2.26,
-   "hit1": false
+   "hit1": false,
+   "r5": -3.05,
+   "hit5": false
   },
   {
    "id": "ecfbfb818c7b4a7a",
@@ -14595,7 +15540,9 @@
    "news_day": -0.78,
    "after_alert": -0.77,
    "r1": 1.44,
-   "hit1": true
+   "hit1": true,
+   "r5": -1.66,
+   "hit5": false
   },
   {
    "id": "2869e4e956f69128",
@@ -14616,7 +15563,9 @@
    "news_day": 0.65,
    "after_alert": 0.61,
    "r1": -1.52,
-   "hit1": false
+   "hit1": false,
+   "r5": -7.41,
+   "hit5": false
   },
   {
    "id": "9c22459bffe543b7",
@@ -14637,7 +15586,9 @@
    "news_day": -1.87,
    "after_alert": -0.47,
    "r1": -2.16,
-   "hit1": false
+   "hit1": false,
+   "r5": -0.1,
+   "hit5": false
   },
   {
    "id": "e9c3c37ddc0171fb",
@@ -14658,7 +15609,9 @@
    "news_day": 1.87,
    "after_alert": -0.55,
    "r1": -0.55,
-   "hit1": false
+   "hit1": false,
+   "r5": 0.0,
+   "hit5": false
   },
   {
    "id": "95ee8fabbff7e492",
@@ -14679,7 +15632,9 @@
    "news_day": 4.69,
    "after_alert": 2.15,
    "r1": -2.68,
-   "hit1": false
+   "hit1": false,
+   "r5": -2.64,
+   "hit5": false
   },
   {
    "id": "95ee8fabbff7e492",
@@ -14700,7 +15655,9 @@
    "news_day": 4.89,
    "after_alert": 3.6,
    "r1": -2.57,
-   "hit1": false
+   "hit1": false,
+   "r5": -5.31,
+   "hit5": false
   },
   {
    "id": "6105462573268b28",
@@ -14721,7 +15678,9 @@
    "news_day": 2.53,
    "after_alert": 1.23,
    "r1": 5.03,
-   "hit1": false
+   "hit1": false,
+   "r5": 9.92,
+   "hit5": false
   },
   {
    "id": "95b4129582521125",
@@ -14742,7 +15701,9 @@
    "news_day": -0.5,
    "after_alert": -0.99,
    "r1": 1.27,
-   "hit1": false
+   "hit1": false,
+   "r5": 2.15,
+   "hit5": false
   },
   {
    "id": "ed7976d30656b135",
@@ -14763,7 +15724,9 @@
    "news_day": 4.69,
    "after_alert": 1.63,
    "r1": -2.68,
-   "hit1": true
+   "hit1": true,
+   "r5": -2.64,
+   "hit5": true
   },
   {
    "id": "7f7b044a437df842",
@@ -14784,7 +15747,9 @@
    "news_day": 0.22,
    "after_alert": -0.18,
    "r1": 1.22,
-   "hit1": true
+   "hit1": true,
+   "r5": -1.56,
+   "hit5": false
   },
   {
    "id": "fd4d3f0eac42da2d",
@@ -14805,7 +15770,9 @@
    "news_day": 0.49,
    "after_alert": -0.72,
    "r1": 1.49,
-   "hit1": false
+   "hit1": false,
+   "r5": 2.48,
+   "hit5": false
   },
   {
    "id": "967f17f5423d3a9f",
@@ -14826,7 +15793,9 @@
    "news_day": 1.33,
    "after_alert": -1.43,
    "r1": 3.49,
-   "hit1": true
+   "hit1": true,
+   "r5": 3.79,
+   "hit5": true
   },
   {
    "id": "d62623ecce75590e",
@@ -14847,7 +15816,9 @@
    "news_day": 1.33,
    "after_alert": -1.2,
    "r1": 3.49,
-   "hit1": true
+   "hit1": true,
+   "r5": 3.79,
+   "hit5": true
   },
   {
    "id": "24357d4e3ae2200f",
@@ -14868,7 +15839,9 @@
    "news_day": 0.25,
    "after_alert": -1.73,
    "r1": 1.38,
-   "hit1": false
+   "hit1": false,
+   "r5": 0.43,
+   "hit5": false
   },
   {
    "id": "24357d4e3ae2200f",
@@ -14889,7 +15862,9 @@
    "news_day": 0.49,
    "after_alert": -0.72,
    "r1": 1.49,
-   "hit1": false
+   "hit1": false,
+   "r5": 2.48,
+   "hit5": false
   },
   {
    "id": "77257c73941c0e78",
@@ -14910,7 +15885,9 @@
    "news_day": 5.7,
    "after_alert": 1.59,
    "r1": -1.14,
-   "hit1": false
+   "hit1": false,
+   "r5": 2.21,
+   "hit5": true
   },
   {
    "id": "4701627019768088",
@@ -14931,7 +15908,9 @@
    "news_day": 1.16,
    "after_alert": -0.61,
    "r1": 1.09,
-   "hit1": false
+   "hit1": false,
+   "r5": 4.35,
+   "hit5": false
   },
   {
    "id": "3cca3a8de0ca957d",
@@ -14952,7 +15931,9 @@
    "news_day": 5.7,
    "after_alert": 2.63,
    "r1": -1.14,
-   "hit1": false
+   "hit1": false,
+   "r5": 2.21,
+   "hit5": true
   },
   {
    "id": "5c61e638a8e26138",
@@ -14973,7 +15954,9 @@
    "news_day": -0.32,
    "after_alert": 0.04,
    "r1": -0.74,
-   "hit1": false
+   "hit1": false,
+   "r5": -2.22,
+   "hit5": false
   },
   {
    "id": "5c61e638a8e26138",
@@ -14994,7 +15977,9 @@
    "news_day": 1.12,
    "after_alert": 0.54,
    "r1": -1.46,
-   "hit1": false
+   "hit1": false,
+   "r5": -3.98,
+   "hit5": false
   },
   {
    "id": "5fd66bec4cc3da67",
@@ -15015,7 +16000,9 @@
    "news_day": 1.17,
    "after_alert": 0.58,
    "r1": -0.7,
-   "hit1": true
+   "hit1": true,
+   "r5": 0.97,
+   "hit5": false
   },
   {
    "id": "5fd66bec4cc3da67",
@@ -15036,7 +16023,9 @@
    "news_day": 0.02,
    "after_alert": -0.98,
    "r1": 1.71,
-   "hit1": false
+   "hit1": false,
+   "r5": 4.51,
+   "hit5": false
   },
   {
    "id": "4d55490f7571f9f3",
@@ -15057,7 +16046,9 @@
    "news_day": 7.57,
    "after_alert": 4.37,
    "r1": 1.69,
-   "hit1": true
+   "hit1": true,
+   "r5": 6.13,
+   "hit5": true
   },
   {
    "id": "c5c9d4f21997ce2f",
@@ -15078,7 +16069,9 @@
    "news_day": 2.07,
    "after_alert": 1.99,
    "r1": -4.06,
-   "hit1": false
+   "hit1": false,
+   "r5": -5.91,
+   "hit5": false
   },
   {
    "id": "419554783d796fd8",
@@ -15099,7 +16092,9 @@
    "news_day": 7.3,
    "after_alert": 2.0,
    "r1": -5.8,
-   "hit1": false
+   "hit1": false,
+   "r5": -14.63,
+   "hit5": false
   },
   {
    "id": "6971174ce367e537",
@@ -15120,7 +16115,9 @@
    "news_day": -0.13,
    "after_alert": -0.96,
    "r1": 0.51,
-   "hit1": true
+   "hit1": true,
+   "r5": 5.27,
+   "hit5": true
   },
   {
    "id": "e8f971d035895dc8",
@@ -15141,7 +16138,9 @@
    "news_day": 7.57,
    "after_alert": 2.84,
    "r1": 1.69,
-   "hit1": true
+   "hit1": true,
+   "r5": 6.13,
+   "hit5": true
   },
   {
    "id": "8a3252bdb2fa0391",
@@ -15162,7 +16161,9 @@
    "news_day": 7.57,
    "after_alert": 0.56,
    "r1": 1.69,
-   "hit1": true
+   "hit1": true,
+   "r5": 6.13,
+   "hit5": true
   },
   {
    "id": "dc9b71987f406659",
@@ -15183,7 +16184,9 @@
    "news_day": -3.32,
    "after_alert": -0.23,
    "r1": 0.73,
-   "hit1": false
+   "hit1": false,
+   "r5": -0.16,
+   "hit5": true
   },
   {
    "id": "d7b798ab9553e5b4",
@@ -15204,7 +16207,9 @@
    "news_day": -1.25,
    "after_alert": -1.69,
    "r1": 0.37,
-   "hit1": false
+   "hit1": false,
+   "r5": 0.47,
+   "hit5": false
   },
   {
    "id": "bf1c549b1f1cd24f",
@@ -15225,7 +16230,9 @@
    "news_day": 0.49,
    "after_alert": 0.22,
    "r1": 1.49,
-   "hit1": true
+   "hit1": true,
+   "r5": 2.48,
+   "hit5": true
   },
   {
    "id": "c3f32f50fca3a5ff",
@@ -15241,7 +16248,9 @@
    "entry": 708.9,
    "news_day": -1.25,
    "r1": 0.37,
-   "hit1": true
+   "hit1": true,
+   "r5": 0.47,
+   "hit5": true
   },
   {
    "id": "18b233756432ca12",
@@ -15257,7 +16266,9 @@
    "entry": 2232.8,
    "news_day": 5.45,
    "r1": 3.09,
-   "hit1": true
+   "hit1": true,
+   "r5": 6.86,
+   "hit5": true
   },
   {
    "id": "0e94a59d4fd90b4b",
@@ -15273,7 +16284,9 @@
    "entry": 415.8,
    "news_day": -0.22,
    "r1": 2.54,
-   "hit1": true
+   "hit1": true,
+   "r5": -2.0,
+   "hit5": false
   },
   {
    "id": "fba41ebabb78f5bf",
@@ -15294,7 +16307,9 @@
    "news_day": 7.57,
    "after_alert": 4.37,
    "r1": 1.69,
-   "hit1": true
+   "hit1": true,
+   "r5": 6.13,
+   "hit5": true
   },
   {
    "id": "b345d72544ae70aa",
@@ -15315,7 +16330,9 @@
    "news_day": 7.57,
    "after_alert": 1.68,
    "r1": 1.69,
-   "hit1": true
+   "hit1": true,
+   "r5": 6.13,
+   "hit5": true
   },
   {
    "id": "a3e1acda9afe4ff3",
@@ -15331,7 +16348,9 @@
    "entry": 427.1,
    "news_day": 0.49,
    "r1": 1.49,
-   "hit1": false
+   "hit1": false,
+   "r5": 2.48,
+   "hit5": false
   },
   {
    "id": "72b2ac864c51d867",
@@ -15347,7 +16366,9 @@
    "entry": 196.54,
    "news_day": 3.96,
    "r1": -2.26,
-   "hit1": true
+   "hit1": true,
+   "r5": -3.05,
+   "hit5": true
   },
   {
    "id": "72b2ac864c51d867",
@@ -15363,7 +16384,9 @@
    "entry": 3576.6,
    "news_day": -0.13,
    "r1": 0.51,
-   "hit1": false
+   "hit1": false,
+   "r5": 5.27,
+   "hit5": false
   },
   {
    "id": "ac4dd7f9134d8e47",
@@ -15384,7 +16407,9 @@
    "news_day": 0.78,
    "after_alert": 0.39,
    "r1": 3.46,
-   "hit1": true
+   "hit1": true,
+   "r5": 7.0,
+   "hit5": true
   },
   {
    "id": "b278eb93381215a9",
@@ -15405,7 +16430,9 @@
    "news_day": 7.57,
    "after_alert": 1.68,
    "r1": 1.69,
-   "hit1": true
+   "hit1": true,
+   "r5": 6.13,
+   "hit5": true
   },
   {
    "id": "dfeb0773e3790b3b",
@@ -15421,7 +16448,9 @@
    "entry": 147.5,
    "news_day": -0.75,
    "r1": -0.68,
-   "hit1": false
+   "hit1": false,
+   "r5": -1.22,
+   "hit5": false
   },
   {
    "id": "cd18edfdd79d0898",
@@ -15437,7 +16466,9 @@
    "entry": 3990.4,
    "news_day": 5.7,
    "r1": -1.14,
-   "hit1": false
+   "hit1": false,
+   "r5": 2.21,
+   "hit5": true
   },
   {
    "id": "97cea23f163027af",
@@ -15453,7 +16484,9 @@
    "entry": 427.1,
    "news_day": 0.49,
    "r1": 1.49,
-   "hit1": true
+   "hit1": true,
+   "r5": 2.48,
+   "hit5": true
   },
   {
    "id": "a1c54a08dac609ec",
@@ -15469,7 +16502,9 @@
    "entry": 3835.0,
    "news_day": 7.57,
    "r1": 1.69,
-   "hit1": false
+   "hit1": false,
+   "r5": 6.13,
+   "hit5": false
   },
   {
    "id": "6bb21b12326670be",
@@ -15485,7 +16520,9 @@
    "entry": 427.1,
    "news_day": 0.49,
    "r1": 1.49,
-   "hit1": false
+   "hit1": false,
+   "r5": 2.48,
+   "hit5": false
   },
   {
    "id": "0efc8fdaf0f3ac9a",
@@ -15501,7 +16538,9 @@
    "entry": 235.6,
    "news_day": 1.32,
    "r1": -1.95,
-   "hit1": true
+   "hit1": true,
+   "r5": 7.19,
+   "hit5": false
   },
   {
    "id": "bb58dc4359bbfabf",
@@ -15517,7 +16556,9 @@
    "entry": 3058.0,
    "news_day": 2.96,
    "r1": 1.44,
-   "hit1": true
+   "hit1": true,
+   "r5": 11.77,
+   "hit5": true
   },
   {
    "id": "b53c837d3e4bb1ee",
@@ -15533,7 +16574,9 @@
    "entry": 1758.1,
    "news_day": -3.32,
    "r1": 0.73,
-   "hit1": false
+   "hit1": false,
+   "r5": -0.16,
+   "hit5": true
   },
   {
    "id": "9e41dd43400ac16d",
@@ -15549,7 +16592,9 @@
    "entry": 1151.4,
    "news_day": -0.98,
    "r1": 0.07,
-   "hit1": true
+   "hit1": true,
+   "r5": 1.87,
+   "hit5": true
   },
   {
    "id": "879b21873116bb72",
@@ -15565,7 +16610,9 @@
    "entry": 1758.1,
    "news_day": -3.32,
    "r1": 0.73,
-   "hit1": false
+   "hit1": false,
+   "r5": -0.16,
+   "hit5": true
   },
   {
    "id": "130c94fc1952ac92",
@@ -15581,7 +16628,9 @@
    "entry": 933.0,
    "news_day": 0.32,
    "r1": -0.34,
-   "hit1": false
+   "hit1": false,
+   "r5": -2.94,
+   "hit5": false
   },
   {
    "id": "714ccf2046031c7f",
@@ -15597,7 +16646,9 @@
    "entry": 933.0,
    "news_day": 0.32,
    "r1": -0.34,
-   "hit1": false
+   "hit1": false,
+   "r5": -2.94,
+   "hit5": false
   },
   {
    "id": "4fd2aaa25428d7b7",
@@ -15613,7 +16664,9 @@
    "entry": 1210.0,
    "news_day": 3.84,
    "r1": 1.65,
-   "hit1": false
+   "hit1": false,
+   "r5": -0.41,
+   "hit5": true
   },
   {
    "id": "fe336aa676e1528f",
@@ -15629,7 +16682,9 @@
    "entry": 644.75,
    "news_day": -0.1,
    "r1": -0.31,
-   "hit1": false
+   "hit1": false,
+   "r5": -0.12,
+   "hit5": false
   },
   {
    "id": "725ac7f0ae45f90d",
@@ -15645,7 +16700,9 @@
    "entry": 160.29,
    "news_day": 0.25,
    "r1": 1.38,
-   "hit1": true
+   "hit1": true,
+   "r5": 0.43,
+   "hit5": true
   },
   {
    "id": "11faca99850c109a",
@@ -15661,7 +16718,9 @@
    "entry": 3701.7,
    "news_day": 2.8,
    "r1": -1.16,
-   "hit1": true
+   "hit1": true,
+   "r5": -0.04,
+   "hit5": true
   },
   {
    "id": "0516132eb45762da",
@@ -15677,7 +16736,9 @@
    "entry": 160.29,
    "news_day": 0.25,
    "r1": 1.38,
-   "hit1": true
+   "hit1": true,
+   "r5": 0.43,
+   "hit5": true
   },
   {
    "id": "0516132eb45762da",
@@ -15693,7 +16754,9 @@
    "entry": 427.1,
    "news_day": 0.49,
    "r1": 1.49,
-   "hit1": false
+   "hit1": false,
+   "r5": 2.48,
+   "hit5": false
   },
   {
    "id": "06dffc0a7055d62b",
@@ -15709,7 +16772,9 @@
    "entry": 160.29,
    "news_day": 0.25,
    "r1": 1.38,
-   "hit1": false
+   "hit1": false,
+   "r5": 0.43,
+   "hit5": false
   },
   {
    "id": "7dc7fa0ec98572c5",
@@ -15725,7 +16790,9 @@
    "entry": 1210.0,
    "news_day": 3.84,
    "r1": 1.65,
-   "hit1": false
+   "hit1": false,
+   "r5": -0.41,
+   "hit5": true
   },
   {
    "id": "29bac5dc53b58e69",
@@ -15741,7 +16808,9 @@
    "entry": 551.7,
    "news_day": -1.1,
    "r1": -0.22,
-   "hit1": true
+   "hit1": true,
+   "r5": -6.62,
+   "hit5": true
   },
   {
    "id": "ea0c3654778fa4bb",
@@ -15757,7 +16826,9 @@
    "entry": 1018.1,
    "news_day": -0.17,
    "r1": -1.88,
-   "hit1": true
+   "hit1": true,
+   "r5": -5.73,
+   "hit5": true
   },
   {
    "id": "e15779e3dd098027",
@@ -15773,7 +16844,9 @@
    "entry": 1018.1,
    "news_day": -0.17,
    "r1": -1.88,
-   "hit1": false
+   "hit1": false,
+   "r5": -5.73,
+   "hit5": false
   },
   {
    "id": "8d2a345d9fbdf1ba",
@@ -15789,7 +16862,9 @@
    "entry": 160.29,
    "news_day": 0.25,
    "r1": 1.38,
-   "hit1": true
+   "hit1": true,
+   "r5": 0.43,
+   "hit5": true
   },
   {
    "id": "20268d5c74294048",
@@ -15805,7 +16880,9 @@
    "entry": 3990.4,
    "news_day": 5.7,
    "r1": -1.14,
-   "hit1": false
+   "hit1": false,
+   "r5": 2.21,
+   "hit5": true
   },
   {
    "id": "20268d5c74294048",
@@ -15821,7 +16898,9 @@
    "entry": 367.7,
    "news_day": -1.08,
    "r1": -1.28,
-   "hit1": false
+   "hit1": false,
+   "r5": 2.24,
+   "hit5": true
   },
   {
    "id": "7ce6f9071c1c5a09",
@@ -15837,7 +16916,9 @@
    "entry": 160.29,
    "news_day": 0.25,
    "r1": 1.38,
-   "hit1": true
+   "hit1": true,
+   "r5": 0.43,
+   "hit5": true
   },
   {
    "id": "6ffb4826808e47a2",
@@ -15853,7 +16934,9 @@
    "entry": 125.7,
    "news_day": -0.14,
    "r1": 1.34,
-   "hit1": true
+   "hit1": true,
+   "r5": -0.97,
+   "hit5": false
   },
   {
    "id": "3b483715018440c4",
@@ -15869,7 +16952,9 @@
    "entry": 1392.0,
    "news_day": -0.43,
    "r1": -0.74,
-   "hit1": false
+   "hit1": false,
+   "r5": 0.93,
+   "hit5": true
   },
   {
    "id": "fb4ee7e0d7fd5b0e",
@@ -15885,7 +16970,9 @@
    "entry": 415.8,
    "news_day": -0.22,
    "r1": 2.54,
-   "hit1": true
+   "hit1": true,
+   "r5": -2.0,
+   "hit5": false
   },
   {
    "id": "9cb5da21d3d96e8b",
@@ -15901,7 +16988,9 @@
    "entry": 415.8,
    "news_day": -0.22,
    "r1": 2.54,
-   "hit1": true
+   "hit1": true,
+   "r5": -2.0,
+   "hit5": false
   },
   {
    "id": "1ddbe66dbe547133",
@@ -15917,7 +17006,9 @@
    "entry": 147.5,
    "news_day": -0.75,
    "r1": -0.68,
-   "hit1": false
+   "hit1": false,
+   "r5": -1.22,
+   "hit5": false
   },
   {
    "id": "c0b4da56a2745064",
@@ -15932,7 +17023,8 @@
    "entry_date": "2026-11-26",
    "entry": 427.1,
    "news_day": 0.49,
-   "r1": 1.49
+   "r1": 1.49,
+   "r5": 2.48
   },
   {
    "id": "ee13672470e03c50",
@@ -15947,7 +17039,8 @@
    "entry_date": "2026-11-26",
    "entry": 184.24,
    "news_day": 1.7,
-   "r1": -0.22
+   "r1": -0.22,
+   "r5": 12.34
   },
   {
    "id": "a783e2c77c1c6a3b",
@@ -15962,7 +17055,8 @@
    "entry_date": "2026-11-26",
    "entry": 160.29,
    "news_day": 0.25,
-   "r1": 1.38
+   "r1": 1.38,
+   "r5": 0.43
   },
   {
    "id": "a783e2c77c1c6a3b",
@@ -15977,7 +17071,8 @@
    "entry_date": "2026-11-26",
    "entry": 33.02,
    "news_day": -0.87,
-   "r1": -0.09
+   "r1": -0.09,
+   "r5": -1.7
   },
   {
    "id": "eb5a4bcba8501ea1",
@@ -15992,7 +17087,8 @@
    "entry_date": "2026-11-26",
    "entry": 1511.5,
    "news_day": -1.11,
-   "r1": -2.5
+   "r1": -2.5,
+   "r5": -2.79
   },
   {
    "id": "43074b5dfb00cb66",
@@ -16007,7 +17103,8 @@
    "entry_date": "2026-11-26",
    "entry": 1511.5,
    "news_day": -1.11,
-   "r1": -2.5
+   "r1": -2.5,
+   "r5": -2.79
   },
   {
    "id": "adf3dc5fdace5b80",
@@ -16022,7 +17119,8 @@
    "entry_date": "2026-11-26",
    "entry": 1481.5,
    "news_day": 0.37,
-   "r1": 1.89
+   "r1": 1.89,
+   "r5": 6.31
   },
   {
    "id": "c3a975f5bc9684af",
@@ -16037,7 +17135,8 @@
    "entry_date": "2026-11-26",
    "entry": 1511.5,
    "news_day": -1.11,
-   "r1": -2.5
+   "r1": -2.5,
+   "r5": -2.79
   },
   {
    "id": "557e047a3bf1d5f2",
@@ -16052,7 +17151,8 @@
    "entry_date": "2026-11-26",
    "entry": 1511.5,
    "news_day": -1.11,
-   "r1": -2.5
+   "r1": -2.5,
+   "r5": -2.79
   },
   {
    "id": "1a88b9fa1e92a97a",
@@ -16067,7 +17167,8 @@
    "entry_date": "2026-11-26",
    "entry": 134.64,
    "news_day": -10.0,
-   "r1": -5.3
+   "r1": -5.3,
+   "r5": -1.57
   },
   {
    "id": "f0d261eef0db7229",
@@ -16082,7 +17183,8 @@
    "entry_date": "2026-11-26",
    "entry": 1152.6,
    "news_day": -0.44,
-   "r1": 2.68
+   "r1": 2.68,
+   "r5": 4.84
   },
   {
    "id": "59a5a8d19dc35952",
@@ -16097,7 +17199,8 @@
    "entry_date": "2026-11-26",
    "entry": 1152.6,
    "news_day": -0.44,
-   "r1": 2.68
+   "r1": 2.68,
+   "r5": 4.84
   },
   {
    "id": "6325804a1f61f4f9",
@@ -16112,7 +17215,8 @@
    "entry_date": "2026-11-26",
    "entry": 1511.5,
    "news_day": -1.11,
-   "r1": -2.5
+   "r1": -2.5,
+   "r5": -2.79
   },
   {
    "id": "ab403cef2c221805",
@@ -16127,7 +17231,8 @@
    "entry_date": "2026-11-26",
    "entry": 1511.5,
    "news_day": -1.11,
-   "r1": -2.5
+   "r1": -2.5,
+   "r5": -2.79
   },
   {
    "id": "e9f978032dd500ba",
@@ -16142,7 +17247,8 @@
    "entry_date": "2026-11-26",
    "entry": 1511.5,
    "news_day": -1.11,
-   "r1": -2.5
+   "r1": -2.5,
+   "r5": -2.79
   },
   {
    "id": "118d595b654d8601",
@@ -16157,7 +17263,8 @@
    "entry_date": "2026-11-26",
    "entry": 1511.5,
    "news_day": -1.11,
-   "r1": -2.5
+   "r1": -2.5,
+   "r5": -2.79
   },
   {
    "id": "680dea19da5baefe",
@@ -16172,7 +17279,8 @@
    "entry_date": "2026-11-26",
    "entry": 1511.5,
    "news_day": -1.11,
-   "r1": -2.5
+   "r1": -2.5,
+   "r5": -2.79
   },
   {
    "id": "c9cc99681b6b2e05",
@@ -16188,7 +17296,9 @@
    "entry": 196.54,
    "news_day": 3.96,
    "r1": -2.26,
-   "hit1": false
+   "hit1": false,
+   "r5": -3.05,
+   "hit5": false
   },
   {
    "id": "7689daba123f37cb",
@@ -16204,7 +17314,9 @@
    "entry": 196.54,
    "news_day": 3.96,
    "r1": -2.26,
-   "hit1": false
+   "hit1": false,
+   "r5": -3.05,
+   "hit5": false
   },
   {
    "id": "79953cb61f267f99",
@@ -16220,7 +17332,9 @@
    "entry": 289.15,
    "news_day": 0.09,
    "r1": -1.64,
-   "hit1": false
+   "hit1": false,
+   "r5": -0.52,
+   "hit5": false
   },
   {
    "id": "92140c9bf54482fc",
@@ -16236,7 +17350,9 @@
    "entry": 1210.0,
    "news_day": 0.74,
    "r1": 1.65,
-   "hit1": true
+   "hit1": true,
+   "r5": -0.41,
+   "hit5": false
   },
   {
    "id": "aa12f63adf21e899",
@@ -16257,7 +17373,9 @@
    "news_day": -1.09,
    "after_alert": -3.82,
    "r1": 0.73,
-   "hit1": false
+   "hit1": false,
+   "r5": -0.16,
+   "hit5": true
   },
   {
    "id": "c3742d9f568364b0",
@@ -16273,7 +17391,9 @@
    "entry": 1758.1,
    "news_day": -1.09,
    "r1": 0.73,
-   "hit1": false
+   "hit1": false,
+   "r5": -0.16,
+   "hit5": true
   },
   {
    "id": "3be3538404ea8b65",
