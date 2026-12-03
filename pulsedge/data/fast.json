@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-03T11:40:37+05:30",
+ "updated": "2026-12-03T11:41:11+05:30",
  "items": [
   {
    "id": "acd215e2ee1e7247",
@@ -25,6 +25,31 @@
    "check": "",
    "original": "Felix Industries Limited has informed the Exchange regarding Outcome of Board Meeting held on December 03, 2026. |SUBJECT: Outcome of Board Meeting",
    "latency": 218.0,
+   "lane": "fast"
+  },
+  {
+   "id": "be919ef42d24b9dd",
+   "time": "2026-12-03T11:35:00+05:30",
+   "headline": "Underwriting Auction for sale of Government Securities for ₹36,000 crore on December 04, 2026",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64110",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 10,
+   "confidence": 30,
+   "category": "macro",
+   "action": "",
+   "reason": [],
+   "risks": [],
+   "plain": "",
+   "why": "",
+   "check": "",
+   "original": "Underwriting Auction for sale of Government Securities for ₹36,000 crore on December 04, 2026",
+   "latency": 371.6,
    "lane": "fast"
   },
   {
@@ -56,6 +81,51 @@
    "latency": 87.1,
    "lane": "fast",
    "checked": "confirmed by a second AI check"
+  },
+  {
+   "id": "f5e24aa6fa3b0ec3",
+   "time": "2026-12-03T11:31:14+05:30",
+   "headline": "UPL share price slips 3%; board to consider preferential issue on Dec 08",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/upl-share-price-slips-3-board-to-consider-preferential-issue-on-dec-08-126120300323_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "UPL",
+     "direction": "down"
+    }
+   ],
+   "sectors": [],
+   "impact": 70,
+   "confidence": 80,
+   "category": "company",
+   "action": "Watch for share price reaction after the board meeting and any dilution details.",
+   "reason": [
+    "Kept at Watch: price already moved on news",
+    "Potential dilution from preferential issue could pressure share price."
+   ],
+   "risks": [
+    "If issue is oversubscribed or priced at a premium, impact may be limited."
+   ],
+   "plain": "UPL may raise funds by issuing new shares, which could dilute existing holdings.",
+   "why": "New shares can reduce each current shareholder's ownership percentage, possibly lowering the stock price.",
+   "check": "Look for the board meeting outcome and details of the issue size.",
+   "original": "UPL announced on Thursday that the company's board will meet to consider a fund raise via preferential issue, followed by a conference call with analysts and institutional investors on December 08.",
+   "latency": 597.6,
+   "lane": "fast",
+   "checked": "price already moved on news",
+   "quotes": {
+    "UPL": {
+     "px": 556.45,
+     "prev": 559.1,
+     "move": -0.47,
+     "at": "2026-12-03T11:41:12+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "a0c840aeced4993f",
@@ -2645,96 +2715,27 @@
    "lane": "fast"
   },
   {
-   "id": "fe7cff3bdf6c564a",
-   "time": "2026-12-03T08:01:11+05:30",
-   "headline": "Stock Market LIVE: Sensex down 300 pts, Nifty below 25,600; Cyient hits 52-week high",
+   "id": "ddd71ba312e0e599",
+   "time": "2026-12-03T08:01:15+05:30",
+   "headline": "Stock Market LIVE: Sensex stuck in range; Meesho, Fortis Healthcare lead MidCap gains",
    "source": "Business Standard",
    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html",
-   "section": "trading",
+   "section": "news",
    "call": "ignore",
    "horizon": "intraday",
    "direction": "mixed",
    "tickers": [],
-   "sectors": [
-    "Market Broad"
-   ],
-   "impact": 10,
-   "confidence": 90,
-   "category": "Market Colour",
-   "action": "No specific action required as this is a general market update.",
-   "reason": [
-    "Routine live market update with no new specific information.",
-    "Mentions general index movements and one stock hitting a high."
-   ],
+   "sectors": [],
+   "impact": 15,
+   "confidence": 40,
+   "category": "market",
+   "action": "",
+   "reason": [],
    "risks": [],
-   "plain": "The overall stock market went down slightly, while one specific tech company's stock reached its highest price in a year.",
-   "why": "This is just a snapshot of the day's trading and does not provide new information to change an investment decision.",
+   "plain": "The market stayed flat while Meesho and Fortis Healthcare saw modest gains.",
+   "why": "No new company-specific information, just short‑term price movement.",
    "check": "",
    "original": "Sensex Today | Stock Market LIVE Updates Thursday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 rose 0.4 and 0.55 per cent, respectively",
-   "lane": "fast"
-  },
-  {
-   "id": "56cf6d74edf4c5a7",
-   "time": "2026-12-03T08:01:02+05:30",
-   "headline": "Stock Market LIVE: Sensex off highs, Nifty below 25,700; Nifty PSU Bank down 1%",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Banking"
-   ],
-   "impact": 10,
-   "confidence": 50,
-   "category": "market_colour",
-   "action": "Monitor sectoral rotation between midcaps and PSU banks for intraday momentum shifts.",
-   "reason": [
-    "Live market update describing index levels and sector performance.",
-    "No specific company news or fundamental change mentioned."
-   ],
-   "risks": [
-    "Market sentiment can reverse quickly.",
-    "PSU bank weakness may indicate broader banking sector stress."
-   ],
-   "plain": "Stock market indices moved slightly, with bank stocks falling while smaller companies rose.",
-   "why": "This is just a snapshot of how the market is doing right now, not a specific news event about a company.",
-   "check": "",
-   "original": "Sensex Today | Stock Market LIVE Updates Thursday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 rose 0.4 and 0.55 per cent, respectively",
-   "lane": "fast"
-  },
-  {
-   "id": "7f3837b472e125cd",
-   "time": "2026-12-03T08:01:01+05:30",
-   "headline": "Stock Market LIVE: GIFT Nifty rises 100 pts; Asia markets gain; Brent above $95",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [],
-   "sectors": [
-    "Market Index"
-   ],
-   "impact": 5,
-   "confidence": 10,
-   "category": "Market Colour",
-   "action": "Monitor opening prices for broader market sentiment, but no specific stock action is indicated.",
-   "reason": [
-    "GIFT Nifty rise indicates a likely gap-up open, which is general market color.",
-    "No specific company news or material change in fundamentals."
-   ],
-   "risks": [
-    "Gap-ups can reverse quickly if global sentiment shifts."
-   ],
-   "plain": "The market is expected to open higher because global stock markets are doing well.",
-   "why": "This is a general sign of market mood, not news about any specific company's performance.",
-   "check": "",
-   "original": "Sensex Today | Stock Market LIVE Updates Thursday: The GIFT Nifty indicated a gap-up open for the Nifty50. Asian markets gained modestly",
-   "latency": 575.2,
    "lane": "fast"
   }
  ]
