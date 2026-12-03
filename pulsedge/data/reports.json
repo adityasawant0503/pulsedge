@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-03T11:02+05:30",
+ "updated": "2026-12-03T11:15+05:30",
  "nifty50": {
   "updated": "2026-12-02",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged several corporate moves on 03 Dec 2026, including Tata Communications’ new share issue, Crompton Greaves’ CFO resignation, and Bharat Forge’s big truck order. Piramal Pharma announced a $50 million factory build‑out, while Craftsman Automation started Phase II operations at Kothavadi. Oil prices rose on Middle East shipping worries, and a hospital group announced an acquisition. Sector indices were mixed, with Auto up 0.1 % and IT down 2.2 %.",
+  "summary": "Jyothy Labs announced a share buyback, while Tata Communications said it will issue new shares to raise capital. Crompton Greaves saw a sharp drop after its CFO resigned, and Bharat Forge received a large truck order that could boost future sales. Shakti Pumps spiked after winning a big government contract, and Piramal Pharma expanded capacity with a $50 million investment. Oil prices rose on Middle East shipping fears, and a hospital group announced an acquisition.",
   "themes": [
-   "Share dilution concerns",
-   "Leadership changes",
+   "Share supply changes",
+   "Leadership and operational updates",
    "Demand and capacity expansion"
   ],
   "watch": [
-   "Tata Communications’ share allotment may affect its stock",
-   "Crompton Greaves’ CFO replacement could influence investor confidence",
-   "Oil price swings could impact fuel‑related earnings"
+   "Jyothy Labs buyback progress and any delays",
+   "Tata Communications share issue and its impact on share supply",
+   "Crompton Greaves CFO replacement and potential further selling"
   ],
   "date": "2026-12-03",
-  "basis": "665e11b18aa1",
-  "updated": "2026-12-03T10:30+05:30",
+  "basis": "89ca2bb3d7b5",
+  "updated": "2026-12-03T11:15+05:30",
   "model": "openai/gpt-oss-20b",
-  "items": 26
+  "items": 36
  },
  "stocks": {
   "ITI": {
@@ -217,21 +217,6 @@
    "basis": "d9d288e98dfd",
    "items": 4,
    "updated": "2026-12-02T18:31+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "HEGAM": {
-   "summary": "HEG Advanced Materials shares hit a 20 percent upper circuit, which is a daily limit on how much a stock price can rise. This brings its gains to 49 percent in 2026 after a company subsidiary signed an agreement to potentially supply electric vehicle batteries.",
-   "why": "This partnership could boost future revenue for the company. However, since the stock price has already surged, investors are watching to see if the deal leads to actual orders.",
-   "upside": "The partnership could successfully boost future revenue if it leads to actual orders.",
-   "downside": "The agreement is non-binding, meaning it may not convert to firm orders.",
-   "watch": [
-    "Whether the agreement turns into firm orders",
-    "Further updates on the electric vehicle battery supply"
-   ],
-   "about": "",
-   "basis": "8cc4d48eb591",
-   "items": 1,
-   "updated": "2026-12-02T19:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "TATASTEEL": {
@@ -902,22 +887,6 @@
    "updated": "2026-12-02T15:15+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "SCHNEIDER": {
-   "summary": "Schneider Electric Infrastructure recently received an updated credit rating from an agency. Credit ratings affect how cheaply a company can borrow money for its projects.",
-   "why": "This matters because credit rating changes impact the borrowing costs for the company's projects.",
-   "upside": "",
-   "downside": "The recent rating action may already be priced in by the market.",
-   "watch": [
-    "Credit rating updates",
-    "Company borrowing costs",
-    "Market reaction"
-   ],
-   "about": "Schneider Electric Infrastructure Limited makes electrical equipment.",
-   "basis": "cd98c8e4acb6",
-   "items": 1,
-   "updated": "2026-12-01T14:46+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "BANKINDIA": {
    "summary": "PulsEdge flagged that the Reserve Bank of India is seeking public comments on new rules for handling defaulters. At the same time, Indian government bonds fell, which often signals rising interest rates that can make borrowing more expensive for banks.",
    "why": "Changes in interest rates and regulations can affect how much money a bank earns from loans and how much it spends on borrowing. These factors directly influence the bank's profits and, in turn, the value of its shares.",
@@ -1013,6 +982,22 @@
    "items": 3,
    "updated": "2026-12-02T13:46+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "SCHNEIDER": {
+   "summary": "Schneider Electric Infrastructure Ltd. has signed a non‑binding memorandum of understanding with Gscale Energy, a subsidiary of Standard Engineering Technology Limited, to partner on manufacturing advanced power systems for AI data centres in Hyderabad.",
+   "why": "The partnership could add new revenue streams for Schneider, but the agreement does not guarantee any actual sales yet.",
+   "upside": "If the MOU turns into firm orders, Schneider could see higher sales from the AI data‑centre market.",
+   "downside": "The MOU may not lead to any contracts, leaving the expected revenue boost unrealised.",
+   "watch": [
+    "Conversion of the MOU into signed supply contracts",
+    "Progress on the development of advanced power systems for AI data centres",
+    "Further announcements from Standard Engineering Technology Limited or Gscale Energy about the partnership"
+   ],
+   "about": "",
+   "basis": "76d586bd449d",
+   "items": 2,
+   "updated": "2026-12-03T11:15+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "HFCL": {
    "summary": "HFCL, a telecom company in the Nifty 500 index, is currently responding to a request from the stock exchange. Regulators asked the company to clarify specific details in its financial report for the quarter ending September 30, 2026.",
@@ -1250,6 +1235,22 @@
    "items": 2,
    "updated": "2026-12-02T15:30+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "MCX": {
+   "summary": "MCX is seeing mixed commodity price moves – gold fell sharply while silver rose. The broader financial sector index also slipped.",
+   "why": "Commodity price swings can affect the exchange’s trading volume and earnings, and sector weakness may influence investor sentiment.",
+   "upside": "If gold stabilises or silver continues to rise, trading activity could improve.",
+   "downside": "Further drops in gold prices could cut trading volume and hurt earnings.",
+   "watch": [
+    "Gold price trend, especially a break below ₹1 lakh",
+    "Silver price movement",
+    "Financials sector index performance"
+   ],
+   "about": "MCX runs a commodity derivatives exchange in India.",
+   "basis": "1757dbd893ae",
+   "items": 2,
+   "updated": "2026-12-03T11:15+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "JSWENERGY": {
    "summary": "JSW Energy Ltd. confirmed its existing credit rating and its chart shows a bullish white marubozu pattern. The energy sector index dipped 0.9% in the last session but rose 1.3% over five sessions.",
