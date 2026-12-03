@@ -1,7 +1,32 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-03T11:09:09+05:30",
+ "updated": "2026-12-03T11:11:39+05:30",
  "items": [
+  {
+   "id": "325f6cca88e9e647",
+   "time": "2026-12-03T11:09:44+05:30",
+   "headline": "Systematix Corporate Services Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/SYSTMTXC_03122026110858_SCSLIntimationunderReg_03122026.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "fund",
+   "action": "",
+   "reason": [],
+   "risks": [],
+   "plain": "Systematix announced the first close of a new equity fund.",
+   "why": "The fund is not a listed company, so it likely won’t affect stock prices directly.",
+   "check": "",
+   "original": "Press Release to announce the first close of Systematix India Equity Opportunities Fund \"The Scheme\" of Systematix Equity & Credit Investment Trust, Category II Alternative Investment Fund \"AIF\".. |SUBJECT: Press Release",
+   "latency": 115.7,
+   "lane": "fast"
+  },
   {
    "id": "8271f87f524733b7",
    "time": "2026-12-03T11:08:17+05:30",
@@ -49,6 +74,40 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "9759a6ad067c3f83",
+   "time": "2026-12-03T11:06:23+05:30",
+   "headline": "Jyothy Labs Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/JYOTHYLAB_03122026110613_SEIntimation_PostBuybackPA.pdf",
+   "section": "news",
+   "call": "buy",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "consumer goods"
+   ],
+   "impact": 60,
+   "confidence": 70,
+   "category": "company",
+   "action": "Watch for price reaction after the buyback completion deadline.",
+   "reason": [
+    "Buyback reduces share count, potentially boosting earnings per share.",
+    "Improves shareholder returns."
+   ],
+   "risks": [
+    "If the buyback is delayed, impact may fade.",
+    "Market may have already priced in the buyback."
+   ],
+   "plain": "Jyothy Labs announced a share buyback.",
+   "why": "Buybacks can lift share value by reducing supply, so shareholders may benefit.",
+   "check": "Look at the upcoming buyback completion date and the company's cash balance.",
+   "original": "Jyothy Labs Limited has informed the Exchange about Copy of Newspaper Publication of post buyback public announcement of fully paid up equity shares of the Company having face value of Re. 1 /- each |SUBJECT: Copy of Newspaper Publication",
+   "latency": 316.7,
+   "lane": "fast",
+   "checked": "confirmed by a second AI check"
   },
   {
    "id": "5fa6e66427540c05",
@@ -2709,66 +2768,6 @@
    "check": "",
    "original": "Indian markets are expected to open higher on Thursday, supported by positive global cues and a premium in Gift Nifty, after the Sensex and Nifty 50 fell for a second session. Investors remain cautious ahead of the RBI decision, with crude prices and bond yields weighing on sentiment.",
    "latency": 713.2,
-   "lane": "fast"
-  },
-  {
-   "id": "0e54df2a11229ab2",
-   "time": "2026-12-03T06:21:35+05:30",
-   "headline": "Global Market Today: Asian stocks post modest gains, oil advances",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-post-modest-gains-oil-advances/articleshow/136396125.cms",
-   "section": "macro",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "OIL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Energy"
-   ],
-   "impact": 30,
-   "confidence": 60,
-   "category": "macro",
-   "action": "Watch for price reaction in oil stocks during the session",
-   "reason": [
-    "Global oil prices rose, supporting oil company earnings"
-   ],
-   "risks": [
-    "If oil prices retreat, stocks could fall"
-   ],
-   "plain": "Global oil prices rose, boosting expectations for Indian oil companies.",
-   "why": "Higher oil prices can improve revenue for oil producers, but also raise costs for other sectors.",
-   "check": "Track crude oil price movements on the day.",
-   "original": "The rotation out of tech shares left the Nasdaq 100 Index 0.6% lower on Wednesday, while the S&P 500 was little changed. Caution persisted in early Asian trading as US equity-index futures declined after Salesforce Inc. issued a weaker-than-expected revenue forecast, sending its shares down 11% in e",
-   "latency": 2315.2,
-   "lane": "fast"
-  },
-  {
-   "id": "1c426fe9275d6d54",
-   "time": "2026-12-03T06:00:00+05:30",
-   "headline": "Nvidia CEO Jensen Huang admits AI chip smuggling to China",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-to-china/articleshow/136396219.cms",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "news",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "",
-   "why": "",
-   "check": "",
-   "original": "Answering questions from legislators in Washington, the Nvidia co-founder said \"he had seen reports that chip smuggling had occurred, and that he did not deny it,\" according to a readout from the House Foreign Affairs Committee. \"He referred to chip smuggling as a 'complex problem,'\" the panel said,",
    "lane": "fast"
   }
  ]
