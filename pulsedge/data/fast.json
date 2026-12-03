@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-03T07:02:35+05:30",
+ "updated": "2026-12-03T07:04:35+05:30",
  "items": [
   {
    "id": "0c43add902bbc5df",
@@ -25,6 +25,39 @@
    "check": "",
    "original": "What makes Salesforce stock so incredibly frustrating is that the quarter was actually pretty good.",
    "latency": 51.1,
+   "lane": "fast"
+  },
+  {
+   "id": "3eb23c91afe708f7",
+   "time": "2026-12-03T07:00:50+05:30",
+   "headline": "Falling metal prices can squeeze cable & wire company margins in near term",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/falling-metal-prices-squeeze-cable-wire-margins-near-term-11796189038852.html",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Cable & Wire"
+   ],
+   "impact": 45,
+   "confidence": 60,
+   "category": "news",
+   "action": "Watch for earnings guidance revisions from cable manufacturers.",
+   "reason": [
+    "Margin pressure from inventory squeeze could hit profitability",
+    "Lower metal prices may reduce input cost benefits"
+   ],
+   "risks": [
+    "If metal prices rebound, margins could improve",
+    "Companies with hedged metal exposure may be less affected"
+   ],
+   "plain": "Falling metal prices may squeeze margins of cable manufacturers.",
+   "why": "Margin pressure could hurt profits for cable makers, even though input costs are lower.",
+   "check": "Check recent earnings reports of cable companies for margin trends.",
+   "original": "After buying copper and aluminium at peak prices, selling finished cables as the metal rates soften creates an inventory squeeze, even though lower input costs and channel restocking offer relief later.",
+   "latency": 225.0,
    "lane": "fast"
   },
   {
@@ -2365,33 +2398,6 @@
    "check": "",
    "original": "Record Date Updates |SUBJECT: Record Date Updates",
    "latency": 136.0,
-   "lane": "fast"
-  },
-  {
-   "id": "c8b4e3008f4698bf",
-   "time": "2026-12-02T18:40:42+05:30",
-   "headline": "UFLEX Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/DineshSharma_02122026183916_SignedUFLEXNSENSEAM08DEC26.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "UFLEX Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "latency": 237.0,
    "lane": "fast"
   }
  ]
