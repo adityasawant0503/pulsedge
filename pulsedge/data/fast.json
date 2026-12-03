@@ -1,7 +1,34 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-03T13:04:15+05:30",
+ "updated": "2026-12-03T13:09:44+05:30",
  "items": [
+  {
+   "id": "37a44b10ef9876c8",
+   "time": "2026-12-03T13:07:01+05:30",
+   "headline": "PDS Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/PDSL_03122026130648_Ltr_Newspaper_Advt_Transfer_Lodgement_02122026.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "PDS Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
+   "latency": 163.8,
+   "lane": "fast"
+  },
   {
    "id": "56de86975e08ecbf",
    "time": "2026-12-03T13:03:02+05:30",
@@ -2628,38 +2655,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "b0b9f4a0dd7cd266",
-   "time": "2026-12-03T10:25:12+05:30",
-   "headline": "Happiest Minds shares jump 13% as CCI clears ITC Infotech merger deal",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/happiest-minds-shares-jump-13-as-cci-clears-itc-infotech-merger-deal-126120300227_1.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [],
-   "sectors": [
-    "IT Services"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "M&A",
-   "action": "No action required for the listed candidate.",
-   "reason": [
-    "The news concerns Happiest Minds, which is not in the candidate list.",
-    "ITC is a different company (tobacco/FMCG) and is not the target of this merger."
-   ],
-   "risks": [
-    "Misidentifying ITC as the affected entity due to similar name."
-   ],
-   "plain": "A regulator approved a deal where one tech company is buying a stake in another tech company.",
-   "why": "This news does not affect the specific company in your candidate list, so it is safe to skip.",
-   "check": "",
-   "original": "Competition Commission of India has approved the proposed combination involving acquisition of 22.1 per cent equity stake in Happiest Minds from the promoter and promoter group by ITC Infotech India",
-   "latency": 807.5,
-   "lane": "fast"
   }
  ]
 }
