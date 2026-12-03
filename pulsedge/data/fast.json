@@ -1,7 +1,34 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-03T12:16:44+05:30",
+ "updated": "2026-12-03T12:20:44+05:30",
  "items": [
+  {
+   "id": "fb5675b30069d542",
+   "time": "2026-12-03T12:15:00+05:30",
+   "headline": "Transparency in Cross-border and FX Transactions: Disclosure by ADs",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64111",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "Macro",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Transparency in Cross-border and FX Transactions: Disclosure by ADs",
+   "latency": 344.1,
+   "lane": "fast"
+  },
   {
    "id": "86756ae2ddb0e58e",
    "time": "2026-12-03T12:14:55+05:30",
@@ -2705,48 +2732,6 @@
    "check": "",
    "original": "Four Nifty500 stocks, including Kirloskar Oil Engines and Apar Industries, featured in StockEdge's RSI Trending Up scan on December 3.",
    "latency": 809.4,
-   "lane": "fast"
-  },
-  {
-   "id": "71b07d9aa1a6f4fc",
-   "time": "2026-12-03T09:18:30+05:30",
-   "headline": "MTAR Technologies among 4 stocks closing below VWAP",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/mtar-technologies-among-4-stocks-closing-below-vwap/slideshow/136400022.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "BBOX",
-     "direction": "down"
-    },
-    {
-     "symbol": "MTARTECH",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Technology",
-    "Electronics"
-   ],
-   "impact": 5,
-   "confidence": 30,
-   "category": "technical_scan",
-   "action": "No immediate action required as this is a routine intraday price observation.",
-   "reason": [
-    "Closing below VWAP is a standard intraday technical observation.",
-    "No fundamental news or material event reported."
-   ],
-   "risks": [
-    "Intraday price movements are often noise."
-   ],
-   "plain": "Two stocks ended the day trading lower than their average price for the day.",
-   "why": "This is a normal daily price fluctuation and does not indicate a problem with the company itself.",
-   "check": "",
-   "original": "Four Nifty500 stocks, including MTAR Technologies and Black Box, closed more than 1.5% below their VWAP levels on December 2.",
-   "latency": 1296.4,
    "lane": "fast"
   }
  ]
