@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-03T15:23:19+05:30",
+ "updated": "2026-12-03T15:23:50+05:30",
  "items": [
+  {
+   "id": "3d5dc0a7337f5ef8",
+   "time": "2026-12-03T15:21:58+05:30",
+   "headline": "Sun TV Network Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/SUNTV1_03122026152120_SunTV_Kfinaddresschange.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "SUNTV",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Sun TV Network Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
+   "latency": 112.4,
+   "lane": "fast",
+   "quotes": {
+    "SUNTV": {
+     "px": 651.25,
+     "prev": 655.0,
+     "move": -0.57,
+     "at": "2026-12-03T15:23:50+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "7d7ed832e22390c9",
    "time": "2026-12-03T15:17:29+05:30",
@@ -2560,38 +2601,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "1193c7f60b65bb27",
-   "time": "2026-12-03T12:04:05+05:30",
-   "headline": "Asian stocks mixed as Nvidia inquiry widens; Japan's Nikkei gains 1.6%",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/asian-stocks-mixed-as-nvidia-inquiry-widens-japan-s-nikkei-gains-1-6-126120300314_1.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Global Markets"
-   ],
-   "impact": 20,
-   "confidence": 40,
-   "category": "Macro",
-   "action": "",
-   "reason": [
-    "Broad overview of Asian markets and foreign tech news.",
-    "No direct impact on specific Indian listed stocks."
-   ],
-   "risks": [
-    "Global sentiment can shift quickly based on international regulatory news."
-   ],
-   "plain": "Asian stock markets traded in mixed directions while technology shares reacted to regulatory inquiries abroad.",
-   "why": "It is safe to skip as it offers general global market updates rather than specific Indian stock news.",
-   "check": "",
-   "original": "Asian shares were mostly higher Thursday, helped by buying of artificial intelligence -related stocks, after Wall Street closed mixed as the US inquiry into Nvidia widened. US stock futures were also mixed. Japan's Nikkei 225 rose 1.6% to 61,571.19. OpenAI investor SoftBank Group surged 9.2%, while ",
-   "latency": 252.5,
-   "lane": "fast"
   }
  ]
 }
