@@ -1,7 +1,46 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-03T07:04:35+05:30",
+ "updated": "2026-12-03T07:28:05+05:30",
  "items": [
+  {
+   "id": "25cd193a287f4181",
+   "time": "2026-12-03T07:26:30+05:30",
+   "headline": "Cyient Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/CYIENT_03122026072614_Reg30BaggingOfOrdersSigned.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "CYIENT",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "IT Services",
+    "Engineering"
+   ],
+   "impact": 45,
+   "confidence": 60,
+   "category": "Order Win",
+   "action": "Monitor opening price action to see if the market reacts positively to the new contract details.",
+   "reason": [
+    "New orders typically signal future revenue growth.",
+    "Market reaction depends on the size and margin of the contract."
+   ],
+   "risks": [
+    "Contract value may be smaller than market expectations.",
+    "Execution delays could impact future cash flows."
+   ],
+   "plain": "The company announced it has secured a new business contract.",
+   "why": "New contracts usually mean more future income, which can make the stock more attractive to investors.",
+   "check": "Look for the specific value and duration of the new contract in the official announcement.",
+   "original": "Cyient Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
+   "latency": 95.2,
+   "lane": "fast"
+  },
   {
    "id": "0c43add902bbc5df",
    "time": "2026-12-03T07:01:44+05:30",
@@ -2366,38 +2405,6 @@
    "check": "",
    "original": "IRIS RegTech Solutions Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
    "latency": 123.0,
-   "lane": "fast"
-  },
-  {
-   "id": "fc9cad71a19791aa",
-   "time": "2026-12-02T18:42:23+05:30",
-   "headline": "IIFL Samasta Finance Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/content/debt/WDM/IIFLSamasta_02122026184047_Reg_60.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "IIFL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Record Date Updates |SUBJECT: Record Date Updates",
-   "latency": 136.0,
    "lane": "fast"
   }
  ]
