@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-03T15:09:21+05:30",
+ "updated": "2026-12-03T15:09:50+05:30",
  "items": [
   {
    "id": "a9d33b27eedeb022",
@@ -107,6 +107,69 @@
      "prev": 818.0,
      "move": 0.87,
      "at": "2026-12-03T15:05:20+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "3c551bde5ab86383",
+   "time": "2026-12-03T14:59:56+05:30",
+   "headline": "Auto ancillaries: Sansera, UNO Minda, Sona BLW zoom up to 5%; hit new highs",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/auto-ancillaries-sansera-uno-minda-sona-blw-hit-new-highs-zoom-up-to-5-126120300619_1.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "MINDACORP",
+     "direction": "up"
+    },
+    {
+     "symbol": "SANSERA",
+     "direction": "up"
+    },
+    {
+     "symbol": "UNOMINDA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "In the past four trading days, shares of these auto ancillaries surged in the range of 7-10%.",
+   "latency": 594.5,
+   "lane": "fast",
+   "quotes": {
+    "MINDACORP": {
+     "px": 709.75,
+     "prev": 730.1,
+     "move": -2.79,
+     "at": "2026-12-03T15:09:50+05:30",
+     "delay": 900
+    },
+    "SANSERA": {
+     "px": 5073.2,
+     "prev": 5003.2,
+     "move": 1.4,
+     "at": "2026-12-03T15:09:50+05:30",
+     "delay": 900
+    },
+    "UNOMINDA": {
+     "px": 1422.7,
+     "prev": 1380.0,
+     "move": 3.09,
+     "at": "2026-12-03T15:09:50+05:30",
      "delay": 900
     }
    }
@@ -2572,40 +2635,6 @@
    "check": "",
    "original": "Campus Activewear Limited has informed the Exchange regarding Notice of Postal Ballot |SUBJECT: Shareholders meeting",
    "latency": 119.1,
-   "lane": "fast"
-  },
-  {
-   "id": "63009c802e2a8010",
-   "time": "2026-12-03T11:47:18+05:30",
-   "headline": "IPCA Laboratories Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/IPCALAB_03122026114623_IpcaUpdateonMerger.pdf",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "IPCALAB",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Pharma"
-   ],
-   "impact": 10,
-   "confidence": 80,
-   "category": "Corporate Action",
-   "action": "",
-   "reason": [
-    "Routine update on a scheme of amalgamation without immediate financial impact."
-   ],
-   "risks": [],
-   "plain": "The company gave a routine progress update regarding a planned merger or amalgamation.",
-   "why": "Mergers can change company size over time, but general procedural updates rarely move stock prices immediately.",
-   "check": "",
-   "original": "IPCA Laboratories Limited has informed the Exchange about Updates on Scheme of Amalgamation |SUBJECT: General Updates",
-   "latency": 50.5,
    "lane": "fast"
   }
  ]
