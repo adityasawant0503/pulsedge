@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-03T10:30:05+05:30",
+ "updated": "2026-12-03T10:31:35+05:30",
  "items": [
+  {
+   "id": "e087096af9bed327",
+   "time": "2026-12-03T10:31:21+05:30",
+   "headline": "INDIA (NOV) HSBC INDIA PMI SERVICES ACTUAL: 56.0 VS 55.3 PREVIOUS",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/10641",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "Macro"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "economic_data",
+   "action": "Monitor broad market sentiment for any sustained reaction to the data.",
+   "reason": [
+    "PMI data is slightly better than expected but within normal variance.",
+    "No specific company or sector is directly impacted."
+   ],
+   "risks": [
+    "Market may already have priced in the slight beat."
+   ],
+   "plain": "India's service sector activity grew slightly faster than expected in November.",
+   "why": "This is a general economic update that does not specifically help or hurt any single company's stock price.",
+   "check": "",
+   "original": "INDIA (NOV) HSBC INDIA PMI COMPOSITE ACTUAL: 56.6 VS 56.3 PREVIOUS",
+   "latency": 14.5,
+   "lane": "fast"
+  },
   {
    "id": "528c5effcd6914a4",
    "time": "2026-12-03T10:29:07+05:30",
@@ -324,6 +356,39 @@
    "check": "Read the full report to see which specific companies were mentioned and why.",
    "original": "Global brokerage Jefferies has identified 5 Indian pharmaceutical and contract development and manufacturing organisation (CDMO) stocks that could see an improvement in earnings over the next six months.",
    "latency": 465.8,
+   "lane": "fast"
+  },
+  {
+   "id": "57530564619342e5",
+   "time": "2026-12-03T10:04:01+05:30",
+   "headline": "Small-cap healthcare stock tumbles 11% on reports of block deal worth ₹259 crore | Should you buy, sell or hold?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/smallcap-healthcare-stock-suraksha-diagnostic-tumbles-11-on-reports-of-block-deal-should-you-buy-sell-or-hold-11796270255632.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Healthcare"
+   ],
+   "impact": 60,
+   "confidence": 80,
+   "category": "corporate_action",
+   "action": "Observe if the stock stabilizes or continues to decline after the initial drop.",
+   "reason": [
+    "Large block deal often signals insider selling or liquidity needs.",
+    "Stock has already dropped 11%, indicating significant negative sentiment."
+   ],
+   "risks": [
+    "Further selling pressure if the block deal is large relative to daily volume.",
+    "Potential regulatory scrutiny or loss of investor confidence."
+   ],
+   "plain": "A small healthcare company's stock price fell sharply because a large holder sold a big chunk of shares.",
+   "why": "When big investors sell a lot of shares at once, it can scare other buyers and push the price down further.",
+   "check": "Look at the stock's trading volume to see if selling is continuing.",
+   "original": "Suraksha Diagnostic shares opened at ₹294.95 apiece on BSE today, as compared to previous close of ₹324.90 on Wednesday and touched an intraday low of ₹287.40 on December 3.",
+   "latency": 1654.5,
    "lane": "fast"
   },
   {
@@ -2612,68 +2677,6 @@
    "check": "",
    "original": "general update |SUBJECT: Updates",
    "latency": 273.8,
-   "lane": "fast"
-  },
-  {
-   "id": "8fa7ba8688f853f4",
-   "time": "2026-12-02T20:30:57+05:30",
-   "headline": "Sebi flags risks of unregulated foreign securities after account breaches",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/sebi-flags-risks-of-unregulated-foreign-securities-after-account-breaches-126120201234_1.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "positional",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 10,
-   "confidence": 90,
-   "category": "regulatory",
-   "action": "",
-   "reason": [
-    "General regulatory warning regarding unregulated foreign securities.",
-    "No direct impact on any listed Indian companies."
-   ],
-   "risks": [],
-   "plain": "The market regulator warned investors about the hidden risks of holding investments in foreign securities outside its direct protection.",
-   "why": "It is a general awareness warning that does not affect regular Indian stock market shares.",
-   "check": "",
-   "original": "The regulator said investors holding overseas securities may not have access to its grievance redressal mechanisms or investor protection benefits in case of disputes",
-   "latency": 395.1,
-   "lane": "fast"
-  },
-  {
-   "id": "8dcf4e5836f1b34d",
-   "time": "2026-12-02T20:30:40+05:30",
-   "headline": "JSW Cement Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/CIM_24286_WebXMLFile_20261202_203039258.xml",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "JSWCEMENT",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Cement"
-   ],
-   "impact": 10,
-   "confidence": 80,
-   "category": "Corporate Governance",
-   "action": "",
-   "reason": [
-    "Routine disclosure regarding change in key personnel or auditors."
-   ],
-   "risks": [],
-   "plain": "The company reported routine changes in its leadership team and key management positions.",
-   "why": "Board level changes rarely trigger immediate stock movements unless the outgoing member was critical to operations.",
-   "check": "",
-   "original": "JSW CEMENT LIMITED has informed the Exchange about Change in Directors/KMP/SMP/Auditor/RTA |SUBJECT: Change in Directors/KMP/SMP/Auditor/RTA",
-   "latency": 203.1,
    "lane": "fast"
   }
  ]
