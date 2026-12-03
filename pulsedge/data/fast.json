@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-03T10:07:35+05:30",
+ "updated": "2026-12-03T10:08:35+05:30",
  "items": [
   {
    "id": "161e01335fbcc49a",
@@ -952,6 +952,38 @@
    "risks": [],
    "plain": "The overall stock market went up slightly today.",
    "why": "This is just a general update on how the market moved, not news about a specific company.",
+   "check": "",
+   "original": "Sensex Today | Stock Market LIVE Updates Thursday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 rose 0.4 and 0.55 per cent, respectively",
+   "lane": "fast"
+  },
+  {
+   "id": "56cf6d74edf4c5a7",
+   "time": "2026-12-03T08:01:02+05:30",
+   "headline": "Stock Market LIVE: Sensex off highs, Nifty below 25,700; Nifty PSU Bank down 1%",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "market_colour",
+   "action": "Monitor sectoral rotation between midcaps and PSU banks for intraday momentum shifts.",
+   "reason": [
+    "Live market update describing index levels and sector performance.",
+    "No specific company news or fundamental change mentioned."
+   ],
+   "risks": [
+    "Market sentiment can reverse quickly.",
+    "PSU bank weakness may indicate broader banking sector stress."
+   ],
+   "plain": "Stock market indices moved slightly, with bank stocks falling while smaller companies rose.",
+   "why": "This is just a snapshot of how the market is doing right now, not a specific news event about a company.",
    "check": "",
    "original": "Sensex Today | Stock Market LIVE Updates Thursday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 rose 0.4 and 0.55 per cent, respectively",
    "lane": "fast"
@@ -2551,38 +2583,6 @@
    "check": "Look at the stock price movement in the first hour of trading.",
    "original": "Resilient Asset Management plans to offload a 1.98% stake in Paytm, with proceeds going to Antfin. Sharma's direct holding will remain unchanged.",
    "latency": 65.6,
-   "lane": "fast"
-  },
-  {
-   "id": "803b7099e4061760",
-   "time": "2026-12-02T19:55:00+05:30",
-   "headline": "RBI invites public comments on the Draft “Reserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026”",
-   "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
-   "section": "macro",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "BANKINDIA",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Macro",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "RBI invites public comments on the Draft “Reserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026”",
-   "latency": 375.6,
    "lane": "fast"
   }
  ]
