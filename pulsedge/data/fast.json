@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-03T16:24:16+05:30",
+ "updated": "2026-12-03T16:25:45+05:30",
  "items": [
   {
    "id": "15a3e9172ee7556e",
@@ -151,6 +151,38 @@
    "check": "",
    "original": "Global Health Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
    "latency": 89.2,
+   "lane": "fast"
+  },
+  {
+   "id": "d68c523484016c7e",
+   "time": "2026-12-03T16:12:57+05:30",
+   "headline": "Rupee ends choppy day flat, all eyes turn to RBI policy outcome",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome/articleshow/136414073.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Currency"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Market Colour",
+   "action": "Monitor RBI policy announcements for broader market sentiment shifts.",
+   "reason": [
+    "Routine daily currency close with no new fundamental data.",
+    "Market is waiting for RBI policy, which is a scheduled event."
+   ],
+   "risks": [
+    "Sudden volatility if RBI policy deviates from expectations."
+   ],
+   "plain": "The Indian rupee stayed steady against the dollar today while traders wait for the central bank's decision.",
+   "why": "This is a normal daily update with no new information that changes the value of specific stocks.",
+   "check": "",
+   "original": "The Indian rupee ended the trading day at 92.96 against the dollar, impacted by a range of factors in a volatile market. Traders noted that lower trading volumes exaggerated minor fluctuations in currency value. Analysts are anticipating a hawkish rate hike from the Reserve Bank of India in its next",
+   "latency": 768.3,
    "lane": "fast"
   },
   {
@@ -2425,52 +2457,6 @@
    "original": "The orders include the supply of transmission towers and monopoles for power T&D projects in North America, along with two 765 kV transmission line projects from a domestic developer.",
    "latency": 377.6,
    "lane": "fast"
-  },
-  {
-   "id": "729ab4672695b4f6",
-   "time": "2026-12-03T13:25:36+05:30",
-   "headline": "Smaller banks under pressure ahead of RBI Policy; CUB, DCB, slide up to 6%",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/smaller-banks-under-pressure-ahead-of-rbi-policy-cub-dcb-tmb-slide-up-to-6-126120300475_1.html",
-   "section": "news",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "CUB",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Banking"
-   ],
-   "impact": 60,
-   "confidence": 75,
-   "category": "Macro",
-   "action": "Watch for the RBI policy announcement before making fresh commitments in bank stocks.",
-   "reason": [
-    "Sector-wide selling pressure ahead of the RBI policy meeting.",
-    "Smaller private banks like CUB showing notable downward movement."
-   ],
-   "risks": [
-    "Surprise rate actions by the central bank could trigger more volatility."
-   ],
-   "plain": "Smaller private and public sector banks saw their share prices slide as investors turned cautious ahead of the central bank policy.",
-   "why": "Interest rate decisions directly impact bank profit margins, making investors nervous before the official announcement.",
-   "check": "Look at the final RBI interest rate decision and commentary on banking liquidity.",
-   "original": "At 12:31 PM on Thursday, the Nifty Bank and Nifty Private Bank index were down 1% each, while the Nifty PSU Bank index slipped 2% compared to a 0.6% fall in the Nifty 50.",
-   "latency": 790.6,
-   "lane": "fast",
-   "quotes": {
-    "CUB": {
-     "px": 221.38,
-     "prev": 236.7,
-     "move": -6.47,
-     "at": "2026-12-03T13:38:46+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
