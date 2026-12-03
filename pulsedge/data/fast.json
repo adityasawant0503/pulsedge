@@ -1,7 +1,35 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-03T13:45:15+05:30",
+ "updated": "2026-12-03T13:45:46+05:30",
  "items": [
+  {
+   "id": "1fa86fbbcbda758f",
+   "time": "2026-12-03T13:39:10+05:30",
+   "headline": "West Coast Paper Mills Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/WSTCSTPAPR_03122026133414_SBAppointmentltr.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Corporate Governance",
+   "action": "",
+   "reason": [
+    "Routine change in director announcement.",
+    "Typically has low immediate impact on stock price without further context."
+   ],
+   "risks": [],
+   "plain": "A paper manufacturing company has reported a change in its board of directors.",
+   "why": "Board changes are routine updates that rarely change the daily business value for retail shareholders immediately.",
+   "check": "",
+   "original": "West Coast Paper Mills Limited has informed the Exchange regarding Change in Director(s) of the company. |SUBJECT: Change in Director(s)",
+   "latency": 396.0,
+   "lane": "fast"
+  },
   {
    "id": "3e7953dfc7bcc09a",
    "time": "2026-12-03T13:38:53+05:30",
@@ -2599,43 +2627,6 @@
    "check": "Check if the company announces any new deals after the conference.",
    "original": "Virtual Galaxy Infotech Limited has informed the Exchange about the participation in India Emerging Corporate Leaders Summit 2026. |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
    "latency": 301.9,
-   "lane": "fast"
-  },
-  {
-   "id": "0437a85b24ed080a",
-   "time": "2026-12-03T10:57:01+05:30",
-   "headline": "Azad Engineering Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_22597_WebXMLFile_20261203_105659979.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "AZAD",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Engineering"
-   ],
-   "impact": 5,
-   "confidence": 20,
-   "category": "Corporate Event",
-   "action": "No immediate price impact expected from a standard investor meet schedule.",
-   "reason": [
-    "Intimation of an analyst/investor meet is a routine compliance filing.",
-    "No new financial results or guidance provided in this notice."
-   ],
-   "risks": [
-    "Market sentiment could shift if the upcoming meet reveals weak guidance, but that is future uncertainty."
-   ],
-   "plain": "The company announced the dates when it will meet with investors and analysts.",
-   "why": "This is just a calendar notice. It does not contain new information about the company's performance.",
-   "check": "Wait for the actual meeting to see if any new business plans are shared.",
-   "original": "AZAD ENGINEERING LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
-   "latency": 396.9,
    "lane": "fast"
   }
  ]
