@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-03T10:00:05+05:30",
+ "updated": "2026-12-03T10:07:35+05:30",
  "items": [
+  {
+   "id": "161e01335fbcc49a",
+   "time": "2026-12-03T10:04:01+05:30",
+   "headline": "Small-cap healthcare stock tumbles 11% on reports of block deal worth ₹191 crore | Should you buy, sell or hold?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/smallcap-healthcare-stock-suraksha-diagnostic-tumbles-11-on-reports-of-block-deal-should-you-buy-sell-or-hold-11796270255632.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Healthcare"
+   ],
+   "impact": 0,
+   "confidence": 0,
+   "category": "price_action",
+   "action": "No action required for this specific headline as it describes a past price move.",
+   "reason": [
+    "The headline reports that the stock price has already fallen 11%.",
+    "The candidate symbol 'BSE' is an exchange, not the affected company."
+   ],
+   "risks": [
+    "Chasing a falling knife based on a report of a drop is risky."
+   ],
+   "plain": "A small healthcare company's stock price dropped significantly after reports of a large private sale.",
+   "why": "The news describes a price change that has already happened, so it does not provide a new signal for future trading.",
+   "check": "",
+   "original": "Suraksha Diagnostic shares opened at ₹294.95 apiece on BSE today, as compared to previous close of ₹324.90 on Wednesday and touched an intraday low of ₹287.40 on December 3.",
+   "latency": 214.2,
+   "lane": "fast"
+  },
   {
    "id": "d9e77146f01671d6",
    "time": "2026-12-03T09:59:02+05:30",
@@ -2551,36 +2583,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "RBI invites public comments on the Draft “Reserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026”",
    "latency": 375.6,
-   "lane": "fast"
-  },
-  {
-   "id": "4030e8e408a6a5c6",
-   "time": "2026-12-02T19:54:10+05:30",
-   "headline": "Aster DM Quality Care Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/ASTERDM2_02122026194956_SEInt2122026s.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Healthcare"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Routine Filing",
-   "action": "No specific action required; this is a standard procedural update.",
-   "reason": [
-    "Routine intimation of a non-deal roadshow schedule.",
-    "No new financial data or strategic change disclosed."
-   ],
-   "risks": [],
-   "plain": "The company shared the schedule for upcoming investor meetings with banks.",
-   "why": "This is a routine administrative update that does not change the company's business or financials.",
-   "check": "",
-   "original": "Aster DM Quality Care Limited has informed the Exchange about Schedule of meet that the Company will be participating in the Non-deal Roadshow organized by Kotak Mahindra Capital Company Limited on 8th December 2026 and 9th December 2026 |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updat",
-   "latency": 262.1,
    "lane": "fast"
   }
  ]
