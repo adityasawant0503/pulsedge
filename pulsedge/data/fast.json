@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-03T10:47:08+05:30",
+ "updated": "2026-12-03T10:52:07+05:30",
  "items": [
   {
    "id": "9675a4bf22930ac4",
@@ -176,6 +176,39 @@
    "check": "",
    "original": "The telecom stock opened at ₹11.73 apiece today on NSE, as compared to previous close of ₹11.64 on Wednesday and touched an intraday high of ₹12.25.",
    "latency": 227.8,
+   "lane": "fast"
+  },
+  {
+   "id": "39e4a2267b0c1f60",
+   "time": "2026-12-03T10:40:56+05:30",
+   "headline": "CMS Info Systems jumps 8% as HDFC Mutual Fund buys 1 million shares",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/cms-info-systems-jumps-8-as-hdfc-mutual-fund-buys-1-million-shares-126120300245_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "IT Services"
+   ],
+   "impact": 40,
+   "confidence": 60,
+   "category": "Institutional Buying",
+   "action": "Watch for sustained buying interest in the IT services segment following the institutional purchase.",
+   "reason": [
+    "HDFC Mutual Fund bought 1 million shares of CMS Info Systems.",
+    "The stock has already jumped 8%, so the news is partially priced in."
+   ],
+   "risks": [
+    "Price may consolidate after the initial spike.",
+    "Single-day institutional buying may not indicate a long-term trend."
+   ],
+   "plain": "A large mutual fund bought a significant number of shares in a software company, causing its price to rise.",
+   "why": "It shows big investors are interested, but the price has already gone up, so the news is partly known.",
+   "check": "Look at the stock's trading volume to see if the buying interest continues.",
+   "original": "According to details available on the BSE website, HDFC Mutual Fund on December 2 purchased 10,00,000 shares of CMS Info Systems at ₹207.50 apiece.",
+   "latency": 671.8,
    "lane": "fast"
   },
   {
@@ -1648,6 +1681,35 @@
    "lane": "fast"
   },
   {
+   "id": "fe7cff3bdf6c564a",
+   "time": "2026-12-03T08:01:11+05:30",
+   "headline": "Stock Market LIVE: Sensex down 300 pts, Nifty below 25,600; Cyient hits 52-week high",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Market Broad"
+   ],
+   "impact": 10,
+   "confidence": 90,
+   "category": "Market Colour",
+   "action": "No specific action required as this is a general market update.",
+   "reason": [
+    "Routine live market update with no new specific information.",
+    "Mentions general index movements and one stock hitting a high."
+   ],
+   "risks": [],
+   "plain": "The overall stock market went down slightly, while one specific tech company's stock reached its highest price in a year.",
+   "why": "This is just a snapshot of the day's trading and does not provide new information to change an investment decision.",
+   "check": "",
+   "original": "Sensex Today | Stock Market LIVE Updates Thursday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 rose 0.4 and 0.55 per cent, respectively",
+   "lane": "fast"
+  },
+  {
    "id": "56cf6d74edf4c5a7",
    "time": "2026-12-03T08:01:02+05:30",
    "headline": "Stock Market LIVE: Sensex off highs, Nifty below 25,700; Nifty PSU Bank down 1%",
@@ -2654,66 +2716,6 @@
    "check": "",
    "original": "Amagi Media Labs Limited has informed the Exchange about the allotment of shares pursuant to exercise of stock options |SUBJECT: Options to purchase securities",
    "latency": 154.4,
-   "lane": "fast"
-  },
-  {
-   "id": "f3d15b60ee899cf1",
-   "time": "2026-12-02T20:53:08+05:30",
-   "headline": "Prime Focus Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/PFOCUS_02122026205257_PFLInvestorPresentationsigned.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 10,
-   "confidence": 90,
-   "category": "Corporate Presentation",
-   "action": "",
-   "reason": [
-    "Routine investor presentation filing.",
-    "Contains previously available strategic or financial updates."
-   ],
-   "risks": [],
-   "plain": "The company shared its latest presentation meant for investors and analysts.",
-   "why": "These presentations usually contain general updates rather than sudden price-moving surprises.",
-   "check": "",
-   "original": "Prime Focus Limited has informed the Exchange about Investor Presentation |SUBJECT: Investor Presentation",
-   "latency": 174.8,
-   "lane": "fast"
-  },
-  {
-   "id": "efc3c12794d2b315",
-   "time": "2026-12-02T20:50:49+05:30",
-   "headline": "Gujarat Themis Biosyn Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/GUJARATTHEMIS_02122026205026_OutcomeGTBLFRC02122026.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Pharmaceuticals"
-   ],
-   "impact": 50,
-   "confidence": 70,
-   "category": "Corporate Action",
-   "action": "Watch for dilution impact on existing share value.",
-   "reason": [
-    "Preferential allotment increases the total share count.",
-    "May change existing shareholder ownership percentages."
-   ],
-   "risks": [
-    "Potential equity dilution for current investors."
-   ],
-   "plain": "The company is issuing a large block of new shares to raise funds.",
-   "why": "Issuing new shares can dilute the value of your current holdings, though it brings fresh money into the business.",
-   "check": "Look at the official filing to see who is buying the new shares and at what price.",
-   "original": "Gujarat Themis Biosyn Limited has informed the Exchange regarding allotment of 8044554 securities pursuant to Preferential Issue at its Fund Raising Committee meeting held on December 02, 2026 |SUBJECT: Allotment of Securities",
-   "latency": 42.8,
    "lane": "fast"
   }
  ]
