@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-03T13:02:44+05:30",
+ "updated": "2026-12-03T13:04:15+05:30",
  "items": [
+  {
+   "id": "56de86975e08ecbf",
+   "time": "2026-12-03T13:03:02+05:30",
+   "headline": "Embassy Office Parks REIT",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/EMBASSY_03122026130247_EmbassyREITNewspaperadUnclaimedtransfer.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "EMBASSY",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Embassy Office Parks REIT has informed the Exchange about submission of copies of newspaper advertisements regarding notice to unitholders for transfer of unclaimed distribution amount for the quarter ended September 30, 2019, to the Securities and Exchange Board of India Investor Protection and Edu",
+   "latency": 73.4,
+   "lane": "fast"
+  },
   {
    "id": "5cbfe92af96b5a69",
    "time": "2026-12-03T13:01:43+05:30",
@@ -2628,53 +2660,6 @@
    "original": "Competition Commission of India has approved the proposed combination involving acquisition of 22.1 per cent equity stake in Happiest Minds from the promoter and promoter group by ITC Infotech India",
    "latency": 807.5,
    "lane": "fast"
-  },
-  {
-   "id": "324ee64f49d1a9bb",
-   "time": "2026-12-03T10:24:20+05:30",
-   "headline": "HFCL Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/AHMED_27112026185943_HFCL_NSE_Reply_27112026.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "HFCL",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Telecom"
-   ],
-   "impact": 30,
-   "confidence": 50,
-   "category": "Regulatory",
-   "action": "Wait for the company's official response to the exchange's query before making any decisions.",
-   "reason": [
-    "Regulatory clarification requests can signal compliance issues or accounting discrepancies.",
-    "Market sentiment may turn negative until the company provides a satisfactory explanation."
-   ],
-   "risks": [
-    "The query might be a routine procedural step with no underlying issue.",
-    "A negative response could lead to further regulatory scrutiny or penalties."
-   ],
-   "plain": "The stock exchange asked a telecom company to explain some details about its recent financial results.",
-   "why": "This is a warning sign that needs attention, but it is not yet a confirmed problem with the company.",
-   "check": "Read the company's official reply to the exchange to see if they found any errors.",
-   "original": "The Exchange had sought clarification from HFCL Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following: The response of the Company is",
-   "latency": 345.8,
-   "lane": "fast",
-   "quotes": {
-    "HFCL": {
-     "px": 179.8,
-     "prev": 178.67,
-     "move": 0.63,
-     "at": "2026-12-03T10:30:05+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
