@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-03T08:34:08+05:30",
+ "updated": "2026-12-03T08:47:06+05:30",
  "items": [
+  {
+   "id": "c58b7766631ba1a6",
+   "time": "2026-12-03T08:44:19+05:30",
+   "headline": "Top stocks to watch today: BSE, Jio Platforms, Paytm, NTPC, Meesho, Lenskart and 11 others in focus on 3 December",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-bse-jio-platforms-paytm-ntpc-meesho-lenskart-and-11-others-in-focus-on-3-december-11796264763951.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BSE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Financials",
+    "Technology",
+    "Energy",
+    "Retail"
+   ],
+   "impact": 40,
+   "confidence": 60,
+   "category": "Market Roundup",
+   "action": "Monitor BSE for sustained buying interest following the regulatory approval news.",
+   "reason": [
+    "BSE received SEBI approval for MSCI index inclusion, a specific positive catalyst.",
+    "Other stocks are listed in a general 'watchlist' without specific new news."
+   ],
+   "risks": [
+    "General market sentiment may override individual stock news.",
+    "Roundup format lacks detailed analysis for most tickers."
+   ],
+   "plain": "The stock exchange got official permission to join a major global index, while other popular companies are just being watched.",
+   "why": "The exchange news is a real win for its business, but the rest is just a list of stocks to look at.",
+   "check": "Look for news about the exchange joining the global index.",
+   "original": "GIFT Nifty point to a stronger opening for Indian markets after Wednesday’s sharp losses. Stocks in focus include BSE, which won Sebi approval for MSCI index derivatives; Brigade Enterprises’ real estate investment; and proposed share sales involving Lenskart, Meesho and Paytm.",
+   "latency": 167.5,
+   "lane": "fast"
+  },
   {
    "id": "3b443aa2aa246abd",
    "time": "2026-12-03T08:19:03+05:30",
@@ -506,6 +547,35 @@
    "check": "Look for the specific value and duration of the new contract in the official announcement.",
    "original": "Cyient Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
    "latency": 95.2,
+   "lane": "fast"
+  },
+  {
+   "id": "c6d4359079850e4c",
+   "time": "2026-12-03T07:08:36+05:30",
+   "headline": "Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade higher",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-jio-platforms-bse-share-price-03-december-2026/liveblog/136396931.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "Market"
+   ],
+   "impact": 10,
+   "confidence": 80,
+   "category": "Market Colour",
+   "action": "No specific action required as this is general market sentiment.",
+   "reason": [
+    "General market sentiment update with no specific company news.",
+    "No listed company named or directly impacted."
+   ],
+   "risks": [],
+   "plain": "The market is expected to start the day higher because other Asian markets are doing well.",
+   "why": "This is just general market mood and does not affect any specific company's business.",
+   "check": "",
+   "original": "Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade higher",
    "lane": "fast"
   },
   {
@@ -2392,79 +2462,6 @@
    "why": "This is a live update of overseas markets and does not directly affect Indian companies.",
    "check": "",
    "original": "S&P 500, Nasdaq open lower as AI rally stalls; Fed in focus: US Stock Market Live Updates",
-   "lane": "fast"
-  },
-  {
-   "id": "705f3173c8814ea2",
-   "time": "2026-12-02T19:00:00+05:30",
-   "headline": "RBI invites public comments on the draft Amendment Directions for review of deposit acceptance norms for NBFCs and HFCs",
-   "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64105",
-   "section": "macro",
-   "call": "watch",
-   "horizon": "positional",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financials"
-   ],
-   "impact": 40,
-   "confidence": 70,
-   "category": "Regulation",
-   "action": "Watch for final guidelines that may alter borrowing costs for lenders.",
-   "reason": [
-    "Proposed changes to deposit norms can impact funding costs for lenders."
-   ],
-   "risks": [
-    "Draft rules might change significantly before final implementation."
-   ],
-   "plain": "The central bank asked the public for feedback on proposed new rules for how lenders accept deposits.",
-   "why": "New deposit rules could change how lenders raise money and affect their overall profit margins.",
-   "check": "Read industry summaries on how tighter deposit rules might affect lending rates.",
-   "original": "RBI invites public comments on the draft Amendment Directions for review of deposit acceptance norms for NBFCs and HFCs",
-   "latency": 370.2,
-   "lane": "fast"
-  },
-  {
-   "id": "4f2a55ecf1d65bc7",
-   "time": "2026-12-02T18:59:35+05:30",
-   "headline": "BRIGADE ENTERPRISES: CO ISSUES ₹200 CRORE COMMERCIAL PAPER TO FEDERAL BANK AT 8.17% DISCOUNTING RATE, WITH 365-DAY TENURE AND MATURITY ON DECEMBER 2, 2027",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10607",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "BRIGADE",
-     "direction": "up"
-    },
-    {
-     "symbol": "FEDERALBNK",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Real Estate",
-    "Banking"
-   ],
-   "impact": 40,
-   "confidence": 70,
-   "category": "Debt Issuance",
-   "action": "Watch for how the company utilizes this short-term funding for its projects.",
-   "reason": [
-    "Brigade Enterprises raised Rs 200 crore via commercial paper at a competitive rate.",
-    "Provides liquidity for ongoing or upcoming real estate developments."
-   ],
-   "risks": [
-    "Commercial papers are short-term debt instruments that need timely repayment or rolling over."
-   ],
-   "plain": "A real estate developer raised two hundred crore rupees through short-term debt from a bank.",
-   "why": "It shows the company can raise money easily, but it is just short-term borrowing for their business needs.",
-   "check": "Look at the company's total debt levels in their upcoming quarterly financial results.",
-   "original": "BRIGADE ENTERPRISES: CO ISSUES ₹200 CRORE COMMERCIAL PAPER TO FEDERAL BANK AT 8.17% DISCOUNTING RATE, WITH 365-DAY TENURE AND MATURITY ON DECEMBER 2, 2027",
-   "latency": 36.3,
    "lane": "fast"
   }
  ]
