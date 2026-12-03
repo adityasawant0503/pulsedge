@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-03T15:40:19+05:30",
+ "updated": "2026-12-03T15:41:50+05:30",
  "items": [
+  {
+   "id": "9afb265ec694fc32",
+   "time": "2026-12-03T15:39:51+05:30",
+   "headline": "Tata Capital Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/content/debt/WDM/TCL_03122026153843_Redemption_Intimation_TCFSL_NCD_B_SER_23-24_STRPP-I.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "TATACAP",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
+   "latency": 119.7,
+   "lane": "fast"
+  },
   {
    "id": "3dfec5073fadca81",
    "time": "2026-12-03T15:38:57+05:30",
@@ -2550,36 +2582,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "ab0af47b50f829a0",
-   "time": "2026-12-03T12:16:25+05:30",
-   "headline": "Buyback Rush: November emerges as busiest month for India Inc in 2026",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/buyback-rush-november-emerges-as-busiest-month-for-india-inc-in-2026-126120300390_1.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Broad Market"
-   ],
-   "impact": 10,
-   "confidence": 90,
-   "category": "Market Trends",
-   "action": "",
-   "reason": [
-    "Macro data regarding general buyback trends across companies.",
-    "No single stock or actionable trigger identified."
-   ],
-   "risks": [],
-   "plain": "November has recorded the highest number of share buyback offers by Indian companies so far this year.",
-   "why": "General market trends show how companies are using cash to reward shareholders, but do not point to a single investment opportunity.",
-   "check": "",
-   "original": "According to data from Prime Securities, among the 47 share buybacks that have opened so far this year, as many as 10 offers have been in November - the highest monthly count so far this year.",
-   "latency": 322.4,
-   "lane": "fast"
   }
  ]
 }
