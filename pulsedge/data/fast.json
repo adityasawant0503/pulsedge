@@ -1,7 +1,35 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-03T10:21:05+05:30",
+ "updated": "2026-12-03T10:22:07+05:30",
  "items": [
+  {
+   "id": "acfa05067764306e",
+   "time": "2026-12-03T10:20:22+05:30",
+   "headline": "Bhartiya International Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/BIL_03122026102011_Intimation.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "filing",
+   "action": "No specific action required for this routine disclosure.",
+   "reason": [
+    "Routine newspaper publication copy filing.",
+    "No new material information affecting stock price."
+   ],
+   "risks": [],
+   "plain": "The company submitted a standard copy of a newspaper ad to the stock exchange.",
+   "why": "This is a routine paperwork requirement that does not change the company's business or value.",
+   "check": "",
+   "original": "Bhartiya International Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
+   "latency": 105.9,
+   "lane": "fast"
+  },
   {
    "id": "17c60528a585b53b",
    "time": "2026-12-03T10:18:16+05:30",
@@ -45,6 +73,116 @@
      "prev": 211.8,
      "move": -4.95,
      "at": "2026-12-03T10:21:05+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "146c8923f2593699",
+   "time": "2026-12-03T10:17:20+05:30",
+   "headline": "Foodlink F&B Holdings makes tepid debut, up less than 1% from IPO price",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/foodlink-f-b-holdings-share-price-makes-tepid-debut-up-less-than-1-from-ipo-price-126120300219_1.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Food & Beverage"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "ipo",
+   "action": "Monitor initial trading volume to gauge investor interest.",
+   "reason": [
+    "New listing debut with minimal premium.",
+    "No candidate NSE symbol provided for this specific entity."
+   ],
+   "risks": [
+    "Liquidity may be low in the first few days."
+   ],
+   "plain": "A new food company started trading on the stock market with a very small price increase.",
+   "why": "New stocks often see volatile trading as buyers and sellers find a fair price.",
+   "check": "Look at the trading volume to see if many people are buying or selling.",
+   "original": "On BSE, Foodlink F&B Holdings' share price debuted at ₹192.15, up 0.6 per cent. Meanwhile, it listed at ₹192 on the National Stock Exchange, a premium of just 0.5 per cent.",
+   "latency": 287.9,
+   "lane": "fast"
+  },
+  {
+   "id": "af0a4ebf83d01e7e",
+   "time": "2026-12-03T10:15:13+05:30",
+   "headline": "Gold, silver stage strong recovery as US liquidity pressure eases",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/commodities/gold-silver-stage-strong-recovery-as-us-liquidity-pressure-eases-126120300214_1.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "Metals",
+    "Commodities"
+   ],
+   "impact": 5,
+   "confidence": 80,
+   "category": "commodity",
+   "action": "No direct impact on listed equity stocks from this commodity move.",
+   "reason": [
+    "Commodity price movement on MCX.",
+    "No specific listed equity stock impact identified."
+   ],
+   "risks": [],
+   "plain": "The prices of gold and silver went up because global money supply conditions improved.",
+   "why": "This affects people who trade these metals directly, not necessarily stock market investors.",
+   "check": "Check if you hold any gold or silver funds to see their value change.",
+   "original": "In the domestic market, gold futures on the Multi Commodity Exchange (MCX) were trading near ₹1,27,750 per 10 grams, while silver futures were trading near ₹1,62,400 per kg",
+   "latency": 414.9,
+   "lane": "fast"
+  },
+  {
+   "id": "33c4ae04b3183b2d",
+   "time": "2026-12-03T10:08:05+05:30",
+   "headline": "Piramal Pharma hits 52-week high, zooms 94% from March low; here's why",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/piramal-pharma-hits-52-week-high-zooms-94-from-march-low-here-s-why-126120300192_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "PPLPHARMA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Pharmaceuticals"
+   ],
+   "impact": 60,
+   "confidence": 70,
+   "category": "corporate",
+   "action": "Watch for analyst upgrades or further capacity expansion announcements.",
+   "reason": [
+    "Major $50M investment in API capacity signals growth.",
+    "Stock already at 52-week high, indicating strong momentum."
+   ],
+   "risks": [
+    "Valuation may be stretched after 94% rise.",
+    "Execution risk on new capacity."
+   ],
+   "plain": "A major drug company is spending $50 million to build more factories to make medicine ingredients.",
+   "why": "Building more capacity can help the company sell more products and earn more money in the future.",
+   "check": "Look at recent news to see if other experts think this is a good move.",
+   "original": "Piramal Pharma has approved a multiphase, multi-year investment of $50 million to add 243 KL of API manufacturing capacity at its Digwal facility.",
+   "latency": 842.9,
+   "lane": "fast",
+   "quotes": {
+    "PPLPHARMA": {
+     "px": 254.05,
+     "prev": 247.45,
+     "move": 2.67,
+     "at": "2026-12-03T10:22:07+05:30",
      "delay": 900
     }
    }
@@ -974,6 +1112,35 @@
    "risks": [],
    "plain": "The stock market is moving slightly, and one specific pump company's shares went up.",
    "why": "This is a live update of current prices, not new news that changes a company's long-term value.",
+   "check": "",
+   "original": "Sensex Today | Stock Market LIVE Updates Thursday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 rose 0.4 and 0.55 per cent, respectively",
+   "lane": "fast"
+  },
+  {
+   "id": "db983e5124992938",
+   "time": "2026-12-03T08:01:48+05:30",
+   "headline": "Stock Market LIVE: Sensex down 180 pts, Nifty near 25,600; Nifty PSU Bank down 1%",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 10,
+   "confidence": 90,
+   "category": "market",
+   "action": "No specific action required for general market movement.",
+   "reason": [
+    "General market live blog update.",
+    "No specific company news or new information."
+   ],
+   "risks": [],
+   "plain": "The overall stock market index went down a little bit today.",
+   "why": "Daily market ups and downs are normal and do not signal a specific problem with any one company.",
    "check": "",
    "original": "Sensex Today | Stock Market LIVE Updates Thursday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 rose 0.4 and 0.55 per cent, respectively",
    "lane": "fast"
@@ -2464,143 +2631,6 @@
    "check": "Look for official statements from the company to confirm or deny the circulating rumors.",
    "original": "Devyani International Limited has informed the Exchange about Rumour Verification - Regulation 30(11) |SUBJECT: Rumour Verification - Regulation 30(11)",
    "latency": 415.1,
-   "lane": "fast"
-  },
-  {
-   "id": "05f93450c0e8a4a4",
-   "time": "2026-12-02T20:18:35+05:30",
-   "headline": "Adroit Industries (India) Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/ADROIT_02122026201645_Intimation_of_Investor_Meet.pdf",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Corporate Governance",
-   "action": "",
-   "reason": [
-    "Routine intimation of analyst or institutional investor meeting.",
-    "No material financial or operational information disclosed."
-   ],
-   "risks": [],
-   "plain": "A company announced a routine meeting with financial analysts and investors.",
-   "why": "These meetings do not share new financial results or change how the business runs.",
-   "check": "",
-   "original": "Adroit Industries (India) Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "latency": 386.1,
-   "lane": "fast"
-  },
-  {
-   "id": "93930977fb564ffd",
-   "time": "2026-12-02T20:18:11+05:30",
-   "headline": "Bonfiglioli Transmissions Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/BONFIGLIOLI_02122026201714_Factoryviststockexchangeintimation.pdf",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Corporate Governance",
-   "action": "",
-   "reason": [
-    "Routine intimation of analyst or institutional investor meeting.",
-    "No material financial or operational information disclosed."
-   ],
-   "risks": [],
-   "plain": "A company announced a routine meeting with financial analysts and investors.",
-   "why": "These meetings do not share new financial results or change how the business runs.",
-   "check": "",
-   "original": "Bonfiglioli Transmissions Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "latency": 410.1,
-   "lane": "fast"
-  },
-  {
-   "id": "9c9562bd6e634437",
-   "time": "2026-12-02T20:17:50+05:30",
-   "headline": "Macy's stock drops despite six straight quarters of comparable sales growth",
-   "source": "CNBC World Markets",
-   "url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
-   "section": "global",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 90,
-   "category": "global",
-   "action": "",
-   "reason": [
-    "Foreign company news with no direct listed Indian stock impact."
-   ],
-   "risks": [],
-   "plain": "A foreign retail company saw its stock price drop despite reporting growth in sales.",
-   "why": "This news is about an international company and does not affect the Indian stock market.",
-   "check": "",
-   "original": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
-   "latency": 41.9,
-   "lane": "fast"
-  },
-  {
-   "id": "1b0abfd1a07ed8a1",
-   "time": "2026-12-02T20:01:31+05:30",
-   "headline": "DOW JONES UP 117.72 POINTS, OR 0.23 PERCENT, AT 51,053.05 AFTER MARKET OPEN",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10611",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "NASDAQ DOWN 98.47 POINTS, OR 0.40 PERCENT, AT 24,701.57 AFTER MARKET OPEN S&P 500 DOWN 6.25 POINTS, OR 0.08 PERCENT, AT 7,397.95 AFTER MARKET OPEN",
-   "latency": 59.6,
-   "lane": "fast"
-  },
-  {
-   "id": "5057d38f66fea050",
-   "time": "2026-12-02T19:59:10+05:30",
-   "headline": "Rane Holdings Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/RANEHOLDIN_02122026195441_RHL_RSSL_Reg30_Hexa_Allotment__Internal_Circulation__SD.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Rane Steering Systems Private Limited, a wholly owned subsidiary of the Company, has been allotted 26.73% equity shares in Hexa Energy BH Eleven Private Limited,as part of its renewable energy investment. |SUBJECT: Acquisition",
-   "latency": 290.5,
    "lane": "fast"
   }
  ]
