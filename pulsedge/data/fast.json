@@ -1,7 +1,44 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-03T09:49:04+05:30",
+ "updated": "2026-12-03T09:51:04+05:30",
  "items": [
+  {
+   "id": "3a396fef9e84176d",
+   "time": "2026-12-03T09:50:12+05:30",
+   "headline": "Indian Oil Corporation Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/CIM_854_WebXMLFile_20261203_095010819.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "IOC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Energy"
+   ],
+   "impact": 5,
+   "confidence": 90,
+   "category": "Corporate Governance",
+   "action": "No immediate trading action required; monitor for any unusual volume spikes.",
+   "reason": [
+    "Routine change in Key Management Personnel or Directors.",
+    "Standard regulatory compliance filing with no direct operational impact."
+   ],
+   "risks": [
+    "Potential market noise if the change involves a high-profile executive departure."
+   ],
+   "plain": "The company updated the stock exchange about a change in its management team or auditors.",
+   "why": "This is a standard administrative update that does not change the company's business or financial health.",
+   "check": "Check the company's official website for the specific names involved in the change.",
+   "original": "INDIAN OIL CORPORATION LIMITED has informed the Exchange about Change in Directors/KMP/SMP/Auditor/RTA |SUBJECT: Change in Directors/KMP/SMP/Auditor/RTA",
+   "latency": 52.3,
+   "lane": "fast"
+  },
   {
    "id": "72f22274d67d1a57",
    "time": "2026-12-03T09:47:08+05:30",
@@ -2516,43 +2553,6 @@
    "check": "",
    "original": "GVP Infotech Limited has informed the Exchange regarding ''. |SUBJECT: Updates",
    "latency": 133.0,
-   "lane": "fast"
-  },
-  {
-   "id": "cb7f74ec39872cad",
-   "time": "2026-12-02T19:29:59+05:30",
-   "headline": "CANARA BANK: CO REDEEMS ₹1,500 CRORE BASEL III AT1 BONDS THROUGH CALL OPTION AND PAYS ₹120.75 CRORE INTEREST ON DECEMBER 2, 2026",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10609",
-   "section": "news",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "CANBK",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Banking"
-   ],
-   "impact": 50,
-   "confidence": 75,
-   "category": "Capital Restructuring",
-   "action": "Watch for reaction in bank bond yields and overall funding costs.",
-   "reason": [
-    "The bank has successfully redeemed its high-cost AT1 bonds, reducing future interest burden.",
-    "Reflects strong capital position and liquidity to exercise call options."
-   ],
-   "risks": [
-    "Cash outflow for redemption could temporarily impact liquidity metrics."
-   ],
-   "plain": "Canara Bank has fully repaid a set of special bonds and the interest owed on them.",
-   "why": "Repaying expensive debt helps the bank save money on interest over time, which is generally a healthy sign.",
-   "check": "Look at the bank's next quarterly update to see how the repayment affected its overall cash reserves.",
-   "original": "CANARA BANK: CO REDEEMS ₹1,500 CRORE BASEL III AT1 BONDS THROUGH CALL OPTION AND PAYS ₹120.75 CRORE INTEREST ON DECEMBER 2, 2026",
-   "latency": 71.5,
    "lane": "fast"
   }
  ]
