@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-03T20:30+05:30",
+ "updated": "2026-12-04T02:33+05:30",
  "nifty50": {
   "updated": "2026-12-02",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged a court ruling that stopped AIA Engineering from using Tega Industries' technology, which could help Tega gain market share. BEML secured a large ₹768 crore defence contract for a self‑propelled mine burier, adding to defence sector momentum. The Indian Energy Exchange reported a 19.3% rise in electricity traded volume, boosting its fee revenue. Meanwhile, Clean Max expanded its hybrid wind‑solar capacity in Tamil Nadu, and both Panama Petrochem and Jyothy Labs announced share buybacks.",
+  "summary": "PulsEdge flagged a drop in US and Brent crude prices, easing costs for fuel‑heavy Indian firms. US export‑control talks and Nvidia’s supply‑chain assurances highlighted tech‑sector regulatory risk. AI‑driven cyber threats were noted as a growing concern. Healthcare led gains while PSU banks lagged.",
   "themes": [
-   "Defence sector momentum with new contracts and partnerships (BEML, Paras Defence, Lokesh Machines)",
-   "Legal and corporate actions affecting companies (Tega court order, share buybacks)",
-   "Energy and renewable activity growth (Indian Energy Exchange volume jump, Clean Max partnership)"
+   "Falling oil prices may benefit transport and airline stocks",
+   "Tech sector faces tighter export rules and supply‑chain focus",
+   "AI is increasing cyber‑attack risks across industries"
   ],
   "watch": [
-   "Execution risk and timeline for BEML's defence order could affect earnings",
-   "Potential appeal or stay on the Tega Industries court ruling may change its impact",
-   "Progress of Clean Max's hybrid wind‑solar projects and any further renewable capacity additions"
+   "Whether oil prices rebound and affect energy‑related stocks",
+   "How US export‑control policies impact Indian tech and chip makers",
+   "Developments in AI‑related cyber security demand and spending"
   ],
-  "date": "2026-12-03",
-  "basis": "8a1bbc50b86e",
-  "updated": "2026-12-03T20:00+05:30",
+  "date": "2026-12-04",
+  "basis": "326aa3e95790",
+  "updated": "2026-12-04T02:33+05:30",
   "model": "openai/gpt-oss-120b",
-  "items": 156
+  "items": 7
  },
  "stocks": {
   "AIAENG": {
@@ -490,20 +490,20 @@
    "model": "openai/gpt-oss-20b"
   },
   "OIL": {
-   "summary": "Oil India Ltd. is seeing global oil prices rise due to supply fears and attacks on shipping routes in the Middle East. At the same time, broader stock markets have faced pressure, and the US government is signaling changes that could support more renewable energy in the future.",
-   "why": "PulsEdge flagged that higher oil prices can increase revenue for fuel producers, but they can also raise costs for other businesses and weigh on the wider stock market.",
-   "upside": "If global oil prices stay high or continue to rise, oil producers could earn more money from their sales.",
-   "downside": "If the geopolitical situation improves and oil prices fall, or if renewable energy reduces long-term oil demand, the company could face lower benefits or reduced future earnings.",
+   "summary": "Oil India Ltd. is seeing mixed signals as oil prices fell about 3% on Dec 4 but rose on Dec 3 on supply‑route worries, while its sector index was flat in the last session but down 1.7% over five days.",
+   "why": "These price swings can directly affect OIL’s revenue and profit, so shareholders feel the impact.",
+   "upside": "Higher oil prices from supply concerns could boost OIL’s earnings.",
+   "downside": "Falling oil prices or a shift toward renewables could cut OIL’s profits.",
    "watch": [
-    "Changes in global oil prices and Middle East shipping routes",
-    "Broader stock market movements and sector index trends",
-    "Shifts in renewable energy policies that could impact long-term fuel demand"
+    "US crude oil price movements",
+    "Geopolitical tensions affecting Hormuz shipping",
+    "US renewable energy policy changes"
    ],
-   "about": "Oil India Ltd. operates in the oil, gas, and consumable fuels sector as part of India's largest listed companies.",
-   "basis": "9cf7a080169d",
-   "items": 8,
-   "updated": "2026-12-03T19:02+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "Oil India Ltd. is an Indian oil and gas exploration and production company.",
+   "basis": "e6c6ad052977",
+   "items": 9,
+   "updated": "2026-12-04T02:33+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "IDEA": {
    "summary": "Vodafone Idea has recently informed the exchange about a change in its credit rating and a broker has upgraded its stock, while a partner secured a new work order.",
@@ -729,22 +729,6 @@
    "updated": "2026-12-03T20:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "BANKINDIA": {
-   "summary": "Bank of India is part of the Nifty 500 index. Recent market news involves broader banking regulations and union events at other banks, while its sector index has seen slight downward movement.",
-   "why": "Broader banking rules and sector trends can influence market sentiment and sentiment around financial stocks like Bank of India.",
-   "upside": "",
-   "downside": "",
-   "watch": [
-    "New RBI guidelines for banks",
-    "Updates on banking sector strikes",
-    "Overall financial sector performance"
-   ],
-   "about": "Bank of India is a financial services company operating in India's banking sector.",
-   "basis": "ec6ab2a66271",
-   "items": 4,
-   "updated": "2026-12-03T19:02+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "MCX": {
    "summary": "Gold and silver prices rose on MCX today, with gold up 1.5% and silver up 2.5% ahead of the US Fed decision. The increase in trading activity could raise the exchange's revenue.",
    "why": "Commodity price moves affect MCX's trading volume and earnings, which matters to shareholders.",
@@ -760,6 +744,22 @@
    "items": 4,
    "updated": "2026-12-03T16:30+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "BANKINDIA": {
+   "summary": "PulsEdge flagged that the RBI has issued new guidelines allowing small finance banks to voluntarily transition to universal banks, and it has also opened public comments on draft directions for wilful and large defaulters. The financial sector index has slipped slightly.",
+   "why": "These regulatory changes could reshape competition and affect Bank of India's market position, while the defaulter rules may impact credit risk.",
+   "upside": "If Bank of India or peers qualify under the new universal bank transition, they could expand services and grow revenue.",
+   "downside": "Strict qualification criteria may limit the number of banks that can transition, potentially restricting growth opportunities.",
+   "watch": [
+    "RBI's implementation timeline for the voluntary transition of small finance banks",
+    "Responses to the RBI's draft directions on wilful and large defaulters",
+    "Movement of the Financials sector index"
+   ],
+   "about": "Bank of India is a commercial bank that provides banking and financial services across India.",
+   "basis": "2bd30bdd90a5",
+   "items": 2,
+   "updated": "2026-12-04T02:33+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "HSCL": {
    "summary": "Himadri Speciality Chemical Limited has informed the stock exchange about an agreement to acquire another business. This move is set to expand the company's operations and product lines.",
@@ -868,22 +868,6 @@
    "items": 1,
    "updated": "2026-12-02T17:30+05:30",
    "model": "gemini-flash-lite-latest"
-  },
-  "COFORGE": {
-   "summary": "Coforge has announced a new AI‑agent development platform, ADLC, powered by Nuuron. The launch was disclosed in a press release on December 2, 2026. The company hopes the platform will boost future sales if customers adopt it.",
-   "why": "The new platform could expand Coforge's product portfolio and generate additional revenue streams.",
-   "upside": "Successful adoption of the ADLC platform could increase sales.",
-   "downside": "Market uptake may be slower than expected.",
-   "watch": [
-    "Customer adoption rate of the ADLC platform",
-    "Progress of the partnership with Nuuron",
-    "Trend in the IT sector index"
-   ],
-   "about": "Coforge Ltd. is an information technology company.",
-   "basis": "25cf5379943b",
-   "items": 1,
-   "updated": "2026-12-02T17:00+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "VOLTAS": {
    "summary": "Voltas Ltd. has informed the stock exchange about legal actions or orders initiated by a government body. Additionally, a company executive stated that prices were increased due to sustained inflation in critical components.",
