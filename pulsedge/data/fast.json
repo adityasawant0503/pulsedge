@@ -1,7 +1,112 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-03T08:04:04+05:30",
+ "updated": "2026-12-03T08:10:36+05:30",
  "items": [
+  {
+   "id": "64d72064ecea955e",
+   "time": "2026-12-03T08:04:01+05:30",
+   "headline": "Stocks to watch: Jio Platforms, BSE, Fortis Health, Supriya Life, ITI",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stocks-to-watch-december-3-jio-platforms-bse-fortis-health-supriya-life-iti-126120300086_1.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "IT",
+    "Telecom",
+    "Healthcare"
+   ],
+   "impact": 10,
+   "confidence": 20,
+   "category": "Market Roundup",
+   "action": "No specific action required for the listed candidates as the news concerns a different entity.",
+   "reason": [
+    "The headline lists multiple stocks but the specific news provided is about Jio and Accenture.",
+    "No direct material impact on BSE, Fortis, or ITI from this specific joint venture announcement."
+   ],
+   "risks": [
+    "Potential confusion if readers assume the news applies to all listed stocks."
+   ],
+   "plain": "A list of stocks to watch was shared, but the main news is about a partnership between two other companies.",
+   "why": "The specific news about the new venture does not directly affect the performance of the stocks listed in the headline.",
+   "check": "",
+   "original": "Stocks to watch today: Accenture and Jio Platforms have come together to set up a new venture with an initial investment of $240 million each.",
+   "latency": 395.2,
+   "lane": "fast"
+  },
+  {
+   "id": "7f3837b472e125cd",
+   "time": "2026-12-03T08:01:01+05:30",
+   "headline": "Stock Market LIVE: GIFT Nifty rises 100 pts; Asia markets gain; Brent above $95",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "Market Index"
+   ],
+   "impact": 5,
+   "confidence": 10,
+   "category": "Market Colour",
+   "action": "Monitor opening prices for broader market sentiment, but no specific stock action is indicated.",
+   "reason": [
+    "GIFT Nifty rise indicates a likely gap-up open, which is general market color.",
+    "No specific company news or material change in fundamentals."
+   ],
+   "risks": [
+    "Gap-ups can reverse quickly if global sentiment shifts."
+   ],
+   "plain": "The market is expected to open higher because global stock markets are doing well.",
+   "why": "This is a general sign of market mood, not news about any specific company's performance.",
+   "check": "",
+   "original": "Sensex Today | Stock Market LIVE Updates Thursday: The GIFT Nifty indicated a gap-up open for the Nifty50. Asian markets gained modestly",
+   "latency": 575.2,
+   "lane": "fast"
+  },
+  {
+   "id": "848bdc74cd144495",
+   "time": "2026-12-03T08:00:02+05:30",
+   "headline": "Oil extends rally as fresh attacks on Hormuz shipments raise supply fears",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/commodities/oil-extends-rally-as-fresh-attacks-on-hormuz-shipments-raise-supply-fears-126120201364_1.html",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "OIL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Energy",
+    "Oil & Gas"
+   ],
+   "impact": 60,
+   "confidence": 75,
+   "category": "Commodity Price Movement",
+   "action": "Watch for sustained oil price strength above current levels to confirm positive sentiment for energy stocks.",
+   "reason": [
+    "Rising crude oil prices due to supply fears in Hormuz directly benefit oil marketing companies.",
+    "Higher crude prices can improve margins for OMCs if passed on to consumers."
+   ],
+   "risks": [
+    "If the geopolitical situation de-escalates, oil prices may fall, reducing the benefit.",
+    "High fuel prices can negatively impact the broader economy and other sectors."
+   ],
+   "plain": "Oil prices are going up because of worries about shipping routes in the Middle East.",
+   "why": "Companies that sell fuel often earn more when the price of oil goes up, which can be good for their profits.",
+   "check": "Check if the oil price stays high for a few days.",
+   "original": "Brent crude settled 0.6% higher at $95.43 a barrel, while US WTI gained 0.7% to $86.99, extending gains from the previous session amid renewed concerns over supply disruptions",
+   "latency": 634.2,
+   "lane": "fast"
+  },
   {
    "id": "f7e463226a412b01",
    "time": "2026-12-03T07:59:29+05:30",
@@ -32,6 +137,39 @@
    "check": "",
    "original": "GIFT Nifty futures were at 25,883.5 points as of 7:42 a.m. IST, indicating a positive start for the benchmark Nifty 50 index, which closed at 25,670 points on Wednesday.",
    "latency": 215.5,
+   "lane": "fast"
+  },
+  {
+   "id": "aad98e1352857163",
+   "time": "2026-12-03T07:53:04+05:30",
+   "headline": "Nifty uptrend intact; BHEL, Adani Ports among 3 stock picks by Jatin Gedia",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/nifty-uptrend-intact-bhel-adani-ports-among-3-stock-picks-by-jatin-gedia-126120300076_1.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "PSU",
+    "Infrastructure"
+   ],
+   "impact": 5,
+   "confidence": 10,
+   "category": "Broker Recommendation",
+   "action": "No action; this is a broker's opinion, not a fundamental change.",
+   "reason": [
+    "Broker recommendations are opinions and do not constitute material news.",
+    "The headline is a round-up of picks, not a specific corporate event."
+   ],
+   "risks": [
+    "Following broker tips without independent analysis can be risky."
+   ],
+   "plain": "An investment advisor suggested buying a few specific stocks because they think the market is doing well.",
+   "why": "This is just one person's opinion and does not change the actual business performance of the companies.",
+   "check": "",
+   "original": "Jatin Gedia of Teji Mandi Investment said that Nifty's uptrend is intact, with 25,500-25,340 support zone in focus. He has recommended three stocks to buy - Adani Ports, Acutaas Chemicals, and BHEL",
+   "latency": 1052.2,
    "lane": "fast"
   },
   {
@@ -2294,126 +2432,6 @@
    "check": "",
    "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
    "latency": 90.1,
-   "lane": "fast"
-  },
-  {
-   "id": "fbdeb799f3d7dec5",
-   "time": "2026-12-02T18:51:30+05:30",
-   "headline": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
-   "source": "CNBC World Markets",
-   "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-   "section": "global",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Technology"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Regulatory",
-   "action": "",
-   "reason": [
-    "Global news regarding a foreign company with no direct impact on Indian listed stocks."
-   ],
-   "risks": [],
-   "plain": "A major technology company is facing political questions regarding chip exports to another country.",
-   "why": "This global news does not affect Indian stock markets or local companies directly.",
-   "check": "",
-   "original": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
-   "latency": 39.1,
-   "lane": "fast"
-  },
-  {
-   "id": "75b0fe15a5160949",
-   "time": "2026-12-02T18:50:33+05:30",
-   "headline": "Clean Max Enviro Energy Solutions Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/CLEANMAX_02122026183932_Intimation_Outcome_of_RMC.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Power"
-   ],
-   "impact": 10,
-   "confidence": 80,
-   "category": "Corporate Action",
-   "action": "",
-   "reason": [
-    "Standard disclosure regarding third-party guarantees.",
-    "Requires further details to assess financial exposure."
-   ],
-   "risks": [
-    "Contingent liabilities could pose risks if the third party defaults."
-   ],
-   "plain": "The company provided financial guarantees or indemnities for third parties.",
-   "why": "Guarantees can create hidden liabilities, but routine disclosures rarely trigger immediate market moves without context.",
-   "check": "",
-   "original": "Clean Max Enviro Energy Solutions Limited has informed the Exchange about Giving guarantees/indemnity/ becoming a surety for third party |SUBJECT: Giving guarantees/indemnity/ becoming a surety for third party",
-   "latency": 219.1,
-   "lane": "fast"
-  },
-  {
-   "id": "15151ba7612f0a41",
-   "time": "2026-12-02T18:49:42+05:30",
-   "headline": "Huang accused of ‘willful blindness’ by lawmaker as another says he admitted chips were smuggled to China",
-   "source": "CNBC World Markets",
-   "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-   "section": "global",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Technology"
-   ],
-   "impact": 10,
-   "confidence": 50,
-   "category": "Regulatory",
-   "action": "",
-   "reason": [
-    "Global regulatory scrutiny on US semiconductor firms has no direct impact on Indian listed stocks."
-   ],
-   "risks": [],
-   "plain": "A US lawmaker accused a major technology leader of turning a blind eye to chip smuggling.",
-   "why": "This global news about international trade rules does not affect companies listed in the Indian market.",
-   "check": "",
-   "original": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
-   "latency": 30.1,
-   "lane": "fast"
-  },
-  {
-   "id": "116cafd114c8a136",
-   "time": "2026-12-02T18:49:14+05:30",
-   "headline": "Knowledge Realty Trust",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/KRT_02122026184900_KRT_Intimation_Resignation_of_CS.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Real Estate"
-   ],
-   "impact": 5,
-   "confidence": 95,
-   "category": "Management Change",
-   "action": "",
-   "reason": [
-    "Routine resignation of a compliance officer.",
-    "Does not impact core business operations."
-   ],
-   "risks": [],
-   "plain": "The company secretary and compliance officer has resigned from their post.",
-   "why": "Administrative departures happen frequently and rarely affect the underlying value of your investment.",
-   "check": "",
-   "original": "Knowledge Realty Trust has informed the Exchange regarding 'Intimation regarding resignation of Company Secretary and Compliance Officer'. |SUBJECT: Updates",
-   "latency": 298.1,
    "lane": "fast"
   }
  ]
