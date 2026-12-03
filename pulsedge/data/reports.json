@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-03T10:15+05:30",
+ "updated": "2026-12-03T10:30+05:30",
  "nifty50": {
   "updated": "2026-12-02",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged that Tata Communications and Craftsman Automation announced new share issuances, which can dilute existing holdings. Meanwhile, Jio Platforms and Accenture launched a joint venture to build AI tools, signaling a focus on future technology. Oil prices rose due to supply worries in the Middle East, which may benefit fuel sellers. Foreign investors slightly reduced their long positions in Indian index futures.",
+  "summary": "PulsEdge flagged several corporate moves on 03 Dec 2026, including Tata Communications’ new share issue, Crompton Greaves’ CFO resignation, and Bharat Forge’s big truck order. Piramal Pharma announced a $50 million factory build‑out, while Craftsman Automation started Phase II operations at Kothavadi. Oil prices rose on Middle East shipping worries, and a hospital group announced an acquisition. Sector indices were mixed, with Auto up 0.1 % and IT down 2.2 %.",
   "themes": [
-   "Companies raising capital through new shares",
-   "Tech firms expanding into AI and new contracts",
-   "Global oil prices rising on supply fears"
+   "Share dilution concerns",
+   "Leadership changes",
+   "Demand and capacity expansion"
   ],
   "watch": [
-   "How the market reacts to Tata Communications' share dilution",
-   "Progress of the Jio-Accenture AI partnership",
-   "Impact of falling metal prices on cable makers' profits"
+   "Tata Communications’ share allotment may affect its stock",
+   "Crompton Greaves’ CFO replacement could influence investor confidence",
+   "Oil price swings could impact fuel‑related earnings"
   ],
   "date": "2026-12-03",
-  "basis": "d3ff65e46193",
-  "updated": "2026-12-03T09:45+05:30",
-  "model": "qwen/qwen3.8-27b",
-  "items": 19
+  "basis": "665e11b18aa1",
+  "updated": "2026-12-03T10:30+05:30",
+  "model": "openai/gpt-oss-20b",
+  "items": 26
  },
  "stocks": {
   "ITI": {
@@ -329,20 +329,36 @@
    "model": "qwen/qwen3.8-27b"
   },
   "PPLPHARMA": {
-   "summary": "Piramal Pharma Ltd. is expanding its manufacturing capacity for active pharmaceutical ingredients at its Digwal facility in Telangana. This capacity addition means the company is building more space to make the basic ingredients for its medicines.",
-   "why": "This matters because building more production space can help the company sell more products and grow its revenue in the future, if demand stays strong.",
-   "upside": "Increased production capacity could lead to higher sales and long-term growth.",
-   "downside": "High spending on this expansion could pressure short-term cash flow, and there are risks of execution delays or regulatory hurdles.",
+   "summary": "Piramal Pharma Ltd. is spending about $50 million to expand its manufacturing capacity for active pharmaceutical ingredients, pushing the stock to a 52‑week high after a 94% rise from its March low. The expansion could boost future sales, but the rapid price gain raises valuation concerns.",
+   "why": "Capacity growth may increase revenue, while the large capital outlay could pressure short‑term cash flow.",
+   "upside": "If the new facilities come online on schedule and demand stays strong, sales and earnings could rise.",
+   "downside": "High capital expenditure or delays/regulatory hurdles could strain cash flow and hurt profitability.",
    "watch": [
-    "Progress on the Digwal facility expansion",
-    "Short-term cash flow impacts from high capital spending",
-    "Execution delays or regulatory hurdles"
+    "Progress on the new manufacturing plants and capacity rollout",
+    "Cash‑flow and earnings trends after the capex spend",
+    "Any regulatory approvals or delays affecting the new facilities"
    ],
-   "about": "Piramal Pharma Ltd. is a healthcare company that manufactures medicines and active pharmaceutical ingredients.",
-   "basis": "ac644f175220",
+   "about": "Piramal Pharma Ltd. manufactures medicines and active pharmaceutical ingredients.",
+   "basis": "9ee8c5342858",
+   "items": 4,
+   "updated": "2026-12-03T10:30+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "CROMPTON": {
+   "summary": "Crompton Greaves Consumer Electricals saw its shares fall 9% after the chief financial officer resigned, adding to a 26% drop over the past six months. A director or key manager also stepped down, raising concerns about leadership stability.",
+   "why": "Investors watch these changes because the CFO handles financial planning and reporting, and leadership turnover can affect confidence and future performance.",
+   "upside": "",
+   "downside": "The departures could lead to further selling pressure, possible delays in financial reporting, and uncertainty over the company's strategic direction.",
+   "watch": [
+    "Appointment of a new CFO or interim finance head",
+    "Any additional resignations among senior management",
+    "Short‑term share price movements around key support levels"
+   ],
+   "about": "Crompton Greaves Consumer Electricals Ltd. designs, manufactures and sells consumer electrical and home appliance products.",
+   "basis": "cc557170ee4f",
    "items": 3,
-   "updated": "2026-12-02T13:30+05:30",
-   "model": "gemini-flash-lite-latest"
+   "updated": "2026-12-03T10:30+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "PWL": {
    "summary": "Physicswallah Ltd. announced acquisitions of 51% stake in Teamlease EdTech for ₹74.15 crore and 30% stake in College Vidya for ₹60.02 crore, with plans to increase stakes to 100% and 70% respectively by FY32. It also entered an agreement to acquire another business entity.",
@@ -1171,22 +1187,6 @@
    "updated": "2026-12-01T15:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "EICHERMOT": {
-   "summary": "Eicher Motors disclosed the November 2026 sales figures of its unlisted subsidiary VE Commercial Vehicles Ltd, a key part of its commercial vehicle business.",
-   "why": "Shareholders watch the subsidiary’s sales because they reflect the health of the commercial vehicle segment that drives a large portion of earnings.",
-   "upside": "Strong sales from VE Commercial Vehicles could signal robust demand and support earnings.",
-   "downside": "Weak sales could indicate a slowdown in commercial vehicle demand, pressuring results.",
-   "watch": [
-    "VE Commercial Vehicles November sales numbers",
-    "Trends in commercial vehicle demand in India",
-    "Auto sector index performance"
-   ],
-   "about": "Eicher Motors Ltd is an Indian automobile and auto components manufacturer.",
-   "basis": "bdabb3fff639",
-   "items": 2,
-   "updated": "2026-12-03T10:00+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
   "INDIANB": {
    "summary": "Indian Bank has received fresh credit ratings for its proposed bonds and is looking at plans to raise new capital. At the same time, the bank has reported potential employee strikes or disturbances that could affect its normal operations.",
    "why": "These updates matter because fundraising and bond ratings affect the bank's financial strength, while strikes can temporarily disrupt daily services.",
@@ -1202,6 +1202,22 @@
    "items": 4,
    "updated": "2026-12-02T22:24+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "JSL": {
+   "summary": "JSL has launched a lightweight stainless steel coil-container rake in Jaipur with Western Carriers and Concor to improve logistics, and secured a 21 crore rupee order.",
+   "why": "These moves could improve operational efficiency and boost revenue for shareholders.",
+   "upside": "Improved logistics and the new order could increase revenue.",
+   "downside": "Operational delays or order cancellation could limit the impact.",
+   "watch": [
+    "Execution of the new train service",
+    "Fulfillment of the 21 crore order",
+    "Metals sector index trend"
+   ],
+   "about": "JSL is a stainless steel manufacturer.",
+   "basis": "41c4dad83b9c",
+   "items": 2,
+   "updated": "2026-12-03T10:30+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "NTPC": {
    "summary": "NTPC signed a technical services agreement with South Africa’s Eskom. The company is also one of India's 50 largest listed firms in the power sector.",
@@ -1362,22 +1378,6 @@
    "items": 2,
    "updated": "2026-12-01T14:31+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "CROMPTON": {
-   "summary": "Crompton Greaves Consumer Electricals announced that its Chief Financial Officer, Mr. Kaleeswaran, will resign effective December 13, 2026. The company also reported the resignation of another director or key manager. These changes occurred while the broader consumer durables sector saw a slight decline in share prices.",
-   "why": "The CFO manages the company's finances, so their departure may raise questions about financial stability or future strategy. Investors may wonder if this signals internal issues or a shift in how the company is run.",
-   "upside": "",
-   "downside": "The loss of key financial leadership could lead to delays in reporting or uncertainty about the company's financial direction.",
-   "watch": [
-    "Who is appointed as the new Chief Financial Officer",
-    "Any further announcements about other resignations",
-    "How the company explains the reason for these departures"
-   ],
-   "about": "Crompton Greaves Consumer Electricals is a company in the consumer durables sector.",
-   "basis": "6c1941768f20",
-   "items": 2,
-   "updated": "2026-12-03T01:00+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "KFINTECH": {
    "summary": "KFINTECH has no recent company‑specific news. The financial services sector is slightly down, falling 0.7% in the last session and 0.5% over five sessions.",
