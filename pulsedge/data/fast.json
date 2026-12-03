@@ -1,7 +1,34 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-03T19:40:45+05:30",
+ "updated": "2026-12-03T19:42:14+05:30",
  "items": [
+  {
+   "id": "5a200b33968f5002",
+   "time": "2026-12-03T19:40:22+05:30",
+   "headline": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+   "section": "global",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Global: no clear India link",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "World news with no clear link to Indian shares.",
+   "check": "",
+   "original": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
+   "latency": 113.0,
+   "lane": "fast"
+  },
   {
    "id": "0461f601868130a4",
    "time": "2026-12-03T19:39:38+05:30",
@@ -115,6 +142,36 @@
    "check": "",
    "original": "Lockheed says JASSM ACE GL will offer a range of around 560 miles and cost up to half as much as JASSM-ER, with ground, air and surface launch options.",
    "latency": 28.8,
+   "lane": "fast"
+  },
+  {
+   "id": "d9a967d8f85d93c2",
+   "time": "2026-12-03T19:30:01+05:30",
+   "headline": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "IT"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: AI and chips, US tech",
+   "action": "Check how these sectors open",
+   "reason": [
+    "AI and chips news usually moves Indian IT",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about AI and chips abroad often moves Indian IT shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "Corporate employees across the economy should expect more frequent buyout offers as AI rebalances workforce economics. Microsoft is leading the way.",
+   "latency": 734.0,
    "lane": "fast"
   },
   {
@@ -2309,67 +2366,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "Supreme Engineering Limited has informed the Exchange about Memorandum of Understanding/Agreements |SUBJECT: Memorandum of Understanding/Agreements",
    "latency": 59.0,
-   "lane": "fast"
-  },
-  {
-   "id": "0ba2e4a7ca372369",
-   "time": "2026-12-03T15:43:02+05:30",
-   "headline": "BlueStone Jewellery and Lifestyle Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/BLUESTONE_03122026153043_Stock_Exchange_Intimation_Investor_Meet_Signed.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Corporate Action",
-   "action": "",
-   "reason": [
-    "Routine intimation of analyst meet with no new price-sensitive information."
-   ],
-   "risks": [],
-   "plain": "A jewellery company shared a routine schedule for upcoming meetings with institutional investors and analysts.",
-   "why": "These meetings rarely reveal new information immediately, making it safe for everyday investors to skip.",
-   "check": "",
-   "original": "BlueStone Jewellery and Lifestyle Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "latency": 84.4,
-   "lane": "fast"
-  },
-  {
-   "id": "960fb7eecfd298cd",
-   "time": "2026-12-03T15:42:45+05:30",
-   "headline": "IIFL Home Finance Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/content/debt/WDM/IIHFL_03122026154226_RedemptionofCPSigned.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "IIFL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Financial Services"
-   ],
-   "impact": 10,
-   "confidence": 90,
-   "category": "Debt/Bonds",
-   "action": "",
-   "reason": [
-    "Routine confirmation of debt redemption and interest payment."
-   ],
-   "risks": [],
-   "plain": "A finance company confirmed the successful payment of interest and principal on its debt securities.",
-   "why": "Fulfilling debt obligations on time is a standard operational requirement and does not change the stock's valuation.",
-   "check": "",
-   "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
-   "latency": 101.4,
    "lane": "fast"
   }
  ]
