@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-03T17:31+05:30",
+ "updated": "2026-12-03T18:02+05:30",
  "nifty50": {
   "updated": "2026-12-02",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "Today in the Indian stock market, companies made news with fresh defence contracts, legal wins, and corporate actions like share buybacks. Meanwhile, sectors like IT and FMCG faced downward pressure, while foreign investors maintained a largely cautious stance on index futures. PulsEdge noted that while new orders and legal victories can support growth, execution risks and potential legal appeals remain factors to watch.",
+  "summary": "Defence stocks saw a busy day as BEML and Lokesh Machines secured new government contracts, while Tega Industries won a court case against a rival. Cyient shares jumped after its subsidiary landed a large deal in Europe. On the other side, UPL and Tata Communications announced plans to issue new shares, which can reduce the ownership percentage of existing investors.",
   "themes": [
-   "New defence contracts and business orders boosting order books",
-   "Corporate actions including share buybacks and capital raising",
-   "Sector divergence with IT and FMCG facing weakness"
+   "Defence companies secured multiple new government and international contracts.",
+   "Several firms announced share buybacks or new share issues to manage capital.",
+   "Legal and partnership wins boosted confidence in specific industrial stocks."
   ],
   "watch": [
-   "Project execution timelines for companies with new defence and renewable energy orders",
-   "Developments regarding upcoming corporate share issues and buybacks",
-   "Broader market sector trends and foreign fund positioning"
+   "UPL's board meeting on December 8 to decide on new share issuance.",
+   "Tega Industries' product recall deadline and potential legal appeals.",
+   "Execution timelines for BEML's new defence manufacturing project."
   ],
   "date": "2026-12-03",
-  "basis": "6e91317709aa",
-  "updated": "2026-12-03T15:01+05:30",
-  "model": "gemini-flash-lite-latest",
-  "items": 80
+  "basis": "28c0e5314704",
+  "updated": "2026-12-03T18:02+05:30",
+  "model": "qwen/qwen3.8-27b",
+  "items": 126
  },
  "stocks": {
   "AIAENG": {
@@ -154,6 +154,22 @@
    "items": 3,
    "updated": "2026-12-02T16:00+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "IEX": {
+   "summary": "PulsEdge flagged that Indian Energy Exchange reported a 19.3% year‑on‑year rise in November electricity traded volume to 13.6 BU. Higher volumes suggest more fee‑based revenue for the exchange.",
+   "why": "Shareholders care because transaction fees rise with trading volume, boosting earnings potential.",
+   "upside": "If trading volumes keep increasing, fee income could grow further.",
+   "downside": "Regulatory changes in power trading could curb volumes and revenue.",
+   "watch": [
+    "Next monthly volume report",
+    "Regulatory developments affecting power trading",
+    "Financials sector index movement"
+   ],
+   "about": "Indian Energy Exchange operates India’s leading power exchange, facilitating electricity trading.",
+   "basis": "a68a084f39af",
+   "items": 2,
+   "updated": "2026-12-03T18:02+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "CLEANMAX": {
    "summary": "Clean Max Enviro Energy Solutions Ltd has expanded its renewable partnership with Saint‑Gobain India, adding about 119 MW of hybrid wind‑solar capacity in Tamil Nadu, bringing the total partnership to 99 MW solar and 19.8 MW wind. The move could boost future revenue, but the company faces execution risk in scaling up the capacity.",
@@ -458,35 +474,19 @@
    "model": "openai/gpt-oss-20b"
   },
   "OIL": {
-   "summary": "Oil India is seeing its shares move as oil prices rise due to Middle East supply worries. The company could benefit from higher prices, but the sector index has been flat last session and down over five days.",
-   "why": "Shareholders may see higher revenue if oil prices stay high, but a price drop could hurt earnings.",
-   "upside": "Higher oil prices could boost earnings.",
-   "downside": "A fall in oil prices could reduce earnings.",
+   "summary": "Oil India Ltd. (OIL) is currently affected by rising oil prices due to Middle East supply concerns. The company’s shares are being influenced by global oil market movements and geopolitical risks around the Hormuz shipping route.",
+   "why": "Higher oil prices can increase the company’s revenue and potentially improve its earnings for shareholders.",
+   "upside": "Continued rise in oil prices could boost earnings.",
+   "downside": "A decline in oil prices could reduce earnings.",
    "watch": [
-    "Oil price changes linked to Hormuz risks",
-    "Global oil price trends",
-    "Renewable energy policy shifts in the US"
+    "Oil price movements linked to Hormuz risks",
+    "US renewable energy policy changes",
+    "Rupee strength or weakness affecting import costs"
    ],
-   "about": "",
-   "basis": "f6dc3a954f48",
-   "items": 9,
-   "updated": "2026-12-03T17:31+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
-  "INDIGO": {
-   "summary": "InterGlobe Aviation Ltd. (INDIGO) has reported a regulatory order, and its shares fell about 3% as the market slid. The company is part of the Nifty 50.",
-   "why": "Regulatory actions can affect airline operations and earnings, and market swings can influence the share price.",
-   "upside": "",
-   "downside": "The order could restrict flights or impose penalties, and ongoing market weakness could push the stock lower.",
-   "watch": [
-    "Details of the regulatory order and its impact on operations",
-    "Any changes in flight schedules or capacity",
-    "Overall market trend for the Nifty and airline stocks"
-   ],
-   "about": "",
-   "basis": "3adff7d3b2ae",
-   "items": 4,
-   "updated": "2026-12-02T19:30+05:30",
+   "about": "Oil India Ltd. is an Indian oil and gas company.",
+   "basis": "f98a028997d7",
+   "items": 8,
+   "updated": "2026-12-03T18:02+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "IDEA": {
@@ -617,22 +617,6 @@
    "updated": "2026-12-03T17:31+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "TCS": {
-   "summary": "Tata Consultancy Services Ltd. shares fell up to 2% as the wider Indian stock market dropped sharply. This decline happened because of general market weakness rather than a specific event at the company.",
-   "why": "When the overall market falls, it can lower the value of major stocks and affect how investors feel about their holdings.",
-   "upside": "The broader IT sector has shown a positive gain over five sessions, which could help support the stock if sector momentum returns.",
-   "downside": "Continued market weakness could push the share price lower in the near term.",
-   "watch": [
-    "Overall stock market direction and Sensex movements",
-    "Performance of the Nifty IT sector index",
-    "Changes in investor market sentiment"
-   ],
-   "about": "Tata Consultancy Services Ltd. is an information technology company and one of India's largest listed businesses.",
-   "basis": "968c886823ea",
-   "items": 2,
-   "updated": "2026-12-02T12:15+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "CUB": {
    "summary": "City Union Bank shares have fallen by up to 6% as investors get cautious before the central bank's policy meeting. This drop is part of a wider trend where smaller banks are seeing lower prices due to uncertainty about interest rates.",
    "why": "Interest rate decisions directly affect how much profit banks can make on loans, so changes here can impact the value of your shares.",
@@ -730,20 +714,20 @@
    "model": "openai/gpt-oss-120b"
   },
   "BSE": {
-   "summary": "BSE Ltd. recently received official approval from market regulators to launch new derivative contracts based on the MSCI India index. Meanwhile, its share price dropped about 3% as part of a wider market decline.",
-   "why": "This matters to shareholders because new trading products can attract more investors and boost fee revenues, though broader market mood can still pull the share price down in the short term.",
-   "upside": "New derivatives products could successfully attract higher trading volumes and increase activity on the exchange.",
-   "downside": "Competitive pressure from the NSE or slow adoption of the new contracts could limit their success.",
+   "summary": "BSE Ltd. has received SEBI approval to launch derivative contracts on the MSCI India index and has also gained permission to join a major global index. The company is one of India’s 50 largest listed firms and its sector, Financials, has seen a slight decline in recent sessions.",
+   "why": "Shareholders may benefit from increased trading activity and fee revenue if the new derivatives and global index inclusion attract more investors.",
+   "upside": "The launch of new derivative products could boost trading volumes and revenue.",
+   "downside": "Competitive pressure from NSE and the time needed to build liquidity for the new contracts could limit benefits.",
    "watch": [
-    "Trading volume of the new MSCI India index derivative contracts",
-    "Broader stock market trends and investor sentiment",
-    "Competition with the National Stock Exchange (NSE)"
+    "SEBI approval for MSCI India index derivatives",
+    "BSE’s inclusion in a major global index",
+    "Competitive dynamics with NSE"
    ],
-   "about": "BSE Ltd. operates a major stock exchange facilitating trading in equities, currencies, debt instruments, and derivatives.",
-   "basis": "e6c81c397783",
-   "items": 6,
-   "updated": "2026-12-03T15:15+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "BSE Ltd. operates the Bombay Stock Exchange, a major Indian stock exchange.",
+   "basis": "68e465fcd4b1",
+   "items": 5,
+   "updated": "2026-12-03T18:02+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "MCX": {
    "summary": "Gold and silver prices rose on MCX today, with gold up 1.5% and silver up 2.5% ahead of the US Fed decision. The increase in trading activity could raise the exchange's revenue.",
@@ -791,6 +775,22 @@
    "items": 2,
    "updated": "2026-12-02T17:30+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "HSCL": {
+   "summary": "Himadri Speciality Chemical Ltd. (HSCL) has announced an acquisition of another business.",
+   "why": "The acquisition could broaden HSCL’s product range and open new markets for its shareholders.",
+   "upside": "Successful integration could enhance HSCL’s growth prospects.",
+   "downside": "Execution risks in integrating the new business could affect performance.",
+   "watch": [
+    "Progress of the integration process",
+    "Regulatory approvals for the acquisition",
+    "Financial impact on HSCL’s earnings"
+   ],
+   "about": "Himadri Speciality Chemical Ltd. is a specialty chemical producer.",
+   "basis": "b3fe723b5f21",
+   "items": 1,
+   "updated": "2026-12-03T18:02+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "PERSISTENT": {
    "summary": "Persistent Systems was recently highlighted for showing steady sales growth over the past five years. It is part of the Nifty 500 index of India's largest listed companies.",
@@ -1203,6 +1203,22 @@
    "updated": "2026-12-03T10:45+05:30",
    "model": "qwen/qwen3.8-27b"
   },
+  "ULTRACEMCO": {
+   "summary": "UltraTech Cement shares are falling along with the broader market, and the company is addressing recent rumors about Regulation 30(11).",
+   "why": "Share price movements affect shareholders, and clarification of rumors can reduce short‑term volatility.",
+   "upside": "",
+   "downside": "Unverified rumors and negative market sentiment could cause further price swings.",
+   "watch": [
+    "Rumor verification and official clarification on Regulation 30(11)",
+    "Share price trend relative to the Nifty index",
+    "Potential quick shift in market sentiment"
+   ],
+   "about": "It operates in the construction materials sector.",
+   "basis": "b9436d4aa1f0",
+   "items": 2,
+   "updated": "2026-12-03T18:02+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "SOLARINDS": {
    "summary": "PulsEdge noted that Solar Industries India Ltd. is part of the Nifty 500 index. However, the recent news updates provided focus entirely on Shakti Pumps, not Solar Industries.",
    "why": "This matters because investors need accurate information about the specific companies they own rather than unrelated news.",
@@ -1248,6 +1264,22 @@
    "items": 2,
    "updated": "2026-12-02T21:00+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "INDIGO": {
+   "summary": "InterGlobe Aviation Ltd. (INDIGO) has reported that regulators have taken action against the airline, but no details were disclosed. The company is one of the 50 largest listed in India, part of the Nifty 50 index.",
+   "why": "Regulatory actions can affect airline operations, compliance costs, and earnings, which matters to shareholders who rely on stable performance.",
+   "upside": "",
+   "downside": "The order could restrict flights or impose penalties, potentially reducing earnings and increasing costs.",
+   "watch": [
+    "Details of the regulatory order and any flight restrictions",
+    "Any announced penalties or compliance costs",
+    "Impact on the company’s earnings reports"
+   ],
+   "about": "",
+   "basis": "1b4aaf200fa2",
+   "items": 2,
+   "updated": "2026-12-03T18:02+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "JUBLINGREA": {
    "summary": "Jubilant Ingrevia Ltd. has announced a fresh issue of securities. The company plans to raise capital through this new issuance.",
