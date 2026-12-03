@@ -1,7 +1,66 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-03T10:46:37+05:30",
+ "updated": "2026-12-03T10:47:08+05:30",
  "items": [
+  {
+   "id": "9675a4bf22930ac4",
+   "time": "2026-12-03T10:45:57+05:30",
+   "headline": "Western Carriers (India) Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/WCIL_03122026104540_WCIL_PR_COVERING.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "CONCOR",
+     "direction": "up"
+    },
+    {
+     "symbol": "JSL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Logistics",
+    "Metals"
+   ],
+   "impact": 40,
+   "confidence": 60,
+   "category": "Business Development",
+   "action": "Watch for follow-through in the first 30 minutes to confirm if the market values this partnership.",
+   "reason": [
+    "A joint announcement with a major steel producer and a logistics firm suggests a new business tie-up.",
+    "Such partnerships can lead to future revenue for the involved companies."
+   ],
+   "risks": [
+    "The specific financial terms or scale of the deal are not detailed in the headline.",
+    "Market reaction may be muted if the partnership is already expected."
+   ],
+   "plain": "A logistics company announced a new partnership with a steel maker and a transport firm.",
+   "why": "It could mean new business for the companies involved, which might be good for their future earnings.",
+   "check": "Look for a detailed press release to see what the companies are actually doing together.",
+   "original": "Western Carriers (India) Limited has informed the Exchange regarding a press release dated December 03, 2026, titled \"Jindal Stainless, Western Carriers and CONCOR flag off stainless steel coil-tainer rake at Jajpur\". |SUBJECT: Press Release",
+   "latency": 71.4,
+   "lane": "fast",
+   "quotes": {
+    "CONCOR": {
+     "px": 411.55,
+     "prev": 414.0,
+     "move": -0.59,
+     "at": "2026-12-03T10:47:08+05:30",
+     "delay": 900
+    },
+    "JSL": {
+     "px": 707.75,
+     "prev": 713.95,
+     "move": -0.87,
+     "at": "2026-12-03T10:47:08+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "f3e130c8f03276d2",
    "time": "2026-12-03T10:45:00+05:30",
@@ -25,6 +84,36 @@
    "check": "",
    "original": "SKIPPER: CO SAYS WITH THIS ORDER, THE OUTSTANDING ORDER BOOK CROSSING ₹11,000 CR, MARKING AN ALL-TIME HIGH FOR THE CO",
    "latency": 97.2,
+   "lane": "fast"
+  },
+  {
+   "id": "2cae2148495671a8",
+   "time": "2026-12-03T10:44:38+05:30",
+   "headline": "Skipper Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/skipper_03122026104425_PressRelease_3rd_dec.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 10,
+   "confidence": 20,
+   "category": "Routine Filing",
+   "action": "No specific action needed as the details of the order are not provided.",
+   "reason": [
+    "The headline only mentions receiving an order without specifying the size or client.",
+    "Without a listed company symbol or specific financial impact, it is routine."
+   ],
+   "risks": [
+    "The order might be too small to affect the company's overall financials."
+   ],
+   "plain": "A company said it got a new order but did not say how big it is.",
+   "why": "It is a normal business update and not enough information to know if it is a big deal.",
+   "check": "",
+   "original": "Skipper Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
+   "latency": 150.4,
    "lane": "fast"
   },
   {
@@ -2625,60 +2714,6 @@
    "check": "Look at the official filing to see who is buying the new shares and at what price.",
    "original": "Gujarat Themis Biosyn Limited has informed the Exchange regarding allotment of 8044554 securities pursuant to Preferential Issue at its Fund Raising Committee meeting held on December 02, 2026 |SUBJECT: Allotment of Securities",
    "latency": 42.8,
-   "lane": "fast"
-  },
-  {
-   "id": "b8ae8204dbb35752",
-   "time": "2026-12-02T20:44:05+05:30",
-   "headline": "Polysil Irrigation Systems Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_22430_WebXMLFile_20261202_204405066.xml",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Corporate Action",
-   "action": "",
-   "reason": [
-    "Routine capital alteration and security allotment filing."
-   ],
-   "risks": [],
-   "plain": "A company announced changes to its capital structure and allotment of new securities.",
-   "why": "This is a routine regulatory filing that typically does not trigger immediate price action for everyday investors.",
-   "check": "",
-   "original": "POLYSIL IRRIGATION SYSTEMS LIMITED has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
-   "latency": 117.1,
-   "lane": "fast"
-  },
-  {
-   "id": "eeaf24d359109629",
-   "time": "2026-12-02T20:43:24+05:30",
-   "headline": "Quality Power Electrical Equipments Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_24507_WebXMLFile_20261202_204322819.xml",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Investor Meet",
-   "action": "",
-   "reason": [
-    "Standard schedule of analyst or investor meetings."
-   ],
-   "risks": [],
-   "plain": "A company scheduled a routine meeting with financial analysts and institutional investors.",
-   "why": "These meetings usually follow previously published financial results and rarely contain surprise announcements.",
-   "check": "",
-   "original": "Quality Power Electrical Equipments Limited has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
-   "latency": 158.1,
    "lane": "fast"
   }
  ]
