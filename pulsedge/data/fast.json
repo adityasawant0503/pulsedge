@@ -1,7 +1,36 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T12:13:21+05:30",
+ "updated": "2026-12-04T12:13:56+05:30",
  "items": [
+  {
+   "id": "72b56924d53ce874",
+   "time": "2026-12-04T12:11:51+05:30",
+   "headline": "The New India Assurance Company Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/NIACL_04122026121142_Credit_Rating.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Financial Services"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Credit Rating",
+   "action": "",
+   "reason": [
+    "Routine credit rating intimation with no immediate financial impact disclosed."
+   ],
+   "risks": [],
+   "plain": "The insurance company updated the exchange regarding its credit rating.",
+   "why": "Routine updates like this rarely change the stock price immediately.",
+   "check": "",
+   "original": "The New India Assurance Company Limited has informed the Exchange about Credit Rating |SUBJECT: Credit Rating",
+   "latency": 125.3,
+   "lane": "fast"
+  },
   {
    "id": "d1180627a34aed39",
    "time": "2026-12-04T12:09:43+05:30",
@@ -2487,42 +2516,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "997eb99fc0c26828",
-   "time": "2026-12-04T10:20:00+05:30",
-   "headline": "Monetary Policy Statement, 2026-27 Resolution of the Monetary Policy Committee December 2 to 4, 2026",
-   "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
-   "section": "macro",
-   "call": "watch",
-   "horizon": "positional",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Banking",
-    "IT",
-    "Auto",
-    "Real Estate"
-   ],
-   "impact": 85,
-   "confidence": 60,
-   "category": "Monetary Policy",
-   "action": "Monitor the policy rate decision and forward guidance for shifts in lending and borrowing costs.",
-   "reason": [
-    "RBI policy sets the baseline for interest rates, directly affecting corporate borrowing costs and consumer demand.",
-    "The '2026-27' label suggests a future or projected cycle, requiring confirmation of the actual current date context."
-   ],
-   "risks": [
-    "Uncertainty in the exact timing or specific rate change direction.",
-    "Market may have already priced in expectations, leading to a 'sell the news' reaction."
-   ],
-   "plain": "The central bank is set to announce its decision on interest rates for the coming year.",
-   "why": "Interest rates determine how expensive it is for companies to borrow money and for people to take loans, which affects business profits.",
-   "check": "Look for the official announcement date and the current interest rate level.",
-   "original": "Monetary Policy Statement, 2026-27 Resolution of the Monetary Policy Committee December 2 to 4, 2026",
-   "latency": 350.7,
-   "lane": "fast"
   }
  ]
 }
