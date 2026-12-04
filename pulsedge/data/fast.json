@@ -1,7 +1,69 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T10:08:11+05:30",
+ "updated": "2026-12-04T10:11:34+05:30",
  "items": [
+  {
+   "id": "6d9151dd5d0e0f50",
+   "time": "2026-12-04T10:09:26+05:30",
+   "headline": "Shriram Asset Management Company Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/SHRIRAM_04122026100845_Fortnightly_Portfolio_Shriram_Nifty_1D_Rate_Liquid_ETF_30112026.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Asset Management"
+   ],
+   "impact": 0,
+   "confidence": 0,
+   "category": "Routine Filing",
+   "action": "No specific action required for this routine disclosure.",
+   "reason": [
+    "Standard portfolio disclosure by an asset management company.",
+    "No direct price impact on listed equities."
+   ],
+   "risks": [],
+   "plain": "A fund manager shared its current list of investments with the stock exchange.",
+   "why": "This is a standard paperwork requirement that does not change the value of any specific stock.",
+   "check": "",
+   "original": "Company has informed the Exchange about Portfolio |SUBJECT: Portfolio",
+   "latency": 128.1,
+   "lane": "fast"
+  },
+  {
+   "id": "acbdd54eb1fdf79e",
+   "time": "2026-12-04T10:09:01+05:30",
+   "headline": "Oriental Aromatics Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/OAL_04122026100803_Reply.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Chemicals"
+   ],
+   "impact": 30,
+   "confidence": 40,
+   "category": "Market Alert",
+   "action": "Monitor for any official company statement explaining the unusual trading activity.",
+   "reason": [
+    "Exchange flagged unusual volume, which often precedes corporate announcements.",
+    "No specific candidate symbol provided for Oriental Aromatics."
+   ],
+   "risks": [
+    "Unexplained volume can lead to volatility without fundamental news."
+   ],
+   "plain": "The stock exchange noticed a sudden spike in trading for a chemical company.",
+   "why": "High trading volume can signal that big news is coming, so it is worth keeping an eye on.",
+   "check": "Look for a company press release explaining why trading is so high.",
+   "original": "Significant increase in volume has been observed in Oriental Aromatics Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, had written to the company. Oriental",
+   "latency": 153.1,
+   "lane": "fast"
+  },
   {
    "id": "eda070f91b6b7d72",
    "time": "2026-12-04T10:04:26+05:30",
@@ -1297,6 +1359,40 @@
    "lane": "fast"
   },
   {
+   "id": "07d919c03e5580cc",
+   "time": "2026-12-04T06:45:37+05:30",
+   "headline": "RBI MPC meeting decision LIVE: 50 bps rate hike announced by Governor Sanjay Malhotra - Top points from outcome speech",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-live-hike-decision-today-at-10-am-watch-governors-speech-amid-expectations-all-eyes-on-impact-11796317742044.html",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "positional",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Banks",
+    "IT",
+    "Auto"
+   ],
+   "impact": 80,
+   "confidence": 90,
+   "category": "Monetary Policy",
+   "action": "Assess how higher borrowing costs affect your portfolio's sensitive sectors.",
+   "reason": [
+    "50 bps rate hike increases borrowing costs for businesses and consumers.",
+    "Broad market impact, particularly negative for rate-sensitive sectors."
+   ],
+   "risks": [
+    "Higher rates may slow economic growth and corporate profits.",
+    "Bond prices may fall, affecting fixed-income holdings."
+   ],
+   "plain": "The central bank raised interest rates by 0.50 percent to control inflation.",
+   "why": "Higher rates make loans more expensive, which can slow down spending and business growth.",
+   "check": "Review how your investments are affected by higher borrowing costs.",
+   "original": "RBI MPC Meeting LIVE: Governor Sanjay Malhotra is expected to announce the monetary policy decision today, December 4, at 10 am IST. The announcement will include the decision on the benchmark repo rate, the monetary policy stance and the RBI's assessment of inflation and economic growth.",
+   "lane": "fast"
+  },
+  {
    "id": "b2b1a2885ef3fc6f",
    "time": "2026-12-04T06:45:37+05:30",
    "headline": "RBI MPC Meeting LIVE: Governor Sanjay Malhotra hikes repo rate by 50 bps to 6%",
@@ -2397,95 +2493,6 @@
    "why": "World news with no clear link to Indian shares.",
    "check": "",
    "original": "Warren Buffett's estate plan sets up one of the largest philanthropic challenges in history: how to give away more than $158 billion on a short timeline.",
-   "lane": "fast"
-  },
-  {
-   "id": "63e6f101c35328c1",
-   "time": "2026-12-03T18:27:32+05:30",
-   "headline": "Why is Bitcoin crashing? 5 factors that sent the crypto giant into a tailspin",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/why-is-bitcoin-crashing-5-factors-that-sent-the-crypto-giant-into-a-tailspin/slideshow/136420070.cms",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [],
-   "sectors": [
-    "Crypto",
-    "Global Markets"
-   ],
-   "impact": 5,
-   "confidence": 80,
-   "category": "Global News",
-   "action": "No direct action required for Indian listed stocks.",
-   "reason": [
-    "Bitcoin price action is global and not tied to specific Indian listed companies.",
-    "No candidate symbols provided or relevant."
-   ],
-   "risks": [
-    "General risk-off sentiment could affect high-beta stocks."
-   ],
-   "plain": "Bitcoin prices dropped significantly due to global financial factors and investor selling.",
-   "why": "This is a global crypto event that does not directly impact the operations or earnings of Indian listed companies.",
-   "check": "",
-   "original": "Bitcoin has plunged 32% in a month, with institutional selling, ETF outflows, rising Treasury yields and Fed uncertainty weighing on sentiment. Here are five factors driving the crypto crash.",
-   "latency": 1784.9,
-   "lane": "fast"
-  },
-  {
-   "id": "8054a39631e60a1d",
-   "time": "2026-12-03T18:18:19+05:30",
-   "headline": "HATSUN AGRO PRODUCT: CO PROMOTER R.G. CHANDRAMOGAN BUYS 2.49 LAKH SHARES AT ₹1,110/SHARE VIA BLOCK DEAL",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10672",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "HATSUN AGRO PRODUCT: CO PROMOTER R.G. CHANDRAMOGAN BUYS 2.49 LAKH SHARES AT ₹1,110/SHARE VIA BLOCK DEAL",
-   "latency": 27.4,
-   "lane": "fast"
-  },
-  {
-   "id": "43041c204b02f507",
-   "time": "2026-12-03T18:00:14+05:30",
-   "headline": "Exemption Order in the matter of Kirloskar Industries Limited",
-   "source": "SEBI",
-   "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kil.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Regulatory"
-   ],
-   "impact": 0,
-   "confidence": 90,
-   "category": "Regulatory",
-   "action": "",
-   "reason": [
-    "SEBI exemption order for an unlisted or specific entity context with no direct impact on listed trading."
-   ],
-   "risks": [],
-   "plain": "Regulators issued an exemption order regarding a specific corporate entity.",
-   "why": "This is a routine administrative ruling that does not impact public shareholders or stock prices.",
-   "check": "",
-   "original": "Exemption Order in the matter of Kirloskar Industries Limited",
-   "latency": 5.8,
    "lane": "fast"
   }
  ]
