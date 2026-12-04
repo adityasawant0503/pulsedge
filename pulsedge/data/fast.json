@@ -1,7 +1,115 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T10:25:50+05:30",
+ "updated": "2026-12-04T10:27:14+05:30",
  "items": [
+  {
+   "id": "d3aa07ee75a7d368",
+   "time": "2026-12-04T10:26:09+05:30",
+   "headline": "Vijaypd Ceutical Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/VIJAYPD_04122026102517_Clarification_Price-_signed.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Pharma"
+   ],
+   "impact": 10,
+   "confidence": 20,
+   "category": "Regulatory",
+   "action": "No specific action required; monitor for further clarification if volatility persists.",
+   "reason": [
+    "Routine clarification on price movement.",
+    "No new fundamental information provided."
+   ],
+   "risks": [
+    "Potential for continued volatility if market sentiment is unstable."
+   ],
+   "plain": "The company explained why its share price moved recently.",
+   "why": "It is a standard explanation that does not change the company's business or value.",
+   "check": "",
+   "original": "Vijaypd Ceutical Limited has informed the Exchange regarding 'Clarification on Price Movement'. |SUBJECT: Updates",
+   "latency": 65.4,
+   "lane": "fast"
+  },
+  {
+   "id": "82cacd7fd4588371",
+   "time": "2026-12-04T10:26:06+05:30",
+   "headline": "Steamhouse India Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/CAVAIBHAVGATTANI_04122026102437_Change_in_RTA_office_address.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Services"
+   ],
+   "impact": 5,
+   "confidence": 10,
+   "category": "Administrative",
+   "action": "No action needed; this is an administrative update.",
+   "reason": [
+    "Change in Registrar and Transfer Agent address.",
+    "No impact on operations or financials."
+   ],
+   "risks": [],
+   "plain": "The company changed the address of the firm that handles its share records.",
+   "why": "This is a paperwork change that does not affect the company's performance.",
+   "check": "",
+   "original": "Steamhouse India Limited has informed the Exchange regarding 'Change in the Corporate Office address of Registrar and Transfer Agent (RTA) of the Company'. |SUBJECT: Updates",
+   "latency": 68.4,
+   "lane": "fast"
+  },
+  {
+   "id": "be5f4b74ef0890bd",
+   "time": "2026-12-04T10:25:58+05:30",
+   "headline": "Tech Mahindra Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/Apekshakhemka_04122026102548_Stock_Exchange_Intimation-03122026F_S.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "TECHM",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "IT Services"
+   ],
+   "impact": 20,
+   "confidence": 30,
+   "category": "Corporate Action",
+   "action": "Monitor for details on how the merger affects cost structure or reporting.",
+   "reason": [
+    "Merger of wholly owned subsidiaries is a structural change.",
+    "Usually neutral to slightly positive for efficiency, but needs confirmation of terms."
+   ],
+   "risks": [
+    "Integration costs could temporarily impact margins."
+   ],
+   "plain": "The company is combining two of its own smaller business units into one.",
+   "why": "This can make the company run more efficiently, but it is a routine internal change.",
+   "check": "Look for the official merger plan document to see if it changes how profits are reported.",
+   "original": "Tech Mahindra Limited has informed the Exchange about Plan of Merger of wholly owned subsidiaries |SUBJECT: Amalgamation/Merger",
+   "latency": 76.4,
+   "lane": "fast",
+   "quotes": {
+    "TECHM": {
+     "px": 921.55,
+     "prev": 896.0,
+     "move": 2.85,
+     "at": "2026-12-04T10:27:14+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "997eb99fc0c26828",
    "time": "2026-12-04T10:20:00+05:30",
@@ -2450,94 +2558,6 @@
    "check": "",
    "original": "The settlement follows allegations that V-Marc India and its management, in connivance with Prijesh Kurani, devised a scheme to manipulate initial public offering (IPO) subscriptions and the company's share price after listing by routing multiple funds through multiple entities.",
    "latency": 1114.4,
-   "lane": "fast"
-  },
-  {
-   "id": "51dae847f76373ee",
-   "time": "2026-12-03T19:16:23+05:30",
-   "headline": "Buffett's best advice for most individual investors",
-   "source": "CNBC World Markets",
-   "url": "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html",
-   "section": "global",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Global: no clear India link",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "World news with no clear link to Indian shares.",
-   "check": "",
-   "original": "Buffett's advice to stick with index funds and avoid high fees is often overlooked — at investors' peril.",
-   "latency": 1191.9,
-   "lane": "fast"
-  },
-  {
-   "id": "ed1d96b8f35dfaa2",
-   "time": "2026-12-03T19:10:08+05:30",
-   "headline": "Apple was one of Warren Buffett's best investments. Here's what made it special",
-   "source": "CNBC World Markets",
-   "url": "https://www.cnbc.com/2026/12/03/warren-buffett-apple-investment.html",
-   "section": "global",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "IT"
-   ],
-   "impact": 35,
-   "confidence": 30,
-   "category": "Global: US tech",
-   "action": "Check how these sectors open",
-   "reason": [
-    "US tech news usually moves Indian IT",
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "News about US tech abroad often moves Indian IT shares the next day.",
-   "check": "See how these sectors open in the morning.",
-   "original": "Warren Buffett's unlikely bet on Apple made the legendary investor a cool $150 billion, making it one of his most memorable moves.",
-   "latency": 1566.9,
-   "lane": "fast"
-  },
-  {
-   "id": "420e3b7ab0225155",
-   "time": "2026-12-03T19:05:00+05:30",
-   "headline": "RBI to conduct 3-day Variable Rate Repo (VRR) auction under LAF on December 04, 2026",
-   "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64114",
-   "section": "macro",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financial Services"
-   ],
-   "impact": 30,
-   "confidence": 40,
-   "category": "macro",
-   "action": "Watch for market reaction in bank stocks after the auction results",
-   "reason": [
-    "Liquidity injection may ease funding pressures for banks"
-   ],
-   "risks": [
-    "If auction uptake is low, short‑term rates could rise"
-   ],
-   "plain": "The RBI announced a three‑day variable‑rate repo auction starting Dec 4.",
-   "why": "It could affect money‑market rates and banks’ funding costs, but the impact on individual stocks is uncertain.",
-   "check": "Monitor the RBI’s auction results and short‑term interest‑rate movements.",
-   "original": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Friday, December 04, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Reversal 1 75,000 3 12:00 Noon to 12:30 PM December",
-   "latency": 378.5,
    "lane": "fast"
   }
  ]
