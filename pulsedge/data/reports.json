@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-04T11:00+05:30",
+ "updated": "2026-12-04T11:15+05:30",
  "nifty50": {
   "updated": "2026-12-02",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged that the RBI raised rates by 50 basis points, making borrowing more expensive. The market opened higher, with the Sensex up about 200 points and the Nifty just below 25,650. Some sectors like Healthcare and Pharma gained, while banks and IT fell. Corporate news included Lupin warning of lower sales, IDFC First Bank raising funds through a preferential issue, and Oriana Power signing a 25‑year solar power contract.",
+  "summary": "PulsEdge flagged that the RBI raised the repo rate by 50 basis points, a sharper move than expected, making loans more expensive and potentially slowing growth. Despite the hike, the Sensex climbed about 200 points. Blackstone is reported to be considering a full exit from Mphasis, and HMA Agro announced a merger with another firm. Healthcare stocks led gains while PSU banks and IT lagged.",
   "themes": [
-   "RBI rate hike and market reaction",
-   "Corporate updates on sales, fund raise and mergers",
-   "Sector performance – healthcare up, banks down"
+   "RBI’s surprise rate hike and its immediate market reaction",
+   "Corporate actions: Blackstone’s possible Mphasis exit and HMA Agro’s merger announcement",
+   "Sector performance: healthcare up, banks and IT down"
   ],
   "watch": [
-   "Impact of the 50‑bps RBI hike on growth‑sensitive stocks",
-   "Potential dilution from IDFC First Bank’s preferential issue",
-   "Lupin’s outlook for sales and earnings over the next two years"
+   "Impact of higher rates on loan‑heavy sectors such as banks and real estate",
+   "Progress of Blackstone’s block deal to sell its Mphasis stake",
+   "Details and completion of HMA Agro’s merger and its earnings effect"
   ],
   "date": "2026-12-04",
-  "basis": "365e92e22394",
-  "updated": "2026-12-04T10:30+05:30",
-  "model": "openai/gpt-oss-20b",
-  "items": 28
+  "basis": "d1a4c7ae1c12",
+  "updated": "2026-12-04T11:15+05:30",
+  "model": "openai/gpt-oss-120b",
+  "items": 42
  },
  "stocks": {
   "AIAENG": {
@@ -489,22 +489,6 @@
    "items": 1,
    "updated": "2026-12-03T17:31+05:30",
    "model": "gemini-flash-lite-latest"
-  },
-  "GRSE": {
-   "summary": "The government has announced support for commercial shipbuilding, flagged by the navy chief. This could lead to more orders for domestic shipyards.",
-   "why": "Shareholders may see future revenue growth if new orders materialise.",
-   "upside": "Potential increase in orders and revenue.",
-   "downside": "No clear timelines or policy details, so the benefit is uncertain.",
-   "watch": [
-    "Government policy details",
-    "Timeline for support",
-    "New commercial ship orders"
-   ],
-   "about": "It builds ships and provides engineering services.",
-   "basis": "82660af5178c",
-   "items": 1,
-   "updated": "2026-12-02T13:30+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "OIL": {
    "summary": "Oil India is seeing mixed signals as crude prices fell on Dec 4 after a rally earlier in the week driven by supply‑chain worries in the Middle East. The sector index was flat in the last session but down 1.7% over five sessions.",
@@ -1135,6 +1119,38 @@
    "updated": "2026-12-02T16:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "KOTAKBANK": {
+   "summary": "Kotak Mahindra Bank saw its shares rise after the RBI’s 50‑basis‑point rate hike, which lifted bank stocks. The bank also announced a change in its senior management team.",
+   "why": "Higher rates can boost the bank’s net interest margins. A change in senior leadership could affect how the bank is run.",
+   "upside": "If higher rates translate into stronger margins, earnings could improve.",
+   "downside": "A slowdown in loan growth or challenges from the leadership transition could weigh on performance.",
+   "watch": [
+    "Impact of the RBI rate hike on loan growth and margins",
+    "Details of the senior management change and new appointments",
+    "Trend of the Financials sector index performance"
+   ],
+   "about": "Kotak Mahindra Bank Ltd. is a major Indian private sector bank offering banking and financial services.",
+   "basis": "0c6eb571cb75",
+   "items": 2,
+   "updated": "2026-12-04T11:15+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "PNB": {
+   "summary": "Punjab National Bank shares recently rose after the RBI raised interest rates, which can help banks earn more on loans. However, the bank also announced that employees are planning a strike, which could temporarily disrupt services.",
+   "why": "Shareholders care because higher interest rates may boost the bank's profits, but a strike could hurt customer trust and daily operations.",
+   "upside": "Higher interest rates may lead to better earnings for the bank in the coming months.",
+   "downside": "The upcoming employee strike could cause temporary disruptions to banking services and customer access.",
+   "watch": [
+    "Whether the employee strike actually takes place and how long it lasts",
+    "How loan growth responds to the recent interest rate hike",
+    "The bank's next official update on operational status"
+   ],
+   "about": "Punjab National Bank is a financial services company listed in India's Nifty 500 index.",
+   "basis": "86e51cce7510",
+   "items": 2,
+   "updated": "2026-12-04T11:15+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "SIGNATURE": {
    "summary": "Signatureglobal has signed a partnership agreement to develop a new project on a 1.28-acre land parcel in Gurugram. This land has a potential developable area of about 1.1 lakh square feet. However, specific details about the agreement are not yet public.",
    "why": "New partnerships can lead to more business and higher future profits, making this an important update for shareholders. At the same time, the broader realty sector index has seen declines recently.",
@@ -1325,22 +1341,6 @@
    "items": 3,
    "updated": "2026-12-03T17:31+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "NTPC": {
-   "summary": "NTPC signed a technical services agreement with South Africa’s Eskom. The company is also one of India's 50 largest listed firms in the power sector.",
-   "why": "This international deal could add to the company's future earnings, which may impact the value of its shares.",
-   "upside": "Successful execution of the South Africa agreement could increase future revenue.",
-   "downside": "Currency fluctuations could reduce the value of earnings from the South African deal.",
-   "watch": [
-    "Updates on the execution of the Eskom agreement",
-    "Changes in currency exchange rates",
-    "Performance of the broader energy sector index"
-   ],
-   "about": "NTPC operates in the power sector and is one of India's 50 largest listed companies.",
-   "basis": "22b4b934fa8d",
-   "items": 2,
-   "updated": "2026-12-03T01:00+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "IOB": {
    "summary": "Indian Overseas Bank is facing an upcoming employee strike. The bank has issued a notice to warn customers about this planned work stoppage.",
