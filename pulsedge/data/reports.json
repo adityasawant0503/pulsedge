@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-04T11:45+05:30",
+ "updated": "2026-12-04T12:00+05:30",
  "nifty50": {
   "updated": "2026-12-02",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged that the RBI raised the repo rate by 50 basis points, a sharper move than expected, making loans more expensive and potentially slowing growth. Despite the hike, the Sensex climbed about 200 points. Blackstone is reported to be considering a full exit from Mphasis, and HMA Agro announced a merger with another firm. Healthcare stocks led gains while PSU banks and IT lagged.",
+  "summary": "PulsEdge flagged that the Reserve Bank of India raised interest rates by 50 basis points to control rising prices, a move that was larger than many experts expected. Despite the rate hike, the main stock market indexes rose sharply, with the Sensex gaining over 700 points. In corporate news, Indigo Paints announced a share buyback at Rs 1,400 per share, while reports suggest Blackstone is considering selling its entire stake in Mphasis.",
   "themes": [
-   "RBI’s surprise rate hike and its immediate market reaction",
-   "Corporate actions: Blackstone’s possible Mphasis exit and HMA Agro’s merger announcement",
-   "Sector performance: healthcare up, banks and IT down"
+   "Central bank tightened monetary policy to fight inflation",
+   "Major ownership changes reported in IT and paint sectors",
+   "Stocks rose despite higher borrowing costs"
   ],
   "watch": [
-   "Impact of higher rates on loan‑heavy sectors such as banks and real estate",
-   "Progress of Blackstone’s block deal to sell its Mphasis stake",
-   "Details and completion of HMA Agro’s merger and its earnings effect"
+   "How companies adjust to higher loan costs",
+   "Whether the Mphasis ownership deal proceeds",
+   "Future interest rate decisions by the central bank"
   ],
   "date": "2026-12-04",
-  "basis": "d1a4c7ae1c12",
-  "updated": "2026-12-04T11:15+05:30",
-  "model": "openai/gpt-oss-120b",
-  "items": 42
+  "basis": "e54b916323c0",
+  "updated": "2026-12-04T12:00+05:30",
+  "model": "qwen/qwen3.8-27b",
+  "items": 57
  },
  "stocks": {
   "AIAENG": {
@@ -139,22 +139,6 @@
    "updated": "2026-12-03T20:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "ADANIENSOL": {
-   "summary": "Adani Energy Solutions Ltd recently signed a major supply agreement worth over two thousand crore rupees with Diamond Power Infrastructure. Additionally, a brokerage firm has suggested that the stock could see significant growth based on key growth triggers. Meanwhile, the broader energy sector has experienced mixed movements recently.",
-   "why": "Large supply orders and analyst attention can impact investor interest and future business revenue for current shareholders. However, market sentiment and sector performance also play a role in daily stock movements.",
-   "upside": "The large new supply order could increase future business revenue and attract new buyers to the stock.",
-   "downside": "Delays in executing the agreement or the fact that broker targets do not guarantee future price movements could pose risks.",
-   "watch": [
-    "Conversion of the MoU into firm revenue",
-    "Execution progress of the conductor supply order",
-    "Broader energy sector market trends"
-   ],
-   "about": "Adani Energy Solutions Ltd operates in the power sector and is part of India's 500 largest listed companies.",
-   "basis": "5f4b89d77ad7",
-   "items": 3,
-   "updated": "2026-12-03T13:30+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "ITI": {
    "summary": "ITI Ltd. recently secured a major business order worth nearly 285 crore rupees from a power transmission corporation. This large contract adds to the company's workload in the telecommunication sector.",
    "why": "Winning big contracts is important because it can boost future revenue and earnings for the company.",
@@ -170,6 +154,22 @@
    "items": 3,
    "updated": "2026-12-02T16:00+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "INDIGO": {
+   "summary": "InterGlobe Aviation reported that regulators have taken an action or issued an order against the airline, but details were not disclosed.",
+   "why": "Such regulatory moves can affect the airline’s operations, costs and earnings, which matters to shareholders.",
+   "upside": "If the regulatory issue is cleared or limited in scope, the airline can continue operating without major impact.",
+   "downside": "If the order restricts flights or imposes penalties, the company’s earnings could decline.",
+   "watch": [
+    "Details of the regulatory order",
+    "Airline’s response or compliance plan",
+    "Potential impact on flight schedules or fines"
+   ],
+   "about": "InterGlobe Aviation is the parent company of IndiGo, India’s largest low‑cost airline.",
+   "basis": "03ae41247ac3",
+   "items": 4,
+   "updated": "2026-12-04T12:00+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "CLEANMAX": {
    "summary": "Clean Max Enviro Energy Solutions Ltd has expanded its renewable partnership with Saint‑Gobain India, adding about 119 MW of hybrid wind‑solar capacity in Tamil Nadu, bringing the total partnership to 99 MW solar and 19.8 MW wind. The move could boost future revenue, but the company faces execution risk in scaling up the capacity.",
@@ -761,6 +761,22 @@
    "updated": "2026-12-02T17:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "ADANIENSOL": {
+   "summary": "Adani Energy Solutions Ltd recently signed a major supply agreement worth over two thousand crore rupees with Diamond Power Infrastructure. Additionally, a brokerage firm has suggested that the stock could see significant growth based on key growth triggers. Meanwhile, the broader energy sector has experienced mixed movements recently.",
+   "why": "Large supply orders and analyst attention can impact investor interest and future business revenue for current shareholders. However, market sentiment and sector performance also play a role in daily stock movements.",
+   "upside": "The large new supply order could increase future business revenue and attract new buyers to the stock.",
+   "downside": "Delays in executing the agreement or the fact that broker targets do not guarantee future price movements could pose risks.",
+   "watch": [
+    "Conversion of the MoU into firm revenue",
+    "Execution progress of the conductor supply order",
+    "Broader energy sector market trends"
+   ],
+   "about": "Adani Energy Solutions Ltd operates in the power sector and is part of India's 500 largest listed companies.",
+   "basis": "5f4b89d77ad7",
+   "items": 3,
+   "updated": "2026-12-03T13:30+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "KALYANKJIL": {
    "summary": "Kalyan Jewellers India Ltd. was recently highlighted for showing steady sales growth over the past five years. It is one of India's 500 largest listed companies in the Nifty 500 index.",
    "why": "This matters because consistent sales growth shows the company can expand its business steadily over time, which often interests long-term investors.",
@@ -1039,6 +1055,22 @@
    "updated": "2026-12-03T11:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "PNB": {
+   "summary": "Bank stocks rose after RBI’s 50 bps rate hike, lifting PNB shares, while the bank also disclosed a credit rating update for its PNB Gilts unit and received a notice of an upcoming employee strike.",
+   "why": "Higher rates can boost bank margins, but a strike could temporarily affect service and loan growth may slow.",
+   "upside": "If higher rates translate into better net interest margins, earnings could improve.",
+   "downside": "A strike or a slowdown in loan growth could hurt performance, and the credit rating may stay unchanged.",
+   "watch": [
+    "RBI policy and further rate moves",
+    "Resolution of the employee strike",
+    "Any change in PNB Gilts’ credit rating"
+   ],
+   "about": "Punjab National Bank is a major Indian commercial bank providing retail and corporate banking services.",
+   "basis": "205d3920498a",
+   "items": 3,
+   "updated": "2026-12-04T12:00+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "IPCALAB": {
    "summary": "Ipca Laboratories Ltd. is currently working on a scheme to merge with another pharmaceutical company, Krebs Biochemicals and Industries Limited. The company has been providing updates to the stock exchange regarding the progress of this amalgamation.",
    "why": "This matters because company mergers can change the financial structure, business size, and how the combined business earns money in the future. It can also affect who owns the company.",
@@ -1118,22 +1150,6 @@
    "items": 2,
    "updated": "2026-12-04T11:15+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "PNB": {
-   "summary": "Punjab National Bank shares recently rose after the RBI raised interest rates, which can help banks earn more on loans. However, the bank also announced that employees are planning a strike, which could temporarily disrupt services.",
-   "why": "Shareholders care because higher interest rates may boost the bank's profits, but a strike could hurt customer trust and daily operations.",
-   "upside": "Higher interest rates may lead to better earnings for the bank in the coming months.",
-   "downside": "The upcoming employee strike could cause temporary disruptions to banking services and customer access.",
-   "watch": [
-    "Whether the employee strike actually takes place and how long it lasts",
-    "How loan growth responds to the recent interest rate hike",
-    "The bank's next official update on operational status"
-   ],
-   "about": "Punjab National Bank is a financial services company listed in India's Nifty 500 index.",
-   "basis": "86e51cce7510",
-   "items": 2,
-   "updated": "2026-12-04T11:15+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "SIGNATURE": {
    "summary": "Signatureglobal has signed a partnership agreement to develop a new project on a 1.28-acre land parcel in Gurugram. This land has a potential developable area of about 1.1 lakh square feet. However, specific details about the agreement are not yet public.",
@@ -1262,22 +1278,6 @@
    "items": 2,
    "updated": "2026-12-02T21:00+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "INDIGO": {
-   "summary": "InterGlobe Aviation Ltd. (INDIGO) has reported that regulators have taken action against the airline, but no details were disclosed. The company is one of the 50 largest listed in India, part of the Nifty 50 index.",
-   "why": "Regulatory actions can affect airline operations, compliance costs, and earnings, which matters to shareholders who rely on stable performance.",
-   "upside": "",
-   "downside": "The order could restrict flights or impose penalties, potentially reducing earnings and increasing costs.",
-   "watch": [
-    "Details of the regulatory order and any flight restrictions",
-    "Any announced penalties or compliance costs",
-    "Impact on the company’s earnings reports"
-   ],
-   "about": "",
-   "basis": "1b4aaf200fa2",
-   "items": 2,
-   "updated": "2026-12-03T18:02+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "JUBLINGREA": {
    "summary": "Jubilant Ingrevia Ltd. has announced a fresh issue of securities. The company plans to raise capital through this new issuance.",
@@ -1438,22 +1438,6 @@
    "items": 2,
    "updated": "2026-12-02T20:30+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "REDINGTON": {
-   "summary": "Redington Ltd. recently won an international partner award from AWS for its technology services. Industry awards highlight strong business partnerships.",
-   "why": "This matters because company recognitions show business strength, though they have a minor direct impact on stock prices.",
-   "upside": "Winning international awards can help strengthen the company's industry reputation and partnerships.",
-   "downside": "Such awards rarely translate to immediate revenue gains.",
-   "watch": [
-    "Future technology service announcements",
-    "Updates on AWS partnerships",
-    "Company press releases"
-   ],
-   "about": "",
-   "basis": "55079c5e5d73",
-   "items": 2,
-   "updated": "2026-12-02T14:16+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "SANSERA": {
    "summary": "Sansera Engineering shares recently zoomed up to 5% and hit new highs alongside other auto component makers. The broader auto sector index moved up slightly in the last session but fell over five sessions.",
