@@ -1,7 +1,43 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T16:01:19+05:30",
+ "updated": "2026-12-04T16:02:49+05:30",
  "items": [
+  {
+   "id": "f8f395ddcbb7719c",
+   "time": "2026-12-04T16:02:14+05:30",
+   "headline": "Union Bank of India",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_2025_WebXMLFile_20261204_160212432.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BANKINDIA",
+     "direction": "up"
+    },
+    {
+     "symbol": "UNIONBANK",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Union Bank of India has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
+   "latency": 35.2,
+   "lane": "fast"
+  },
   {
    "id": "a8c0e528f63e6921",
    "time": "2026-12-04T16:00:12+05:30",
@@ -2460,47 +2496,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "a97b73f1929b402d",
-   "time": "2026-12-04T13:03:41+05:30",
-   "headline": "RBI repo rate hike: TCS, Wipro, HCL Tech to Wipro — IT stocks rise up to 4%; which one to buy? Target prices, stop-loss",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/rbi-repo-rate-hike-tcs-wipro-hcl-tech-to-wipro-it-stocks-rise-up-to-4-which-one-to-buy-target-prices-stoploss-11796366666225.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "TCS",
-     "direction": "up"
-    },
-    {
-     "symbol": "WIPRO",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "IT"
-   ],
-   "impact": 30,
-   "confidence": 40,
-   "category": "brokerage",
-   "action": "",
-   "reason": [
-    "Brokerage views and retrospective reports on stock price movements do not provide fresh fundamental value.",
-    "Rate hikes and currency fluctuations have mixed, complex impacts that are already being discussed by the market."
-   ],
-   "risks": [
-    "Following retrospective round-ups can lead to buying after the initial move has occurred."
-   ],
-   "plain": "Expert opinions and target prices were shared after IT stocks rose following a recent interest rate change.",
-   "why": "It is safe to skip because it only summarizes past price moves and opinions rather than new company data.",
-   "check": "",
-   "original": "RBI's repo rate hike by 50 bps is expected to srengthen Indian Rupee, a scenario, which may bebefit IT stocks, say experts",
-   "latency": 182.1,
-   "lane": "fast"
   }
  ]
 }
