@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T10:19:54+05:30",
+ "updated": "2026-12-04T10:22:40+05:30",
  "items": [
   {
    "id": "b29dbe43b659b73c",
@@ -461,6 +461,48 @@
    "check": "Check the official RBI press release for the final decision.",
    "original": "The rupee has experienced a rise while forward premiums have decreased ahead of the Reserve Bank of India's decision. Traders are anticipating potential interest rate increases of either 25 or 50 basis points. Economists are divided on the appropriate size of the hike, with some favoring a more aggr",
    "latency": 206.0,
+   "lane": "fast"
+  },
+  {
+   "id": "aaaca8ef7ed227cd",
+   "time": "2026-12-04T09:49:52+05:30",
+   "headline": "Retail favourites! Reliance Industries, HDFC Bank among top 10 stocks with highest retail holdings by value in Q2",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/retail-favourites-reliance-industries-hdfc-bank-among-top-10-stocks-with-highest-retail-holdings-by-value-in-q2/slideshow/136440584.cms",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "HDFCBANK",
+     "direction": "up"
+    },
+    {
+     "symbol": "RELIANCE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Financials",
+    "Conglomerates"
+   ],
+   "impact": 5,
+   "confidence": 10,
+   "category": "Market Data",
+   "action": "No immediate action required; this is a static data point.",
+   "reason": [
+    "Reporting on existing shareholding patterns does not change fundamental value.",
+    "High retail holding is a structural fact, not a new catalyst."
+   ],
+   "risks": [
+    "None specific to this headline."
+   ],
+   "plain": "A report lists the most popular stocks among individual investors for the last quarter.",
+   "why": "Knowing who owns the shares does not change the company's business or future profits.",
+   "check": "",
+   "original": "RIL topped the list with retail shareholding worth Rs 1,14,418 crore.",
+   "latency": 1968.4,
    "lane": "fast"
   },
   {
@@ -1314,6 +1356,40 @@
    "check": "",
    "original": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
    "latency": 2517.5,
+   "lane": "fast"
+  },
+  {
+   "id": "e69fbaef2b2aab94",
+   "time": "2026-12-04T07:18:23+05:30",
+   "headline": "Stock Market Live Updates: Sensex rises 200 points, Nifty below 25,650; RBI raises repo rate by 50 bps",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-tvs-motor-share-price-04-december-2026/liveblog/136437667.cms",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Banking",
+    "Real Estate",
+    "Auto"
+   ],
+   "impact": 80,
+   "confidence": 90,
+   "category": "Monetary Policy",
+   "action": "Monitor sector-specific reactions, particularly in rate-sensitive industries.",
+   "reason": [
+    "A 50 bps repo rate hike increases borrowing costs across the economy.",
+    "This typically pressures margins for banks and debt-heavy sectors."
+   ],
+   "risks": [
+    "Market may have already priced in the hike, leading to a 'sell the fact' move.",
+    "Inflation data could contradict the tightening narrative."
+   ],
+   "plain": "The central bank increased the base interest rate for borrowing money.",
+   "why": "Higher interest rates make loans more expensive, which can slow down business growth and spending.",
+   "check": "Check how bank and real estate stocks are trading in the first hour.",
+   "original": "Stock Market Live Updates: Sensex rises 200 points, Nifty below 25,650; RBI raises repo rate by 50 bps",
    "lane": "fast"
   },
   {
@@ -2450,57 +2526,6 @@
    "why": "It doesn’t affect Indian listed companies, so no impact on your holdings.",
    "check": "",
    "original": "US stocks edge lower ahead of Nvidia CEO Huang’s Senate hearing: Stock Market Live Updates",
-   "lane": "fast"
-  },
-  {
-   "id": "0982f1061ed4f2d1",
-   "time": "2026-12-03T18:55:11+05:30",
-   "headline": "US stocks open lower ahead of Nvidia CEO Huang’s Senate hearing: Stock Market Live Updates",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-cryptocurrency-bitcoin-price-jensen-huang-fed-rate-hike-meta-tesla-nvidia-salesforce-apple-alphabet-coinbase-strategy-treasury-yield-news-3rd-december-2026/liveblog/136421076.cms",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 10,
-   "confidence": 90,
-   "category": "Global Markets",
-   "action": "",
-   "reason": [
-    "Live blog update on US markets with no direct link to Indian listed stocks."
-   ],
-   "risks": [],
-   "plain": "American stock markets opened lower ahead of an important technology hearing.",
-   "why": "This is a live blog update about global markets and does not affect your Indian stocks directly.",
-   "check": "",
-   "original": "US stocks open lower ahead of Nvidia CEO Huang’s Senate hearing: Stock Market Live Updates",
-   "lane": "fast"
-  },
-  {
-   "id": "ae3a51399d85f175",
-   "time": "2026-12-03T18:55:11+05:30",
-   "headline": "US futures fall as investors await Nvidia CEO Huang's Senate hearing: Stock Market Live Updates",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-cryptocurrency-bitcoin-price-jensen-huang-fed-rate-hike-meta-tesla-nvidia-salesforce-apple-alphabet-coinbase-strategy-treasury-yield-news-3rd-december-2026/liveblog/136421076.cms",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "macro",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "US futures fell while investors waited for Nvidia CEO’s Senate hearing.",
-   "why": "It doesn’t involve any Indian listed company, so it won’t affect your holdings.",
-   "check": "",
-   "original": "US futures fall as investors await Nvidia CEO Huang's Senate hearing: Stock Market Live Updates",
-   "latency": 1956.7,
    "lane": "fast"
   }
  ]
