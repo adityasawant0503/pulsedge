@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-04T18:02+05:30",
+ "updated": "2026-12-04T18:30+05:30",
  "nifty50": {
   "updated": "2026-12-02",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "The market opened on a day when the Reserve Bank of India raised its repo rate by 50 basis points, a move that pushed the Sensex and Nifty higher in early trading. Companies made headlines with Neuland Laboratories receiving a large state subsidy for a new factory, Indigo Paints announcing a share buyback at Rs 1400, and Blackstone reportedly weighing a sale of its controlling stake in Mphasis. Tata Sons set up a dedicated team for an upcoming IPO, while sector indices saw healthcare and pharma rise, but banks and IT fell. Foreign funds were slightly less bullish, with 22% long positions in index futures.",
+  "summary": "The RBI raised its repo rate by 50 basis points, pushing the market higher on the day. A pharmaceutical firm, Neuland Laboratories, got approval for a ₹149.47 crore state subsidy that could lower its future costs. Indigo Paints announced a share buyback at ₹1,400 per share, while a large investor is reportedly weighing a sale of its controlling stake in Mphasis. HDFC Mutual Fund bought a block of Corona Remedies shares worth about ₹256 crore.",
   "themes": [
-   "Central bank rate hike and market reaction",
-   "Corporate actions such as subsidies, buybacks and ownership changes",
-   "Sector performance and IPO preparations"
+   "RBI rate hike and its effect on borrowing costs",
+   "Corporate actions such as subsidies and buybacks",
+   "Investor moves including block deals and potential stake sales"
   ],
   "watch": [
    "RBI’s future policy decisions and any further rate changes",
-   "Execution details of Neuland Labs’ subsidy disbursement and the size of Indigo Paints’ buyback",
-   "Blackstone’s potential sale of Mphasis stake and Tata Sons’ IPO timeline"
+   "Execution details of Indigo Paints’ buyback program",
+   "Whether Blackstone completes a sale of its Mphasis stake"
   ],
   "date": "2026-12-04",
-  "basis": "313e5a4ffa58",
-  "updated": "2026-12-04T17:00+05:30",
+  "basis": "98b06f9d318c",
+  "updated": "2026-12-04T18:30+05:30",
   "model": "openai/gpt-oss-20b",
-  "items": 140
+  "items": 179
  },
  "stocks": {
   "TEGA": {
@@ -886,20 +886,36 @@
    "updated": "2026-12-03T16:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "TECHNOE": {
-   "summary": "Techno Electric & Engineering Company Ltd. saw a sharp rise in trading volume, prompting an exchange inquiry. No other news has been released yet.",
-   "why": "The spike in volume could signal an upcoming announcement or speculative activity, which matters to shareholders as it may affect the stock’s price.",
-   "upside": "A forthcoming announcement could be positive for the company.",
-   "downside": "If no news follows the volume spike, the stock could pull back sharply.",
+  "BLS": {
+   "summary": "BLS International Services Ltd. has been flagged by PulsEdge after an NSE announcement. The flag indicates the company or an event related to it could influence its share price.",
+   "why": "Shareholders should note the flag as it signals potential market activity around the company.",
+   "upside": "",
+   "downside": "",
    "watch": [
-    "Result of the exchange inquiry",
-    "Any new company announcement",
-    "Trend of trading volume in the next few days"
+    "NSE announcement related to BLS",
+    "Any subsequent market reaction to the announcement",
+    "Any further news about BLS in the coming days"
    ],
-   "about": "Techno Electric & Engineering Company Ltd. operates in the construction sector.",
-   "basis": "7e65575406de",
-   "items": 2,
-   "updated": "2026-12-02T19:30+05:30",
+   "about": "",
+   "basis": "d785fc739222",
+   "items": 1,
+   "updated": "2026-12-04T18:30+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "SWANCORP": {
+   "summary": "Swan Corp Ltd. is currently flagged by PulsEdge.",
+   "why": "It matters because share prices may move around the flagged event.",
+   "upside": "",
+   "downside": "",
+   "watch": [
+    "Upcoming NSE announcement",
+    "Event that often moves share prices",
+    "Company listed in Nifty 500"
+   ],
+   "about": "Swan Corp Ltd. is a chemicals company.",
+   "basis": "39a9cdd05454",
+   "items": 1,
+   "updated": "2026-12-04T18:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "PATANJALI": {
@@ -1010,6 +1026,22 @@
    "basis": "e3b4b46d5968",
    "items": 4,
    "updated": "2026-12-03T11:30+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "SIGNATURE": {
+   "summary": "Signatureglobal (India) Ltd. has created a new fully owned subsidiary named Prestiva Global Developers Limited for its real estate business. The company also signed a collaboration agreement to develop a new project on land in Gurugram.",
+   "why": "New subsidiaries and project partnerships can shape the future business size and growth of the company. However, the exact details of the new collaboration agreement are not public yet.",
+   "upside": "New partnerships and subsidiary setups can lead to more business and higher future profits.",
+   "downside": "The lack of public details on the new collaboration agreement leaves uncertainty.",
+   "watch": [
+    "Public details about the new Gurugram project agreement",
+    "Updates on the new subsidiary, Prestiva Global Developers Limited",
+    "Overall movement in the realty sector"
+   ],
+   "about": "Signatureglobal (India) Ltd. is a realty company included in the Nifty 500 index.",
+   "basis": "ae2317f74bf1",
+   "items": 3,
+   "updated": "2026-12-04T18:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "SUPREMEIND": {
@@ -1137,22 +1169,6 @@
    "basis": "766d34330c15",
    "items": 2,
    "updated": "2026-12-04T17:31+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "SIGNATURE": {
-   "summary": "Signatureglobal has signed a partnership agreement to develop a new project on a 1.28-acre land parcel in Gurugram. This land has a potential developable area of about 1.1 lakh square feet. However, specific details about the agreement are not yet public.",
-   "why": "New partnerships can lead to more business and higher future profits, making this an important update for shareholders. At the same time, the broader realty sector index has seen declines recently.",
-   "upside": "The new project in Gurugram could expand the company's business and bring in future profits.",
-   "downside": "The lack of public details about the collaboration agreement leaves the exact impact unclear.",
-   "watch": [
-    "Further public details about the collaboration agreement",
-    "Updates on the Gurugram project development",
-    "Performance of the realty sector index"
-   ],
-   "about": "Signatureglobal (India) Ltd. is a realty company included in the Nifty 500 index.",
-   "basis": "d0247591166e",
-   "items": 2,
-   "updated": "2026-12-03T20:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "HFCL": {
