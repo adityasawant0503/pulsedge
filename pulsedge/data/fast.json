@@ -1,7 +1,67 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T19:10:48+05:30",
+ "updated": "2026-12-04T19:12:19+05:30",
  "items": [
+  {
+   "id": "7446fc7fd13a1f0e",
+   "time": "2026-12-04T19:10:08+05:30",
+   "headline": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+   "section": "global",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Global: no clear India link",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "World news with no clear link to Indian shares.",
+   "check": "",
+   "original": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+   "latency": 131.2,
+   "lane": "fast"
+  },
+  {
+   "id": "ea5a6d05f3697981",
+   "time": "2026-12-04T19:09:52+05:30",
+   "headline": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "IT",
+    "Metals",
+    "Pharma",
+    "Auto"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: AI and chips, China and metals",
+   "action": "Check how these sectors open",
+   "reason": [
+    "AI and chips news usually moves Indian IT, Metals, Pharma",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about AI and chips abroad often moves Indian IT, Metals, Pharma shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "Sen. Kevin Cramer told CNBC that Nvidia CEO Jensen Huang downplayed the risks of doing business with China, as lawmakers scrutinize U.S. chip export controls.",
+   "latency": 147.2,
+   "lane": "fast"
+  },
   {
    "id": "c98be63a27c37430",
    "time": "2026-12-04T19:09:03+05:30",
@@ -2260,60 +2320,6 @@
    "check": "",
    "original": "Sri Lotus Developers and Realty Limited has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
    "latency": 124.9,
-   "lane": "fast"
-  },
-  {
-   "id": "49fac4628883845f",
-   "time": "2026-12-04T17:55:00+05:30",
-   "headline": "Rate of interest on Government of India Floating Rate Bond 2031",
-   "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64128",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "The rate of interest on Government of India Floating Rate Bond 2031 (FRB 2031) applicable for the half year December 07, 2026 to June 06, 2027 shall be 7.55 per cent per annum. It may be recalled that FRB 2031 carries a coupon, which has a base rate equivalent to the average of the Weighted Average ",
-   "latency": 352.3,
-   "lane": "fast"
-  },
-  {
-   "id": "7a588753b5932c30",
-   "time": "2026-12-04T17:54:27+05:30",
-   "headline": "Baheti Recycling Industries Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/BAHETI_04122026175408_intimation_of_Participation_in_Meet_04-12-2026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Baheti Recycling Industries Limited has informed the Exchange about Intimation regarding participation in Share India Alpha Connect 2026 Baheti Recycling Industries Limited |SUBJECT: General Updates",
-   "latency": 59.5,
    "lane": "fast"
   }
  ]
