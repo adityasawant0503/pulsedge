@@ -1,7 +1,70 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T13:54:12+05:30",
+ "updated": "2026-12-04T13:54:46+05:30",
  "items": [
+  {
+   "id": "80735325cb838293",
+   "time": "2026-12-04T13:51:31+05:30",
+   "headline": "Stocks to buy: Hindalco, Axis Bank, Nykaa - Kotak Neo suggests 3 shares for short term; check targets, stop losses",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-hindalco-axis-bank-nykaa-kotak-neo-suggests-3-shares-for-short-term-check-targets-stop-losses-11796372096931.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "AXISBANK",
+     "direction": "up"
+    },
+    {
+     "symbol": "NYKAA",
+     "direction": "up"
+    },
+    {
+     "symbol": "HINDALCO",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Sensex and Nifty rebounded after the RBI raised its repo rate by 50 basis points to 6%, while realty stocks weakened. Technical analyst Amol Athawale recommends Hindalco, Axis Bank and Nykaa for the next one to two weeks, with specified targets and stop-loss levels.",
+   "latency": 195.4,
+   "lane": "fast",
+   "quotes": {
+    "AXISBANK": {
+     "px": 1453.6,
+     "prev": 1407.5,
+     "move": 3.28,
+     "at": "2026-12-04T13:54:46+05:30",
+     "delay": 900
+    },
+    "NYKAA": {
+     "px": 357.45,
+     "prev": 365.0,
+     "move": -2.07,
+     "at": "2026-12-04T13:54:46+05:30",
+     "delay": 900
+    },
+    "HINDALCO": {
+     "px": 906.95,
+     "prev": 914.25,
+     "move": -0.8,
+     "at": "2026-12-04T13:54:46+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "8517b0c07a049aa1",
    "time": "2026-12-04T13:48:12+05:30",
@@ -2401,37 +2464,6 @@
    "check": "Look for actual quarterly earnings reports for financial news.",
    "original": "Tata Consultancy Services Limited has informed the Exchange regarding 'Press Release - TCS SAP Future-Ready Skies Study: 51% of aerospace and defense companies see manufacturing as a leading source of AI value'. |SUBJECT: Updates",
    "latency": 149.3,
-   "lane": "fast"
-  },
-  {
-   "id": "46e12bed7b38d21c",
-   "time": "2026-12-04T11:34:43+05:30",
-   "headline": "DEPOSITS THAT BANKS HAVE BEEN ALLOWED TO RAISE MAY BE SUBJECT TO CRR, SLR",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10714",
-   "section": "macro",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "down",
-   "tickers": [],
-   "sectors": [],
-   "impact": 40,
-   "confidence": 30,
-   "category": "macro",
-   "action": "Watch for any official RBI announcement and bank earnings guidance.",
-   "reason": [
-    "Potential increase in funding costs for banks",
-    "May tighten liquidity ratios"
-   ],
-   "risks": [
-    "Regulatory delay could reduce impact",
-    "Banks may already price in the change"
-   ],
-   "plain": "RBI may ask banks to keep reserves against certain deposits.",
-   "why": "If confirmed, banks could face higher costs, affecting profitability.",
-   "check": "Check RBI releases for final policy details.",
-   "original": "DEPOSITS THAT BANKS HAVE BEEN ALLOWED TO RAISE MAY BE SUBJECT TO CRR, SLR",
-   "latency": 57.1,
    "lane": "fast"
   }
  ]
