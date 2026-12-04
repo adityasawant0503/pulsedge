@@ -1,7 +1,41 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T11:28:13+05:30",
+ "updated": "2026-12-04T11:28:40+05:30",
  "items": [
+  {
+   "id": "3ee839c4e7c12781",
+   "time": "2026-12-04T11:27:34+05:30",
+   "headline": "NASDAQ 100 FUTURES DROP 2.6% ON REPORT OF OPENAI SALES MISS",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/10712",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "IT",
+    "Tech"
+   ],
+   "impact": 10,
+   "confidence": 20,
+   "category": "Global Macro",
+   "action": "Monitor opening sentiment for IT stocks, but expect limited direct impact on Indian listed entities.",
+   "reason": [
+    "OpenAI is a US private company; its sales miss affects US tech sentiment.",
+    "No direct business link to specific Indian listed stocks in the candidate list."
+   ],
+   "risks": [
+    "Broad risk-off sentiment could slightly dampen global tech sentiment.",
+    "Indirect impact on Indian IT sector sentiment is minimal and speculative."
+   ],
+   "plain": "US tech futures fell because a major AI company missed sales targets.",
+   "why": "This is a US market event with no direct link to Indian companies, so it is safe to skip.",
+   "check": "",
+   "original": "NASDAQ 100 FUTURES DROP 2.6% ON REPORT OF OPENAI SALES MISS",
+   "latency": 66.1,
+   "lane": "fast"
+  },
   {
    "id": "82bce11ed9986fa7",
    "time": "2026-12-04T11:26:35+05:30",
@@ -2667,38 +2701,6 @@
    "check": "",
    "original": "InCred Holdings has announced a price band for its IPO, seeking a valuation up to $1.02 billion. The IPO subscription will run from December 9 to December 11, with anchor investor bidding on December 8. Additionally, InCred has reduced its fresh issue size and offer for sale volume without providing",
    "latency": 3439.8,
-   "lane": "fast"
-  },
-  {
-   "id": "0fb3d8b41c9c19f7",
-   "time": "2026-12-04T08:12:52+05:30",
-   "headline": "KKR-backed InCred Holdings seeks $1 billion valuation in India IPO",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/kkr-backed-incred-holdings-seeks-1-billion-valuation-in-india-ipo/articleshow/136438222.cms",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "positional",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financials"
-   ],
-   "impact": 10,
-   "confidence": 20,
-   "category": "IPO",
-   "action": "No immediate action required for existing listed holdings.",
-   "reason": [
-    "InCred Holdings is not in the candidate list.",
-    "IPO news has minimal direct impact on other listed stocks."
-   ],
-   "risks": [
-    "Potential liquidity diversion from existing financial stocks."
-   ],
-   "plain": "A company called InCred is planning to sell shares to the public for the first time.",
-   "why": "This does not directly change the value of other companies already trading on the stock market.",
-   "check": "",
-   "original": "InCred Holdings has announced a price band for its IPO, seeking a valuation up to $1.02 billion. The IPO subscription will run from December 9 to December 11, with anchor investor bidding on December 8. Additionally, InCred has reduced its fresh issue size and offer for sale volume without providing",
-   "latency": 936.7,
    "lane": "fast"
   }
  ]
