@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T11:22:55+05:30",
+ "updated": "2026-12-04T11:23:33+05:30",
  "items": [
   {
    "id": "f2ceccb9887cd6d3",
@@ -56,6 +56,41 @@
    "check": "",
    "original": "Mahindra EPC Irrigation Limited has informed the Exchange about Copy of Newspaper Publication intimating the shareholders about opening of a ''Special Window for Re-lodgement of Transfer Requests of Physical Shares'' published in Navshakti and Free Press Journal on December 04, 2026. |SUBJECT: Copy ",
    "latency": 117.5,
+   "lane": "fast"
+  },
+  {
+   "id": "60fa9185811eff88",
+   "time": "2026-12-04T11:19:36+05:30",
+   "headline": "Indian bonds drop as RBI surprises with 50 bps rate hike",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/bonds/indian-bonds-drop-as-rbi-surprises-with-50-bps-rate-hike-11796362641909.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Banks",
+    "NBFCs",
+    "REITs"
+   ],
+   "impact": 40,
+   "confidence": 80,
+   "category": "monetary_policy",
+   "action": "Expect higher borrowing costs to pressure bank and NBFC margins in the coming weeks.",
+   "reason": [
+    "RBI hiked repo rate by 50 bps, surprising the market.",
+    "Bond yields spiked, signaling tighter liquidity and higher cost of funds."
+   ],
+   "risks": [
+    "Higher rates may slow credit growth.",
+    "Equity valuations in rate-sensitive sectors may compress."
+   ],
+   "plain": "The central bank raised interest rates more than expected, making borrowing costlier for businesses and consumers.",
+   "why": "Higher interest rates usually reduce profits for banks and companies that borrow money, which can lower their share prices.",
+   "check": "Look at how bank stocks reacted in the first hour of trading.",
+   "original": "The ten-year bond yield jumped as much as 9 bps to 7.39%, the most in nearly eight weeks, after the RBI delivered outsized repo rate hike today.",
+   "latency": 237.2,
    "lane": "fast"
   },
   {
@@ -2648,40 +2683,6 @@
    "why": "This is a general market update that does not provide specific news about the companies you are tracking.",
    "check": "",
    "original": "Stock Market Live Updates: Sensex surges over 650 pts, Nifty above 25,750; RBI hikes repo rate by 50 bps",
-   "lane": "fast"
-  },
-  {
-   "id": "40b02f3c9a182604",
-   "time": "2026-12-04T07:18:23+05:30",
-   "headline": "Stock Market Live Updates: Sensex surges over 600 pts, Nifty above 25,750; RBI hikes repo rate by 50 bps",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-tvs-motor-share-price-04-december-2026/liveblog/136437667.cms",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Banking",
-    "IT",
-    "Auto"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Market Colour",
-   "action": "No specific stock action; observe how the market absorbs the rate hike.",
-   "reason": [
-    "Headline is a live market update summarizing index moves.",
-    "RBI rate hike is a known macro event already reflected in the price surge mentioned."
-   ],
-   "risks": [
-    "Rate hikes can pressure interest-sensitive sectors like real estate and auto.",
-    "Market volatility may increase in the short term."
-   ],
-   "plain": "Stock market indexes went up significantly while the central bank raised interest rates.",
-   "why": "This is a general market summary, not news about a specific company, so it does not change your individual stock holdings.",
-   "check": "",
-   "original": "Stock Market Live Updates: Sensex surges over 600 pts, Nifty above 25,750; RBI hikes repo rate by 50 bps",
    "lane": "fast"
   }
  ]
