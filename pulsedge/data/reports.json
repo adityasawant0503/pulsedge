@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-04T13:02+05:30",
+ "updated": "2026-12-04T13:15+05:30",
  "nifty50": {
   "updated": "2026-12-02",
   "symbols": [
@@ -299,6 +299,22 @@
    "updated": "2026-12-03T16:00+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "TATACOMM": {
+   "summary": "Tata Communications has announced a corporate restructuring plan and the issuance of new shares to raise capital. These moves signal significant changes to how the company is organized and funded.",
+   "why": "Issuing new shares can reduce the value of existing shares, while restructuring costs might lower short-term profits. Investors need to monitor how these changes affect the company's financial health.",
+   "upside": "The restructuring could improve long-term operational efficiency and value.",
+   "downside": "New shares may dilute existing ownership, and restructuring costs could hurt short-term earnings.",
+   "watch": [
+    "Details of the corporate restructuring plan",
+    "The number of new shares being issued",
+    "Impact on short-term earnings"
+   ],
+   "about": "Tata Communications is a telecommunications company listed in India's Nifty 500 index.",
+   "basis": "ad7fa62e51a8",
+   "items": 3,
+   "updated": "2026-12-04T13:15+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "UPL": {
    "summary": "UPL Ltd. announced a board meeting on 8 Dec 2026 to consider a preferential issue, which could raise funds but may dilute shareholders. The share price slipped 3% after the announcement.",
    "why": "Shareholders should note that a new share issue could dilute ownership and affect the stock price.",
@@ -314,22 +330,6 @@
    "items": 2,
    "updated": "2026-12-03T11:45+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "TATACOMM": {
-   "summary": "Tata Communications has announced it will issue new shares to raise capital. This move involves increasing the total number of shares in circulation.",
-   "why": "Issuing new shares can reduce the ownership percentage of existing shareholders, a process known as dilution, which may affect the value of their holdings.",
-   "upside": "",
-   "downside": "The increased supply of shares could put downward pressure on the stock price in the short term.",
-   "watch": [
-    "Details on how the raised capital will be used",
-    "Final number of shares allotted",
-    "Market reaction to the dilution news"
-   ],
-   "about": "Tata Communications is a telecommunications company listed in India's Nifty 500 index.",
-   "basis": "4f25d409a179",
-   "items": 2,
-   "updated": "2026-12-03T09:15+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "CROMPTON": {
    "summary": "Crompton Greaves Consumer Electricals shares fell 8-9% after the CFO resigned and a large block sale by BNP Paribas. The company announced the CFO’s resignation effective December 13, 2026, and BNP Paribas sold about ₹78 crore of shares in a single trade.",
@@ -459,19 +459,19 @@
    "model": "gemini-flash-lite-latest"
   },
   "BANKINDIA": {
-   "summary": "Bank of India is in the Nifty 500 and is currently influenced by the RBI’s recent rate hike and new banking guidelines. The higher rates could slow its loan growth, while the sector index has dipped slightly. The bank’s performance may be affected by these macro‑policy changes.",
-   "why": "Shareholders may see changes in the bank’s earnings because borrowing costs and competition are shifting.",
-   "upside": "",
-   "downside": "Higher interest rates could slow the growth of the bank’s loan book.",
+   "summary": "Bank of India is affected by the RBI’s surprise 50 basis point rate hike, which has strengthened the rupee. The higher rates could slow credit growth and impact the bank’s loan book.",
+   "why": "Higher rates raise borrowing costs and can reduce loan demand, affecting the bank’s earnings.",
+   "upside": "Higher rates can increase the bank’s net interest margin.",
+   "downside": "Slower loan growth and increased borrower stress could hurt the bank’s profitability.",
    "watch": [
-    "Impact of the RBI’s rate hike on loan growth and profitability",
-    "Movement of the Financials sector index",
-    "Implementation of RBI guidelines for small finance banks and their effect on competition"
+    "RBI’s interest rate decisions",
+    "Rupee strength",
+    "Financial sector index performance"
    ],
-   "about": "Bank of India is a major Indian bank that offers a range of banking services.",
-   "basis": "4d0d2dc78d30",
-   "items": 4,
-   "updated": "2026-12-04T12:15+05:30",
+   "about": "Bank of India is a financial services company listed on the NSE.",
+   "basis": "80c70ce0aef8",
+   "items": 5,
+   "updated": "2026-12-04T13:15+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "ETERNAL": {
@@ -683,20 +683,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "MCX": {
-   "summary": "PulsEdge flagged that gold and silver prices have moved sharply on MCX ahead of key US economic data, boosting trading activity on the exchange. The broader financial sector index has slipped slightly in recent sessions.",
-   "why": "Higher commodity price swings can lift transaction volumes, which matters for MCX's earnings.",
-   "upside": "If the price gains in gold and silver persist, trading volumes and revenue could rise.",
-   "downside": "Volatility may reverse quickly after the US Fed decision or payroll data, reducing volumes.",
+   "summary": "Multi Commodity Exchange of India Ltd. (MCX) is seeing sharp swings in gold and silver prices, with recent moves of nearly 6% down for silver and 2.5% down for gold. These price changes are affecting trading volumes and the sentiment of retail bullion investors on the platform.",
+   "why": "The volatility in precious metal prices can influence MCX’s transaction volumes and earnings, and may trigger higher margin calls for traders using the exchange.",
+   "upside": "Higher trading activity from rising metal prices could boost the exchange’s revenue.",
+   "downside": "Rapid reversal of price gains after major US economic announcements could reduce trading volumes and increase margin calls.",
    "watch": [
-    "Outcome of the US Federal Reserve meeting",
-    "Release of US payroll data",
-    "Gold price trajectory toward ₹1 lakh or ₹1.5 lakh"
+    "US Federal Reserve meeting and its impact on metal prices",
+    "US payroll data releases and their effect on commodity volatility",
+    "Overall trading volume trends on MCX during these events"
    ],
-   "about": "MCX operates a commodity exchange platform for trading metals, energy and other commodities in India.",
-   "basis": "6565e82bc5c1",
-   "items": 3,
-   "updated": "2026-12-04T10:30+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "Multi Commodity Exchange of India Ltd. is a commodity exchange platform that facilitates trading in commodities such as gold and silver.",
+   "basis": "eb15ae281e4d",
+   "items": 4,
+   "updated": "2026-12-04T13:15+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "HSCL": {
    "summary": "Himadri Speciality Chemical Limited has informed the stock exchange about an agreement to acquire another business. This move is set to expand the company's operations and product lines.",
@@ -931,22 +931,6 @@
    "updated": "2026-12-03T12:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "UTIAMC": {
-   "summary": "UTIAMC announced a plan to raise capital by issuing new securities. The move could dilute existing shareholders. The company is in the Financial Services sector.",
-   "why": "The capital raise could dilute the value of existing shares, affecting shareholders' ownership.",
-   "upside": "The new capital may support future initiatives.",
-   "downside": "Dilution of existing shareholders.",
-   "watch": [
-    "Capital raise progress",
-    "Dilution impact",
-    "Sector index movement"
-   ],
-   "about": "UTI Asset Management Company Ltd. is a financial services company.",
-   "basis": "dce3e7093b25",
-   "items": 1,
-   "updated": "2026-12-02T17:00+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "TVSMOTOR": {
    "summary": "TVS Motor Company announced plans to double its manufacturing capacity in Indonesia to 500,000 units with an investment of over $50 million. The company also announced the sale or disposal of a business unit or subsidiary as part of a diversification and disinvestment plan. Additionally, PulsEdge flagged a recent press release whose specific content remains unknown.",
    "why": "These major moves in foreign expansion and business restructuring can change the company's future earnings and overall direction. Shareholders need to watch how these strategic shifts unfold.",
@@ -1089,22 +1073,6 @@
    "items": 3,
    "updated": "2026-12-03T11:02+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "LTTS": {
-   "summary": "L&T Technology Services has unveiled a new digital twin platform for multiple organs, powered by NVIDIA. This platform integrates medical scans and data to help with advanced clinical planning.",
-   "why": "New product rollouts can help the company attract clients and boost revenues if they gain good market traction. However, launching a new product does not guarantee immediate revenue.",
-   "upside": "Successful market adoption of the new platform could help the company win more business in the future.",
-   "downside": "There is execution risk involved in these new multi-organ solutions.",
-   "watch": [
-    "Client adoption of the new platform",
-    "Updates on revenue from the NVIDIA-powered technology",
-    "Movement in the broader IT sector index"
-   ],
-   "about": "L&T Technology Services is an engineering services company part of India's Nifty 500 index.",
-   "basis": "1d98b9a376cc",
-   "items": 3,
-   "updated": "2026-12-02T16:00+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "KOTAKBANK": {
    "summary": "Kotak Mahindra Bank saw its shares rise after the RBI’s 50‑basis‑point rate hike, which lifted bank stocks. The bank also announced a change in its senior management team.",
