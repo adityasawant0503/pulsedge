@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T15:01:03+05:30",
+ "updated": "2026-12-04T15:01:34+05:30",
  "items": [
   {
    "id": "e838c027e66c6602",
@@ -57,6 +57,36 @@
    "check": "",
    "original": "Tata Elxsi Limited has informed the Exchange about publication of newspaper advertisement regarding the issue of duplicate securities |SUBJECT: Copy of Newspaper Publication",
    "latency": 130.2,
+   "lane": "fast"
+  },
+  {
+   "id": "068d748bc547b866",
+   "time": "2026-12-04T14:55:00+05:30",
+   "headline": "Government Stock - Auction Results: Cut-off",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64121",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 10,
+   "confidence": 90,
+   "category": "Debt",
+   "action": "",
+   "reason": [
+    "Routine government bond auction results.",
+    "No direct impact on individual listed corporate equities."
+   ],
+   "risks": [],
+   "plain": "The government successfully sold its bonds to raise money from financial institutions.",
+   "why": "This is a routine financial management update by the central bank and does not affect your everyday company shares.",
+   "check": "",
+   "original": "Government Stock - Auction Results: Cut-off",
+   "latency": 394.8,
    "lane": "fast"
   },
   {
@@ -2508,33 +2538,6 @@
    "check": "",
    "original": "Engineers India Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
    "latency": 386.6,
-   "lane": "fast"
-  },
-  {
-   "id": "614ebd08750ea5ff",
-   "time": "2026-12-04T12:14:26+05:30",
-   "headline": "Marinetrans India Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/MARINE23_04122026121055_Clarification_on_Pre-_and_Post-Shareholding_Pattern.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Marinetrans India Limited has informed the Exchange regarding the submission of a clarification in respect of the Pre- and Post-Shareholding Pattern of the Company. |SUBJECT: General Updates",
-   "latency": 444.6,
    "lane": "fast"
   }
  ]
