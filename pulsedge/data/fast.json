@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T19:02:21+05:30",
+ "updated": "2026-12-04T19:03:55+05:30",
  "items": [
   {
    "id": "189cdf304c54921b",
@@ -33,6 +33,41 @@
    "check": "Observe how major global indices and currency exchange rates respond to the employment report.",
    "original": "U.S.UNEMPLOYMENT RATE ACTUAL: 4.0% VS 4.1% PREVIOUS; EST 4.1%",
    "latency": 72.1,
+   "lane": "fast"
+  },
+  {
+   "id": "771c8c982b080a12",
+   "time": "2026-12-04T19:00:59+05:30",
+   "headline": "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Banking",
+    "IT",
+    "Pharma"
+   ],
+   "impact": 40,
+   "confidence": 60,
+   "category": "macro",
+   "action": "Monitor Nifty 50 opening gap and bank stock volatility for the first 30 minutes.",
+   "reason": [
+    "US job growth missed expectations, suggesting potential Fed rate cuts.",
+    "Weaker US data often boosts emerging market flows and rupee strength."
+   ],
+   "risks": [
+    "Market may have already priced in rate cut expectations.",
+    "Global risk-off sentiment could override positive EM flows."
+   ],
+   "plain": "US job numbers came in lower than expected, which might lead to lower interest rates in the US.",
+   "why": "Lower US rates can make Indian stocks more attractive to foreign investors, potentially boosting market prices.",
+   "check": "Check how the Nifty 50 index moves in the first hour of trading.",
+   "original": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
+   "latency": 176.4,
    "lane": "fast"
   },
   {
@@ -399,6 +434,39 @@
    "check": "",
    "original": "Kirloskar Oil Engines Limited has informed the Exchange about Outcome of Investor Call held on 4th December 2026 at 9.00 AM |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
    "latency": 152.3,
+   "lane": "fast"
+  },
+  {
+   "id": "68eab7ecf395b2c8",
+   "time": "2026-12-04T18:40:18+05:30",
+   "headline": "Anthropic to join Nasdaq-100: What this means for the Claude chatbot-maker",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/anthropic-to-join-nasdaq-100-what-this-means-for-the-claude-chatbot-maker/slideshow/136455428.cms",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "IT",
+    "AI"
+   ],
+   "impact": 10,
+   "confidence": 30,
+   "category": "global-tech",
+   "action": "No specific action required for Indian listed stocks.",
+   "reason": [
+    "Anthropic is a US private company, not listed in India.",
+    "No direct Indian company is named or materially affected."
+   ],
+   "risks": [
+    "Indirect sentiment boost to global AI sector is speculative for Indian IT."
+   ],
+   "plain": "A US AI company is joining a major US stock index, which is good news for that company.",
+   "why": "This does not directly change the business or earnings of any Indian company, so it is safe to skip.",
+   "check": "",
+   "original": "Anthropic is set to join the Nasdaq 100 on December 21, marking a major milestone for the AI industry. The inclusion could trigger significant passive fund buying, boost liquidity and intensify investor exposure to AI stocks amid valuation concerns.",
+   "latency": 1417.4,
    "lane": "fast"
   },
   {
@@ -2237,65 +2305,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "Dev Information Technology Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
    "latency": 198.2,
-   "lane": "fast"
-  },
-  {
-   "id": "50fc58ed4c82e01e",
-   "time": "2026-12-04T17:40:06+05:30",
-   "headline": "Tata Capital Housing Finance Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/content/debt/WDM/TCHFL_04122026173250_TCHFL_NSE_CP_Redemption_Letter_INE033L14PI4_04122026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "TATACAP",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
-   "latency": 257.2,
-   "lane": "fast"
-  },
-  {
-   "id": "bcbe6afa921ea5ee",
-   "time": "2026-12-04T17:39:23+05:30",
-   "headline": "Macpower CNC Machines Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/MACPOWER_04122026173914_Centrum_PMS_and_Unifi_Capital_Plant_Visit_and_Management_Meet.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Macpower CNC Machines Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "latency": 300.2,
    "lane": "fast"
   }
  ]
