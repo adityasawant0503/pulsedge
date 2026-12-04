@@ -1,7 +1,42 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T10:55:09+05:30",
+ "updated": "2026-12-04T10:57:16+05:30",
  "items": [
+  {
+   "id": "2bc64414e3de6329",
+   "time": "2026-12-04T10:56:39+05:30",
+   "headline": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "positional",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Banks",
+    "IT",
+    "Auto"
+   ],
+   "impact": 60,
+   "confidence": 80,
+   "category": "monetary_policy",
+   "action": "Monitor bond yields and bank NIMs for signs of margin compression or expansion.",
+   "reason": [
+    "Higher rates increase borrowing costs, potentially slowing economic growth.",
+    "Banks may see improved net interest margins, while rate-sensitive sectors face headwinds."
+   ],
+   "risks": [
+    "Inflation may remain sticky, leading to further rate hikes.",
+    "Consumer spending could weaken due to higher loan EMIs."
+   ],
+   "plain": "The central bank raised interest rates more than expected to fight rising prices.",
+   "why": "Higher rates make borrowing costlier, which can slow business growth and affect stock valuations.",
+   "check": "Look at how bank stocks and bond prices reacted to the announcement.",
+   "original": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+   "latency": 37.2,
+   "lane": "fast"
+  },
   {
    "id": "a9867869f0dcd519",
    "time": "2026-12-04T10:53:25+05:30",
@@ -2591,40 +2626,6 @@
    "why": "This is a summary of global markets and does not provide specific news for Indian stocks.",
    "check": "",
    "original": "MSCI Inc.’s Asia Pacific equity index rose 0.5%, led by gains in tech shares. South Korea’s Kospi Index climbed 2.6%, extending its rebound from a Nov. 25 low to more than 20% and putting the benchmark in a technical bull market. Chip heavyweights SK Hynix Inc. and Samsung Electronics Co. each gaine",
-   "lane": "fast"
-  },
-  {
-   "id": "75b20f9577e0766b",
-   "time": "2026-12-04T06:06:05+05:30",
-   "headline": "ZF Commercial Vehicle Control Systems India Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/WABCOINDIA_04122026060554_sdSEPresentation.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "ZFCVINDIA",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Automotive"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Corporate Filing",
-   "action": "No direct action needed.",
-   "reason": [
-    "Routine intimation of an investor presentation.",
-    "No material financial data or new business information disclosed."
-   ],
-   "risks": [],
-   "plain": "A company announced it will hold a meeting to show its plans to investors.",
-   "why": "This is a standard notice about a meeting and does not change the company's current value.",
-   "check": "",
-   "original": "ZF Commercial Vehicle Control Systems India Limited has informed the Exchange about Investor Presentation |SUBJECT: Investor Presentation",
    "lane": "fast"
   }
  ]
