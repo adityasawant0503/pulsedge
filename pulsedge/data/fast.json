@@ -1,7 +1,66 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T15:48:15+05:30",
+ "updated": "2026-12-04T15:50:46+05:30",
  "items": [
+  {
+   "id": "95fd8d38d1890696",
+   "time": "2026-12-04T15:50:01+05:30",
+   "headline": "Cummins India Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/AIATOP_173_WebXMLFile_20261204_154959736.xml",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "CUMMINSIND",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Cummins India Limited has informed the Exchange about Action(s) taken or orders passed (sub-para 20) |SUBJECT: Actions initiated/taken or orders passed-XBRL",
+   "latency": 45.1,
+   "lane": "fast"
+  },
+  {
+   "id": "6a246fd553ef6499",
+   "time": "2026-12-04T15:49:33+05:30",
+   "headline": "IKIO Technologies Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_21181_WebXMLFile_20261204_154931900.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "IKIO TECHNOLOGIES LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
+   "latency": 73.1,
+   "lane": "fast"
+  },
   {
    "id": "50791a2614ef6b11",
    "time": "2026-12-04T15:46:44+05:30",
@@ -2448,67 +2507,6 @@
    "check": "Watch if the company updates the total value and execution timeline of these pumps.",
    "original": "Alpex Solar Limited has informed the Exchange about Bagging/Receiving of orders of Solar Water Pumps from Maharashtra State Electricity Distribution Co. Ltd. ( MSEDCL ) |SUBJECT: Bagging/Receiving of orders/contracts",
    "latency": 75.7,
-   "lane": "fast"
-  },
-  {
-   "id": "cfeb36aeb4cfb42c",
-   "time": "2026-12-04T12:54:46+05:30",
-   "headline": "Chart beat: Gold NBFCs' pain has a contagion risk",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/chart-beat-gold-nbfcs-pain-has-a-contagion-risk-11796364063741.html",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "down",
-   "tickers": [],
-   "sectors": [
-    "Financials",
-    "NBFC"
-   ],
-   "impact": 65,
-   "confidence": 75,
-   "category": "Sector Risk",
-   "action": "Watch for reports of rising loan defaults or stricter lending rules from gold-loan providers.",
-   "reason": [
-    "Falling gold prices reduce the value of pledged collateral, increasing default risk for lenders.",
-    "Contagion concerns could weigh on investor sentiment across gold-loan NBFCs."
-   ],
-   "risks": [
-    "Gold prices might recover quickly, neutralizing the threat.",
-    "Lenders may maintain strong safety buffers."
-   ],
-   "plain": "Falling gold prices are threatening gold-loan companies because the pledged jewelry is losing its value.",
-   "why": "If borrowers cannot top up collateral or repay, lenders face potential defaults and financial losses.",
-   "check": "Watch how gold prices move over the next few sessions.",
-   "original": "A sharp fall in gold prices is putting pressure on gold-loan lenders as the value of pledged jewellery declines, raising concerns over delinquencies, auctions and regulatory scrutiny.&nbsp;",
-   "latency": 94.6,
-   "lane": "fast"
-  },
-  {
-   "id": "859a275350260945",
-   "time": "2026-12-04T12:54:32+05:30",
-   "headline": "JTL INDUSTRIES LIMITED",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/JTLIND_04122026125300_JTL_DEFENCE_RIGHTS_ISSUE.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 10,
-   "confidence": 50,
-   "category": "Corporate Updates",
-   "action": "Skip unless specific financial figures or major contracts are disclosed.",
-   "reason": [
-    "Routine press release regarding subsidiary updates."
-   ],
-   "risks": [],
-   "plain": "The steel tube maker issued a press release concerning its subsidiary.",
-   "why": "Press releases about subsidiaries often contain general updates that do not immediately alter financial results.",
-   "check": "",
-   "original": "JTL INDUSTRIES LIMITED has informed the Exchange regarding a press release dated December 04, 2026, titled \"Press Release regarding JTL Defence Limited (Subsidiary of JTL Industries Limited ) Rs. 24.58 crore right issue .\". |SUBJECT: Press Release",
-   "latency": 204.7,
    "lane": "fast"
   }
  ]
