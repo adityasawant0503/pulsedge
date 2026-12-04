@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-04T12:31+05:30",
+ "updated": "2026-12-04T12:45+05:30",
  "nifty50": {
   "updated": "2026-12-02",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged that the Reserve Bank of India raised interest rates by 50 basis points to control rising prices, a move that was larger than many experts expected. Despite the rate hike, the main stock market indexes rose sharply, with the Sensex gaining over 700 points. In corporate news, Indigo Paints announced a share buyback at Rs 1,400 per share, while reports suggest Blackstone is considering selling its entire stake in Mphasis.",
+  "summary": "PulsEdge flagged that the RBI raised its repo rate by 50 basis points, a bigger move than expected, and the main indexes still climbed. Indigo Paints announced a share buyback at Rs 1400, which could support its stock if completed. Blackstone is reported to be weighing a sale of its controlling stake in Mphasis, adding uncertainty. Sector moves were mixed, with healthcare leading gains and banks lagging.",
   "themes": [
-   "Central bank tightened monetary policy to fight inflation",
-   "Major ownership changes reported in IT and paint sectors",
-   "Stocks rose despite higher borrowing costs"
+   "Rate hike impacts and market reaction",
+   "Corporate actions: buyback and potential stake sale",
+   "Sector performance shows health care strength, banking weakness"
   ],
   "watch": [
-   "How companies adjust to higher loan costs",
-   "Whether the Mphasis ownership deal proceeds",
-   "Future interest rate decisions by the central bank"
+   "How the RBI’s rate policy evolves in the coming months",
+   "Execution and size of Indigo Paints’ buyback",
+   "Whether Blackstone’s possible sale of Mphasis proceeds"
   ],
   "date": "2026-12-04",
-  "basis": "e54b916323c0",
-  "updated": "2026-12-04T12:00+05:30",
-  "model": "qwen/qwen3.8-27b",
-  "items": 57
+  "basis": "e807431e9aed",
+  "updated": "2026-12-04T12:45+05:30",
+  "model": "openai/gpt-oss-120b",
+  "items": 74
  },
  "stocks": {
   "AIAENG": {
@@ -650,6 +650,22 @@
    "updated": "2026-12-03T17:31+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "HEGAM": {
+   "summary": "HEG Advanced Materials saw its share price jump about 25% in a week after a subsidiary announced a partnership to supply electric‑vehicle batteries.",
+   "why": "The rally shows how new EV‑related deals can quickly affect the stock, which matters to current shareholders.",
+   "upside": "If the battery partnership leads to larger orders, the company could see higher revenues.",
+   "downside": "The sharp rise may trigger profit‑taking and increase price volatility.",
+   "watch": [
+    "Progress of the EV battery partnership",
+    "Any update on revenue or earnings from the deal",
+    "Market reaction and price movement after the rally"
+   ],
+   "about": "",
+   "basis": "af8cac790cfc",
+   "items": 1,
+   "updated": "2026-12-04T12:45+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "ADANIENT": {
    "summary": "PulsEdge noted that the US-based foreign portfolio investor GQG Partners recently reduced its ownership stake in Adani Enterprises. It did this by selling 2,674,700 shares, bringing its stake down to 3.35%.",
    "why": "When a prominent investor sells a large number of shares, it can sometimes cause other shareholders to worry and sell their shares as well.",
@@ -833,6 +849,22 @@
    "updated": "2026-12-04T09:03+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "ENGINERSIN": {
+   "summary": "Engineers India Ltd (ENGINERSIN) is a construction sector company listed in the Nifty 500. No company‑specific announcements have been flagged in the last few days. The market is currently watching other engineering firms for contract news.",
+   "why": "Shareholders should note that the lack of recent news means there is no immediate catalyst, but being part of the Nifty 500 keeps the stock on investors’ radar.",
+   "upside": "",
+   "downside": "",
+   "watch": [
+    "Any new contract or order announcements from Engineers India Ltd",
+    "Sector‑wide contract wins by peer engineering firms",
+    "Regulatory or earnings updates from Engineers India Ltd"
+   ],
+   "about": "Engineers India Ltd provides engineering and construction services.",
+   "basis": "dbf37a8f1108",
+   "items": 3,
+   "updated": "2026-12-04T12:45+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "VOLTAS": {
    "summary": "Voltas Ltd. has informed the stock exchange about legal actions or orders initiated by a government body. Additionally, a company executive stated that prices were increased due to sustained inflation in critical components.",
    "why": "Government investigations and orders can lead to financial penalties or disrupt operations. Price increases to offset inflation are also important for understanding the company's cost pressures.",
@@ -943,22 +975,6 @@
    "updated": "2026-12-02T17:00+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "SHRIPISTON": {
-   "summary": "SPR Auto Technologies has announced an agreement to acquire another company. This news came out while the broader auto sector index saw a slight decline in recent trading sessions.",
-   "why": "Acquisitions can change a company's size and financial health, which directly affects the value of its shares. Investors need to understand if this deal adds value or creates financial pressure.",
-   "upside": "The new acquisition could help the company grow its revenue and expand its business.",
-   "downside": "The deal might strain the company's finances or face difficulties in merging the two businesses effectively.",
-   "watch": [
-    "Details on the price paid for the acquisition",
-    "How the company plans to fund the deal",
-    "Future updates on the integration process"
-   ],
-   "about": "SPR Auto Technologies is an automobile and auto components company listed in India's Nifty 500 index.",
-   "basis": "e14c88033b42",
-   "items": 1,
-   "updated": "2026-12-02T15:15+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
   "TECHM": {
    "summary": "Tech Mahindra announced that it is merging several wholly‑owned subsidiaries and smaller business units into its main company. The move is a housekeeping exercise to simplify its legal structure.",
    "why": "Shareholders should watch because the merger could lead to dilution if new shares are issued and may temporarily affect margins due to integration costs.",
@@ -1021,6 +1037,22 @@
    "items": 4,
    "updated": "2026-12-03T11:30+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "TVSMOTOR": {
+   "summary": "TVS Motor Company Ltd. announced it will double its manufacturing capacity in Indonesia to 500,000 units, investing over US$50 million to create jobs and strengthen its global business. It also disclosed the sale or disposal of a unit and a diversification/disinvestment plan.",
+   "why": "The capacity expansion could lift production and sales, while the sale/disinvestment may change the company’s revenue mix, both of which affect shareholder returns.",
+   "upside": "The new Indonesian capacity could boost sales and market presence.",
+   "downside": "The divestiture could reduce future revenue streams.",
+   "watch": [
+    "Details of the sale/disinvestment value and timing",
+    "Progress and completion of the Indonesian capacity build",
+    "Impact of these moves on the company’s earnings reports"
+   ],
+   "about": "TVS Motor Company Ltd. is an Indian automobile and auto component manufacturer.",
+   "basis": "7fa1ce47ea30",
+   "items": 3,
+   "updated": "2026-12-04T12:45+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "PNB": {
    "summary": "Bank stocks rose after RBI’s 50 bps rate hike, lifting PNB shares, while the bank also disclosed a credit rating update for its PNB Gilts unit and received a notice of an upcoming employee strike.",
@@ -1134,38 +1166,6 @@
    "updated": "2026-12-03T20:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "TVSMOTOR": {
-   "summary": "TVS Motor announced it will sell or dispose of a business unit and is pursuing a diversification and disinvestment plan, while its auto sector index has slipped modestly.",
-   "why": "These actions could reshape earnings and revenue, which directly affect shareholders.",
-   "upside": "A successful sale could unlock value and boost profitability.",
-   "downside": "Divesting may reduce revenue streams and the lack of sale‑price details adds uncertainty.",
-   "watch": [
-    "Details of the sale price and terms",
-    "Progress on the diversification/disinvestment strategy",
-    "Impact on earnings and revenue in upcoming quarters"
-   ],
-   "about": "TVS Motor Company Ltd. manufactures and sells motor vehicles, mainly two- and three‑wheelers, in India.",
-   "basis": "1671dc9b6cba",
-   "items": 2,
-   "updated": "2026-12-04T10:15+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
-  "ENGINERSIN": {
-   "summary": "There are no recent company-specific announcements for Engineers India Ltd. The latest PulsEdge flags relate to other engineering firms, not ENGINERSIN. The stock remains part of the Nifty 500 construction sector.",
-   "why": "Without new news, shareholders have no fresh information that could impact the share price.",
-   "upside": "",
-   "downside": "",
-   "watch": [
-    "New order or contract wins by Engineers India Ltd",
-    "Upcoming quarterly earnings release",
-    "Regulatory or sector developments affecting construction companies"
-   ],
-   "about": "Engineers India Ltd provides engineering and construction services.",
-   "basis": "a5909797fbd9",
-   "items": 2,
-   "updated": "2026-12-03T14:01+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
   "HFCL": {
    "summary": "HFCL, a telecom company in the Nifty 500 index, is currently responding to a request from the stock exchange. Regulators asked the company to clarify specific details in its financial report for the quarter ending September 30, 2026.",
    "why": "This inquiry creates uncertainty about the accuracy of the company's recent financial numbers. Shareholders need to watch how the company responds to ensure its reported profits and losses are correct.",
@@ -1277,22 +1277,6 @@
    "items": 3,
    "updated": "2026-12-03T17:31+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "IOB": {
-   "summary": "Indian Overseas Bank is facing an upcoming employee strike. The bank has issued a notice to warn customers about this planned work stoppage.",
-   "why": "A strike can slow down routine branch banking services for a day or two and disrupt daily business flow. This may affect the bank's short-term operational efficiency and performance.",
-   "upside": "",
-   "downside": "Prolonged strikes can lead to a loss of customer trust and revenue.",
-   "watch": [
-    "Updates on the employee strike notice",
-    "Branch service availability during the strike",
-    "Short-term operational performance"
-   ],
-   "about": "Indian Overseas Bank is a public sector bank that operates in the financial services sector.",
-   "basis": "b49f5264abdc",
-   "items": 2,
-   "updated": "2026-12-02T15:30+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "TCS": {
    "summary": "PulsEdge flagged that TCS released a study on AI use in aerospace and defence manufacturing. The study shows many companies see AI as a key value source, but no contracts have been signed yet.",
