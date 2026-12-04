@@ -1,7 +1,55 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T11:47:34+05:30",
+ "updated": "2026-12-04T11:50:09+05:30",
  "items": [
+  {
+   "id": "1c94c2aace1cc58c",
+   "time": "2026-12-04T11:49:09+05:30",
+   "headline": "INDIGO PAINTS: CO APPROVED BUYBACK SHARES AT PRICE OF RS 1400 PER SHARE VIA TENDER OFFER",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/10717",
+   "section": "news",
+   "call": "buy",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "INDIGO",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Consumer Goods"
+   ],
+   "impact": 70,
+   "confidence": 80,
+   "category": "corporate",
+   "action": "Watch for price reaction after the tender offer opens",
+   "reason": [
+    "Buyback reduces share count, potentially increasing EPS",
+    "Tender price is above recent market price, indicating confidence"
+   ],
+   "risks": [
+    "If the buyback size is smaller than expected, impact may be limited",
+    "Market may have already priced in the buyback"
+   ],
+   "plain": "Indigo Paints announced a share buyback at Rs 1400 per share through a tender offer.",
+   "why": "Buybacks can boost earnings per share and support the stock price, so shareholders may benefit.",
+   "check": "Look for the tender offer opening date and the number of shares being repurchased.",
+   "original": "INDIGO PAINTS: CO APPROVED BUYBACK SHARES AT PRICE OF RS 1400 PER SHARE VIA TENDER OFFER",
+   "latency": 60.1,
+   "lane": "fast",
+   "checked": "confirmed by a second AI check",
+   "quotes": {
+    "INDIGO": {
+     "px": 5573.0,
+     "prev": 5499.0,
+     "move": 1.35,
+     "at": "2026-12-04T11:50:09+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "51e45946f5936223",
    "time": "2026-12-04T11:45:19+05:30",
@@ -2592,53 +2640,6 @@
      "prev": 31800.0,
      "move": -1.18,
      "at": "2026-12-04T09:49:09+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "b8ed2db9303fd3dc",
-   "time": "2026-12-04T09:45:33+05:30",
-   "headline": "MUTED COMMENTARY FROM LUPIN",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10700",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "LUPIN",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Pharma"
-   ],
-   "impact": 65,
-   "confidence": 80,
-   "category": "Earnings Guidance",
-   "action": "Monitor if the stock holds support after the guidance update; avoid catching a falling knife until volume stabilizes.",
-   "reason": [
-    "Management expects revenue to shrink in both FY27 and FY28.",
-    "Profit margins are projected to be at the lower end of the expected range."
-   ],
-   "risks": [
-    "Further downward revisions in future quarters.",
-    "Sector-wide pressure if peers also report weak demand."
-   ],
-   "plain": "The company expects its sales to drop for the next two years and profits to be lower than hoped.",
-   "why": "This signals slower growth and tighter earnings, which usually makes investors less willing to pay high prices for the shares.",
-   "check": "Look at how the stock reacts in the first hour of trading to see if sellers are in control.",
-   "original": "FY27 VS FY26 TOPLINE TO DEGROW FY28 VS FY27 ALSO TOPLINE TO DEGROW EBITDA MARGIN SEEN AT LOWER END OF MARGIN GUIDANCE 24-25%",
-   "latency": 32.2,
-   "lane": "fast",
-   "quotes": {
-    "LUPIN": {
-     "px": 2125.1,
-     "prev": 2115.8,
-     "move": 0.44,
-     "at": "2026-12-04T09:46:05+05:30",
      "delay": 900
     }
    }
