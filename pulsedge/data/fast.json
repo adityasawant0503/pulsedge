@@ -1,7 +1,72 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T14:44:28+05:30",
+ "updated": "2026-12-04T14:45:15+05:30",
  "items": [
+  {
+   "id": "beb322bf73dfc283",
+   "time": "2026-12-04T14:43:40+05:30",
+   "headline": "Consolidated Construction Consortium Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/CCCL_04122026144326_CCCLRELODGEMENTOFPHYSICALTRANSFERREPORT.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 90,
+   "category": "corporate_action",
+   "action": "",
+   "reason": [
+    "Routine filing regarding physical share transfer requests.",
+    "No material impact on business operations or financials."
+   ],
+   "risks": [],
+   "plain": "The company submitted a routine report about physical share transfer requests to the stock exchange.",
+   "why": "This is standard administrative paperwork that does not affect the company's business performance or stock value.",
+   "check": "",
+   "original": "Consolidated Construction Consortium Limited has informed the Exchange regarding 'Enclosing report on re-lodgement of transfer requests of physical shares for the period from November 1, 2026 to November 30, 2026'. |SUBJECT: Updates",
+   "latency": 96.0,
+   "lane": "fast"
+  },
+  {
+   "id": "13d9f52d04fa5e37",
+   "time": "2026-12-04T14:42:01+05:30",
+   "headline": "Apollo Tyres Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/content/debt/WDM/APOLLOTYRE1_04122026144147_recorddate.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "APOLLOTYRE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Automobile Ancillaries"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "corporate_action",
+   "action": "Watch for further details in the full exchange filing.",
+   "reason": [
+    "Generic update announcement with no specific details provided in the headline.",
+    "Needs further information to assess materiality."
+   ],
+   "risks": [
+    "Vague filing headers often contain routine updates with zero price impact."
+   ],
+   "plain": "The tyre manufacturer submitted a general update to the stock exchange without specific details in the headline.",
+   "why": "Without knowing what the update is about, investors cannot determine if it is good or bad for the stock.",
+   "check": "Read the attached document on the exchange website to see what the update is about.",
+   "original": "Updates |SUBJECT: Updates",
+   "latency": 195.0,
+   "lane": "fast"
+  },
   {
    "id": "81aceabee9362029",
    "time": "2026-12-04T14:41:32+05:30",
@@ -2443,79 +2508,6 @@
    "original": "Max Financial Services Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
    "latency": 41.5,
    "lane": "fast"
-  },
-  {
-   "id": "43ae2de28bdc6e7c",
-   "time": "2026-12-04T11:49:31+05:30",
-   "headline": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
-   "source": "CNBC World Markets",
-   "url": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
-   "section": "global",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "news",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "A Vietnamese streaming piracy ring leader was sentenced to 10 years after stealing about $13 million in crypto.",
-   "why": "The story doesn’t involve any Indian listed company, so it has no direct effect on your holdings.",
-   "check": "",
-   "original": "The leader of a Vietnamese streaming piracy ring was sentenced to 10 years in prison after taking in nearly $13 million in USDT, or Tether, for seven years.",
-   "latency": 99.7,
-   "lane": "fast"
-  },
-  {
-   "id": "1c94c2aace1cc58c",
-   "time": "2026-12-04T11:49:09+05:30",
-   "headline": "INDIGO PAINTS: CO APPROVED BUYBACK SHARES AT PRICE OF RS 1400 PER SHARE VIA TENDER OFFER",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10717",
-   "section": "news",
-   "call": "buy",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "INDIGO",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Consumer Goods"
-   ],
-   "impact": 70,
-   "confidence": 80,
-   "category": "corporate",
-   "action": "Watch for price reaction after the tender offer opens",
-   "reason": [
-    "Buyback reduces share count, potentially increasing EPS",
-    "Tender price is above recent market price, indicating confidence"
-   ],
-   "risks": [
-    "If the buyback size is smaller than expected, impact may be limited",
-    "Market may have already priced in the buyback"
-   ],
-   "plain": "Indigo Paints announced a share buyback at Rs 1400 per share through a tender offer.",
-   "why": "Buybacks can boost earnings per share and support the stock price, so shareholders may benefit.",
-   "check": "Look for the tender offer opening date and the number of shares being repurchased.",
-   "original": "INDIGO PAINTS: CO APPROVED BUYBACK SHARES AT PRICE OF RS 1400 PER SHARE VIA TENDER OFFER",
-   "latency": 60.1,
-   "lane": "fast",
-   "checked": "confirmed by a second AI check",
-   "quotes": {
-    "INDIGO": {
-     "px": 5573.0,
-     "prev": 5499.0,
-     "move": 1.35,
-     "at": "2026-12-04T11:50:09+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
