@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-04T10:15+05:30",
+ "updated": "2026-12-04T10:30+05:30",
  "nifty50": {
   "updated": "2026-12-02",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "The RBI's interest rate decision was the main focus today, with markets expecting a hike that could make borrowing more expensive. Indian shares started higher, but foreign investors were selling stocks in preparation for this move. Oil prices fell globally, which is generally good for fuel-heavy companies like airlines. The US dollar strengthened, which might make imports like oil costlier for India.",
+  "summary": "PulsEdge flagged that the RBI raised rates by 50 basis points, making borrowing more expensive. The market opened higher, with the Sensex up about 200 points and the Nifty just below 25,650. Some sectors like Healthcare and Pharma gained, while banks and IT fell. Corporate news included Lupin warning of lower sales, IDFC First Bank raising funds through a preferential issue, and Oriana Power signing a 25‑year solar power contract.",
   "themes": [
-   "Central bank policy and its effect on borrowing costs",
-   "Foreign investors reducing their exposure to Indian stocks",
-   "Falling global oil prices and a stronger US dollar"
+   "RBI rate hike and market reaction",
+   "Corporate updates on sales, fund raise and mergers",
+   "Sector performance – healthcare up, banks down"
   ],
   "watch": [
-   "How the market reacts to the RBI's final interest rate decision",
-   "Whether foreign investors continue selling or stop",
-   "If oil prices stay low or start rising again"
+   "Impact of the 50‑bps RBI hike on growth‑sensitive stocks",
+   "Potential dilution from IDFC First Bank’s preferential issue",
+   "Lupin’s outlook for sales and earnings over the next two years"
   ],
   "date": "2026-12-04",
-  "basis": "d6cf3212d95d",
-  "updated": "2026-12-04T09:45+05:30",
-  "model": "qwen/qwen3.8-27b",
-  "items": 15
+  "basis": "365e92e22394",
+  "updated": "2026-12-04T10:30+05:30",
+  "model": "openai/gpt-oss-20b",
+  "items": 28
  },
  "stocks": {
   "AIAENG": {
@@ -537,22 +537,6 @@
    "updated": "2026-12-04T08:30+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "IDEA": {
-   "summary": "Vodafone Idea has recently informed the exchange about a change in its credit rating and a broker has upgraded its stock, while a partner secured a new work order.",
-   "why": "These developments can affect the company’s borrowing costs and potential revenue streams, which matter to shareholders.",
-   "upside": "If the credit rating improves or the new work order proves sizable, borrowing costs could fall and earnings could rise.",
-   "downside": "A downgrade in the credit rating could raise interest expenses and pressure profits.",
-   "watch": [
-    "Outcome of the credit rating update",
-    "Details on the size and impact of Annu Projects’ work order",
-    "Progress on debt reduction and subscriber growth"
-   ],
-   "about": "Vodafone Idea provides mobile and data telecommunications services in India.",
-   "basis": "106267343dbb",
-   "items": 3,
-   "updated": "2026-12-02T22:24+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
   "NYKAA": {
    "summary": "FSN E-Commerce Ventures Ltd. (NYKAA) has completed the acquisition of an 82% stake in Simply Nam Beauty Private Limited and has announced an update regarding acquisition/scheme/sale/disposal XBRL. The move expands its presence in the beauty products market.",
    "why": "Shareholders may benefit from potential revenue growth through the new beauty business, but integration challenges could affect performance.",
@@ -778,20 +762,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "MCX": {
-   "summary": "Gold and silver prices rose on MCX today, with gold up 1.5% and silver up 2.5% ahead of the US Fed decision. The increase in trading activity could raise the exchange's revenue.",
-   "why": "Commodity price moves affect MCX's trading volume and earnings, which matters to shareholders.",
-   "upside": "Higher commodity prices could increase trading volume and revenue.",
-   "downside": "Commodity price volatility could reverse gains and reduce trading volume.",
+   "summary": "PulsEdge flagged that gold and silver prices have moved sharply on MCX ahead of key US economic data, boosting trading activity on the exchange. The broader financial sector index has slipped slightly in recent sessions.",
+   "why": "Higher commodity price swings can lift transaction volumes, which matters for MCX's earnings.",
+   "upside": "If the price gains in gold and silver persist, trading volumes and revenue could rise.",
+   "downside": "Volatility may reverse quickly after the US Fed decision or payroll data, reducing volumes.",
    "watch": [
-    "Impact of the US Fed decision on commodity prices",
-    "Gold and silver price movements on MCX",
-    "Performance of the Financials sector index"
+    "Outcome of the US Federal Reserve meeting",
+    "Release of US payroll data",
+    "Gold price trajectory toward ₹1 lakh or ₹1.5 lakh"
    ],
-   "about": "MCX is a commodity exchange that facilitates trading of gold, silver and other commodities.",
-   "basis": "88a7f7ea2e85",
-   "items": 4,
-   "updated": "2026-12-03T16:30+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "MCX operates a commodity exchange platform for trading metals, energy and other commodities in India.",
+   "basis": "6565e82bc5c1",
+   "items": 3,
+   "updated": "2026-12-04T10:30+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "HSCL": {
    "summary": "Himadri Speciality Chemical Limited has informed the stock exchange about an agreement to acquire another business. This move is set to expand the company's operations and product lines.",
@@ -1055,6 +1039,22 @@
    "updated": "2026-12-03T20:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "TECHM": {
+   "summary": "Tech Mahindra announced that it is merging several wholly‑owned subsidiaries and smaller business units into its main company. The move is a housekeeping exercise to simplify its legal structure.",
+   "why": "Shareholders should watch because the merger could lead to dilution if new shares are issued and may temporarily affect margins due to integration costs.",
+   "upside": "If the merger streamlines operations, it could improve efficiency and profitability.",
+   "downside": "Regulatory delays or share issuance could dilute existing holdings and integration costs could pressure margins.",
+   "watch": [
+    "Regulatory approval timeline for the merger",
+    "Any announcement of new share issuance",
+    "Impact of integration costs on profit margins"
+   ],
+   "about": "Tech Mahindra Ltd. provides information technology services and solutions.",
+   "basis": "2ed4bbcc707b",
+   "items": 4,
+   "updated": "2026-12-04T10:30+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "SUPREMEIND": {
    "summary": "Supreme Industries Ltd. is involved in corporate announcements regarding agreements and property sales. The company recently entered an MoU to sell land and a building in Navi Mumbai for 28 crores, pending approvals.",
    "why": "Corporate agreements and property transactions can impact company operations and finances, which matters to anyone tracking the business.",
@@ -1229,6 +1229,22 @@
    "items": 2,
    "updated": "2026-12-03T18:02+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "IDEA": {
+   "summary": "Vodafone Idea Ltd. has informed the exchange about an update to its credit rating. A partner, Annu Projects Ltd., secured a new work order from a major telecom service provider.",
+   "why": "Credit rating changes affect the cost of borrowing for Vodafone Idea, which can impact its profitability. The new work order could add revenue if it is sizable for the partner.",
+   "upside": "If the credit rating is upgraded or remains unchanged, borrowing costs may stay low, supporting earnings.",
+   "downside": "A downgrade could raise interest expenses, squeezing Vodafone Idea's profit margins.",
+   "watch": [
+    "Result of the credit rating update (upgrade or downgrade)",
+    "Details and size of the Annu Projects work order and its relevance to Vodafone Idea",
+    "Trends in Vodafone Idea's interest expenses and borrowing costs"
+   ],
+   "about": "Vodafone Idea Ltd. is an Indian telecommunications company.",
+   "basis": "377be45db113",
+   "items": 2,
+   "updated": "2026-12-04T10:30+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "TRENT": {
    "summary": "Trent shares recently jumped four percent to hit a new high, even though the overall market was weak. A market guide also listed the company as a stock to watch for short-term gains.",
