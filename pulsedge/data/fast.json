@@ -1,7 +1,35 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T11:36:39+05:30",
+ "updated": "2026-12-04T11:37:36+05:30",
  "items": [
+  {
+   "id": "eb4eb84e239e7297",
+   "time": "2026-12-04T11:35:37+05:30",
+   "headline": "Manali Petrochemicals Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/MPLSECTL_04122026113500_SE_Reg74_5__1926_15926_sd.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "routine",
+   "action": "No action needed; this is a standard regulatory filing.",
+   "reason": [
+    "Routine compliance certificate under SEBI regulations.",
+    "No new business or financial information."
+   ],
+   "risks": [],
+   "plain": "A company filed a standard certificate required by regulators.",
+   "why": "This is a routine paperwork update with no new business news.",
+   "check": "",
+   "original": "Manali Petrochemicals Limited has informed the Exchange about Certificate under SEBI (Depositories and Participants) Regulations, 2018 |SUBJECT: Certificate under SEBI (Depositories and Participants) Regulations, 2018",
+   "latency": 119.3,
+   "lane": "fast"
+  },
   {
    "id": "47c3a3304006eb45",
    "time": "2026-12-04T11:35:34+05:30",
@@ -31,6 +59,43 @@
    "check": "Check upcoming RBI policy statements for any changes to CRR or SLR.",
    "original": "They may also need to invest a portion in approved government securities (SLR). This could reduce the amount of money banks can freely use for lending. Higher reserve requirements could increase funding costs and potentially put pressure on margins.",
    "latency": 65.6,
+   "lane": "fast"
+  },
+  {
+   "id": "79cad03f560cf366",
+   "time": "2026-12-04T11:35:07+05:30",
+   "headline": "Tata Consultancy Services Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/TCS_CORPCS_04122026113251_PR_04Dec26_Signed.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "TCS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "IT"
+   ],
+   "impact": 5,
+   "confidence": 20,
+   "category": "marketing",
+   "action": "No immediate trading signal; this is a marketing study, not a financial result.",
+   "reason": [
+    "Press release is a market study, not a financial announcement.",
+    "No direct impact on revenue or earnings."
+   ],
+   "risks": [
+    "Market may ignore it as routine PR."
+   ],
+   "plain": "A tech company released a study about the aerospace industry.",
+   "why": "This is a marketing report, not a change in the company's finances.",
+   "check": "Look for actual quarterly earnings reports for financial news.",
+   "original": "Tata Consultancy Services Limited has informed the Exchange regarding 'Press Release - TCS SAP Future-Ready Skies Study: 51% of aerospace and defense companies see manufacturing as a leading source of AI value'. |SUBJECT: Updates",
+   "latency": 149.3,
    "lane": "fast"
   },
   {
@@ -93,6 +158,62 @@
    "check": "Check RBI releases for final policy details.",
    "original": "RBI MAY REQUIRE BANKS TO MAINTAIN CRR AND SLR AGAINST CERTAIN DEPOSITS THEY HAVE BEEN PERMITTED TO RAISE.",
    "latency": 79.1,
+   "lane": "fast"
+  },
+  {
+   "id": "9b3caba44b820f2a",
+   "time": "2026-12-04T11:33:52+05:30",
+   "headline": "Valor Estate Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/AIATOP_3072_WebXMLFile_20261204_113350617.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "routine",
+   "action": "No action needed; this is a standard regulatory update.",
+   "reason": [
+    "Routine filing regarding actions taken or orders passed.",
+    "No specific financial or operational details provided."
+   ],
+   "risks": [],
+   "plain": "A company filed a standard update about regulatory actions.",
+   "why": "This is routine compliance paperwork with no new business impact.",
+   "check": "",
+   "original": "Valor Estate Limited has informed the Exchange about Action(s) taken or orders passed (sub-para 20) |SUBJECT: Actions initiated/taken or orders passed-XBRL",
+   "latency": 224.3,
+   "lane": "fast"
+  },
+  {
+   "id": "9a38366fb0075198",
+   "time": "2026-12-04T11:33:48+05:30",
+   "headline": "Paramount Communications Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/PARACABLES_19112026132943_NSEREPLY.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "routine",
+   "action": "No action needed; this is a standard regulatory clarification request.",
+   "reason": [
+    "Exchange seeking clarification on a standard regulation.",
+    "No new financial or operational information."
+   ],
+   "risks": [],
+   "plain": "Regulators asked a company for more details on a standard rule.",
+   "why": "This is a routine compliance check with no new business news.",
+   "check": "",
+   "original": "The Exchange had sought clarification from Paramount Communications Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following: The respon",
+   "latency": 228.3,
    "lane": "fast"
   },
   {
@@ -2551,142 +2672,6 @@
    "check": "",
    "original": "IDFC First Bank Limited has informed the Exchange regarding Outcome of Board Meeting held on December 04, 2026. |SUBJECT: Outcome of Board Meeting",
    "latency": 277.5,
-   "lane": "fast"
-  },
-  {
-   "id": "46951c5c2be65bdd",
-   "time": "2026-12-04T08:53:19+05:30",
-   "headline": "RBI MPC meeting: 25 bps or 50 bps — Market mixed over rate hike bets; expects these segments and stocks to act positive",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-25-bps-or-50-bps-market-mixed-over-rate-hike-bets-expects-these-segments-and-stocks-to-act-positive-11796352393068.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Banking",
-    "IT",
-    "Pharma"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Market Expectations",
-   "action": "Monitor the official RBI statement for the actual rate decision rather than pre-meeting speculation.",
-   "reason": [
-    "Headline describes market expectations, not a new event.",
-    "No specific company or confirmed policy change is mentioned."
-   ],
-   "risks": [
-    "Speculative trading based on rumors.",
-    "Market reaction may differ from pre-meeting bets."
-   ],
-   "plain": "Investors are guessing whether the central bank will raise interest rates on Friday.",
-   "why": "This is just a prediction, not a fact, so it does not change the value of any specific company yet.",
-   "check": "",
-   "original": "RBI MPC meeting: Market is expecting a rate hike announcement during Governor Sanjay Malhotra's speech on Friday",
-   "latency": 155.7,
-   "lane": "fast"
-  },
-  {
-   "id": "191b816ff7cce0a6",
-   "time": "2026-12-04T08:46:35+05:30",
-   "headline": "Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 others in focus on 4 December",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Metals",
-    "Pharma",
-    "Auto",
-    "Defence"
-   ],
-   "impact": 10,
-   "confidence": 50,
-   "category": "Market Round-up",
-   "action": "Monitor opening volatility as the market reacts to the RBI policy decision.",
-   "reason": [
-    "Headline is a general market outlook and list of stocks to watch.",
-    "No specific new fundamental news for the listed companies."
-   ],
-   "risks": [
-    "Market-wide volatility due to RBI announcement.",
-    "Lack of specific catalysts for individual stocks."
-   ],
-   "plain": "The market is expected to open lower today as investors wait for the central bank's interest rate decision.",
-   "why": "This is a general market preview, not specific news about any single company's performance or future.",
-   "check": "",
-   "original": "The Indian market outlook was cautious ahead of the RBI announcement, with GIFT Nifty indicating a lower opening after domestic shares fell for a third session. Business highlights included IEX’s higher November volumes, INOX India’s proposed Gujarat investment, and others in focus.&nbsp;",
-   "latency": 155.2,
-   "lane": "fast"
-  },
-  {
-   "id": "37b34a816a167a04",
-   "time": "2026-12-04T08:43:15+05:30",
-   "headline": "Onesource Specialty Pharma Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/ONESOURCECDMO_04122026084305_OS_Postal_Ballot_Notice_Intimation.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "ONESOURCE",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Pharma"
-   ],
-   "impact": 5,
-   "confidence": 90,
-   "category": "Corporate Filing",
-   "action": "No immediate trading action required; monitor for future results.",
-   "reason": [
-    "Routine notice of a postal ballot is a standard corporate procedure.",
-    "No new financial or operational information is disclosed."
-   ],
-   "risks": [
-    "None specific to this announcement."
-   ],
-   "plain": "The company sent a letter to shareholders to vote on some decisions by mail.",
-   "why": "This is a normal administrative step and does not change the company's business or value.",
-   "check": "",
-   "original": "Onesource Specialty Pharma Limited has informed the Exchange regarding Notice of Postal Ballot |SUBJECT: Shareholders meeting",
-   "latency": 101.1,
-   "lane": "fast"
-  },
-  {
-   "id": "2bf8b3c5c8125e94",
-   "time": "2026-12-04T08:41:46+05:30",
-   "headline": "HDFC Life among 4 stocks closing below 200-DMA",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-life-among-4-stocks-closing-below-200-dma/slideshow/136438834.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "technical",
-   "action": "No specific trade action; this is a broad market observation.",
-   "reason": [
-    "Routine technical scan of multiple stocks.",
-    "No single company-specific fundamental news."
-   ],
-   "risks": [],
-   "plain": "A report lists four large Indian companies whose share prices ended the day below a long-term average line.",
-   "why": "This is a general market observation, not specific bad news about any one company's business.",
-   "check": "",
-   "original": "Four Nifty500 stocks closed below their respective 200-day moving averages (DMA) on December 3, according to StockEdge’s technical scan. Trading below the 200-DMA is generally considered a bearish signal, indicating weakness in a stock’s long-term price trend.",
-   "latency": 757.0,
    "lane": "fast"
   }
  ]
