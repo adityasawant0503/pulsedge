@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-04T16:30+05:30",
+ "updated": "2026-12-04T17:00+05:30",
  "nifty50": {
   "updated": "2026-12-02",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "The RBI raised the repo rate by 50 basis points, making borrowing more expensive for businesses and households. Indigo Paints announced a share buyback at Rs 1400 per share, a move that could support its earnings per share. Blackstone is reportedly considering selling its controlling stake in Mphasis, while Tata Sons has set up a team for an upcoming IPO. SKIL Infrastructure is in distress, having called a creditors meeting under the insolvency process.",
+  "summary": "The market opened on a day when the Reserve Bank of India raised its repo rate by 50 basis points, a move that pushed the Sensex and Nifty higher in early trading. Companies made headlines with Neuland Laboratories receiving a large state subsidy for a new factory, Indigo Paints announcing a share buyback at Rs 1400, and Blackstone reportedly weighing a sale of its controlling stake in Mphasis. Tata Sons set up a dedicated team for an upcoming IPO, while sector indices saw healthcare and pharma rise, but banks and IT fell. Foreign funds were slightly less bullish, with 22% long positions in index futures.",
   "themes": [
-   "Central bank rate hike and borrowing costs",
-   "Corporate actions such as buybacks and IPO preparations",
-   "Sector‑specific performance and market volatility"
+   "Central bank rate hike and market reaction",
+   "Corporate actions such as subsidies, buybacks and ownership changes",
+   "Sector performance and IPO preparations"
   ],
   "watch": [
-   "RBI’s future policy decisions and their impact on market sentiment",
-   "Execution of Indigo Paints’ buyback and its effect on the company’s share supply",
-   "Blackstone’s potential sale of Mphasis stake and the resulting ownership change"
+   "RBI’s future policy decisions and any further rate changes",
+   "Execution details of Neuland Labs’ subsidy disbursement and the size of Indigo Paints’ buyback",
+   "Blackstone’s potential sale of Mphasis stake and Tata Sons’ IPO timeline"
   ],
   "date": "2026-12-04",
-  "basis": "9230a21ad2fd",
-  "updated": "2026-12-04T15:00+05:30",
+  "basis": "313e5a4ffa58",
+  "updated": "2026-12-04T17:00+05:30",
   "model": "openai/gpt-oss-20b",
-  "items": 109
+  "items": 140
  },
  "stocks": {
   "AIAENG": {
@@ -138,6 +138,22 @@
    "items": 3,
    "updated": "2026-12-03T20:00+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "NEULANDLAB": {
+   "summary": "Neuland Laboratories received approval for a ₹149.47 cr capital subsidy from the Andhra Pradesh government for a new manufacturing plant in Kakinada. The healthcare sector index has been rising, up 1.7% in the last session.",
+   "why": "The subsidy could lower building costs and improve future profits, but any delay in cash receipt could strain cash flow.",
+   "upside": "If the subsidy money is disbursed promptly, construction costs fall and earnings may improve.",
+   "downside": "If the subsidy is delayed, the company may face higher out‑of‑pocket expenses and cash pressure.",
+   "watch": [
+    "Timing of the subsidy disbursement",
+    "Construction progress of the Kakinada facility",
+    "Further movements in the healthcare sector index"
+   ],
+   "about": "Neuland Laboratories is a pharmaceutical company that develops and manufactures medicines.",
+   "basis": "e2defeaf3455",
+   "items": 2,
+   "updated": "2026-12-04T17:00+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "INDIGO": {
    "summary": "InterGlobe Aviation Ltd. is dealing with a recent regulatory order or action taken against the airline. At the same time, the company is one of India's 50 largest listed companies in the Nifty 50 index.",
@@ -1011,22 +1027,6 @@
    "updated": "2026-12-04T13:02+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "FORTIS": {
-   "summary": "Fortis Healthcare shares rose 8% after the company announced its board will meet on December 7 to consider raising funds. The company also filed a legal case with the National Company Law Tribunal.",
-   "why": "Raising money can help the company grow, but if it issues new shares, existing owners' stake may become smaller. The legal case could also lead to costs or disruptions.",
-   "upside": "The fundraising could support expansion plans or strengthen the company's financial position.",
-   "downside": "Issuing new equity might dilute the value of current shares, and the legal case could result in unexpected costs.",
-   "watch": [
-    "The outcome of the December 7 board meeting regarding the fundraising method.",
-    "Updates on the legal case filed with the NCLT.",
-    "How the Healthcare sector index continues to perform."
-   ],
-   "about": "Fortis Healthcare is a healthcare provider listed in the Nifty 500 index.",
-   "basis": "2c35e2ea55d2",
-   "items": 4,
-   "updated": "2026-12-04T10:45+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
   "SCHNEIDER": {
    "summary": "Schneider Electric India recently entered into a partnership agreement through a Memorandum of Understanding with GScale Energy's subsidiary. This deal aims to manufacture advanced power systems for AI data centers in Hyderabad.",
    "why": "This agreement could open up new business opportunities in the energy and AI data center sectors. However, the agreement is non-binding, meaning it does not guarantee final sales or contracts.",
@@ -1057,6 +1057,22 @@
    "items": 3,
    "updated": "2026-12-04T12:00+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "FORTIS": {
+   "summary": "Fortis Healthcare recently filed an intervention application with a government tribunal. The healthcare provider also scheduled a board meeting to consider fundraising.",
+   "why": "Legal cases can impact finances and operations, while fundraising can signal expansion or capital needs.",
+   "upside": "Fundraising plans could signal potential expansion for the company.",
+   "downside": "Legal actions carry risks of operational disruption and costs, while issuing equity can lead to dilution.",
+   "watch": [
+    "The outcome of the December 7 board meeting regarding fundraising",
+    "Updates on the legal intervention application at the tribunal",
+    "Overall healthcare sector performance"
+   ],
+   "about": "Fortis Healthcare Ltd. is a healthcare provider included in the Nifty 500 index.",
+   "basis": "b736606baf78",
+   "items": 3,
+   "updated": "2026-12-04T17:00+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "SUPREMEIND": {
    "summary": "PulsEdge flagged that Supreme Industries Ltd. has entered into a memorandum of understanding to sell land and a building in Navi Mumbai for ₹28 crores. The transaction requires shareholder approval and regulatory clearance. The company also signed a new agreement with another business, though details are still unclear.",
