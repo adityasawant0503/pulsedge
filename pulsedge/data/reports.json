@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-04T16:02+05:30",
+ "updated": "2026-12-04T16:30+05:30",
  "nifty50": {
   "updated": "2026-12-02",
   "symbols": [
@@ -634,6 +634,22 @@
    "updated": "2026-12-03T20:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "MCX": {
+   "summary": "Gold and silver prices on the MCX have swung sharply in the last few days, falling significantly after rising ahead of US economic data. These moves are happening right before a US Federal Reserve meeting, which is causing high volatility in commodity markets.",
+   "why": "For someone who owns MCX shares, these price swings matter because they directly affect how much trading activity happens on the exchange. Higher trading volumes can lead to more revenue for the company.",
+   "upside": "Increased trading activity in precious metals could boost transaction volumes and revenue for the exchange platform.",
+   "downside": "Volatile commodity swings can lead to higher margin calls for traders, and price gains driven by external global data can reverse quickly after the Fed decision.",
+   "watch": [
+    "The outcome of the US Federal Reserve meeting.",
+    "US jobs and payroll data releases.",
+    "Changes in the strength of the US dollar."
+   ],
+   "about": "Multi Commodity Exchange of India Ltd. is a financial services company that operates a platform for trading commodities like gold and silver.",
+   "basis": "62d2ff34d946",
+   "items": 5,
+   "updated": "2026-12-04T16:30+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "BSE": {
    "summary": "BSE Ltd. received official permission to join a major global index. It also secured regulatory approval from Sebi to launch new derivative contracts based on the MSCI India index.",
    "why": "This matters because new trading products can attract more investors and increase trading activity on the exchange, while joining a global index is a real business win.",
@@ -649,22 +665,6 @@
    "items": 5,
    "updated": "2026-12-04T13:02+05:30",
    "model": "gemini-flash-lite-latest"
-  },
-  "MCX": {
-   "summary": "Multi Commodity Exchange of India Ltd. (MCX) is seeing sharp swings in gold and silver prices, with recent moves of nearly 6% down for silver and 2.5% down for gold. These price changes are affecting trading volumes and the sentiment of retail bullion investors on the platform.",
-   "why": "The volatility in precious metal prices can influence MCX’s transaction volumes and earnings, and may trigger higher margin calls for traders using the exchange.",
-   "upside": "Higher trading activity from rising metal prices could boost the exchange’s revenue.",
-   "downside": "Rapid reversal of price gains after major US economic announcements could reduce trading volumes and increase margin calls.",
-   "watch": [
-    "US Federal Reserve meeting and its impact on metal prices",
-    "US payroll data releases and their effect on commodity volatility",
-    "Overall trading volume trends on MCX during these events"
-   ],
-   "about": "Multi Commodity Exchange of India Ltd. is a commodity exchange platform that facilitates trading in commodities such as gold and silver.",
-   "basis": "eb15ae281e4d",
-   "items": 4,
-   "updated": "2026-12-04T13:15+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "HSCL": {
    "summary": "Himadri Speciality Chemical Limited has informed the stock exchange about an agreement to acquire another business. This move is set to expand the company's operations and product lines.",
@@ -1392,22 +1392,6 @@
    "items": 2,
    "updated": "2026-12-02T20:30+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "BAJFINANCE": {
-   "summary": "Bajaj Finance Limited has received final approval to set up a Euro Medium Terms Note Programme. This approval allows the company to borrow money from international investors through flexible funding methods.",
-   "why": "This matters because it gives the company new ways to raise funds, though global market volatility could affect the timing of when they actually borrow the money.",
-   "upside": "Having more flexible ways to raise funds is generally a positive sign for the company's financial operations.",
-   "downside": "Global market volatility could affect the timing of the issuance.",
-   "watch": [
-    "Timing of the international borrowing programme",
-    "Changes in global market volatility",
-    "Overall movement in the Financials sector index"
-   ],
-   "about": "Bajaj Finance Ltd. is one of India's 50 largest listed companies operating in the financial services sector.",
-   "basis": "94ceb69076d6",
-   "items": 2,
-   "updated": "2026-12-02T20:30+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "IREDA": {
    "summary": "Indian Renewable Energy Development Agency Ltd. recently held a board meeting and addressed a fine levied by stock exchanges. The board also approved raising funds through a QIP, which means issuing new shares to institutional investors to raise capital.",
