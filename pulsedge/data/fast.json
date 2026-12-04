@@ -1,7 +1,54 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T11:26:35+05:30",
+ "updated": "2026-12-04T11:27:43+05:30",
  "items": [
+  {
+   "id": "82bce11ed9986fa7",
+   "time": "2026-12-04T11:26:35+05:30",
+   "headline": "BLACKSTONE WEIGHING INTEREST TO SELL ENTIRE CONTROLLING STAKE IN MPHASIS - OPEN OFFER WILL GET TRIGGERED IF DEAL FRUCTIFIES: CNBC SOURCES",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/10711",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "MPHASIS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "IT Services"
+   ],
+   "impact": 85,
+   "confidence": 40,
+   "category": "M&A/Ownership Change",
+   "action": "Monitor for official company clarification or regulatory filings before reacting to volatility.",
+   "reason": [
+    "Potential sale of controlling stake by Blackstone implies a significant ownership change.",
+    "Such deals often trigger premium valuations or open offers, creating upside potential."
+   ],
+   "risks": [
+    "Deal may not materialize or could face regulatory hurdles.",
+    "Market may already be pricing in the rumor, leading to a 'sell the news' event."
+   ],
+   "plain": "A major investor is reportedly considering selling its entire controlling share in the company.",
+   "why": "A change in ownership can significantly alter the company's future strategy and stock value.",
+   "check": "Look for an official press release from the company confirming or denying the report.",
+   "original": "BLACKSTONE WEIGHING INTEREST TO SELL ENTIRE CONTROLLING STAKE IN MPHASIS - OPEN OFFER WILL GET TRIGGERED IF DEAL FRUCTIFIES: CNBC SOURCES",
+   "latency": 68.9,
+   "lane": "fast",
+   "quotes": {
+    "MPHASIS": {
+     "px": 2358.0,
+     "prev": 2380.0,
+     "move": -0.92,
+     "at": "2026-12-04T11:27:43+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "4d329426c610e28a",
    "time": "2026-12-04T11:25:31+05:30",
@@ -2649,38 +2696,6 @@
    "check": "Check how the rupee is trading against the dollar today.",
    "original": "The dollar has surged to a 21-month peak, fueled by aggressive tightening expectations from the US and heightened demand for safe-haven assets. Strong performance against the euro and sterling is pushing the yen toward a four-month low. Recent data, including low jobless claims and robust manufactur",
    "latency": 1027.0,
-   "lane": "fast"
-  },
-  {
-   "id": "d0a53647cac19c00",
-   "time": "2026-12-04T07:36:28+05:30",
-   "headline": "Gold little changed ahead of US payrolls data",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-little-changed-ahead-of-us-payrolls-data/articleshow/136437703.cms",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Metals"
-   ],
-   "impact": 10,
-   "confidence": 50,
-   "category": "commodity",
-   "action": "Monitor global safe-haven flows for potential spillover into domestic metal stocks.",
-   "reason": [
-    "Gold price stabilization is a macro signal, not a direct corporate event.",
-    "No specific Indian listed company is named or directly impacted."
-   ],
-   "risks": [
-    "Sudden reversal in crypto prices could alter safe-haven demand."
-   ],
-   "plain": "Gold prices stayed steady as investors waited for US job reports.",
-   "why": "This is a general market trend that does not directly change the value of any specific Indian company.",
-   "check": "Look at how gold prices move after the US job report is released.",
-   "original": "Gold prices have stabilized following a significant increase, fueled by safe-haven demand amidst a sharp drop in cryptocurrency values. Investors are watchfully anticipating the forthcoming US nonfarm payrolls report, which may provide insights into future monetary policies. The fall in new unemploy",
-   "latency": 1556.4,
    "lane": "fast"
   }
  ]
