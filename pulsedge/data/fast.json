@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T16:10:53+05:30",
+ "updated": "2026-12-04T16:13:48+05:30",
  "items": [
+  {
+   "id": "f82f9926246e22e1",
+   "time": "2026-12-04T16:10:35+05:30",
+   "headline": "Gold, silver rates today 4 Dec 2026: MCX gold falls ₹3500, silver crashes ₹9500 ahead of US Fed meeting; key levels",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/commodities/gold-silver-rates-today-4-dec-2026-mcx-gold-falls-rs-3500-silver-crashes-rs-9000-ahead-of-us-fed-meeting-key-levels-11796376553816.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "MCX",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "MCX gold rate today in India is around ₹1,26,250 per 10 gm, down by more than ₹3,500 from the previous close of ₹1,29,813/10 gm",
+   "latency": 193.3,
+   "lane": "fast"
+  },
   {
    "id": "b8a9326a620b50e6",
    "time": "2026-12-04T16:06:39+05:30",
@@ -2438,31 +2470,6 @@
    "check": "",
    "original": "CAPITAL SMALL FINANCE BANK LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
    "latency": 74.8,
-   "lane": "fast"
-  },
-  {
-   "id": "d693dd0ec69f7697",
-   "time": "2026-12-04T13:11:42+05:30",
-   "headline": "Delaplex Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_22896_WebXMLFile_20261204_131140883.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "regulatory",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "The company announced the date for an analyst/investor meeting.",
-   "why": "It’s a routine notice that doesn’t affect the share price.",
-   "check": "",
-   "original": "DELAPLEX LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
-   "latency": 200.5,
    "lane": "fast"
   }
  ]
