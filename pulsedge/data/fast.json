@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T10:29:02+05:30",
+ "updated": "2026-12-04T10:30:08+05:30",
  "items": [
+  {
+   "id": "ee32fb3c5a6b9bbc",
+   "time": "2026-12-04T10:27:36+05:30",
+   "headline": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
+   "section": "global",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "US Equities"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Market Sentiment",
+   "action": "Monitor global risk sentiment for potential spillover into Indian markets.",
+   "reason": [
+    "News is specific to US options positioning.",
+    "No direct impact on listed Indian stocks."
+   ],
+   "risks": [
+    "Global market volatility could indirectly affect Indian FII flows."
+   ],
+   "plain": "Traders in the US are betting on a big stock market rise at the end of the year.",
+   "why": "This news is about American markets and does not directly change the value of Indian companies.",
+   "check": "",
+   "original": "Options traders are piling into bullish bets on U.S. equities, positioning for a year-end rally as underinvested hedge funds may scramble to catch up.",
+   "latency": 152.0,
+   "lane": "fast"
+  },
   {
    "id": "e68858129a2446d6",
    "time": "2026-12-04T10:27:13+05:30",
@@ -2539,33 +2571,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "The incorporated entity belongs to the financial services industry, under the division 'activities auxiliary to financial service activities' and will operate as a mineral exchange, IEX informed the BSE.",
    "latency": 805.4,
-   "lane": "fast"
-  },
-  {
-   "id": "42ec8ef3f2bccceb",
-   "time": "2026-12-03T19:21:42+05:30",
-   "headline": "Morgan Stanley raises NSE target price by 20% to Rs 2,785; raises FY27-FY29 EPS estimates",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/morgan-stanley-raises-nse-target-price-by-20-to-rs-2785-raises-fy27-fy29-eps-estimates/articleshow/136421834.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Morgan Stanley has raised its FY27-FY29 earnings per share (EPS) estimates for the National Stock Exchange (NSE) by 7-10 per cent and increased its price target by 20 per cent to Rs 2,785, citing a faster-than-expected recovery in trading activity following the second-quarter slowdown and an improve",
-   "latency": 903.4,
    "lane": "fast"
   }
  ]
