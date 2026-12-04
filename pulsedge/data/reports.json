@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-04T21:00+05:30",
+ "updated": "2026-12-04T21:30+05:30",
  "nifty50": {
   "updated": "2026-12-02",
   "symbols": [
@@ -554,6 +554,22 @@
    "updated": "2026-12-03T17:31+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "MCX": {
+   "summary": "MCX is seeing high volatility in gold and silver prices as traders react to upcoming US economic data and Federal Reserve decisions. This activity has caused sharp daily swings in commodity values on the exchange.",
+   "why": "Higher trading activity in precious metals can increase the number of transactions processed by the exchange, which may impact its revenue.",
+   "upside": "Strong trading volumes in gold and silver could boost the exchange's transaction fees.",
+   "downside": "Rapid price swings can lead to higher margin calls for traders, potentially reducing overall market participation.",
+   "watch": [
+    "The outcome of the US Federal Reserve meeting",
+    "US jobs report data",
+    "Daily price movements in gold and silver on MCX"
+   ],
+   "about": "",
+   "basis": "d514d0bedd93",
+   "items": 6,
+   "updated": "2026-12-04T21:30+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "HEGAM": {
    "summary": "HEG Advanced Materials saw its share price jump about 25% in a week after a subsidiary announced a partnership to supply electric‑vehicle batteries.",
    "why": "The rally shows how new EV‑related deals can quickly affect the stock, which matters to current shareholders.",
@@ -569,22 +585,6 @@
    "items": 1,
    "updated": "2026-12-04T12:45+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "MCX": {
-   "summary": "Gold and silver prices on the MCX have swung sharply in the last few days, falling significantly after rising ahead of US economic data. These moves are happening right before a US Federal Reserve meeting, which is causing high volatility in commodity markets.",
-   "why": "For someone who owns MCX shares, these price swings matter because they directly affect how much trading activity happens on the exchange. Higher trading volumes can lead to more revenue for the company.",
-   "upside": "Increased trading activity in precious metals could boost transaction volumes and revenue for the exchange platform.",
-   "downside": "Volatile commodity swings can lead to higher margin calls for traders, and price gains driven by external global data can reverse quickly after the Fed decision.",
-   "watch": [
-    "The outcome of the US Federal Reserve meeting.",
-    "US jobs and payroll data releases.",
-    "Changes in the strength of the US dollar."
-   ],
-   "about": "Multi Commodity Exchange of India Ltd. is a financial services company that operates a platform for trading commodities like gold and silver.",
-   "basis": "62d2ff34d946",
-   "items": 5,
-   "updated": "2026-12-04T16:30+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "BHARTIARTL": {
    "summary": "PulsEdge flagged that a well‑known global market strategist, Chris Wood, removed Bharti Airtel from his India portfolio and replaced it with a financial services platform. The company also appeared in a recent NSE watch notice, which can stir short‑term market attention.",
@@ -759,22 +759,6 @@
    "updated": "2026-12-04T13:02+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "URBANCO": {
-   "summary": "The Indian government has approved urban infrastructure projects worth over Rs 6,100 crore across six states. PulsEdge notes these projects can increase work for urban infrastructure companies like Urban Company Ltd. (URBANCO).",
-   "why": "This matters to shareholders because new infrastructure projects can bring in more work for the company, though success depends on smooth execution.",
-   "upside": "The large volume of newly approved government projects could lead to an increase in business opportunities for the company.",
-   "downside": "Project delays or cost overruns could negatively impact the expected benefits from these infrastructure initiatives.",
-   "watch": [
-    "Updates on the execution of the newly approved government projects",
-    "Any news regarding project delays or cost overruns",
-    "Further government announcements concerning urban infrastructure spending"
-   ],
-   "about": "",
-   "basis": "832ea51dc3b0",
-   "items": 3,
-   "updated": "2026-12-04T18:02+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "CUMMINSIND": {
    "summary": "Cummins India Ltd. has filed an announcement with the Exchange about actions taken or orders passed.",
    "why": "Shareholders should note this because such announcements can influence the company’s operations or financial position.",
@@ -790,6 +774,22 @@
    "items": 3,
    "updated": "2026-12-04T16:02+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "URBANCO": {
+   "summary": "Urban Company has no specific corporate news today; PulsEdge flagged two RBI regulatory updates that could influence the broader market environment.",
+   "why": "Shareholders watch regulatory signals because they can affect consumer spending and financing conditions for the services sector.",
+   "upside": "A stable banking environment from the RBI actions could support consumer demand for Urban Company's services.",
+   "downside": "Tighter credit or regulatory constraints could dampen consumer spending, hurting the company's growth.",
+   "watch": [
+    "RBI directions under Section 35A and Section 56 affecting Nirmal Urban Cooperative Bank",
+    "RBI Forward Looking Survey results",
+    "Any sector‑specific regulatory changes impacting consumer services"
+   ],
+   "about": "Urban Company operates an online platform that connects customers with professionals for home and personal services.",
+   "basis": "ec91b3453147",
+   "items": 2,
+   "updated": "2026-12-04T21:30+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "INOXINDIA": {
    "summary": "INOX India signed a ₹500 crore investment MoU with the Gujarat government. This agreement focuses on expanding space-sector technology and advanced cryogenic manufacturing, while targeting 1,200 jobs.",
@@ -1374,22 +1374,6 @@
    ],
    "about": "Nestle India Ltd. is one of India's 50 largest listed companies operating in the Fast Moving Consumer Goods sector.",
    "basis": "d082e88228bf",
-   "items": 2,
-   "updated": "2026-12-04T18:02+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "INDIANB": {
-   "summary": "Indian Bank recently announced a change in its repo benchmark rate. The bank also received a fresh rating for its proposed additional AT1 perpetual bonds.",
-   "why": "Changes in interest rates can affect a bank's borrowing costs and profitability. Bond ratings are important because they can influence the cost of raising funds.",
-   "upside": "A positive bond rating could potentially help lower the bank's funding costs.",
-   "downside": "A higher repo rate might increase borrowing costs, and the bond rating could be downgraded later.",
-   "watch": [
-    "Future updates on the repo benchmark rate",
-    "Any changes to the bank's bond ratings",
-    "Overall movement in the Financials sector"
-   ],
-   "about": "Indian Bank is a financial services company included in the Nifty 500 index of India's largest listed companies.",
-   "basis": "115a1655c34d",
    "items": 2,
    "updated": "2026-12-04T18:02+05:30",
    "model": "gemini-flash-lite-latest"
