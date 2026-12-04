@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T16:40:50+05:30",
+ "updated": "2026-12-04T16:41:51+05:30",
  "items": [
   {
    "id": "837351b57f611509",
@@ -30,6 +30,35 @@
    "check": "",
    "original": "Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
    "latency": 60.8,
+   "lane": "fast"
+  },
+  {
+   "id": "d780130d7a54aa2f",
+   "time": "2026-12-04T16:39:13+05:30",
+   "headline": "Motilal Oswal Finvest",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/content/debt/WDM/MOFL_04122026163629_Intimation_of_Repayment.pdf",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Financials"
+   ],
+   "impact": 0,
+   "confidence": 90,
+   "category": "Corporate Action",
+   "action": "",
+   "reason": [
+    "Routine regulatory compliance regarding debt redemption."
+   ],
+   "risks": [],
+   "plain": "A company confirmed it has paid interest and returned money to its lenders.",
+   "why": "This is a routine administrative update that does not affect regular share prices or business operations.",
+   "check": "",
+   "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
+   "latency": 158.6,
    "lane": "fast"
   },
   {
@@ -2356,53 +2385,6 @@
    "original": "Tilaknagar Industries Limited has informed the Exchange about Schedule of meet on December 9, 2026. |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
    "latency": 103.5,
    "lane": "fast"
-  },
-  {
-   "id": "43f2412434c432e9",
-   "time": "2026-12-04T14:23:54+05:30",
-   "headline": "TATA MOTORS: NOVEMBER UK LR TOTAL SALES 3888 UNITS VS 4598 UNITS (YOY)",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10728",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "TMCV",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Automobile"
-   ],
-   "impact": 50,
-   "confidence": 75,
-   "category": "Sales Data",
-   "action": "Watch how the broader auto sector reacts to international sales slowdowns.",
-   "reason": [
-    "Jaguar Land Rover sales in the UK declined year-on-year for November.",
-    "Softer international sales can weigh on overall revenue expectations for the parent company."
-   ],
-   "risks": [
-    "UK sales represent a fraction of global volume.",
-    "Monthly numbers can be volatile due to supply chain issues."
-   ],
-   "plain": "Tata Motors reported a drop in November sales for its UK luxury brand compared to last year.",
-   "why": "Lower sales in key international markets can reduce overall earnings for the automotive giant, affecting investor sentiment.",
-   "check": "Look at upcoming total global sales figures to see if other regions offset the UK decline.",
-   "original": "TATA MOTORS: NOVEMBER UK LR TOTAL SALES 3888 UNITS VS 4598 UNITS (YOY)",
-   "latency": 77.8,
-   "lane": "fast",
-   "quotes": {
-    "TMCV": {
-     "px": 422.5,
-     "prev": 412.95,
-     "move": 2.31,
-     "at": "2026-12-04T14:25:11+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
