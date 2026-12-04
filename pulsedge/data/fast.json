@@ -1,7 +1,35 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T11:10:13+05:30",
+ "updated": "2026-12-04T11:11:20+05:30",
  "items": [
+  {
+   "id": "d146c13c6cca01e8",
+   "time": "2026-12-04T11:10:26+05:30",
+   "headline": "PVP Ventures Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/Pvpchennai_31102026142214_Clarification_to_NSE.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "regulatory",
+   "action": "No specific action required for this routine regulatory clarification.",
+   "reason": [
+    "Routine SEBI listing obligation clarification.",
+    "No specific financial impact indicated."
+   ],
+   "risks": [],
+   "plain": "The stock exchange asked the company to explain a rule about reporting its financial results.",
+   "why": "This is a standard paperwork request and does not change the company's business or value.",
+   "check": "",
+   "original": "The Exchange had sought clarification from PVP Ventures Limited for the quarter ended 31-Dec-2025 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following: The response of the Co",
+   "latency": 54.4,
+   "lane": "fast"
+  },
   {
    "id": "d294fc98765919d2",
    "time": "2026-12-04T11:10:09+05:30",
@@ -33,6 +61,43 @@
    "check": "",
    "original": "SPOT SILVER EXTENDS LOSSES, LAST DOWN NEARLY 5% AT $43.60/OZ",
    "latency": 4.3,
+   "lane": "fast"
+  },
+  {
+   "id": "713ca4a3fa4ca35d",
+   "time": "2026-12-04T11:08:42+05:30",
+   "headline": "Godfrey Phillips India Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/PANKAJCHAWLA_04122026110832_Intimation_to_Stock_Exchange.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "GODFRYPHLP",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "FMCG"
+   ],
+   "impact": 5,
+   "confidence": 50,
+   "category": "corporate",
+   "action": "Monitor for any specific details in the publication that might affect sentiment.",
+   "reason": [
+    "Newspaper publication copy is often routine marketing or general info.",
+    "No specific financial data or material event mentioned."
+   ],
+   "risks": [
+    "Publication could contain negative news not detailed in headline."
+   ],
+   "plain": "The company shared a copy of an article published in a newspaper.",
+   "why": "Sharing a newspaper article is usually just for record-keeping and doesn't change the business.",
+   "check": "Read the actual newspaper article to see if it contains any new business news.",
+   "original": "Godfrey Phillips India Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
+   "latency": 158.4,
    "lane": "fast"
   },
   {
@@ -2619,62 +2684,6 @@
    "why": "Higher interest rates make loans more expensive, which can slow down business growth and spending.",
    "check": "Check how bank and real estate stocks are trading in the first hour.",
    "original": "Stock Market Live Updates: Sensex rises 200 points, Nifty below 25,650; RBI raises repo rate by 50 bps",
-   "lane": "fast"
-  },
-  {
-   "id": "8d04b30019ec1d65",
-   "time": "2026-12-04T07:18:23+05:30",
-   "headline": "Stock Market Live Updates: Sensex rises 100 pts ahead of RBI MPC decision, Nifty below 25,650; IT stocks rally",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-tvs-motor-share-price-04-december-2026/liveblog/136437667.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [],
-   "sectors": [
-    "IT",
-    "General"
-   ],
-   "impact": 15,
-   "confidence": 20,
-   "category": "Market Round-up",
-   "action": "No specific trade signal; general market sentiment is positive.",
-   "reason": [
-    "General market movement with no specific company news.",
-    "IT sector rally is broad-based, not company-specific."
-   ],
-   "risks": [
-    "Market could reverse if RBI decision is hawkish."
-   ],
-   "plain": "The main stock market index went up slightly, with technology stocks performing well.",
-   "why": "This is a general market update and does not provide specific information about any single company.",
-   "check": "Look at the performance of your specific holdings relative to the overall market.",
-   "original": "Stock Market Live Updates: Sensex rises 100 pts ahead of RBI MPC decision, Nifty below 25,650; IT stocks rally",
-   "lane": "fast"
-  },
-  {
-   "id": "26464b839902aca0",
-   "time": "2026-12-04T07:18:23+05:30",
-   "headline": "Stock Market Live Updates: Sensex rises 50 pts ahead of RBI MPC decision, Nifty below 25,650; IT stocks rally",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-tvs-motor-share-price-04-december-2026/liveblog/136437667.cms",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "macro",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "India’s main stock index rose slightly before the RBI’s policy meeting, while IT stocks gained.",
-   "why": "Overall market moves affect all stocks, but without a specific company there’s no direct actionable impact.",
-   "check": "",
-   "original": "Stock Market Live Updates: Sensex rises 50 pts ahead of RBI MPC decision, Nifty below 25,650; IT stocks rally",
    "lane": "fast"
   }
  ]
