@@ -1,7 +1,42 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T10:04:35+05:30",
+ "updated": "2026-12-04T10:08:11+05:30",
  "items": [
+  {
+   "id": "eda070f91b6b7d72",
+   "time": "2026-12-04T10:04:26+05:30",
+   "headline": "RBI MPC meeting rate hike decision today: Bad news for loan borrowers; 50 bps announced by Guv Sanjay Malhotra in speech",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-rbi-raises-repo-rate-by-50-bps-to-6-second-straight-hike-announced-by-governor-sanjay-malhotra-11796355957851.html",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "positional",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Banks",
+    "NBFCs",
+    "Real Estate"
+   ],
+   "impact": 60,
+   "confidence": 85,
+   "category": "monetary_policy",
+   "action": "Monitor sectoral rotation as higher rates typically pressure debt-heavy sectors.",
+   "reason": [
+    "50 bps hike increases borrowing costs for consumers and businesses.",
+    "Second consecutive hike signals a tightening monetary stance."
+   ],
+   "risks": [
+    "Market may have already priced in the hike, leading to a 'sell the fact' reaction.",
+    "Inflation data could still surprise, affecting future rate expectations."
+   ],
+   "plain": "The central bank raised interest rates by 0.50 percent, making loans more expensive.",
+   "why": "Higher rates usually hurt companies that borrow a lot of money, like banks and real estate firms.",
+   "check": "Look at how bank and real estate stocks reacted in the first hour of trading.",
+   "original": "The RBI raised its benchmark repo rate by 50 basis points to 6%, marking its second consecutive hike. The decision followed a three-day Monetary Policy Committee meeting and comes after the central bank shifted to calibrated tightening in its previous policy.",
+   "latency": 225.9,
+   "lane": "fast"
+  },
   {
    "id": "a3f366d2eb4e4d7a",
    "time": "2026-12-04T10:03:14+05:30",
@@ -1262,6 +1297,33 @@
    "lane": "fast"
   },
   {
+   "id": "b2b1a2885ef3fc6f",
+   "time": "2026-12-04T06:45:37+05:30",
+   "headline": "RBI MPC Meeting LIVE: Governor Sanjay Malhotra hikes repo rate by 50 bps to 6%",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-live-hike-decision-today-at-10-am-watch-governors-speech-amid-expectations-all-eyes-on-impact-11796317742044.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 100,
+   "category": "duplicate_wire",
+   "action": "No specific action required as this is a duplicate of the decision announcement.",
+   "reason": [
+    "This is a live blog header for the same event described in the previous headline.",
+    "No new information beyond the rate hike decision."
+   ],
+   "risks": [],
+   "plain": "This is a live update about the same interest rate decision mentioned earlier.",
+   "why": "It does not add new information, so it is safe to skip for trading decisions.",
+   "check": "",
+   "original": "RBI MPC Meeting LIVE: Governor Sanjay Malhotra is expected to announce the monetary policy decision today, December 4, at 10 am IST. The announcement will include the decision on the benchmark repo rate, the monetary policy stance and the RBI's assessment of inflation and economic growth.",
+   "lane": "fast"
+  },
+  {
    "id": "b29738e6b45eff5d",
    "time": "2026-12-04T06:45:37+05:30",
    "headline": "RBI MPC Meeting LIVE: Hike decision today at 10 AM; Watch Governor's speech - amid expectations, all eyes on impact",
@@ -2423,64 +2485,6 @@
    "why": "This is a routine administrative ruling that does not impact public shareholders or stock prices.",
    "check": "",
    "original": "Exemption Order in the matter of Kirloskar Industries Limited",
-   "latency": 5.8,
-   "lane": "fast"
-  },
-  {
-   "id": "70753a9380896e39",
-   "time": "2026-12-03T18:00:14+05:30",
-   "headline": "Exemption Order in the matter of Kirloskar Pneumatic Company Limited",
-   "source": "SEBI",
-   "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kpcl.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Regulatory"
-   ],
-   "impact": 0,
-   "confidence": 90,
-   "category": "Regulatory",
-   "action": "",
-   "reason": [
-    "Routine regulatory exemption order with no direct price-sensitive impact."
-   ],
-   "risks": [],
-   "plain": "The regulator passed an administrative exemption order for a specific company.",
-   "why": "It carries no new information affecting the broader market or investor holdings.",
-   "check": "",
-   "original": "Exemption Order in the matter of Kirloskar Pneumatic Company Limited",
-   "latency": 5.8,
-   "lane": "fast"
-  },
-  {
-   "id": "304b17b39a0d909e",
-   "time": "2026-12-03T18:00:14+05:30",
-   "headline": "Exemption Order in the matter of Kirloskar Ferrous Industries Limited",
-   "source": "SEBI",
-   "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kfil.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Regulatory"
-   ],
-   "impact": 0,
-   "confidence": 90,
-   "category": "Regulatory",
-   "action": "",
-   "reason": [
-    "Administrative exemption order with no direct market impact."
-   ],
-   "risks": [],
-   "plain": "A regulatory exemption order was issued for a specific corporate entity.",
-   "why": "It holds no consequence for retail investors or general market participants.",
-   "check": "",
-   "original": "Exemption Order in the matter of Kirloskar Ferrous Industries Limited",
    "latency": 5.8,
    "lane": "fast"
   }
