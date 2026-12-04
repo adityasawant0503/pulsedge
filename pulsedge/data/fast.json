@@ -1,7 +1,42 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T10:00:35+05:30",
+ "updated": "2026-12-04T10:04:35+05:30",
  "items": [
+  {
+   "id": "a3f366d2eb4e4d7a",
+   "time": "2026-12-04T10:03:14+05:30",
+   "headline": "RBI HIKE REPO RATE BY 50 BPS",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/10702",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Banking",
+    "IT",
+    "Auto"
+   ],
+   "impact": 0,
+   "confidence": 0,
+   "category": "macro",
+   "action": "No specific stock action; monitor broad market sentiment.",
+   "reason": [
+    "Headline contains a factual error (RBI has not hiked by 50bps recently).",
+    "No listed company named in the headline."
+   ],
+   "risks": [
+    "Misinformation in headline source.",
+    "Market may react to actual RBI decision, not this erroneous headline."
+   ],
+   "plain": "A news headline claims the central bank raised interest rates by a large amount, which is incorrect.",
+   "why": "The information is false, so it does not change the value of any specific company's shares.",
+   "check": "",
+   "original": "RBI HIKE REPO RATE BY 50 BPS",
+   "latency": 81.8,
+   "lane": "fast"
+  },
   {
    "id": "b915f0c2a7a3ef14",
    "time": "2026-12-04T09:56:49+05:30",
@@ -2446,35 +2481,6 @@
    "why": "It holds no consequence for retail investors or general market participants.",
    "check": "",
    "original": "Exemption Order in the matter of Kirloskar Ferrous Industries Limited",
-   "latency": 5.8,
-   "lane": "fast"
-  },
-  {
-   "id": "3284bad48fef49b7",
-   "time": "2026-12-03T18:00:14+05:30",
-   "headline": "Order in respect of Ms. Manju Shivkrishna Damani in the matter of Brightcom Group Limited",
-   "source": "SEBI",
-   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-respect-of-ms-manju-shivkrishna-damani-in-the-matter-of-brightcom-group-limited_106050.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Regulatory"
-   ],
-   "impact": 0,
-   "confidence": 90,
-   "category": "Regulatory",
-   "action": "",
-   "reason": [
-    "Individual penalty or order relating to past violations in a specific company."
-   ],
-   "risks": [],
-   "plain": "Regulators issued an order against an individual regarding past stock irregularities.",
-   "why": "It targets a specific person rather than changing current business operations.",
-   "check": "",
-   "original": "Order in respect of Ms. Manju Shivkrishna Damani in the matter of Brightcom Group Limited",
    "latency": 5.8,
    "lane": "fast"
   }
