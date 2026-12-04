@@ -1,7 +1,110 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T09:49:09+05:30",
+ "updated": "2026-12-04T09:57:30+05:30",
  "items": [
+  {
+   "id": "52f03b2e9c9e553f",
+   "time": "2026-12-04T09:56:27+05:30",
+   "headline": "LTM Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.com/corporate/LTI_04122026095557_StockExchangesigned.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "LTM",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Engineering"
+   ],
+   "impact": 10,
+   "confidence": 40,
+   "category": "Corporate Announcement",
+   "action": "Monitor for any unusual volume spikes, but expect limited price movement from this PR.",
+   "reason": [
+    "Inauguration of a customer experience center is a routine operational update.",
+    "No new financial data or strategic shift is disclosed."
+   ],
+   "risks": [
+    "Market may ignore the news entirely."
+   ],
+   "plain": "The company opened a new customer service center in Bengaluru.",
+   "why": "This is a normal business activity and does not change the company's financial outlook.",
+   "check": "Look at the stock's trading volume to see if traders are reacting.",
+   "original": "LTM Limited has informed the Exchange regarding a press release dated December 04, 2026, titled \"LTM Inaugurates Gemini Customer Experience Center in Bengaluru\". |SUBJECT: Press Release",
+   "latency": 64.0,
+   "lane": "fast"
+  },
+  {
+   "id": "4e82dec2bcdaa8fa",
+   "time": "2026-12-04T09:54:05+05:30",
+   "headline": "Rupee inches higher, forward premiums dip amid competing bets on RBI rate verdict",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-inches-higher-forward-premiums-dip-amid-competing-bets-on-rbi-rate-verdict/articleshow/136440120.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Banking",
+    "Currency"
+   ],
+   "impact": 20,
+   "confidence": 30,
+   "category": "Market Color",
+   "action": "Wait for the official RBI announcement before assessing sector impact.",
+   "reason": [
+    "Pre-decision market color with no new information.",
+    "BANKINDIA is a broad index, not a specific stock, and the news is general."
+   ],
+   "risks": [
+    "Volatility may increase around the actual announcement time."
+   ],
+   "plain": "The Indian currency moved slightly up before the central bank's interest rate decision.",
+   "why": "This is just pre-decision market noise and does not signal a specific change for any single company.",
+   "check": "Check the official RBI press release for the final decision.",
+   "original": "The rupee has experienced a rise while forward premiums have decreased ahead of the Reserve Bank of India's decision. Traders are anticipating potential interest rate increases of either 25 or 50 basis points. Economists are divided on the appropriate size of the hike, with some favoring a more aggr",
+   "latency": 206.0,
+   "lane": "fast"
+  },
+  {
+   "id": "270c22c9241e1188",
+   "time": "2026-12-04T09:49:17+05:30",
+   "headline": "India bonds slip as market braces for pivotal RBI verdict",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-market-braces-for-pivotal-rbi-verdict/articleshow/136440011.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Banking",
+    "Bonds"
+   ],
+   "impact": 20,
+   "confidence": 30,
+   "category": "Market Color",
+   "action": "No specific action required for individual stocks based on this pre-decision bond move.",
+   "reason": [
+    "Bond market reaction to anticipated RBI decision is routine.",
+    "No specific company impact is identified."
+   ],
+   "risks": [
+    "Interest rate changes can affect borrowing costs for all sectors."
+   ],
+   "plain": "Government bond prices fell slightly as investors waited for the central bank's rate decision.",
+   "why": "This is a general market reaction to an upcoming event, not news about a specific business.",
+   "check": "Review the RBI's statement on interest rates after the meeting.",
+   "original": "Indian government bonds dropped in anticipation of the Reserve Bank of India's upcoming interest rate decision, with investors split on whether an increase will be 25 or 50 basis points. The revelation that retail inflation has exceeded the RBI's acceptable limits adds pressure on policymakers to ad",
+   "latency": 494.0,
+   "lane": "fast"
+  },
   {
    "id": "df21c75512a52783",
    "time": "2026-12-04T09:48:06+05:30",
@@ -820,6 +923,38 @@
    "check": "",
    "original": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
    "latency": 2517.5,
+   "lane": "fast"
+  },
+  {
+   "id": "8d04b30019ec1d65",
+   "time": "2026-12-04T07:18:23+05:30",
+   "headline": "Stock Market Live Updates: Sensex rises 100 pts ahead of RBI MPC decision, Nifty below 25,650; IT stocks rally",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-tvs-motor-share-price-04-december-2026/liveblog/136437667.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "IT",
+    "General"
+   ],
+   "impact": 15,
+   "confidence": 20,
+   "category": "Market Round-up",
+   "action": "No specific trade signal; general market sentiment is positive.",
+   "reason": [
+    "General market movement with no specific company news.",
+    "IT sector rally is broad-based, not company-specific."
+   ],
+   "risks": [
+    "Market could reverse if RBI decision is hawkish."
+   ],
+   "plain": "The main stock market index went up slightly, with technology stocks performing well.",
+   "why": "This is a general market update and does not provide specific information about any single company.",
+   "check": "Look at the performance of your specific holdings relative to the overall market.",
+   "original": "Stock Market Live Updates: Sensex rises 100 pts ahead of RBI MPC decision, Nifty below 25,650; IT stocks rally",
    "lane": "fast"
   },
   {
@@ -2339,122 +2474,6 @@
    "why": "Exemption orders mostly deal with procedural approvals rather than sudden business shifts.",
    "check": "",
    "original": "Exemption Order in the matter of Kirloskar Oil Engines Limited",
-   "latency": 5.8,
-   "lane": "fast"
-  },
-  {
-   "id": "2164a4707b7946c0",
-   "time": "2026-12-03T18:00:14+05:30",
-   "headline": "General Remittance Order dated December 03, 2026 against Jalaj Agrawal (PAN: AUDPA0226H) in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited under RC No. 9304 of 2026",
-   "source": "SEBI",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-jalaj-agrawal-pan-audpa0226h-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-rc-no-93-_106046.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Regulatory"
-   ],
-   "impact": 0,
-   "confidence": 95,
-   "category": "Enforcement",
-   "action": "",
-   "reason": [
-    "Recovery certificate and remittance order against an individual for past manipulation."
-   ],
-   "risks": [],
-   "plain": "Authorities issued a recovery order against an individual for social media manipulation.",
-   "why": "This is a punitive enforcement action against a person, not a business update.",
-   "check": "",
-   "original": "General Remittance Order dated December 03, 2026 against Jalaj Agrawal (PAN: AUDPA0226H) in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited under RC No. 9304 of 2026",
-   "latency": 5.8,
-   "lane": "fast"
-  },
-  {
-   "id": "227c58b0d542f33b",
-   "time": "2026-12-03T18:00:14+05:30",
-   "headline": "General Remittance Order dated December 03, 2026 against Manish Mishra (PAN: AMPPM6823L) and Aahuti Rasik Mistry (PAN: AMPPM6823L) jointly and severally in the matter of Sadhna Broadcast Limited under RC No. 9300 of 2026",
-   "source": "SEBI",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Regulatory"
-   ],
-   "impact": 0,
-   "confidence": 95,
-   "category": "Enforcement",
-   "action": "",
-   "reason": [
-    "Recovery certificate issued against individuals for past actions."
-   ],
-   "risks": [],
-   "plain": "A recovery order was issued against specific individuals regarding past market violations.",
-   "why": "It concerns legal recovery from specific people rather than company performance.",
-   "check": "",
-   "original": "General Remittance Order dated December 03, 2026 against Manish Mishra (PAN: AMPPM6823L) and Aahuti Rasik Mistry (PAN: AMPPM6823L) jointly and severally in the matter of Sadhna Broadcast Limited under RC No. 9300 of 2026",
-   "latency": 5.8,
-   "lane": "fast"
-  },
-  {
-   "id": "7754c9de65ffd062",
-   "time": "2026-12-03T18:00:14+05:30",
-   "headline": "Settlement Order in the matter of irregularities in the IPO of V-Marc India Limited",
-   "source": "SEBI",
-   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-irregularities-in-the-ipo-of-v-marc-india-limited_106043.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Regulatory"
-   ],
-   "impact": 0,
-   "confidence": 90,
-   "category": "Regulatory",
-   "action": "",
-   "reason": [
-    "Settlement order regarding historical IPO irregularities."
-   ],
-   "risks": [],
-   "plain": "A settlement order was finalized regarding past procedural issues in a company's public offering.",
-   "why": "Settlements resolve historical matters without direct operational impact on current trading.",
-   "check": "",
-   "original": "Settlement Order in the matter of irregularities in the IPO of V-Marc India Limited",
-   "latency": 5.8,
-   "lane": "fast"
-  },
-  {
-   "id": "3a45aec9b47f7ea0",
-   "time": "2026-12-03T18:00:14+05:30",
-   "headline": "Review of Framework related to exit offer in case of change in sponsor for REITs​",
-   "source": "SEBI",
-   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Regulatory"
-   ],
-   "impact": 10,
-   "confidence": 85,
-   "category": "Policy",
-   "action": "",
-   "reason": [
-    "Broad policy review framework for REITs."
-   ],
-   "risks": [],
-   "plain": "Regulators reviewed the exit framework rules for real estate investment trusts.",
-   "why": "Policy updates affect industry structures over the long term rather than immediate stock prices.",
-   "check": "",
-   "original": "Review of Framework related to exit offer in case of change in sponsor for REITs​",
    "latency": 5.8,
    "lane": "fast"
   }
