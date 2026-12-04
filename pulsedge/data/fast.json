@@ -1,7 +1,54 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-04T09:45:38+05:30",
+ "updated": "2026-12-04T09:46:05+05:30",
  "items": [
+  {
+   "id": "b8ed2db9303fd3dc",
+   "time": "2026-12-04T09:45:33+05:30",
+   "headline": "MUTED COMMENTARY FROM LUPIN",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/10700",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "LUPIN",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Pharma"
+   ],
+   "impact": 65,
+   "confidence": 80,
+   "category": "Earnings Guidance",
+   "action": "Monitor if the stock holds support after the guidance update; avoid catching a falling knife until volume stabilizes.",
+   "reason": [
+    "Management expects revenue to shrink in both FY27 and FY28.",
+    "Profit margins are projected to be at the lower end of the expected range."
+   ],
+   "risks": [
+    "Further downward revisions in future quarters.",
+    "Sector-wide pressure if peers also report weak demand."
+   ],
+   "plain": "The company expects its sales to drop for the next two years and profits to be lower than hoped.",
+   "why": "This signals slower growth and tighter earnings, which usually makes investors less willing to pay high prices for the shares.",
+   "check": "Look at how the stock reacts in the first hour of trading to see if sellers are in control.",
+   "original": "FY27 VS FY26 TOPLINE TO DEGROW FY28 VS FY27 ALSO TOPLINE TO DEGROW EBITDA MARGIN SEEN AT LOWER END OF MARGIN GUIDANCE 24-25%",
+   "latency": 32.2,
+   "lane": "fast",
+   "quotes": {
+    "LUPIN": {
+     "px": 2125.1,
+     "prev": 2115.8,
+     "move": 0.44,
+     "at": "2026-12-04T09:46:05+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "d70a2a278a6d909f",
    "time": "2026-12-04T09:30:41+05:30",
@@ -2390,35 +2437,6 @@
    "why": "These are structural policy guidelines that do not require immediate investor action.",
    "check": "",
    "original": "Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs",
-   "latency": 5.8,
-   "lane": "fast"
-  },
-  {
-   "id": "092519b232337694",
-   "time": "2026-12-03T18:00:14+05:30",
-   "headline": "Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs)",
-   "source": "SEBI",
-   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/additional-measures-to-strengthen-business-continuity-plan-bcp-and-disaster-recovery-dr-of-market-infrastructure-institutions-miis-_83903.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Regulatory"
-   ],
-   "impact": 5,
-   "confidence": 90,
-   "category": "Policy",
-   "action": "",
-   "reason": [
-    "Infrastructure and institutional resilience guidelines."
-   ],
-   "risks": [],
-   "plain": "Authorities introduced stricter disaster recovery measures for market infrastructure institutions.",
-   "why": "These backend technological standards improve system stability rather than individual share prices.",
-   "check": "",
-   "original": "Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs)",
    "latency": 5.8,
    "lane": "fast"
   }
