@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PulsEdge Money Moves: the November receipt</title>
+<!-- Eight 1080x1350 Instagram carousel slides, told as a story in the PulsEdge look. Brand voice: descriptive explainer, no personal views, no buy/sell calls, no forecasts of our own. Smallest text 20px. FPI figures: NSDL fortnightly data via press, as of 5 Dec 2026. -->
+<style>
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:PlexMono;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:PlexMono;src:url(fonts/ibm-plex-mono-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Rupee;src:local("Inter Bold"),local("Inter-Bold"),local("Inter");unicode-range:U+20B9}
+@page{size:1080px 1350px;margin:0}
+:root{--bg:#09080e;--ink:#f6f5fb;--mute:#b9b5c8;--dim:#8c889b;--acc:#a58bff;--deep:#6c43f0;--green:#2ee6a0;--red:#ff4d5e;--amber:#ffc24d;--line:rgba(255,255,255,.12)}
+html,body{margin:0;background:var(--bg)}
+*{box-sizing:border-box}
+.s{width:1080px;height:1350px;padding:62px 80px 54px;background:var(--bg);color:var(--ink);font-family:Rupee,Plex,sans-serif;display:flex;flex-direction:column;position:relative;overflow:hidden;break-after:page;-webkit-font-smoothing:antialiased}
+.s>*{position:relative;z-index:1}
+.s>.bgl{position:absolute;inset:0;z-index:0}
+.grid{position:absolute;inset:0;z-index:0;opacity:.22;background:linear-gradient(#ffffff10 1px,transparent 1px) 0 0/90px 90px,linear-gradient(90deg,#ffffff10 1px,transparent 1px) 0 0/90px 90px;-webkit-mask-image:radial-gradient(80% 60% at 50% 45%,#000 30%,transparent 85%)}
+.top{display:flex;justify-content:space-between;align-items:center;font:600 22px/1 PlexMono,monospace;letter-spacing:.18em}
+.top .b{display:flex;align-items:center;gap:14px}
+.top .b i{width:16px;height:16px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 6px #a58bff33,0 0 22px var(--acc)}
+.top .b span{color:var(--mute);letter-spacing:.14em}
+.top .pg{color:var(--dim);letter-spacing:.08em}
+.tag{align-self:flex-start;margin-top:40px;display:inline-flex;align-items:center;gap:12px;font:600 22px/1 PlexMono,monospace;letter-spacing:.12em;padding:12px 18px;border-radius:10px}
+.tag.g{background:var(--green);color:#03140d}.tag.r{background:var(--red);color:#2a0007}.tag.a{background:var(--amber);color:#2a1d00}.tag.p{background:var(--acc);color:#150c33}
+.h{margin:22px 0 0;font-weight:700;font-size:68px;line-height:1.04;letter-spacing:-.025em}
+.sub{margin:16px 0 0;font-size:30px;line-height:1.4;color:var(--mute);font-weight:500}
+.mid{flex:1 1 auto;display:flex;flex-direction:column;justify-content:center;padding:26px 0 18px}
+.card{background:rgba(255,255,255,.04);border:1.5px solid var(--line);border-radius:20px}
+.mono{font-family:Rupee,PlexMono,monospace}
+.lbl{font:600 20px/1.2 PlexMono,monospace;letter-spacing:.14em;color:var(--dim)}
+.big{font-weight:700;letter-spacing:-.035em;line-height:.95}
+.src{font-size:20px;line-height:1.42;color:var(--dim);margin:14px 0 18px}
+.foot{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-size:20px;color:var(--dim)}
+.foot b{color:var(--ink);font-weight:600}
+.g{color:var(--green)}.tag.r{background:var(--red);color:#2a0007}.r{color:var(--red)}.a{color:var(--amber)}.p{color:var(--acc)}
+.chip{display:inline-block;font:600 20px/1 PlexMono,monospace;letter-spacing:.04em;padding:8px 12px;border-radius:8px;white-space:nowrap}
+.chip.r{background:rgba(255,77,94,.14);color:#ff8a95;border:1px solid rgba(255,77,94,.45)}
+.chip.n{background:rgba(165,139,255,.14);color:#c9b8ff;border:1px solid rgba(165,139,255,.45)}
+.tv{display:grid;grid-template-columns:248px 156px 226px 1fr;align-items:center}
+.tv>div{padding:20px 0;border-bottom:1px solid var(--line)}
+.row3>div{display:grid;grid-template-columns:230px 1fr;align-items:center;gap:20px;padding:26px 30px}
+.step{display:flex;align-items:center;gap:24px}
+.step .n{width:52px;height:52px;flex:0 0 auto;border-radius:26px;border:2px solid var(--acc);display:flex;align-items:center;justify-content:center;font:600 20px/1 PlexMono,monospace;color:var(--acc);background:var(--bg)}
+.dl{display:grid;grid-template-columns:200px 1fr;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.dl .d{font:600 22px/1.2 PlexMono,monospace;letter-spacing:.06em;color:var(--green)}
+.dl .e{font-size:28px;font-weight:600}
+</style>
+</head>
+<body>
+<style>
+.rcpt{position:relative;margin:0 auto;width:720px;background:#f4f1ea;color:#16131c;border-radius:6px;padding:40px 46px 130px;font-family:PlexMono,monospace;box-shadow:0 40px 90px -20px #000,0 0 0 1px #ffffff22;transform:rotate(-1.6deg)}
+.rcpt:after{content:"";position:absolute;left:0;right:0;bottom:-18px;height:18px;background:linear-gradient(-45deg,transparent 12px,#f4f1ea 0) 0 0/24px 18px,linear-gradient(45deg,transparent 12px,#f4f1ea 0) 0 0/24px 18px}
+.rcpt .hd{text-align:center;font-weight:600;font-size:24px;letter-spacing:.16em}
+.rcpt .sm{text-align:center;font-size:20px;color:#5b5666;margin-top:8px;letter-spacing:.06em}
+.rcpt .dash{border-top:3px dashed #16131c55;margin:24px 0}
+.rcpt .ln{display:flex;justify-content:space-between;align-items:baseline;font-size:30px;font-weight:600;margin-top:14px}
+.rcpt .ln small{display:block;font-size:20px;font-weight:500;color:#5b5666;margin-top:4px}
+.rcpt .tot{display:flex;justify-content:space-between;align-items:baseline;font-size:38px;font-weight:600}
+.stamp{position:absolute;right:46px;bottom:34px;transform:rotate(-10deg);border:6px solid #0f9d6a;color:#0f9d6a;font:600 40px/1 PlexMono,monospace;letter-spacing:.12em;padding:12px 18px;border-radius:10px;opacity:.9}
+.chain3{display:flex;flex-direction:column;gap:18px}
+.chain3 .c{display:flex;align-items:center;gap:26px}
+.chain3 .c .ic{width:96px;height:96px;flex:0 0 auto;border-radius:24px;display:flex;align-items:center;justify-content:center;font:600 34px/1 PlexMono,monospace;border:2px solid var(--acc);color:var(--acc);background:rgba(108,67,240,.12)}
+.chain3 .c .t{font-size:33px;font-weight:700;line-height:1.22}
+.chain3 .c .t span{display:block;font-size:25px;font-weight:500;color:var(--mute);margin-top:6px}
+.chain3 .ar{margin-left:44px;color:var(--acc);font-size:34px;line-height:1}
+.pick{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.pick .n{font-size:28px;font-weight:700;min-width:0}
+.pick .n span{display:block;font-size:23px;font-weight:500;color:var(--mute);margin-top:4px}
+.pick .v{font:600 29px/1 PlexMono,monospace;color:var(--green);white-space:nowrap}
+</style>
+
+<!-- 1 · HOOK -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(55% 35% at 50% 38%,#2ee6a040,transparent 70%),radial-gradient(60% 40% at 85% 5%,#6c43f055,transparent 70%),linear-gradient(170deg,#0e0b1c 0%,#09080e 60%,#04110c 100%)"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· MONEY MOVES</span></div><div class="pg">01/08</div></div>
+  <div class="mid">
+    <div class="tag a" style="margin-top:0">? UNKNOWN BUYER · NOVEMBER 2026</div>
+    <h1 class="h" style="font-size:72px;margin-top:34px;color:var(--mute);font-weight:600">Someone spent</h1>
+    <div class="big g" style="margin-top:14px;font-size:200px;text-shadow:0 0 80px rgba(46,230,160,.4)">₹5,200 Cr</div>
+    <h1 class="h" style="font-size:72px;margin-top:20px">on Indian shares.<br><span class="a">Every day. For 30 days.</span></h1>
+    <p class="sub" style="font-size:34px;margin-top:26px">Who was it? And what did they buy?</p>
+    <div style="align-self:flex-start;margin-top:40px;display:inline-flex;align-items:center;gap:16px;background:var(--ink);color:var(--bg);font-weight:700;font-size:36px;border-radius:999px;padding:24px 40px;box-shadow:0 20px 60px -10px #2ee6a066">Swipe to find out <span style="font-size:34px">→</span></div>
+  </div>
+  <p class="src">Net buying, daily average: ₹1,56,489 Cr ÷ 30 days.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 2 · THE BUYER -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(60% 40% at 85% 10%,#6c43f055,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· MONEY MOVES</span></div><div class="pg">02/08</div></div>
+  <div class="tag p">MEET THE BUYER</div>
+  <h2 class="h">Foreign investors.</h2>
+  <p class="sub">Big funds from outside India: global pension funds, mutual funds and sovereign funds. Often called FIIs.</p>
+  <div class="mid">
+    <div class="lbl">WHAT THEY PUT INTO INDIAN SHARES IN NOVEMBER</div>
+    <div class="big g mono" style="font-size:120px;margin-top:16px">₹1.56 lakh Cr</div>
+    <div style="margin-top:40px">
+      <div style="display:flex;justify-content:space-between;font-size:27px;font-weight:700"><span>Nov 2026</span><span class="g mono">1,56,489 Cr</span></div>
+      <div style="margin-top:10px;height:56px;width:920px;border-radius:12px;background:linear-gradient(90deg,#2ee6a0,#1fbf85);box-shadow:0 0 40px #2ee6a044"></div>
+      <div style="margin-top:26px;display:flex;justify-content:space-between;font-size:27px;font-weight:700;width:920px"><span>Nov 2020 <span style="color:var(--dim);font-weight:500">· the old record</span></span><span class="mono" style="color:var(--mute)">60,358 Cr</span></div>
+      <div style="margin-top:10px;height:56px;width:355px;border-radius:12px;background:rgba(255,255,255,.25)"></div>
+    </div>
+    <div style="margin-top:36px;font-size:34px;font-weight:700">The biggest month ever. <span class="a">More than 2.5× the old record.</span></div>
+  </div>
+  <p class="src">Source: NSDL FPI data via press (NationPress, Hans India, Business Standard), as of 5 Dec 2026. Net equity investment.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 3 · THE RECEIPT -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(60% 45% at 50% 50%,#6c43f040,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· MONEY MOVES</span></div><div class="pg">03/08</div></div>
+  <div class="tag g">THE RECEIPT</div>
+  <h2 class="h">Here's what was in the cart.</h2>
+  <div class="mid">
+    <div class="rcpt">
+      <div class="hd">FOREIGN INVESTORS</div>
+      <div class="sm">INDIAN SHARES · 1–30 NOV 2026</div>
+      <div class="dash"></div>
+      <div class="ln"><div>Banks &amp; finance<small>1 sector</small></div><div>₹83,318 Cr</div></div>
+      <div class="ln"><div>Everything else<small>23 other sectors</small></div><div>₹73,171 Cr</div></div>
+      <div class="dash"></div>
+      <div class="tot"><div>TOTAL</div><div>₹1,56,489 Cr</div></div>
+      <div class="stamp">RECORD</div>
+    </div>
+    <div style="margin-top:56px;text-align:center;font-size:40px;font-weight:700;line-height:1.25">More than half the bill went to<br><span class="g">one aisle: banks and finance.</span></div>
+  </div>
+  <p class="src">Source: NSDL fortnightly sector data via press (1–15 and 16–30 Nov 2026). Everything else = total minus financial services.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 4 · WHY BANKS -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(60% 40% at 85% 15%,#6c43f052,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· MONEY MOVES</span></div><div class="pg">04/08</div></div>
+  <div class="tag p">WHY BANKS FIRST?</div>
+  <h2 class="h">Because it's the biggest shelf in the store.</h2>
+  <div class="mid">
+    <div class="chain3">
+      <div class="c"><div class="ic">01</div><div class="t">A global fund decides to "buy India"<span>It has billions to put to work, fast.</span></div></div>
+      <div class="ar">↓</div>
+      <div class="c"><div class="ic">02</div><div class="t">It needs big, easy-to-trade shares<span>Small companies can't absorb that much money.</span></div></div>
+      <div class="ar">↓</div>
+      <div class="c"><div class="ic" style="background:var(--acc);color:#150c33">03</div><div class="t">Banks and finance are the biggest slice of the Nifty 50<span>So that's where the money lands first.</span></div></div>
+    </div>
+  </div>
+  <p class="src">Financial services is the largest sector in the Nifty 50 by index weight (NSE).</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 5 · THE LIST CHANGED -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(60% 40% at 85% 10%,#ffc24d22,transparent 70%),radial-gradient(60% 40% at 10% 90%,#6c43f040,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· MONEY MOVES</span></div><div class="pg">05/08</div></div>
+  <div class="tag a">PLOT TWIST</div>
+  <h2 class="h">Halfway through, the shopping list changed.</h2>
+  <p class="sub">After banks, here's what they picked next.</p>
+  <div class="mid">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+      <div class="card" style="padding:24px 26px">
+        <div class="lbl">FIRST HALF · 1–15 NOV</div>
+        <div class="pick"><div class="n">Telecom<span>phone and data networks</span></div><div class="v">+7,570</div></div>
+        <div class="pick" style="border-bottom:none"><div class="n">IT<span>software and services</span></div><div class="v">+5,130</div></div>
+      </div>
+      <div class="card" style="padding:24px 26px;border-color:rgba(255,194,77,.55);background:rgba(255,194,77,.06)">
+        <div class="lbl" style="color:var(--amber)">SECOND HALF · 16–30 NOV</div>
+        <div class="pick"><div class="n">Consumer services<span>retail, online platforms, hotels</span></div><div class="v">+6,489</div></div>
+        <div class="pick" style="border-bottom:none"><div class="n">Autos<span>cars, bikes, parts</span></div><div class="v">+6,223</div></div>
+      </div>
+    </div>
+    <div style="margin-top:34px;font-size:34px;font-weight:700;line-height:1.3">From the companies behind your phone bill and office software…<br><span class="a">to where you shop and what you drive.</span></div>
+  </div>
+  <p class="src">₹ crore, net. Source: NSDL fortnightly sector data via Business Standard and other press.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 6 · BACK ON THE SHELF -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(55% 40% at 50% 45%,#ff4d5e38,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· MONEY MOVES</span></div><div class="pg">06/08</div></div>
+  <div class="tag r">RETURNED</div>
+  <h2 class="h">One thing went back on the shelf.</h2>
+  <div class="mid">
+    <div class="lbl">METALS AND MINING · ₹ CRORE, NET</div>
+    <div style="margin-top:30px;display:grid;grid-template-columns:1fr 90px 1fr;align-items:center">
+      <div class="card" style="padding:30px 30px"><div class="lbl">1–15 NOV</div><div class="big mono g" style="font-size:96px;margin-top:14px">+267</div><div style="margin-top:10px;font-size:25px;color:var(--mute)">bought a little</div></div>
+      <div style="text-align:center;font-size:60px;color:var(--red);font-weight:700">→</div>
+      <div class="card" style="padding:30px 30px;border-color:rgba(255,77,94,.55);background:rgba(255,77,94,.08)"><div class="lbl" style="color:#ff8a95">16–30 NOV</div><div class="big mono r" style="font-size:96px;margin-top:14px">−4,446</div><div style="margin-top:10px;font-size:25px;color:var(--mute)">sold the most</div></div>
+    </div>
+    <div style="margin-top:44px;font-size:36px;font-weight:700;line-height:1.3">In the second half, no sector was sold harder than metals.</div>
+    <div style="margin-top:16px;font-size:28px;color:var(--mute);line-height:1.4">Even in a record month, the buyer was choosy. 17 of 24 sectors saw net buying in the second half; the rest were sold.</div>
+  </div>
+  <p class="src">Source: NSDL fortnightly sector data via Business Standard and Compounding AI, 16–30 Nov 2026.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 7 · WHAT IT MEANS -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(60% 40% at 85% 15%,#6c43f052,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· MONEY MOVES</span></div><div class="pg">07/08</div></div>
+  <div class="tag p">BEFORE YOU READ TOO MUCH INTO IT</div>
+  <h2 class="h">Three things the receipt doesn't show.</h2>
+  <div class="mid">
+    <div style="position:relative">
+      <div style="position:absolute;left:25px;top:30px;bottom:30px;width:2px;background:rgba(165,139,255,.4)"></div>
+      <div style="display:flex;flex-direction:column;gap:40px;position:relative">
+        <div class="step"><div class="n">01</div><div><div style="font-size:32px;font-weight:700">Which companies</div><div style="margin-top:6px;font-size:26px;color:var(--mute)">The data shows sectors, not stock names.</div></div></div>
+        <div class="step"><div class="n">02</div><div><div style="font-size:32px;font-weight:700">Whether they'll stay</div><div style="margin-top:6px;font-size:26px;color:var(--mute)">Foreign money can leave as fast as it came.</div></div></div>
+        <div class="step"><div class="n">03</div><div><div style="font-size:32px;font-weight:700">What prices did</div><div style="margin-top:6px;font-size:26px;color:var(--mute)">A sector can fall even while they're buying it.</div></div></div>
+      </div>
+    </div>
+    <div class="card" style="margin-top:50px;padding:24px 28px;border-color:rgba(165,139,255,.5);background:rgba(108,67,240,.12)"><div style="font-size:30px;line-height:1.36;font-weight:700">One record month is a headline, not a trend.</div></div>
+  </div>
+  <p class="src">NSDL publishes this sector data every fortnight. Daily exchange figures are provisional and can differ.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 8 · CLIFFHANGER + CTA -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(70% 50% at 50% 40%,#6c43f055,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· MONEY MOVES</span></div><div class="pg">08/08</div></div>
+  <div class="mid" style="align-items:flex-start">
+    <div class="tag a" style="margin-top:0">TO BE CONTINUED</div>
+    <h2 class="h" style="font-size:82px;margin-top:26px">The next receipt drops in mid-December.</h2>
+    <p class="sub" style="font-size:34px;margin-top:22px">Will the buyer keep shopping, or start returning things?</p>
+    <div style="margin-top:44px;display:inline-flex;align-items:center;gap:14px;background:var(--ink);color:var(--bg);font-weight:700;font-size:34px;border-radius:999px;padding:24px 40px">Follow @pulsedge.in to find out</div>
+    <div style="margin-top:22px;font-size:27px;color:var(--mute)">Save this to compare when it lands.</div>
+  </div>
+  <p class="src">For information and education only. Not investment advice or a recommendation to buy or sell any security. FPI figures: NSDL fortnightly data as reported by the press, 4–5 Dec 2026; other monthly measures, such as provisional exchange data, differ. Investments in securities markets are subject to market risks.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+</body></html>
