@@ -15,6 +15,7 @@ Two channels, two voices, one production system. Claude drafts and renders on a 
 ## Weekly rhythm
 
 **Instagram: 2–3 feed posts a week**
+- Style (Aditya, 5 Dec): tell each post as a story. Open with a mystery or a moment ("Someone spent ₹5,200 crore a day…"), reveal, explain in plain words, end on a cliffhanger. The hook matters most.
 - Mon or Tue: carousel, "PulsEdge Explained". The week's market story, or the week ahead.
 - Wed or Thu: reel. A data reel (money moves, a big index move, then vs now) or a product use-case reel.
 - Weekend: share the week's posts to Stories and file them in highlights. "Explained" holds market posts; "How to" holds product videos.
@@ -86,14 +87,14 @@ Two channels, two voices, one production system. Claude drafts and renders on a 
 
 ## Calendar
 
-Event anchors to date: RBI policy (early Dec) · NOAA El Niño update (10 Dec) · November CPI (mid-Dec) · US Fed (mid-Dec) · Union Budget (1 Feb) · IMD summer outlook (late Feb). Confirm exact dates before scheduling.
+Event anchors to date: RBI policy (4 Dec, done) · US Fed (10 Dec, 00:30 IST) · NOAA El Niño update (10 Dec) · November CPI (14 Dec) · Union Budget (1 Feb) · IMD summer outlook (late Feb). Confirm exact dates before scheduling.
 
 | Week | Instagram (PulsEdge) | LinkedIn (Aditya) |
 |---|---|---|
 | 23–29 Nov | Thu 26: "Your 2-minute market routine" reel (already scheduled) · weekend carousel: "What is a bulk deal?" (the Big money tab, explained) | "The number that matters: 27%". Two weeks of foreign buying reversed about a quarter of ten months of selling. One exhibit. |
 | 30 Nov – 6 Dec (RBI) | Before: "RBI week: what to watch" carousel · after: "The repo rate in 30 seconds" reel | Tue 2 Dec: Decoded No. 4, silver ("A deficit is not a floor") · after the RBI decision: event note, text + one exhibit, on the RBI and food-led inflation |
-| 7–13 Dec (NOAA, CPI) | "El Niño update" carousel · "November inflation in 30 seconds" reel | Text + exhibit: food vs headline inflation since September |
-| 14–20 Dec (Fed) | "What the Fed decision means for India" reel · glossary carousel: FII, DII, repo, VIX | Decoded No. 5: "2026 in five exhibits" (year-end) |
+| 7–13 Dec (Fed, NOAA) | Mon 7: "The November receipt" FII story carousel · Wed 9: El Niño story carousel ("4 of 5 hottest years") · Thu 10: "While India slept" Fed reaction reel + NOAA Story frame | Mon 7: the RBI event note (text + exhibit on food-led inflation) |
+| 14–20 Dec (CPI) | Mon 14: "November inflation in 30 seconds" reaction reel · glossary carousel: FII, DII, repo, VIX | Decoded No. 5: "2026 in five exhibits" (year-end) |
 
 ## What to measure (every Sunday)
 

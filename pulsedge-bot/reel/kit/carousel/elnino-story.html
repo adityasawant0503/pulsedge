@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PulsEdge Explained: El Niño, the pattern in the heat</title>
+<!-- Eight 1080x1350 Instagram carousel slides, told as a story in the PulsEdge look. Brand voice: descriptive explainer, no personal views, no buy/sell calls, no forecasts of our own. Smallest text 20px. Weather figures: NOAA CPC 12 Nov 2026 update; IMD warmest-years list. -->
+<style>
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:PlexMono;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:PlexMono;src:url(fonts/ibm-plex-mono-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Rupee;src:local("Inter Bold"),local("Inter-Bold"),local("Inter");unicode-range:U+20B9}
+@page{size:1080px 1350px;margin:0}
+:root{--bg:#09080e;--ink:#f6f5fb;--mute:#b9b5c8;--dim:#8c889b;--acc:#a58bff;--deep:#6c43f0;--green:#2ee6a0;--red:#ff4d5e;--amber:#ffc24d;--line:rgba(255,255,255,.12)}
+html,body{margin:0;background:var(--bg)}
+*{box-sizing:border-box}
+.s{width:1080px;height:1350px;padding:62px 80px 54px;background:var(--bg);color:var(--ink);font-family:Rupee,Plex,sans-serif;display:flex;flex-direction:column;position:relative;overflow:hidden;break-after:page;-webkit-font-smoothing:antialiased}
+.s>*{position:relative;z-index:1}
+.s>.bgl{position:absolute;inset:0;z-index:0}
+.grid{position:absolute;inset:0;z-index:0;opacity:.22;background:linear-gradient(#ffffff10 1px,transparent 1px) 0 0/90px 90px,linear-gradient(90deg,#ffffff10 1px,transparent 1px) 0 0/90px 90px;-webkit-mask-image:radial-gradient(80% 60% at 50% 45%,#000 30%,transparent 85%)}
+.top{display:flex;justify-content:space-between;align-items:center;font:600 22px/1 PlexMono,monospace;letter-spacing:.18em}
+.top .b{display:flex;align-items:center;gap:14px}
+.top .b i{width:16px;height:16px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 6px #a58bff33,0 0 22px var(--acc)}
+.top .b span{color:var(--mute);letter-spacing:.14em}
+.top .pg{color:var(--dim);letter-spacing:.08em}
+.tag{align-self:flex-start;margin-top:40px;display:inline-flex;align-items:center;gap:12px;font:600 22px/1 PlexMono,monospace;letter-spacing:.12em;padding:12px 18px;border-radius:10px}
+.tag.g{background:var(--green);color:#03140d}.tag.r{background:var(--red);color:#2a0007}.tag.a{background:var(--amber);color:#2a1d00}.tag.p{background:var(--acc);color:#150c33}
+.h{margin:22px 0 0;font-weight:700;font-size:68px;line-height:1.04;letter-spacing:-.025em}
+.sub{margin:16px 0 0;font-size:30px;line-height:1.4;color:var(--mute);font-weight:500}
+.mid{flex:1 1 auto;display:flex;flex-direction:column;justify-content:center;padding:26px 0 18px}
+.card{background:rgba(255,255,255,.04);border:1.5px solid var(--line);border-radius:20px}
+.mono{font-family:Rupee,PlexMono,monospace}
+.lbl{font:600 20px/1.2 PlexMono,monospace;letter-spacing:.14em;color:var(--dim)}
+.big{font-weight:700;letter-spacing:-.035em;line-height:.95}
+.src{font-size:20px;line-height:1.42;color:var(--dim);margin:14px 0 18px}
+.foot{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-size:20px;color:var(--dim)}
+.foot b{color:var(--ink);font-weight:600}
+.g{color:var(--green)}.tag.r{background:var(--red);color:#2a0007}.r{color:var(--red)}.a{color:var(--amber)}.p{color:var(--acc)}
+.chip{display:inline-block;font:600 20px/1 PlexMono,monospace;letter-spacing:.04em;padding:8px 12px;border-radius:8px;white-space:nowrap}
+.chip.r{background:rgba(255,77,94,.14);color:#ff8a95;border:1px solid rgba(255,77,94,.45)}
+.chip.n{background:rgba(165,139,255,.14);color:#c9b8ff;border:1px solid rgba(165,139,255,.45)}
+.tv{display:grid;grid-template-columns:248px 156px 226px 1fr;align-items:center}
+.tv>div{padding:20px 0;border-bottom:1px solid var(--line)}
+.row3>div{display:grid;grid-template-columns:230px 1fr;align-items:center;gap:20px;padding:26px 30px}
+.step{display:flex;align-items:center;gap:24px}
+.step .n{width:52px;height:52px;flex:0 0 auto;border-radius:26px;border:2px solid var(--acc);display:flex;align-items:center;justify-content:center;font:600 20px/1 PlexMono,monospace;color:var(--acc);background:var(--bg)}
+.dl{display:grid;grid-template-columns:200px 1fr;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.dl .d{font:600 22px/1.2 PlexMono,monospace;letter-spacing:.06em;color:var(--green)}
+.dl .e{font-size:28px;font-weight:600}
+</style>
+</head>
+<body>
+<style>
+.rank{display:grid;grid-template-columns:90px 150px 1fr;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
+.rank .r{font:600 34px/1 PlexMono,monospace;color:var(--dim)}
+.rank .y{font:700 46px/1 Plex,sans-serif;letter-spacing:-.02em}
+.rank .w{font-size:27px;font-weight:600}
+.rank.hit .y{color:var(--amber)}
+.rank .w .chip{margin-left:0}
+.flow{display:flex;flex-direction:column;gap:14px}
+.flow .c{display:flex;align-items:center;gap:24px}
+.flow .c .ic{width:92px;height:92px;flex:0 0 auto;border-radius:22px;display:flex;align-items:center;justify-content:center;font:600 32px/1 PlexMono,monospace;border:2px solid var(--amber);color:var(--amber);background:rgba(255,194,77,.08)}
+.flow .c .t{font-size:32px;font-weight:700;line-height:1.22}
+.flow .c .t span{display:block;font-size:25px;font-weight:500;color:var(--mute);margin-top:6px}
+.flow .ar{margin-left:42px;color:var(--amber);font-size:32px;line-height:1}
+.feel{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.feel .card{padding:24px 26px}
+.feel .card .t{font-size:30px;font-weight:700}
+.feel .card .t span{display:block;margin-top:8px;font-size:24px;font-weight:500;color:var(--mute);line-height:1.35}
+</style>
+
+<!-- 1 · HOOK -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(55% 38% at 55% 40%,#ff7a2e40,transparent 70%),radial-gradient(60% 40% at 85% 5%,#6c43f04d,transparent 70%),linear-gradient(170deg,#140b0a 0%,#09080e 60%,#09080e 100%)"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· EXPLAINED</span></div><div class="pg">01/08</div></div>
+  <div class="mid">
+    <div class="tag a" style="margin-top:0">? A PATTERN IN THE HEAT</div>
+    <div style="display:flex;align-items:baseline;gap:22px;margin-top:30px"><div class="big a" style="font-size:240px;text-shadow:0 0 80px rgba(255,194,77,.35)">4</div><div style="font-size:64px;font-weight:700;color:var(--mute)">of 5</div></div>
+    <h1 class="h" style="font-size:78px;margin-top:20px">hottest years in India had one thing in common.</h1>
+    <p class="sub" style="font-size:36px;margin-top:24px">It's back. And it's <b style="color:var(--ink)">one of the strongest on record.</b></p>
+    <div style="align-self:flex-start;margin-top:40px;display:inline-flex;align-items:center;gap:16px;background:var(--ink);color:var(--bg);font-weight:700;font-size:36px;border-radius:999px;padding:24px 40px;box-shadow:0 20px 60px -10px #ffc24d66">What is it? <span style="font-size:34px">→</span></div>
+  </div>
+  <p class="src">India's five warmest years since 1901, per IMD.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 2 · THE REVEAL -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(60% 40% at 70% 40%,#ff7a2e33,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· EXPLAINED</span></div><div class="pg">02/08</div></div>
+  <div class="tag a">MEET EL NIÑO</div>
+  <h2 class="h">The Pacific Ocean is running a fever.</h2>
+  <p class="sub">El Niño is when the middle of the Pacific, on the other side of the world, gets much warmer than normal. That warmth changes weather everywhere, including India.</p>
+  <div class="mid">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+      <div class="card" style="padding:28px 28px"><div class="lbl">PACIFIC, ABOVE NORMAL</div><div class="big a" style="font-size:96px;margin-top:14px">+2.0°C</div><div style="margin-top:12px;font-size:24px;color:var(--mute);line-height:1.38">Aug–Oct average. Strong El Niño starts at +1.5°C</div></div>
+      <div class="card" style="padding:28px 28px;border-color:rgba(255,194,77,.5)"><div class="lbl" style="color:var(--amber)">CHANCE IT'S RECORD-STRONG</div><div class="big a" style="font-size:96px;margin-top:14px">~60%</div><div style="margin-top:12px;font-size:24px;color:var(--mute);line-height:1.38">NOAA's November estimate</div></div>
+    </div>
+    <div class="card" style="margin-top:20px;padding:24px 28px;display:flex;align-items:center;gap:22px"><span class="chip n">NOAA</span><span style="font-size:27px;font-weight:600">Better than 79% odds it stays strong to very strong through January–March 2027</span></div>
+  </div>
+  <p class="src">Source: NOAA Climate Prediction Center, ENSO update of 12 Nov 2026 (RONI, Aug–Oct 2026). Next update: 10 Dec.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 3 · THE PATTERN -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(60% 40% at 85% 10%,#ffc24d22,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· EXPLAINED</span></div><div class="pg">03/08</div></div>
+  <div class="tag p">THE PATTERN</div>
+  <h2 class="h">India's 5 hottest years, and where El Niño was.</h2>
+  <div class="mid">
+    <div style="border-top:1px solid rgba(255,255,255,.3)">
+      <div class="rank hit"><div class="r">#1</div><div class="y">2024</div><div class="w">Year after the 2023 El Niño</div></div>
+      <div class="rank hit"><div class="r">#2</div><div class="y">2016</div><div class="w">Year after the 2015 El Niño</div></div>
+      <div class="rank hit"><div class="r">#3</div><div class="y">2009</div><div class="w">An El Niño year</div></div>
+      <div class="rank hit"><div class="r">#4</div><div class="y">2010</div><div class="w">Year after the 2009 El Niño</div></div>
+      <div class="rank"><div class="r">#5</div><div class="y" style="color:var(--mute)">2017</div><div class="w" style="color:var(--mute)">Neither</div></div>
+    </div>
+    <div class="card" style="margin-top:34px;padding:26px 30px;border-color:rgba(255,194,77,.55);background:rgba(255,194,77,.07)"><div style="font-size:32px;font-weight:700;line-height:1.3">Notice it? The hottest years often come <span class="a">the year after.</span></div><div style="margin-top:10px;font-size:26px;color:var(--mute)">This El Niño peaks now, so 2027 is the next "year after". A pattern, not a forecast.</div></div>
+  </div>
+  <p class="src">Source: IMD annual climate statements (warmest years since 1901); El Niño years per NOAA.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 4 · HOW IT TRAVELS -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(60% 40% at 85% 15%,#6c43f052,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· EXPLAINED</span></div><div class="pg">04/08</div></div>
+  <div class="tag a">HOW IT GETS HERE</div>
+  <h2 class="h">From a warm ocean to your electricity bill.</h2>
+  <div class="mid">
+    <div class="flow">
+      <div class="c"><div class="ic">01</div><div class="t">The Pacific warms up<span>On the other side of the world.</span></div></div>
+      <div class="ar">↓</div>
+      <div class="c"><div class="ic">02</div><div class="t">Winds and rain shift<span>India often gets a weaker monsoon.</span></div></div>
+      <div class="ar">↓</div>
+      <div class="c"><div class="ic">03</div><div class="t">Less rain, more heat<span>Dams run low; summers run hot.</span></div></div>
+      <div class="ar">↓</div>
+      <div class="c"><div class="ic" style="background:var(--amber);color:#2a1d00">04</div><div class="t">It shows up in your wallet<span>Food prices, AC sales, power demand.</span></div></div>
+    </div>
+  </div>
+  <p class="src">How El Niño typically affects India (IMD). Every El Niño is different, and other factors matter too.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 5 · ALREADY HERE -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(55% 40% at 50% 45%,#ff4d5e2e,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· EXPLAINED</span></div><div class="pg">05/08</div></div>
+  <div class="tag r">ALREADY HERE</div>
+  <h2 class="h">2026 has already felt it.</h2>
+  <div class="mid">
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <div class="card" style="padding:26px 30px;display:grid;grid-template-columns:270px 1fr;align-items:center;gap:20px"><div class="big r" style="font-size:84px">−43%</div><div style="font-size:27px;font-weight:600;line-height:1.35">Bengaluru's monsoon rain vs normal, Jun–Sep</div></div>
+      <div class="card" style="padding:26px 30px;display:grid;grid-template-columns:270px 1fr;align-items:center;gap:20px"><div class="big r" style="font-size:84px">8.94%</div><div style="font-size:27px;font-weight:600;line-height:1.35">Food inflation in October, pushing prices past the RBI's limit</div></div>
+      <div class="card" style="padding:26px 30px;display:grid;grid-template-columns:270px 1fr;align-items:center;gap:20px"><div class="big a" style="font-size:84px;white-space:nowrap">271<span style="font-size:44px"> GW</span></div><div style="font-size:27px;font-weight:600;line-height:1.35">India's record power demand, May 2026</div></div>
+    </div>
+    <div style="margin-top:30px;font-size:30px;font-weight:700;line-height:1.3">And on 4 Dec, the RBI raised rates by 0.50%, <span class="a">with inflation above its 6% limit.</span></div>
+  </div>
+  <p class="src">Sources: IMD via press (Bengaluru rain); MoSPI CPI (12 Nov); Ministry of Power (May 2026); RBI (4 Dec 2026). El Niño isn't the only cause of each.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 6 · WHO FEELS IT -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(60% 40% at 85% 10%,#ffc24d22,transparent 70%),radial-gradient(60% 40% at 10% 90%,#6c43f033,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· EXPLAINED</span></div><div class="pg">06/08</div></div>
+  <div class="tag g">WHO FEELS IT</div>
+  <h2 class="h">Where a hot year shows up in the market.</h2>
+  <div class="mid">
+    <div class="feel">
+      <div class="card"><div class="t"><i class="a" style="font-style:normal">▲</i> Cooling<span>ACs, fans, coolers sell more</span></div></div>
+      <div class="card"><div class="t"><i class="a" style="font-style:normal">▲</i> Power<span>More units used at peak hours</span></div></div>
+      <div class="card"><div class="t"><i class="a" style="font-style:normal">▲</i> Drinks<span>Cold drinks and ice cream</span></div></div>
+      <div class="card"><div class="t"><i class="a" style="font-style:normal">▲</i> Water<span>Pumps, pipes, purifiers</span></div></div>
+      <div class="card" style="border-color:rgba(255,77,94,.5)"><div class="t"><i class="r" style="font-style:normal">▼</i> Farm income<span>A weak monsoon hurts crops</span></div></div>
+      <div class="card" style="border-color:rgba(255,77,94,.5)"><div class="t"><i class="r" style="font-style:normal">▼</i> Your kitchen<span>Food prices tend to rise</span></div></div>
+    </div>
+    <div style="margin-top:28px;font-size:27px;color:var(--mute);line-height:1.4">Hot weather alone doesn't make a company profitable. Costs, prices and supply matter as much.</div>
+  </div>
+  <p class="src">Channels, not stock picks. What usually moves with heat and rain in India.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 7 · WHAT'S NEXT -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(60% 40% at 85% 10%,#6c43f04d,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· EXPLAINED</span></div><div class="pg">07/08</div></div>
+  <div class="tag g">SAVE THIS</div>
+  <h2 class="h">The dates that will tell the story.</h2>
+  <div class="mid">
+    <div style="border-top:1px solid rgba(255,255,255,.3)">
+      <div class="dl" style="grid-template-columns:230px 1fr"><div class="d a" style="color:var(--amber)">THU 10 DEC</div><div class="e" style="color:var(--amber)">NOAA's next El Niño update</div></div>
+      <div class="dl" style="grid-template-columns:230px 1fr"><div class="d">LATE FEB</div><div class="e">IMD's summer heat outlook</div></div>
+      <div class="dl" style="grid-template-columns:230px 1fr"><div class="d">MAR–MAY</div><div class="e">The real test: how hot it gets</div></div>
+      <div class="dl" style="grid-template-columns:230px 1fr"><div class="d">MID-APR</div><div class="e">IMD's first monsoon forecast</div></div>
+      <div class="dl" style="grid-template-columns:230px 1fr"><div class="d">APR–JUN</div><div class="e">When NOAA expects El Niño to fade</div></div>
+    </div>
+    <div class="card" style="margin-top:34px;padding:26px 30px;border-color:rgba(165,139,255,.5);background:rgba(108,67,240,.12)">
+      <div class="lbl" style="color:var(--acc)">THE SHORT VERSION</div>
+      <div style="margin-top:10px;font-size:31px;line-height:1.3;font-weight:700">El Niño peaks now. The question for India is how hot the summer gets before it fades.</div>
+    </div>
+  </div>
+  <p class="src">Dates: NOAA CPC schedule; IMD's usual release windows (confirm closer to the date).</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 8 · CLIFFHANGER -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(70% 50% at 50% 40%,#ff7a2e33,transparent 70%),radial-gradient(60% 40% at 50% 90%,#6c43f044,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· EXPLAINED</span></div><div class="pg">08/08</div></div>
+  <div class="mid" style="align-items:flex-start">
+    <div class="tag a" style="margin-top:0">THIS THURSDAY</div>
+    <h2 class="h" style="font-size:82px;margin-top:26px">Will this become the strongest El Niño ever recorded?</h2>
+    <p class="sub" style="font-size:34px;margin-top:22px">NOAA updates its forecast on 10 Dec. We'll break it down the same day.</p>
+    <div style="margin-top:44px;display:inline-flex;align-items:center;gap:14px;background:var(--ink);color:var(--bg);font-weight:700;font-size:34px;border-radius:999px;padding:24px 40px">Follow @pulsedge.in to find out</div>
+    <div style="margin-top:22px;font-size:27px;color:var(--mute)">Send this to someone who still says "it's just weather".</div>
+  </div>
+  <p class="src">For information and education only. Not investment advice or a recommendation to buy or sell any security. Weather figures as of NOAA's 12 Nov 2026 update and IMD; forecasts can change. Investments in securities markets are subject to market risks.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+</body></html>
