@@ -1,7 +1,55 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-07T12:37:51+05:30",
+ "updated": "2026-12-07T12:40:50+05:30",
  "items": [
+  {
+   "id": "a73b0a5e31dd9456",
+   "time": "2026-12-07T12:37:55+05:30",
+   "headline": "Gold and silver volatility fuelled MCX’s rally. What happens when it fades?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/mcx-share-price-outlook-gold-silver-volatility-earnings-growth-11796621768502.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "MCX",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Financial Services",
+    "Commodities"
+   ],
+   "impact": 45,
+   "confidence": 60,
+   "category": "Earnings/Revenue Driver",
+   "action": "Monitor daily trading volumes and volatility indices to see if the recent rally in activity levels sustains or reverses.",
+   "reason": [
+    "MCX revenue is directly tied to trading volumes and volatility in gold and silver.",
+    "The headline suggests a potential slowdown in the key driver of recent earnings growth."
+   ],
+   "risks": [
+    "If volatility normalizes, revenue growth may decelerate significantly.",
+    "Retail participation could drop if market excitement fades."
+   ],
+   "plain": "The exchange's recent profit boost from high gold trading activity might slow down if market excitement fades.",
+   "why": "Lower trading activity means less commission income for the exchange, which could affect its future earnings growth.",
+   "check": "Look at recent daily trading volume trends to see if activity is still rising or starting to drop.",
+   "original": "Record options turnover and rising retail participation have boosted earnings, but moderating bullion volatility could test whether MCX’s near-term growth and rich valuations are sustainable.",
+   "latency": 175.6,
+   "lane": "fast",
+   "quotes": {
+    "MCX": {
+     "px": 4025.0,
+     "prev": 4112.3,
+     "move": -2.12,
+     "at": "2026-12-07T12:40:50+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "c86237fe03309718",
    "time": "2026-12-07T12:35:38+05:30",
@@ -2670,34 +2718,6 @@
    "why": "Standard administrative updates carry no actionable trading information.",
    "check": "",
    "original": "ICICIB22 : ICICI Prudential Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of ICICI Prudential Mutual Fund - BHARAT 22 ETF as on December 04, 2026 is Rs. 118.0312. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "da98979c8dca0e2f",
-   "time": "2026-12-07T11:16:00+05:30",
-   "headline": "ICICI Prudential Gold ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financial Services"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "NAV disclosure",
-   "action": "",
-   "reason": [
-    "Routine disclosure of fund Net Asset Value."
-   ],
-   "risks": [],
-   "plain": "The gold exchange-traded fund updated its daily net asset value figures.",
-   "why": "Routine updates of fund values are expected daily disclosures.",
-   "check": "",
-   "original": "GOLDIETF : ICICI Prudential Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of ICICI Prudential Gold ETF as on December 04, 2026 is Rs. 106.6063. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
