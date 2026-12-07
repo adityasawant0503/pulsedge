@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-07T09:26:44+05:30",
+ "updated": "2026-12-07T09:28:44+05:30",
  "items": [
   {
    "id": "883378ea42ba1422",
@@ -122,6 +122,38 @@
    "check": "",
    "original": "Apollo Micro Systems Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
    "latency": 175.9,
+   "lane": "fast"
+  },
+  {
+   "id": "d4eca99c83783444",
+   "time": "2026-12-07T08:46:46+05:30",
+   "headline": "Dow Jones Live Updates | US stocks begin 23-hour trading in new era for Wall Street",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500/liveblog/136513746.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "US Markets"
+   ],
+   "impact": 10,
+   "confidence": 20,
+   "category": "Market Structure",
+   "action": "Monitor overnight US sentiment for potential spillover into Indian opening.",
+   "reason": [
+    "US market structure change has no direct impact on specific Indian listed stocks.",
+    "General global market news without specific Indian corporate relevance."
+   ],
+   "risks": [
+    "Potential indirect sentiment shift if US markets react negatively to the change."
+   ],
+   "plain": "US stock exchanges are starting a new 23-hour trading schedule.",
+   "why": "This is a change in how US markets operate and does not directly affect Indian companies.",
+   "check": "",
+   "original": "Dow Jones Live Updates | US stocks begin 23-hour trading in new era for Wall Street",
+   "latency": 2518.7,
    "lane": "fast"
   },
   {
@@ -285,6 +317,43 @@
    "check": "",
    "original": "US stocks initiated 23-hour trading sessions, aiming to help investors react more swiftly to news. Major exchanges like NYSE and Nasdaq expanded their trading hours to accommodate this change. Although initial trading volumes may be thin, analysts expect significant growth in the future. Institution",
    "latency": 425.0,
+   "lane": "fast"
+  },
+  {
+   "id": "32d2653120f4fed2",
+   "time": "2026-12-07T07:10:01+05:30",
+   "headline": "Stock Market Live Updates | Opening Bell: Sensex gains over 200 pts, Nifty above 25,750; Bajaj Finance, HCL Tech rise up to 2%",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-enterprises-iocl-share-price-07-december-2026/liveblog/136512124.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "BAJFINANCE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Banks",
+    "IT"
+   ],
+   "impact": 20,
+   "confidence": 30,
+   "category": "Market Colour",
+   "action": "Observe if the broader market rally sustains beyond the first hour.",
+   "reason": [
+    "Routine opening bell summary with no new fundamental news.",
+    "Price movement is already reflected in the current market price."
+   ],
+   "risks": [
+    "Market reversal if broader indices fail to hold gains."
+   ],
+   "plain": "Indian stock markets opened higher today with some major stocks rising.",
+   "why": "This is just a report of the current price movement, not new news that changes the company's value.",
+   "check": "",
+   "original": "Stock Market Live Updates | Opening Bell: Sensex gains over 200 pts, Nifty above 25,750; Bajaj Finance, HCL Tech rise up to 2%",
    "lane": "fast"
   },
   {
