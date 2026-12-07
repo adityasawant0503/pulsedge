@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-07T08:46+05:30",
+ "updated": "2026-12-07T09:01+05:30",
  "nifty50": {
   "updated": "2026-12-02",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "Oil prices fell for a third day in a row due to worries about high supply and the US economy. This drop may pressure the earnings of oil-producing companies. Meanwhile, some market experts warned that Asian stock markets are at risk of a sharp fall. Indian bank and IT stocks showed strength in the previous session, while energy and auto stocks lagged.",
+  "summary": "PSU banks and IT stocks led the market higher, while energy and auto sectors lagged. Oil prices fell for a third day due to supply concerns, which may pressure energy company earnings. JSW Energy expanded its power capacity, and Adani Enterprises announced a new debt issue. Foreign investors slightly increased their long positions in index futures.",
   "themes": [
-   "Falling oil prices create uncertainty for energy sector earnings.",
-   "Banks and IT sectors showed recent strength compared to auto and energy.",
-   "Market experts are warning about potential volatility in Asian equities."
+   "Banking and IT sectors outperformed the broader market",
+   "Oil prices declined, creating headwinds for energy stocks",
+   "Companies are expanding operations or raising debt, with mixed implications for future profits"
   ],
   "watch": [
-   "How oil companies respond to three consecutive days of price drops.",
-   "Whether foreign investors continue increasing their long positions.",
-   "If the warning about Asian equity risk leads to broader market selling."
+   "Whether oil prices stabilize or continue to fall, affecting energy sector stocks",
+   "How the market reacts to Adani Enterprises' new debt issuance and interest costs",
+   "If foreign investor buying momentum continues or reverses"
   ],
   "date": "2026-12-07",
-  "basis": "109ee21d7a35",
-  "updated": "2026-12-07T08:14+05:30",
+  "basis": "7d23fdee7f9b",
+  "updated": "2026-12-07T09:01+05:30",
   "model": "qwen/qwen3.8-27b",
-  "items": 4
+  "items": 7
  },
  "stocks": {
   "AETHER": {
@@ -298,6 +298,22 @@
    "updated": "2026-12-04T20:00+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "JSWENERGY": {
+   "summary": "JSW Energy added about 1.9 GW of generation capacity, bringing total installed capacity to roughly 15.3 GW. The addition could boost future electricity sales.",
+   "why": "More capacity can increase the company's revenue potential, but the new plants need time to start earning.",
+   "upside": "If the new capacity becomes operational quickly, the company could see higher sales and earnings.",
+   "downside": "If the new capacity is delayed or runs at low utilization, revenue growth may be slower.",
+   "watch": [
+    "Progress on commissioning the 1.9 GW added since April 2026",
+    "Utilisation rates of the expanded capacity",
+    "Performance of the Energy sector index"
+   ],
+   "about": "JSW Energy generates electricity and sells it to customers.",
+   "basis": "f565b6d7a6a7",
+   "items": 1,
+   "updated": "2026-12-07T09:01+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "BHARTIARTL": {
    "summary": "A prominent global market strategist recently adjusted his India portfolio by replacing a major telecom company with a financial services platform. This change may influence how investors view large telecom stocks in the short term.",
    "why": "Moves by well-known analysts can sometimes cause temporary price swings or shifts in investor sentiment, even if the company's underlying business remains unchanged.",
@@ -377,22 +393,6 @@
    "items": 3,
    "updated": "2026-12-07T08:14+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "SOLARINDS": {
-   "summary": "PulsEdge flagged that Solar Industries India is part of the Nifty 500 index, which tracks India's 500 largest listed companies. Recent news in the sector shows other firms winning new orders for solar water pumps and power projects in Maharashtra and Karnataka.",
-   "why": "These sector-wide developments suggest growing demand for solar equipment, which is a positive sign for companies operating in the same industry.",
-   "upside": "New orders for solar water pumps and long-term power contracts in the region indicate a stable and growing market for solar products.",
-   "downside": "The specific orders mentioned were won by other companies, so the direct impact on Solar Industries India's sales is limited.",
-   "watch": [
-    "Future announcements from Solar Industries India regarding new orders or contracts.",
-    "Overall demand trends for solar water pumps in Maharashtra and Karnataka.",
-    "Performance of other Nifty 500 companies in the chemicals and energy sectors."
-   ],
-   "about": "",
-   "basis": "c2a154a0ad8e",
-   "items": 3,
-   "updated": "2026-12-07T08:30+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "URBANCO": {
    "summary": "Urban Company has no specific corporate news today; PulsEdge flagged two RBI regulatory updates that could influence the broader market environment.",
@@ -554,6 +554,22 @@
    "updated": "2026-12-07T08:30+05:30",
    "model": "qwen/qwen3.8-27b"
   },
+  "ADANIENT": {
+   "summary": "Adani Enterprises announced a fourth public issue of non‑convertible debentures (NCDs) worth ₹1,000 crore at up to 9.25% interest, adding to a recent update on its NCD programme.",
+   "why": "The new borrowing increases the company’s debt load, which could affect earnings because of higher interest payments.",
+   "upside": "",
+   "downside": "Higher debt levels may pressure future earnings due to increased interest costs.",
+   "watch": [
+    "Subscription and pricing of the ₹1,000 crore NCD issue",
+    "Changes in the company’s leverage and interest expense",
+    "Movement of the Metals sector index"
+   ],
+   "about": "Adani Enterprises Ltd. is a diversified Indian company operating in the Metals & Mining sector and is part of the Nifty 50 index.",
+   "basis": "1892952a20ce",
+   "items": 2,
+   "updated": "2026-12-07T09:01+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "OIL": {
    "summary": "Oil India Ltd. is facing pressure as crude oil prices have fallen for three straight sessions due to rising global supplies and economic concerns. The sector index has dipped slightly over the last week, reflecting this broader trend in oil prices.",
    "why": "Since the company earns money by selling oil, lower crude prices can reduce its profits, which may affect the value of its shares.",
@@ -600,6 +616,22 @@
    "items": 2,
    "updated": "2026-12-04T14:00+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "SOLARINDS": {
+   "summary": "PulsEdge flagged two recent announcements from other companies in the solar sector. Both Alpex Solar and GK Energy reported winning new orders for solar water pumps from a major electricity board in Maharashtra.",
+   "why": "These orders suggest that demand for solar equipment in India is growing. This general industry trend could be relevant to Solar Industries India, which operates in the chemicals sector but is part of the broader market.",
+   "upside": "If the overall demand for solar infrastructure continues to rise, it may create a positive environment for related businesses.",
+   "downside": "The specific orders were won by competitors, not Solar Industries India, so there is no direct financial benefit to the company from these announcements.",
+   "watch": [
+    "Future announcements from Solar Industries India regarding its own orders or sales.",
+    "General news about the growth of the solar energy sector in India.",
+    "Updates on the performance of other companies in the Nifty 500 index."
+   ],
+   "about": "",
+   "basis": "658543fb619b",
+   "items": 2,
+   "updated": "2026-12-07T09:01+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "ETERNAL": {
    "summary": "Eternal Ltd. recently completed a corporate transaction where it sold its stake in Adonmo and acquired shares in Mygate and Vivish Technologies. This move changes the specific private companies that Eternal holds investments in.",
