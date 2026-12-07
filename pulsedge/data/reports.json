@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-07T17:30+05:30",
+ "updated": "2026-12-07T18:02+05:30",
  "nifty50": {
   "updated": "2026-12-02",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "Bajaj Finance lifted its long‑term asset growth target, showing confidence in future lending. Fortis Healthcare announced it will buy Gleneagles Healthcare India, which could boost its earnings but may face integration delays. SpiceJet’s main auditor resigned over missing information, signalling potential financial transparency issues. Sector indices saw PSU banks and IT rise, while consumer durables and auto fell.",
+  "summary": "Bajaj Finance raised its long‑term asset growth target, signalling confidence in future lending. Fortis Healthcare announced it will buy Gleneagles Healthcare, while Mahanagar Telephone missed debt payments, raising liquidity concerns. COFORGE launched an AI unit, and Ashok Leyland will hike truck prices next year. Sector indices saw IT lead gains, Realty fall, and foreign funds increased long positions to 24%.",
   "themes": [
-   "Growth targets and acquisitions",
-   "Financial transparency and defaults",
-   "Sector performance swings"
+   "Corporate expansion moves",
+   "Financial distress signals",
+   "Sector performance shifts"
   ],
   "watch": [
-   "Bajaj Finance’s higher AUM growth guidance",
-   "Fortis Healthcare’s acquisition of Gleneagles Healthcare India",
-   "SpiceJet’s auditor resignation over information gaps"
+   "Bajaj Finance’s higher AUM guidance and its effect on credit demand",
+   "Fortis’s acquisition of Gleneagles and integration challenges",
+   "SpiceJet auditor resignation and potential regulatory scrutiny"
   ],
   "date": "2026-12-07",
-  "basis": "dbc366ad09fc",
-  "updated": "2026-12-07T17:00+05:30",
+  "basis": "91a661deacbf",
+  "updated": "2026-12-07T18:02+05:30",
   "model": "openai/gpt-oss-20b",
-  "items": 124
+  "items": 135
  },
  "stocks": {
   "BAJFINANCE": {
@@ -299,19 +299,19 @@
    "model": "openai/gpt-oss-20b"
   },
   "BANKINDIA": {
-   "summary": "Bank of India announced a board meeting on 11‑Dec‑2026 to consider raising capital through Basel III‑compliant AT‑1 and Tier 2 bonds for FY27. The move is aimed at strengthening its capital base. The bank is listed in the Nifty 500 and its sector index has risen 0.4% in the last session and 1.4% over five sessions.",
-   "why": "Shareholders should note that the fundraising decision could affect the bank’s capital structure and potentially dilute existing equity holders.",
-   "upside": "If the capital raise succeeds, it could improve the bank’s capital adequacy and support future growth.",
-   "downside": "The issuance of AT‑1 and Tier 2 bonds may dilute existing shareholders’ ownership and affect sentiment.",
+   "summary": "Bank of India announced a board meeting on 11‑Dec‑2026 to consider raising capital through Basel‑III compliant AT‑1 and Tier‑2 bonds. The move is aimed at strengthening its balance sheet. The RBI penalty on Hardoi District Co‑operative Bank is unrelated to Bank of India’s plans.",
+   "why": "Shareholders should know that raising capital can improve the bank’s capital adequacy but may also dilute existing shares if equity is issued.",
+   "upside": "Successful bond issuance could improve the bank’s capital position.",
+   "downside": "If the bank raises equity instead of bonds, shareholders could face dilution.",
    "watch": [
-    "Board meeting on 11‑Dec‑2026 to decide on capital raise",
-    "Potential issuance of Basel III‑compliant AT‑1 and Tier 2 bonds",
-    "Dilution risk associated with the fundraising"
+    "Outcome of the 11‑Dec board meeting",
+    "Details of the AT‑1/Tier‑2 bond issuance",
+    "Sector index movement in the Financials sector"
    ],
-   "about": "Bank of India is a financial services company.",
-   "basis": "98e1b11f7f75",
+   "about": "Bank of India is a bank that provides financial services.",
+   "basis": "27bbd14984ea",
    "items": 5,
-   "updated": "2026-12-07T17:00+05:30",
+   "updated": "2026-12-07T18:02+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "ACMESOLAR": {
@@ -409,6 +409,37 @@
    "items": 5,
    "updated": "2026-12-07T11:46+05:30",
    "model": "qwen/qwen3.8-27b"
+  },
+  "TMCV": {
+   "summary": "Tata Motors Ltd. (TMCV) is in the news for a potential stake sale by Tata Sons and has been highlighted by analysts as a short‑term pick. Technical charts show a bullish White Marubozu pattern, indicating possible short‑term upside.",
+   "why": "These developments could affect the company's share price, which matters to shareholders.",
+   "upside": "A stake sale by Tata Sons could bring liquidity and potentially support the stock.",
+   "downside": "Technical signals may reverse quickly, and a stake sale could also lead to dilution or market uncertainty.",
+   "watch": [
+    "Progress of Tata Sons' stake sale plan",
+    "Confirmation of the White Marubozu pattern in subsequent trading",
+    "Any new analyst commentary on short‑term returns"
+   ],
+   "about": "",
+   "basis": "976704d96992",
+   "items": 3,
+   "updated": "2026-12-07T18:02+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "INDHOTEL": {
+   "summary": "Tata Sons is reportedly looking to sell its stake in group firms as part of an IPO plan. Indian Hotels Co. Ltd. was mentioned in connection with these recent developments.",
+   "why": "Events involving parent companies and potential share sales can often influence market sentiment and stock prices for the businesses involved.",
+   "upside": "Clearer plans around the stake sale could bring more transparency for investors.",
+   "downside": "Uncertainty surrounding the stake sale process might lead to stock price shifts.",
+   "watch": [
+    "Official updates from Tata Sons regarding the IPO plan",
+    "Any announcements from Indian Hotels Co. Ltd. about the stake sale"
+   ],
+   "about": "Indian Hotels Co. Ltd. operates in the consumer services sector and is part of India's 500 largest listed companies.",
+   "basis": "2a5b668c2f8c",
+   "items": 1,
+   "updated": "2026-12-07T18:02+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "BBOX": {
    "summary": "Black Box Ltd. (BBOX) saw its shares jump 15% on a massive volume spike today, with a reported 90% jump earlier in 2026. The move has attracted attention from market watchers.",
@@ -553,22 +584,6 @@
    "items": 2,
    "updated": "2026-12-07T16:33+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "TMCV": {
-   "summary": "Tata Motors showed a bullish White Marubozu candlestick and was named a short‑term pick with potential up to 20% upside, but the signals are technical and can reverse quickly.",
-   "why": "Shareholders may see short‑term price movement, but the risk of a quick reversal means volatility.",
-   "upside": "If the bullish patterns hold, the stock could rise in the near term.",
-   "downside": "If the patterns reverse, the price could fall sharply.",
-   "watch": [
-    "Confirmation of the White Marubozu pattern",
-    "Trading volume supporting moves",
-    "Any new fundamental or macro news affecting the auto sector"
-   ],
-   "about": "Tata Motors Ltd. manufactures commercial vehicles and passenger cars in India.",
-   "basis": "4e83b37eef4e",
-   "items": 2,
-   "updated": "2026-12-07T14:31+05:30",
-   "model": "openai/gpt-oss-120b"
   },
   "CLEAN": {
    "summary": "The stock exchange has asked Clean Science and Technology Ltd. to clarify details in its September 2026 financial report under SEBI Regulation 33. This regulatory query has been flagged by PulsEdge as a potential source of uncertainty for the stock.",
