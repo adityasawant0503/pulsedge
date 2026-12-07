@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-07T12:45+05:30",
+ "updated": "2026-12-07T14:10+05:30",
  "nifty50": {
   "updated": "2026-12-02",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged that Bajaj Finance raised its long‑term asset growth target, signalling confidence in future lending. COFORGE launched an AI engineering unit, while Ashok Leyland announced a 2.5% price hike for its trucks and vans. Refex Industries secured a ₹28 crore transport contract and Zydus Lifesciences bought rights to a biosimilar medicine. H.G. Infra became the lowest bidder for a Madhya Pradesh power project and Varroc Engineering won awards for a rare‑earth‑free EV motor.",
+  "summary": "PulsEdge flagged a busy day in the Indian stock market as companies shared updates on growth targets, expansions, and new contracts. Bajaj Finance raised its long-term asset growth target, while MTNL faced debt and interest payment defaults. Meanwhile, sectors like PSU Banks and IT saw gains, while Consumer Durables and Auto lagged behind.",
   "themes": [
-   "Companies boosting growth outlook or launching new ventures",
-   "Price adjustments and contracts affecting earnings",
-   "Technology and awards in EV and AI sectors"
+   "Companies adjusting long-term growth targets and launching new business initiatives.",
+   "Major contract wins and large expansion plans announced across various sectors.",
+   "Mixed performance across different market sectors and financial health updates."
   ],
   "watch": [
-   "Bajaj Finance’s higher AUM guidance and its effect on credit demand",
-   "Ashok Leyland’s price hike and how buyers might respond",
-   "Zydus Lifesciences’ biosimilar acquisition and the regulatory timeline"
+   "How demand holds up for Ashok Leyland following their upcoming price increases.",
+   "The progress of Zydus Lifesciences as they work on their new biosimilar acquisition.",
+   "Financial updates and execution risks surrounding large capital expenditures like Steel Exchange India's plant expansion."
   ],
   "date": "2026-12-07",
-  "basis": "bd6b05b8c85a",
-  "updated": "2026-12-07T12:45+05:30",
-  "model": "openai/gpt-oss-20b",
-  "items": 66
+  "basis": "5ae310b1c659",
+  "updated": "2026-12-07T14:10+05:30",
+  "model": "gemini-flash-lite-latest",
+  "items": 86
  },
  "stocks": {
   "BAJFINANCE": {
@@ -251,6 +251,22 @@
    "updated": "2026-12-07T12:45+05:30",
    "model": "qwen/qwen3.8-27b"
   },
+  "CUPID": {
+   "summary": "Cupid shares reached a new 52‑week high after reporting doubled profits and raising its yearly financial outlook. The stock is part of the Nifty 500 and operates in the fast moving consumer goods sector.",
+   "why": "The earnings jump and higher outlook show the company is growing, which matters to shareholders because it can affect the company’s future cash flow and dividend potential.",
+   "upside": "Strong earnings and a higher outlook could support continued growth.",
+   "downside": "The stock has already delivered huge gains, increasing the risk of a sharp pullback.",
+   "watch": [
+    "Price levels around the 52‑week high",
+    "Any change in the company’s profit guidance",
+    "Movement of the FMCG sector index"
+   ],
+   "about": "Cupid Ltd. is a fast moving consumer goods company.",
+   "basis": "046f78f61668",
+   "items": 1,
+   "updated": "2026-12-07T14:10+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "MCX": {
    "summary": "MCX shares have recently risen due to high trading activity in gold and silver. This surge was driven by market volatility and price swings in precious metals.",
    "why": "Higher trading volumes mean the exchange earns more commission income, which can boost its profits.",
@@ -266,6 +282,22 @@
    "items": 4,
    "updated": "2026-12-07T12:45+05:30",
    "model": "qwen/qwen3.8-27b"
+  },
+  "BANKINDIA": {
+   "summary": "Bank of India has scheduled a board meeting on 11‑Dec‑2026 to discuss raising capital through Basel‑III compliant AT‑1 and Tier‑2 bonds for FY27. The meeting is the main event for the company this week.",
+   "why": "Shareholders should watch because the way the bank raises capital can affect its capital adequacy and may lead to dilution if new shares are issued.",
+   "upside": "If the capital raise strengthens the bank’s capital base, it could improve financial stability.",
+   "downside": "If the raise involves issuing new shares, existing shareholders could face dilution.",
+   "watch": [
+    "Result of the 11‑Dec board meeting",
+    "Details of the capital raise (type of bonds, amount, pricing)",
+    "Market reaction to the announcement"
+   ],
+   "about": "Bank of India is a financial services company that operates as a bank.",
+   "basis": "8bc7dfd2b74a",
+   "items": 7,
+   "updated": "2026-12-07T14:10+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "TMCV": {
    "summary": "Tata Motors is being highlighted as a short‑term pick by analysts and shows a bullish chart pattern, but its UK luxury sales fell in November.",
@@ -379,22 +411,6 @@
    "updated": "2026-12-07T11:46+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "BANKINDIA": {
-   "summary": "Bank of India shares are part of the broader Financials sector, which has seen a slight rise recently. Recent news highlights include a technical chart pattern suggesting possible short-term strength and general updates from the Reserve Bank of India.",
-   "why": "As a bank, its performance is closely linked to interest rate decisions and overall financial sector trends, which can affect its share price.",
-   "upside": "A specific chart pattern called a White Marubozu appeared, which some traders see as a sign of potential short-term price increases.",
-   "downside": "Technical patterns can reverse quickly, and recent RBI rate hikes may impact banking profits or loan demand.",
-   "watch": [
-    "Confirmation of the White Marubozu chart pattern",
-    "Further RBI policy updates or rate decisions",
-    "Performance of the broader Financials sector index"
-   ],
-   "about": "Bank of India is a financial services company listed in India.",
-   "basis": "fa5b27825979",
-   "items": 5,
-   "updated": "2026-12-07T10:16+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
   "CUMMINSIND": {
    "summary": "Cummins India Ltd. has filed an announcement with the Exchange about actions taken or orders passed.",
    "why": "Shareholders should note this because such announcements can influence the company’s operations or financial position.",
@@ -411,22 +427,6 @@
    "updated": "2026-12-04T16:02+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "HINDALCO": {
-   "summary": "Hindalco has awarded a repeat order worth about ₹204 crore to Hindustan Construction Company for Phase II of its Aditya aluminium smelter expansion. The order signals ongoing investment in capacity even as the metals sector index has slipped modestly.",
-   "why": "Shareholders should watch the expansion because it could lift future earnings, but the added spending may also squeeze profit margins in the short term.",
-   "upside": "If the new smelter capacity translates into higher aluminium output and sales, earnings could improve.",
-   "downside": "Higher capital spending could pressure margins and affect profitability.",
-   "watch": [
-    "Progress of the Aditya aluminium smelter Phase II expansion",
-    "Effect of the ₹204 crore capex on Hindalco's profit margins",
-    "Movement of the Metals sector index"
-   ],
-   "about": "Hindalco Industries Ltd. is one of India's leading aluminium producers.",
-   "basis": "cf5d980d42b8",
-   "items": 3,
-   "updated": "2026-12-07T08:14+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
   "URBANCO": {
    "summary": "Urban Company has no specific corporate news today; PulsEdge flagged two RBI regulatory updates that could influence the broader market environment.",
    "why": "Shareholders watch regulatory signals because they can affect consumer spending and financing conditions for the services sector.",
@@ -442,6 +442,22 @@
    "items": 2,
    "updated": "2026-12-04T21:30+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "HINDALCO": {
+   "summary": "Hindalco Industries Ltd. secured a ₹204 crore repeat contract from Hindustan Construction Company for phase II of its Aditya aluminium smelter expansion, indicating investment in capacity. The order is a small portion of Hindalco's total revenue, and higher capital spending could affect margins.",
+   "why": "Shareholders should note that the expansion could increase future earnings, but the associated capital outlay may pressure profitability.",
+   "upside": "Capacity expansion could boost future earnings.",
+   "downside": "Higher capital spending could pressure margins.",
+   "watch": [
+    "Further contracts for the smelter expansion",
+    "Impact of capital spending on margins",
+    "Performance of the Metals & Mining sector index"
+   ],
+   "about": "Hindalco Industries Ltd. is a major aluminium producer.",
+   "basis": "5f6d7a314afa",
+   "items": 2,
+   "updated": "2026-12-07T14:10+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "VEDL": {
    "summary": "Vedanta Power, a company linked to Vedanta Ltd., saw its share price drop 11% over the last six months. Recent trading showed the stock opening lower, briefly rising, and then falling again.",
@@ -587,38 +603,6 @@
    "updated": "2026-12-07T11:30+05:30",
    "model": "openai/gpt-oss-120b"
   },
-  "TCS": {
-   "summary": "Tata Consultancy Services Ltd. saw its shares rise recently as part of a broader rally in the IT sector. The Nifty IT index jumped about 3% in a single day, with TCS among the top gainers.",
-   "why": "This matters to shareholders because strong sector momentum can quickly boost the value of their holdings, though market moods can change fast.",
-   "upside": "Strong demand for IT shares could continue to push prices higher if positive sector momentum holds.",
-   "downside": "Broader market weakness could quickly reverse these recent gains.",
-   "watch": [
-    "Movements in the Nifty IT index",
-    "Overall market sentiment and broader economic news",
-    "Performance of other major IT stocks like Tech Mahindra and Wipro"
-   ],
-   "about": "Tata Consultancy Services Ltd. is an information technology services company and one of India's 50 largest listed companies.",
-   "basis": "6e83c79b9009",
-   "items": 2,
-   "updated": "2026-12-07T11:46+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "TECHM": {
-   "summary": "Tech Mahindra shares rose as the Nifty IT index jumped about 3% on the latest trading day, making the company one of the top gainers in the sector. The rally followed news of an RBI repo rate hike that lifted several IT stocks, including Tech Mahindra, by up to 4%.",
-   "why": "A sector‑wide rally can lift Tech Mahindra’s share price, benefiting shareholders, but the gains could be fragile if market sentiment turns negative.",
-   "upside": "If strong demand for IT services continues, the stock could benefit from further sector gains.",
-   "downside": "Broader market weakness could reverse the recent rally and pressure the share price.",
-   "watch": [
-    "Nifty IT index movements",
-    "Future RBI monetary policy decisions",
-    "Overall market sentiment"
-   ],
-   "about": "Tech Mahindra provides information technology services and consulting.",
-   "basis": "6e83c79b9009",
-   "items": 2,
-   "updated": "2026-12-07T10:30+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
   "ADANIENT": {
    "summary": "Adani Enterprises announced a fourth public issue of non‑convertible debentures (NCDs) worth ₹1,000 crore at up to 9.25% interest, adding to a recent update on its NCD programme.",
    "why": "The new borrowing increases the company’s debt load, which could affect earnings because of higher interest payments.",
@@ -730,22 +714,6 @@
    "updated": "2026-12-07T08:46+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "TVSMOTOR": {
-   "summary": "TVS Motor Company has launched a new scooter, the TVS Jupiter 125, featuring India’s first ABS-CBS safety system and spectral colour technology, and celebrated reaching two million customers in five years. The company also issued a press release whose content is currently unknown. The auto sector index has slipped slightly, down 0.6% in the last session and 0.9% over five sessions.",
-   "why": "Shareholders should note that the new scooter could attract more buyers, potentially boosting sales, while the press release could influence market sentiment either positively or negatively.",
-   "upside": "The launch of the TVS Jupiter 125 with advanced safety features could attract more buyers.",
-   "downside": "Competition in the 125cc scooter segment is intense, which could limit market share gains.",
-   "watch": [
-    "Details of the recent press release",
-    "Performance of the new TVS Jupiter 125 in the market",
-    "Auto sector index trend"
-   ],
-   "about": "TVS Motor Company is an automobile manufacturer.",
-   "basis": "01099ecc5457",
-   "items": 2,
-   "updated": "2026-12-07T12:45+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "BDL": {
    "summary": "Experts and brokerages like Phillip Capital have recently highlighted Bharat Dynamics Ltd. (BDL) as a top pick among defence stocks. Technical analysts also pointed to the company as a short-term pick.",
    "why": "Mentions from major market experts can spark buying interest from other investors, though they are not firm catalysts for the business.",
@@ -810,38 +778,6 @@
    "updated": "2026-12-04T20:31+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "IREDA": {
-   "summary": "IREDA's board approved a Rs 2,994 crore fundraise through a Qualified Institutional Placement and disclosed a fine imposed by stock exchanges. The company also released the outcomes of its latest board meeting.",
-   "why": "The capital raise could affect share value through dilution or strengthen the balance sheet, while the fine signals a compliance risk that investors watch closely.",
-   "upside": "If the QIP is fully subscribed, the new capital could improve IREDA's financial position and support its renewable energy financing activities.",
-   "downside": "The exchange fine may lead to further regulatory scrutiny and could reflect broader governance concerns.",
-   "watch": [
-    "Progress and subscription levels of the Rs 2,994 cr QIP",
-    "Any additional regulatory actions or fines related to compliance",
-    "Potential impact of board decisions on equity dilution or debt levels"
-   ],
-   "about": "IREDA is a state‑owned financier that provides funding for renewable energy projects in India.",
-   "basis": "d0d651055033",
-   "items": 5,
-   "updated": "2026-12-04T21:00+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
-  "WIPRO": {
-   "summary": "Wipro Ltd. has announced allotments of equity shares under its ADS Restricted Stock Unit Plans for 2004 and 2007, and the IT sector saw a rise of up to 4% after the RBI repo rate hike. The sector index, however, fell 0.8% in the last session and 3.3% over five sessions.",
-   "why": "Shareholders should note the new share issuances, which can dilute existing holdings, and the sector’s recent volatility, which can influence Wipro’s share price.",
-   "upside": "The RBI repo rate hike may support IT stocks, potentially benefiting Wipro’s market performance.",
-   "downside": "The allotment of new shares could dilute earnings per share and affect the stock’s valuation.",
-   "watch": [
-    "Details of the share allotment and any related terms",
-    "The IT sector index trend over the next few sessions",
-    "Any further RBI policy announcements"
-   ],
-   "about": "Wipro Ltd. is a leading Indian information technology company.",
-   "basis": "c6f619370d7e",
-   "items": 3,
-   "updated": "2026-12-04T16:02+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "COALINDIA": {
    "summary": "The stock exchange has asked Coal India Ltd to clarify details in its September‑2026 quarter report, indicating possible regulatory scrutiny. The company is also noted for offering a dividend yield in the 4‑7% range, which is attractive to income‑focused investors.",
    "why": "Shareholders should watch the regulatory inquiry as it could affect the company's reporting credibility, while the high dividend yield may provide steady cash flow.",
@@ -872,6 +808,22 @@
    "items": 2,
    "updated": "2026-12-04T19:19+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "WIPRO": {
+   "summary": "Wipro Ltd. has announced the allotment of shares under its Restricted Stock Unit Plans. The company disclosed the number of equity shares to be issued in these plans. This announcement is the latest corporate action for the firm.",
+   "why": "Share allotments can change the number of shares in circulation, which may affect the value of each share and investor sentiment.",
+   "upside": "",
+   "downside": "",
+   "watch": [
+    "Details of the share allotment and how many shares are actually issued",
+    "Immediate market reaction to the announcement",
+    "Movement of the IT sector index in the coming days"
+   ],
+   "about": "Wipro Ltd. is an Indian information technology services company.",
+   "basis": "5b111b4c05f6",
+   "items": 2,
+   "updated": "2026-12-07T14:10+05:30",
+   "model": "openai/gpt-oss-20b"
   }
  }
 }
