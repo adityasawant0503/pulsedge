@@ -1,7 +1,55 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-07T11:39:50+05:30",
+ "updated": "2026-12-07T11:42:50+05:30",
  "items": [
+  {
+   "id": "cac0559a893dded9",
+   "time": "2026-12-07T11:42:29+05:30",
+   "headline": "VASCON ENGINEERS: CO WINS ORDER FROM HDFC BANK LIMITED AMOUNTING TO RS.159 CR",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/10812",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "ENGINERSIN",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Engineering",
+    "Infrastructure"
+   ],
+   "impact": 45,
+   "confidence": 60,
+   "category": "Order Win",
+   "action": "Monitor volume and price reaction in the first hour to confirm institutional interest.",
+   "reason": [
+    "Winning a ₹159 Cr order from a major bank like HDFC adds to the order book.",
+    "It validates the company's capability in the infrastructure/engineering sector."
+   ],
+   "risks": [
+    "Order execution timelines may be long, delaying revenue impact.",
+    "Market may have already priced in the news if leaked."
+   ],
+   "plain": "A construction company won a 159 crore rupee contract from a major bank.",
+   "why": "This adds to their future work pipeline, which is generally good for their long-term growth.",
+   "check": "Look at the company's recent order book growth in their latest quarterly report.",
+   "original": "VASCON ENGINEERS: CO WINS ORDER FROM HDFC BANK LIMITED AMOUNTING TO RS.159 CR",
+   "latency": 21.5,
+   "lane": "fast",
+   "quotes": {
+    "ENGINERSIN": {
+     "px": 303.25,
+     "prev": 299.05,
+     "move": 1.4,
+     "at": "2026-12-07T11:42:50+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "eb6ec1d29acb6d0c",
    "time": "2026-12-07T11:38:40+05:30",
@@ -2465,36 +2513,6 @@
    "why": "This is a standard daily update that does not signal any change in the market or the fund's performance.",
    "check": "",
    "original": "ARSIFHDG : Bandhan AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Bandhan Mutual Fund -Arudha Hybrid Long-Short Fund - Direct Plan - G as on December 04, 2026 is Rs. 10.492. |SUBJECT: Declaration of NAV",
-   "latency": 984.1,
-   "lane": "fast"
-  },
-  {
-   "id": "47c9cf1cc5a2a713",
-   "time": "2026-12-07T10:16:00+05:30",
-   "headline": "Bandhan Mutual Fund -Arudha Hybrid Long-Short Fund-Direct Plan-HY-IDCW",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "ETFs"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Fund NAV",
-   "action": "No action required; this is a daily fund valuation update.",
-   "reason": [
-    "Routine daily Net Asset Value (NAV) disclosure for a hybrid fund.",
-    "No new information affecting the underlying stocks."
-   ],
-   "risks": [],
-   "plain": "A fund manager published the daily value of its hybrid investment fund units.",
-   "why": "This is a standard daily update that does not signal any change in the market or the fund's performance.",
-   "check": "",
-   "original": "ARSIFHRHD : Bandhan AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Bandhan Mutual Fund -Arudha Hybrid Long-Short Fund-Direct Plan-HY-IDCW as on December 04, 2026 is Rs. 10.489. |SUBJECT: Declaration of NAV",
    "latency": 984.1,
    "lane": "fast"
   }
