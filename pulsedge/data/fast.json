@@ -1,7 +1,54 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-07T10:35:19+05:30",
+ "updated": "2026-12-07T10:35:50+05:30",
  "items": [
+  {
+   "id": "a3784c3518ba95eb",
+   "time": "2026-12-07T10:34:49+05:30",
+   "headline": "Dr. Reddy's Laboratories Limited",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "DRREDDY",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Pharma"
+   ],
+   "impact": 30,
+   "confidence": 40,
+   "category": "Regulatory",
+   "action": "Monitor for the company's response to the exchange query before making any decisions.",
+   "reason": [
+    "Regulatory clarification requests can signal potential compliance issues or accounting discrepancies.",
+    "No specific violation is stated yet, so the impact is uncertain until the response is filed."
+   ],
+   "risks": [
+    "Potential penalty or restatement if the clarification reveals a material error.",
+    "Short-term sentiment dip due to regulatory scrutiny."
+   ],
+   "plain": "The stock exchange asked the company to explain its recent financial report.",
+   "why": "It is a routine check, but if the company cannot explain it well, it might mean there was a mistake in the numbers.",
+   "check": "Look for the company's official reply to the exchange on the website.",
+   "original": "The Exchange has sought clarification from Dr. Reddy's Laboratories Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The respons",
+   "latency": 61.6,
+   "lane": "fast",
+   "quotes": {
+    "DRREDDY": {
+     "px": 1429.9,
+     "prev": 1383.6,
+     "move": 3.35,
+     "at": "2026-12-07T10:35:50+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "90c7848ea8a9a03b",
    "time": "2026-12-07T10:29:50+05:30",
@@ -2239,31 +2286,6 @@
    "why": "It's a routine NAV update with no impact on listed stocks.",
    "check": "",
    "original": "MOREIT : Motilal Oswal Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Motilal Oswal Mutual Fund - Motilal Oswal Nifty REITs & Realty ETF as on December 04, 2026 is Rs. 10.01. |SUBJECT: Declaration of NAV",
-   "latency": 2902.3,
-   "lane": "fast"
-  },
-  {
-   "id": "350cdd2fae8b4dd0",
-   "time": "2026-12-07T09:30:00+05:30",
-   "headline": "Motilal Oswal Mutual Fund Motilal Oswal Nifty 10yr Benchmark G-Sec ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "filing",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "Motilal Oswal disclosed the net asset value of its MO10YGSEC ETF.",
-   "why": "It's a routine NAV update with no impact on listed stocks.",
-   "check": "",
-   "original": "MO10YGSEC : Motilal Oswal Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Motilal Oswal Mutual Fund Motilal Oswal Nifty 10yr Benchmark G-Sec ETF as on December 04, 2026 is Rs. 9.98. |SUBJECT: Declaration of NAV",
    "latency": 2902.3,
    "lane": "fast"
   }
