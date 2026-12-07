@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-07T12:30+05:30",
+ "updated": "2026-12-07T12:45+05:30",
  "nifty50": {
   "updated": "2026-12-02",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged several new business wins and expansion plans across Indian companies on Monday, December 7, 2026. Firms like Refex Industries, Vascon Engineers, and H.G. Infra secured fresh contracts and project bids, while companies like Coforge and Bajaj Housing Finance announced major growth initiatives. At the same time, Ashok Leyland planned price hikes for next year, creating a balance between higher expected revenue and potential risks like slower demand or execution delays.",
+  "summary": "PulsEdge flagged that Bajaj Finance raised its long‑term asset growth target, signalling confidence in future lending. COFORGE launched an AI engineering unit, while Ashok Leyland announced a 2.5% price hike for its trucks and vans. Refex Industries secured a ₹28 crore transport contract and Zydus Lifesciences bought rights to a biosimilar medicine. H.G. Infra became the lowest bidder for a Madhya Pradesh power project and Varroc Engineering won awards for a rare‑earth‑free EV motor.",
   "themes": [
-   "New corporate contracts and infrastructure project bids",
-   "Expansion into AI and increased business growth targets",
-   "Price adjustments and scaling operations for future income"
+   "Companies boosting growth outlook or launching new ventures",
+   "Price adjustments and contracts affecting earnings",
+   "Technology and awards in EV and AI sectors"
   ],
   "watch": [
-   "Execution of newly won contracts by companies like Vascon Engineers and Refex Industries",
-   "Progress on Coforge's new AI engineering unit and Bajaj Housing Finance's scaling plans",
-   "How buyers react to Ashok Leyland's upcoming price hikes in January 2027"
+   "Bajaj Finance’s higher AUM guidance and its effect on credit demand",
+   "Ashok Leyland’s price hike and how buyers might respond",
+   "Zydus Lifesciences’ biosimilar acquisition and the regulatory timeline"
   ],
   "date": "2026-12-07",
-  "basis": "3c916cb99331",
-  "updated": "2026-12-07T11:46+05:30",
-  "model": "gemini-flash-lite-latest",
-  "items": 45
+  "basis": "bd6b05b8c85a",
+  "updated": "2026-12-07T12:45+05:30",
+  "model": "openai/gpt-oss-20b",
+  "items": 66
  },
  "stocks": {
   "BAJFINANCE": {
@@ -236,35 +236,35 @@
    "model": "openai/gpt-oss-20b"
   },
   "ENGINERSIN": {
-   "summary": "Engineers India Ltd (ENGINERSIN) is a construction company listed on the NSE and part of the Nifty 500 index. No specific corporate announcements have been flagged for it in recent days.",
-   "why": "Its inclusion in the Nifty 500 means it is among India’s 500 largest listed firms, which can affect index‑linked funds and investor interest.",
+   "summary": "PulsEdge flagged that Vascon Engineers Limited, a different company in the construction sector, recently won a 159 crore rupee contract from HDFC Bank. This news is unrelated to Engineers India Ltd., which has no new announcements in the provided facts.",
+   "why": "Since the flagged news concerns a different company, it does not directly impact the financial outlook or share value of Engineers India Ltd.",
    "upside": "",
    "downside": "",
    "watch": [
-    "Any new order or contract announcements",
-    "Potential regulatory actions affecting the construction sector",
-    "Quarterly earnings and revenue trends"
-   ],
-   "about": "Engineers India Ltd provides engineering and construction services.",
-   "basis": "6e69146efd4c",
-   "items": 6,
-   "updated": "2026-12-07T12:15+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
-  "MCX": {
-   "summary": "MCX is seeing volatile trading in gold and silver as markets react to US economic data and expectations for a Federal Reserve rate hike. Recent news highlights sharp price swings in these commodities on the exchange.",
-   "why": "Since MCX earns revenue from trading activity, high volatility and increased volume in gold and silver can directly impact its business performance.",
-   "upside": "Strong trading volumes in precious metals could boost the exchange's transaction fees.",
-   "downside": "If US interest rates rise, gold and silver prices may fall, potentially reducing trading interest and volumes.",
-   "watch": [
-    "The upcoming US Federal Reserve meeting and any decisions on interest rates.",
-    "Daily price movements of gold and silver on MCX.",
-    "US economic data releases, such as jobs reports."
+    "Official announcements from Engineers India Ltd. on NSE",
+    "Quarterly earnings reports for Engineers India Ltd.",
+    "General construction sector trends in India"
    ],
    "about": "",
-   "basis": "5bc2803585f6",
-   "items": 3,
-   "updated": "2026-12-07T09:30+05:30",
+   "basis": "bddcc93da2ae",
+   "items": 4,
+   "updated": "2026-12-07T12:45+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "MCX": {
+   "summary": "MCX shares have recently risen due to high trading activity in gold and silver. This surge was driven by market volatility and price swings in precious metals.",
+   "why": "Higher trading volumes mean the exchange earns more commission income, which can boost its profits.",
+   "upside": "If gold and silver prices remain volatile, trading activity and the exchange's revenue could stay strong.",
+   "downside": "If market excitement fades or the US Federal Reserve raises interest rates, trading activity may drop, reducing the exchange's income.",
+   "watch": [
+    "The upcoming US Federal Reserve meeting and interest rate decisions",
+    "Changes in global gold and silver prices",
+    "Daily trading volumes on the MCX platform"
+   ],
+   "about": "MCX is a commodity exchange where people trade contracts on goods like gold and silver.",
+   "basis": "2ea96bc70529",
+   "items": 4,
+   "updated": "2026-12-07T12:45+05:30",
    "model": "qwen/qwen3.8-27b"
   },
   "TMCV": {
@@ -298,6 +298,22 @@
    "items": 2,
    "updated": "2026-12-04T20:00+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "KPITTECH": {
+   "summary": "KPIT Technologies shares jumped 7% in a single day, even though the stock has fallen 57% over the past year. This sharp move happened while the broader IT sector also rose slightly.",
+   "why": "For shareholders, this shows the stock is volatile and can swing sharply in either direction, which affects the value of their holdings quickly.",
+   "upside": "The recent 7% jump suggests there may be renewed interest in the stock after a long period of decline.",
+   "downside": "Price moves driven by broker reports can reverse quickly, meaning the recent gain might not last.",
+   "watch": [
+    "Whether the 7% jump continues or reverses in the next few days",
+    "How the IT sector performs in the coming sessions",
+    "Any new news or reports that might explain the sudden price change"
+   ],
+   "about": "KPIT Technologies is an information technology company listed in India's Nifty 500 index.",
+   "basis": "055844e270b1",
+   "items": 1,
+   "updated": "2026-12-07T12:45+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "JSWENERGY": {
    "summary": "JSW Energy added about 1.9 GW of generation capacity, bringing total installed capacity to roughly 15.3 GW. The addition could boost future electricity sales.",
@@ -523,22 +539,6 @@
    "updated": "2026-12-04T15:16+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "TVSMOTOR": {
-   "summary": "TVS Motor launched the new Jupiter 125 scooter with ABS‑CBS safety tech and celebrated crossing two million customers, while also announcing a $50 million investment to double its manufacturing capacity in Indonesia.",
-   "why": "These moves could boost future sales and geographic reach, but the benefits may take time to materialise.",
-   "upside": "Strong demand for the safety‑focused scooter and successful scaling of Indonesian operations could lift revenues.",
-   "downside": "Intense competition in the 125 cc scooter segment and execution risks in a new foreign market could limit growth.",
-   "watch": [
-    "Jupiter 125 sales traction",
-    "Progress of the 500,000‑unit capacity build in Indonesia",
-    "Auto sector index performance and competitive responses"
-   ],
-   "about": "TVS Motor Company Ltd. designs, manufactures and sells two‑wheelers and auto components in India and abroad.",
-   "basis": "26e44dbc148d",
-   "items": 4,
-   "updated": "2026-12-07T12:15+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
   "ONGC": {
    "summary": "ONGC announced a change in top leadership, with CEO Arun Kumar Singh stepping down and Sunil Kumar appointed as new chairman effective Dec 7, 2026. The company is also highlighted for its attractive dividend yield of 4‑7%.",
    "why": "Leadership changes can influence the company's strategy and affect investor confidence, while a strong dividend yield is important for shareholders seeking income.",
@@ -729,6 +729,22 @@
    "items": 3,
    "updated": "2026-12-07T08:46+05:30",
    "model": "qwen/qwen3.8-27b"
+  },
+  "TVSMOTOR": {
+   "summary": "TVS Motor Company has launched a new scooter, the TVS Jupiter 125, featuring India’s first ABS-CBS safety system and spectral colour technology, and celebrated reaching two million customers in five years. The company also issued a press release whose content is currently unknown. The auto sector index has slipped slightly, down 0.6% in the last session and 0.9% over five sessions.",
+   "why": "Shareholders should note that the new scooter could attract more buyers, potentially boosting sales, while the press release could influence market sentiment either positively or negatively.",
+   "upside": "The launch of the TVS Jupiter 125 with advanced safety features could attract more buyers.",
+   "downside": "Competition in the 125cc scooter segment is intense, which could limit market share gains.",
+   "watch": [
+    "Details of the recent press release",
+    "Performance of the new TVS Jupiter 125 in the market",
+    "Auto sector index trend"
+   ],
+   "about": "TVS Motor Company is an automobile manufacturer.",
+   "basis": "01099ecc5457",
+   "items": 2,
+   "updated": "2026-12-07T12:45+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "BDL": {
    "summary": "Experts and brokerages like Phillip Capital have recently highlighted Bharat Dynamics Ltd. (BDL) as a top pick among defence stocks. Technical analysts also pointed to the company as a short-term pick.",
