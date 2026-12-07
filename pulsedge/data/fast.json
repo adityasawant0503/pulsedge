@@ -1,7 +1,54 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-07T12:36:20+05:30",
+ "updated": "2026-12-07T12:36:51+05:30",
  "items": [
+  {
+   "id": "c86237fe03309718",
+   "time": "2026-12-07T12:35:38+05:30",
+   "headline": "KPIT Technologies shares jump 7% despite 57% fall in a year | Buy or sell? Brokerages' views, target price",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/kpit-technologies-shares-jump-7-despite-57-fall-in-a-year-buy-or-sell-brokerages-views-target-price-11796624214073.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "KPITTECH",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "IT"
+   ],
+   "impact": 50,
+   "confidence": 60,
+   "category": "Market Action",
+   "action": "Watch for follow-through above the recent high before drawing conclusions.",
+   "reason": [
+    "Shares saw a sharp single-day jump despite weak annual performance.",
+    "Brokerage views and target prices are driving speculative interest."
+   ],
+   "risks": [
+    "Price moves driven by broker reports can reverse quickly.",
+    "Long-term trend remains weak."
+   ],
+   "plain": "The technology company's shares jumped sharply in a single day despite a steep drop over the past year.",
+   "why": "Sudden price jumps attract attention, but past performance and analyst targets suggest waiting for stable trends rather than rushing in.",
+   "check": "Look at whether the trading volume remains high over the next few sessions.",
+   "original": "The IT stock opened at ₹511.40 apiece on NSE today and touched an intraday high of ₹549.95 on December 7.",
+   "latency": 73.6,
+   "lane": "fast",
+   "quotes": {
+    "KPITTECH": {
+     "px": 547.25,
+     "prev": 511.4,
+     "move": 7.01,
+     "at": "2026-12-07T12:36:51+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "0d388f2a376a6c25",
    "time": "2026-12-07T12:34:13+05:30",
@@ -1933,6 +1980,62 @@
    "lane": "fast"
   },
   {
+   "id": "193e5d0496ad0d07",
+   "time": "2026-12-07T11:16:00+05:30",
+   "headline": "ICICI Prudential Mutual Fund - ICICI Prudential Nifty Next 50 ETF",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Mutual Funds"
+   ],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Routine Disclosure",
+   "action": "",
+   "reason": [
+    "Routine NAV disclosure for a mutual fund scheme."
+   ],
+   "risks": [],
+   "plain": "A mutual fund has published its daily net asset value for investors.",
+   "why": "This is a routine administrative update that does not affect the business operations of the listed companies.",
+   "check": "",
+   "original": "ICICI Prudential Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of ICICI Prudential Mutual Fund - ICICI Prudential Nifty Next 50 ETF as on December 04, 2026 is Rs. 77.6187. |SUBJECT: Declaration of NAV",
+   "lane": "fast"
+  },
+  {
+   "id": "8fef0e8d587a99e6",
+   "time": "2026-12-07T11:16:00+05:30",
+   "headline": "ICICI Prudential Mutual Fund - ICICI Prudential BSE Power ETF",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Mutual Funds"
+   ],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Routine Disclosure",
+   "action": "",
+   "reason": [
+    "Routine NAV disclosure for a sector-specific ETF."
+   ],
+   "risks": [],
+   "plain": "A power sector exchange-traded fund has published its daily net asset value.",
+   "why": "Routine disclosures of fund values do not impact stock prices.",
+   "check": "",
+   "original": "POWERIETF : ICICI Prudential Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of ICICI Prudential Mutual Fund - ICICI Prudential BSE Power ETF as on December 04, 2026 is Rs. 71.168. |SUBJECT: Declaration of NAV",
+   "lane": "fast"
+  },
+  {
    "id": "fa73a35c8843f186",
    "time": "2026-12-07T11:16:00+05:30",
    "headline": "ICICI Prudential Mutual Fund - ICICI Prudential Nifty Smallcap 250 ETF",
@@ -2594,88 +2697,6 @@
    "why": "Standard reporting of fund values does not affect underlying stock trends.",
    "check": "",
    "original": "ICICI Prudential Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of ICICI Prudential Mutual Fund - ICICI Prudential Consumption ETF as on December 04, 2026 is Rs. 126.9239. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "e5d58c6f3cca5738",
-   "time": "2026-12-07T11:16:00+05:30",
-   "headline": "ICICI Prudential Mutual Fund - ICICI Pru Nifty 200 Momentum 30 ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financial Services"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "NAV disclosure",
-   "action": "",
-   "reason": [
-    "Routine disclosure of fund Net Asset Value."
-   ],
-   "risks": [],
-   "plain": "The momentum strategy fund updated its daily net asset value for investors.",
-   "why": "Administrative disclosures are routine and carry no new market insights.",
-   "check": "",
-   "original": "MOM30IETF : ICICI Prudential Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of ICICI Prudential Mutual Fund - ICICI Pru Nifty 200 Momentum 30 ETF as on December 04, 2026 is Rs. 31.0471. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "0a7a5dee8d24ec9f",
-   "time": "2026-12-07T11:16:00+05:30",
-   "headline": "ICICI Prudential Mutual Fund - ICICI Prudential BSE Insurance ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financial Services"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "NAV disclosure",
-   "action": "",
-   "reason": [
-    "Routine disclosure of fund Net Asset Value."
-   ],
-   "risks": [],
-   "plain": "The insurance sector exchange-traded fund published its daily asset valuation.",
-   "why": "Regular NAV filings are routine updates required by regulators.",
-   "check": "",
-   "original": "ICICI Prudential Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of ICICI Prudential Mutual Fund - ICICI Prudential BSE Insurance ETF as on December 04, 2026 is Rs. 15.2932. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "61edf6bfab095b68",
-   "time": "2026-12-07T11:16:00+05:30",
-   "headline": "ICICI Prudential BSE 500 ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 90,
-   "category": "NAV Disclosure",
-   "action": "",
-   "reason": [
-    "Routine NAV disclosure by mutual fund."
-   ],
-   "risks": [],
-   "plain": "A mutual fund released its daily net asset value update.",
-   "why": "This is a routine disclosure required for funds and does not affect company business value.",
-   "check": "",
-   "original": "ICICI Prudential Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of ICICI Prudential Mutual Fund - ICICI Prudential S&P BSE 500 ETF - NA as on December 04, 2026 is Rs. 40.7815. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
