@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-07T12:40:50+05:30",
+ "updated": "2026-12-07T12:45:19+05:30",
  "items": [
   {
    "id": "a73b0a5e31dd9456",
@@ -229,6 +229,45 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "6fff6e54df722c7d",
+   "time": "2026-12-07T12:29:15+05:30",
+   "headline": "India bonds seen rising as Treasury yields dip on weak US data",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-seen-rising-as-treasury-yields-dip-on-weak-us-data/articleshow/136518040.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "BANKINDIA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Bonds",
+    "Macro"
+   ],
+   "impact": 10,
+   "confidence": 40,
+   "category": "Market Colour",
+   "action": "Monitor bond yields for sustained trends before assessing equity impact.",
+   "reason": [
+    "Weak US data lowers global rates, supporting Indian bonds.",
+    "Indirect and muted impact on listed equities."
+   ],
+   "risks": [
+    "US data revisions could reverse yield trends.",
+    "Domestic inflation data may offset global cues."
+   ],
+   "plain": "Indian government bonds are expected to rise because US economic data was weak.",
+   "why": "This affects bond prices directly but has a very small, indirect effect on stock prices.",
+   "check": "Look at the 10-year government bond yield chart to see if it is falling.",
+   "original": "Indian government bonds are anticipated to rise following the decline in US Treasury yields due to weaker economic data. The benchmark 6.94% 2036 India bond yield is expected to range between 7.28% and 7.32% on Monday. The Reserve Bank of India raised the repo rate by 50 basis points to 6% amid risi",
+   "latency": 964.7,
+   "lane": "fast"
   },
   {
    "id": "08fb3bbd1f615ab2",
@@ -2690,34 +2729,6 @@
    "why": "Routine publication of fund valuations does not alter investment value.",
    "check": "",
    "original": "BANKIETF : ICICI Prudential Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of ICICI Prudential Bank ETF Nifty Bank Index as on December 04, 2026 is Rs. 65.9098. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "97fd55ab70724913",
-   "time": "2026-12-07T11:16:00+05:30",
-   "headline": "ICICI Prudential Mutual Fund - BHARAT 22 ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financial Services"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "NAV disclosure",
-   "action": "",
-   "reason": [
-    "Routine disclosure of fund Net Asset Value."
-   ],
-   "risks": [],
-   "plain": "The asset manager published the updated net asset value for the government-backed fund.",
-   "why": "Standard administrative updates carry no actionable trading information.",
-   "check": "",
-   "original": "ICICIB22 : ICICI Prudential Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of ICICI Prudential Mutual Fund - BHARAT 22 ETF as on December 04, 2026 is Rs. 118.0312. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
