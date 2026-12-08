@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-08T13:46+05:30",
+ "updated": "2026-12-08T14:02+05:30",
  "nifty50": {
   "updated": "2026-12-08",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge noted strong activity across the Indian stock market on Tuesday, December 8, 2026, driven by major business updates and new contract wins. Defense and steel companies saw notable developments, including new technology transfers and rising production volumes. Meanwhile, sector performance varied, with IT leading the gains while realty lagged behind.",
+  "summary": "On 8 December 2026 the market saw several key developments. Apollo Micro Systems received five technology transfers from DRDO, opening new defence production opportunities. JSW Steel reported a 16% rise in crude steel output for November, while TCS was chosen as the first systems integrator for Mistral’s crash dynamics model. Fortis Health’s parent IHH expressed intent to raise its stake above 50%, and a group of defence stocks rallied after reports of a new fighter‑jet contract. The IT index led gains, while realty fell.",
   "themes": [
-   "Defense sector rally following major government contracts and tech transfers",
-   "Strong production numbers and new business orders boosting manufacturing and tech firms",
-   "Healthcare expansion plans and potential ownership stake changes"
+   "Defence contracts and technology transfers",
+   "Production growth in steel and healthcare expansion",
+   "Market reaction to corporate announcements"
   ],
   "watch": [
-   "Execution progress on newly announced defense and solar energy contracts",
-   "Updates on Fortis Health stake changes and expansion into smaller cities",
-   "Follow-up reports on the internal computer system security breach at Intellect Design Arena"
+   "Confirmation of the fighter‑jet contract and its impact on defence stocks",
+   "NMDC’s logistics challenges and their effect on iron‑ore sales",
+   "Fortis Health’s stake‑increase deal closing and potential capital infusion"
   ],
   "date": "2026-12-08",
-  "basis": "1afee65249d0",
-  "updated": "2026-12-08T13:16+05:30",
-  "model": "gemini-flash-lite-latest",
-  "items": 78
+  "basis": "e587d8e3f0ac",
+  "updated": "2026-12-08T14:02+05:30",
+  "model": "openai/gpt-oss-20b",
+  "items": 94
  },
  "stocks": {
   "BAJFINANCE": {
@@ -266,6 +266,22 @@
    "updated": "2026-12-07T16:33+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "NMDC": {
+   "summary": "NMDC Ltd. is likely to miss its fiscal 2027 iron ore sales target of 60 million tonnes because of lower off‑take and logistics problems. The shortfall could reduce the company’s revenue and profits. The company is listed in the Nifty 500 and operates in the metals and mining sector.",
+   "why": "A drop in sales can lower earnings, which may affect the value of shares held by investors.",
+   "upside": "",
+   "downside": "Logistics bottlenecks could continue longer than expected, further hurting sales and earnings.",
+   "watch": [
+    "FY27 iron ore sales results",
+    "Progress on logistics and transport solutions",
+    "Performance of the metals sector index"
+   ],
+   "about": "NMDC Ltd. is a metals and mining company.",
+   "basis": "ce12877072f4",
+   "items": 1,
+   "updated": "2026-12-08T14:02+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "SOLARINDS": {
    "summary": "Solar Industries India Ltd. operates in the chemicals sector and is part of the Nifty 500 index. Recently, news related to the company and other energy firms highlighted large solar project orders and renewable energy project milestones.",
    "why": "Big orders and project updates matter to shareholders because they can impact future earnings and revenue growth.",
@@ -312,6 +328,38 @@
    "basis": "59a2f73ba88d",
    "items": 3,
    "updated": "2026-12-07T19:01+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "ASTERDM": {
+   "summary": "Aster DM Quality Care Ltd. has announced plans to open a 454‑bed hospital in Trivandrum by February 2027, investing ₹555 crore. The move is part of its expansion strategy and was flagged by PulsEdge for potential long‑term earnings growth. The announcement is the latest major development for the company.",
+   "why": "Shareholders should note that the new hospital could increase the company’s patient base and revenue in the long run, but the high investment and potential delays may weigh on short‑term profitability.",
+   "upside": "If the project proceeds on schedule and costs are controlled, the new facility could expand the company’s market presence and generate additional revenue.",
+   "downside": "Delays or cost overruns could strain the company’s finances and delay the expected earnings benefit.",
+   "watch": [
+    "Project timeline updates and any delay announcements",
+    "Cost overruns or budget revisions",
+    "Impact on short‑term earnings or cash flow"
+   ],
+   "about": "Aster DM Quality Care Ltd. is a healthcare provider that operates hospitals.",
+   "basis": "49d374934878",
+   "items": 2,
+   "updated": "2026-12-08T14:02+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "VEDL": {
+   "summary": "Vedanta Ltd. has approached the Supreme Court regarding depleting bauxite supplies at its Odisha operations. Meanwhile, its power shares have seen price swings and a decline over the past six months.",
+   "why": "Raw material availability directly impacts production costs and profit margins for metal manufacturers. Price swings and weak fundamentals can also affect investors holding the stock.",
+   "upside": "",
+   "downside": "An adverse ruling from the Supreme Court could impact the company's production capacity, and recent share price declines could continue if fundamentals stay weak.",
+   "watch": [
+    "The Supreme Court proceedings regarding bauxite supply in Odisha",
+    "Share price movements and market sentiment for the stock",
+    "Overall trends in the Metals sector"
+   ],
+   "about": "Vedanta Ltd. is a metals and mining company that is part of India's Nifty 500 index.",
+   "basis": "e0a00c707870",
+   "items": 2,
+   "updated": "2026-12-08T14:02+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "RADICO": {
@@ -871,22 +919,6 @@
    "items": 1,
    "updated": "2026-12-07T16:33+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "VEDL": {
-   "summary": "Vedanta Power, a company linked to Vedanta Ltd., saw its share price drop 11% over the last six months. Recent trading showed the stock opening lower, briefly rising, and then falling again.",
-   "why": "This matters to owners because a sustained drop in share value reduces the worth of their investment, and recent price swings show the stock is volatile.",
-   "upside": "",
-   "downside": "The recent six-month decline could continue if the company's underlying business performance remains weak.",
-   "watch": [
-    "Future share price movements of Vedanta Power",
-    "Any new corporate announcements from Vedanta Power",
-    "Overall trends in the Metals sector index"
-   ],
-   "about": "Vedanta Ltd. operates in the Metals & Mining sector.",
-   "basis": "7d1134e6c572",
-   "items": 1,
-   "updated": "2026-12-07T11:00+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "VEDPOWER": {
    "summary": "Vedanta Power shares have been volatile, opening lower, briefly rising and then falling again, and are down about 11% over the past six months. The broader energy sector index slipped 0.6% in the last session but was up 0.2% over five sessions.",
