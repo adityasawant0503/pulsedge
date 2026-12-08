@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-08T19:16:16+05:30",
+ "updated": "2026-12-08T19:16:45+05:30",
  "items": [
   {
    "id": "731797b13530d02c",
@@ -27,6 +27,42 @@
    "check": "",
    "original": "US EASES ACCESS TO PRIVATE MARKETS IN 401(K) RETIREMENT PLANS",
    "latency": 21.1,
+   "lane": "fast"
+  },
+  {
+   "id": "dfe433a01cadfc47",
+   "time": "2026-12-08T19:14:25+05:30",
+   "headline": "Acme Solar Holdings Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/ACMECS_08122026191343_Intimation.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "ACMESOLAR",
+     "direction": "up"
+    },
+    {
+     "symbol": "SOLARINDS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Acme Solar Holdings Limited has informed the Exchange about Incorporation of Wholly Owned Subsidiary |SUBJECT: Acquisition",
+   "latency": 140.4,
    "lane": "fast"
   },
   {
@@ -2265,33 +2301,6 @@
    "check": "",
    "original": "HEG Limited has informed the Exchange about Transcript |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
    "latency": 259.8,
-   "lane": "fast"
-  },
-  {
-   "id": "4b0db3beb368be31",
-   "time": "2026-12-08T17:36:37+05:30",
-   "headline": "Renol Polychem Limited",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "The Exchange has sought clarification from Renol Polychem Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: -1. Consolidated limi",
-   "latency": 68.2,
    "lane": "fast"
   }
  ]
