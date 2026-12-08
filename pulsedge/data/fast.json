@@ -1,7 +1,35 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-08T13:42:34+05:30",
+ "updated": "2026-12-08T13:44:35+05:30",
  "items": [
+  {
+   "id": "53acb348109c10c3",
+   "time": "2026-12-08T13:42:25+05:30",
+   "headline": "Stock market trends explained: Why not every price movement signals a new trend",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/stock-market-trends-explained-why-not-every-price-movement-signals-a-new-trend-11796716191441.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Education",
+   "action": "",
+   "reason": [
+    "General educational article about market trends.",
+    "No specific company or stock impact."
+   ],
+   "risks": [],
+   "plain": "An educational guide explaining how to understand stock market trends and price movements.",
+   "why": "It helps beginners understand market behavior, but contains no actionable news for specific stocks.",
+   "check": "",
+   "original": "In today’s times, where the flow of information gets digested and discounted swiftly because the lead time between its receipt and its import being made known publicly is so short, there has to be an absence of noise for trends to continue.",
+   "latency": 130.1,
+   "lane": "fast"
+  },
   {
    "id": "bf3b4eb29dc52eac",
    "time": "2026-12-08T13:40:31+05:30",
@@ -2482,63 +2510,6 @@
    "original": "DOLAT ALGOTECH LIMITED has informed the Exchange about Action(s) taken or orders passed (sub-para 20) |SUBJECT: Actions initiated/taken or orders passed-XBRL",
    "latency": 183.4,
    "lane": "fast"
-  },
-  {
-   "id": "e6349a8f8966aa88",
-   "time": "2026-12-08T12:12:03+05:30",
-   "headline": "The Ramco Cements Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/RAMCOCEM_08122026121053_sesctcrwf.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "RAMCOCEM",
-     "direction": "up"
-    },
-    {
-     "symbol": "INDIACEM",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Cement"
-   ],
-   "impact": 40,
-   "confidence": 70,
-   "category": "Corporate Action",
-   "action": "Watch for company clarifications regarding NCLT order implications.",
-   "reason": [
-    "Receipt of NCLT order copy.",
-    "May relate to corporate restructuring or ongoing proceedings."
-   ],
-   "risks": [
-    "Unfavorable terms in the tribunal order."
-   ],
-   "plain": "The cement maker received an official order copy from the company law tribunal.",
-   "why": "Tribunal orders can impact corporate restructuring, mergers, or legal disputes involving the company.",
-   "check": "Read the specific tribunal order details on the exchange website.",
-   "original": "The Ramco Cements Limited has informed the Exchange about the receipt of certified true copy of the order from the Honourable National Company Law Tribunal, Chennai Bench in the matter of the Scheme of Amalgamation of Ramco Windfarms Limited with The Ramco Cements Limited |SUBJECT: Amalgamation/Merg",
-   "latency": 218.4,
-   "lane": "fast",
-   "quotes": {
-    "RAMCOCEM": {
-     "px": 808.5,
-     "prev": 794.1,
-     "move": 1.81,
-     "at": "2026-12-08T12:15:41+05:30",
-     "delay": 900
-    },
-    "INDIACEM": {
-     "px": 289.0,
-     "prev": 294.4,
-     "move": -1.83,
-     "at": "2026-12-08T12:15:41+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
