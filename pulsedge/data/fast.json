@@ -1,7 +1,54 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-08T11:06:04+05:30",
+ "updated": "2026-12-08T11:07:04+05:30",
  "items": [
+  {
+   "id": "af948121eb332e33",
+   "time": "2026-12-08T11:04:55+05:30",
+   "headline": "Why Adani Power shares fell 9% in intraday today; buy or avoid? Stock up 33% in 1 year; know reason behind jump & slump",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/why-adani-power-shares-fell-9-in-intraday-today-buy-or-avoid-stock-up-33-in-1-year-know-reason-behind-jump-sl-11796707290408.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "ADANIPOWER",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Power"
+   ],
+   "impact": 40,
+   "confidence": 60,
+   "category": "Block Deal",
+   "action": "Monitor if the stock stabilizes after the initial drop from the block deal.",
+   "reason": [
+    "Large block deal caused immediate 9% intraday drop.",
+    "Analyst notes chart remains positive despite the dip."
+   ],
+   "risks": [
+    "Further selling pressure if block deal size is larger than expected.",
+    "Market sentiment may remain cautious on Adani group stocks."
+   ],
+   "plain": "Adani Power shares dropped 9% today because a large investor sold a big chunk of shares.",
+   "why": "Big sales can scare other investors, causing the price to fall quickly even if the company is doing well.",
+   "check": "Look at the trading volume to see if the selling is continuing or stopping.",
+   "original": "Adani Power share price fell 9 per cent in intraday trade today following a large block deal. Analyst has said that Adani Power stock charts remains positive, and the current decline could offer a buying opportunity for long-term investors.",
+   "latency": 129.9,
+   "lane": "fast",
+   "quotes": {
+    "ADANIPOWER": {
+     "px": 185.64,
+     "prev": 197.76,
+     "move": -6.13,
+     "at": "2026-12-08T11:07:04+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "c0ec5c856a8cdd0f",
    "time": "2026-12-08T11:03:47+05:30",
@@ -2439,30 +2486,6 @@
    "why": "",
    "check": "",
    "original": "Nippon Life India Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Reliance Mutual Fund - Reliance Int. Fund - QIF - SII - RP- DP - RO as on December 07, 2026 is Rs. 13.6934. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "4b7721ef2f32d172",
-   "time": "2026-12-08T07:00:00+05:30",
-   "headline": "Tata Mutual Fund Tata Gold Exchange Traded Fund",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "news",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "",
-   "why": "",
-   "check": "",
-   "original": "TATAGOLD : Tata Asset Management Private Limited has informed the Exchange that the Net Asset Value (per unit) of Tata Mutual Fund Tata Gold Exchange Traded Fund as on December 07, 2026 is Rs. 12.477. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
