@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-08T16:50:45+05:30",
+ "updated": "2026-12-08T16:51:15+05:30",
  "items": [
+  {
+   "id": "ad18fc6b82cfb53c",
+   "time": "2026-12-08T16:50:33+05:30",
+   "headline": "Treasury yields are little changed ahead of Fed’s December meeting",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Banks",
+    "IT",
+    "Realty"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: US rates",
+   "action": "Check how these sectors open",
+   "reason": [
+    "US rates news usually moves Indian Banks, IT, Realty",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about US rates abroad often moves Indian Banks, IT, Realty shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "Yields on U.S. Treasurys were little changed on Tuesday.",
+   "latency": 42.3,
+   "lane": "fast"
+  },
   {
    "id": "d5309708beba93a7",
    "time": "2026-12-08T16:49:34+05:30",
@@ -2331,47 +2363,6 @@
    "original": "Record Date Updates |SUBJECT: Record Date Updates",
    "latency": 301.2,
    "lane": "fast"
-  },
-  {
-   "id": "4ea3c8b4b0ad8b2e",
-   "time": "2026-12-08T15:01:03+05:30",
-   "headline": "UPL: NO SPECIAL RIGHTS TO PE INVESTORS, NO BOARD SEAT, 6-MONTH LOCK-IN POST COMPLETION; PROPOSED TRANSACTION WITH UPSWING IS OPERATING PROFIT ACCRETIVE PER SHARE FOR CO'S SHAREHOLDERS",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10916",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "UPL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "UPL: NO SPECIAL RIGHTS TO PE INVESTORS, NO BOARD SEAT, 6-MONTH LOCK-IN POST COMPLETION; PROPOSED TRANSACTION WITH UPSWING IS OPERATING PROFIT ACCRETIVE PER SHARE FOR CO'S SHAREHOLDERS",
-   "latency": 71.8,
-   "lane": "fast",
-   "quotes": {
-    "UPL": {
-     "px": 560.85,
-     "prev": 556.1,
-     "move": 0.85,
-     "at": "2026-12-08T15:02:14+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
