@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-08T10:23:34+05:30",
+ "updated": "2026-12-08T10:24:03+05:30",
  "items": [
   {
    "id": "94a9f0a30cbbe14d",
@@ -863,6 +863,40 @@
    "why": "This describes the general market mood for the day, not a specific event affecting one company.",
    "check": "",
    "original": "Stock Market Live Updates: Sensex rises over 100 points, Nifty above 25,950; PSU bank stocks rally",
+   "lane": "fast"
+  },
+  {
+   "id": "2309eae2a6361fe6",
+   "time": "2026-12-08T07:00:00+05:30",
+   "headline": "HDFC Mutual Fund - HDFC FTSE India Equity ETF",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "HDFCAMC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Financials"
+   ],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Routine Filing",
+   "action": "No specific action required for this routine disclosure.",
+   "reason": [
+    "Daily NAV updates are standard operational filings.",
+    "No new material information affecting stock price."
+   ],
+   "risks": [],
+   "plain": "The fund manager shared the daily value of its investment fund.",
+   "why": "This is a routine update that does not change the company's business or value.",
+   "check": "",
+   "original": "HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Mutual Fund - HDFC FTSE India Equity ETF as on December 07, 2026 is Rs. 33.84. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   },
   {
@@ -2197,40 +2231,6 @@
    "why": "This is a standard daily report that does not signal any new business news or market movement.",
    "check": "",
    "original": "HDFCPSUBK : HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Mutual Fund -HDFC NIFTY PSU BANK ETF as on December 07, 2026 is Rs. 98.12. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "2b10944cace57e2a",
-   "time": "2026-12-08T07:00:00+05:30",
-   "headline": "HDFC Mutual Fund - HDFC NIFTY IT ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "HDFCAMC",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Financials"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Fund NAV",
-   "action": "No action required.",
-   "reason": [
-    "Routine daily NAV disclosure for a mutual fund.",
-    "No direct impact on listed stocks."
-   ],
-   "risks": [],
-   "plain": "A mutual fund published its daily value per unit.",
-   "why": "This is a standard daily report that does not signal any new business news or market movement.",
-   "check": "",
-   "original": "HDFCNIFIT : HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Mutual Fund - HDFC NIFTY IT ETF as on December 07, 2026 is Rs. 36.93. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
