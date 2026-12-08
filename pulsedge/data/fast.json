@@ -1,7 +1,46 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-08T11:07:35+05:30",
+ "updated": "2026-12-08T11:10:33+05:30",
  "items": [
+  {
+   "id": "902e3d36e8864449",
+   "time": "2026-12-08T11:07:06+05:30",
+   "headline": "Reliance Industries shares: Why Goldman Sachs sees 33% upside despite 15% YTD crash; Mukesh Ambani-led RIL stock target",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/reliance-industries-shares-why-goldman-sachs-sees-33-upside-despite-15-ytd-crash-mukesh-ambani-led-ril-stock-target-11796707162219.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "RELIANCE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Energy",
+    "Telecom"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Brokerage Report",
+   "action": "Note that analyst targets do not guarantee price movement; monitor actual trading volume for real interest.",
+   "reason": [
+    "This is a brokerage price target, which is explicitly excluded from buy/sell calls.",
+    "The news reflects an opinion on valuation rather than a new corporate event."
+   ],
+   "risks": [
+    "Analyst targets are often ignored by the market in the short term.",
+    "The stock has already crashed 15% YTD, indicating existing negative sentiment."
+   ],
+   "plain": "A major bank says the stock price could rise significantly based on its business performance.",
+   "why": "This is just an expert opinion, not a fact, so it does not change the company's actual business results.",
+   "check": "Look at the company's latest quarterly earnings report to see actual profits.",
+   "original": "Goldman Sachs sees 33% upside in Reliance Industries, setting a ₹1,775 target on strength in refining and petrochemicals and growth at Jio Platforms. Retail remains challenged, but the brokerage believes its weakness is reflected in the share price.",
+   "latency": 207.6,
+   "lane": "fast"
+  },
   {
    "id": "af948121eb332e33",
    "time": "2026-12-08T11:04:55+05:30",
@@ -2464,30 +2503,6 @@
    "why": "Just a regular NAV filing; no effect on listed shares.",
    "check": "",
    "original": "HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Mutual Fund - HDFC FMP 1861D March 2022 - Series 46 - RP - IDCW as on December 07, 2026 is Rs. 13.4441. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "3c99fd3f8cb17487",
-   "time": "2026-12-08T07:00:00+05:30",
-   "headline": "Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "news",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "",
-   "why": "",
-   "check": "",
-   "original": "Nippon Life India Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 07, 2026 is Rs. 39.6694. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
