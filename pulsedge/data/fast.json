@@ -1,7 +1,53 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-08T12:42:05+05:30",
+ "updated": "2026-12-08T12:44:05+05:30",
  "items": [
+  {
+   "id": "8fe46a429e61f3f8",
+   "time": "2026-12-08T12:42:22+05:30",
+   "headline": "IDFC First Bank shares oscillate around preferential issue price; what's next for banking stock? Experts' views, target",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/idfc-first-bank-shares-oscillate-around-preferential-issue-price-whats-next-for-banking-stock-experts-views-target-11796710594274.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "IDFCFIRSTB",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 50,
+   "confidence": 60,
+   "category": "Market Action",
+   "action": "Watch to see if the stock sustains above its issue price before taking action.",
+   "reason": [
+    "Trading below the preferential issue price can create short-term overhead resistance.",
+    "Analyst views and targets are mixed regarding near-term upside."
+   ],
+   "risks": [
+    "Continued selling pressure could push the stock further below the issue price."
+   ],
+   "plain": "The bank's shares are trading below the price at which new shares were recently offered to investors.",
+   "why": "It shows that large investors who bought the new shares are currently at a loss, which can affect short-term sentiment.",
+   "check": "See if the stock price manages to cross back above the recent issue price.",
+   "original": "IDFC First Bank share price finished below the preferential issue price of ₹84.09 per share on Monday, 7 December 2026",
+   "latency": 103.4,
+   "lane": "fast",
+   "quotes": {
+    "IDFCFIRSTB": {
+     "px": 84.29,
+     "prev": 83.98,
+     "move": 0.37,
+     "at": "2026-12-08T12:44:05+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "ce7f24ca3ba6a057",
    "time": "2026-12-08T12:41:30+05:30",
@@ -2424,34 +2470,6 @@
    "check": "",
    "original": "Capillary Technologies India Limited has informed the Exchange about Change in Directors/KMP/SMP/Auditor/RTA |SUBJECT: Change in Directors/KMP/SMP/Auditor/RTA",
    "latency": 209.9,
-   "lane": "fast"
-  },
-  {
-   "id": "f6bf581b07e89ade",
-   "time": "2026-12-08T11:18:09+05:30",
-   "headline": "E2E Networks Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/E2E_08122026111425_Newspaper_covering.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "corporate",
-   "action": "No specific action required for this routine publication.",
-   "reason": [
-    "Standard newspaper publication copy.",
-    "No new material information."
-   ],
-   "risks": [],
-   "plain": "The company shared a copy of a newspaper article with the exchange.",
-   "why": "This is a routine compliance step and does not provide new information about the business.",
-   "check": "",
-   "original": "E2E Networks Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
-   "latency": 235.9,
    "lane": "fast"
   }
  ]
