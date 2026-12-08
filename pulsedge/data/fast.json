@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-08T10:21:04+05:30",
+ "updated": "2026-12-08T10:21:34+05:30",
  "items": [
   {
    "id": "94a9f0a30cbbe14d",
@@ -193,6 +193,53 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "ed0ef783f86ad0ca",
+   "time": "2026-12-08T09:52:58+05:30",
+   "headline": "Coforge among 9 stocks showing White Marubozu pattern",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/coforge-among-9-stocks-showing-white-marubozu-pattern/slideshow/136547837.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "COFORGE",
+     "direction": "up"
+    },
+    {
+     "symbol": "DIXON",
+     "direction": "up"
+    },
+    {
+     "symbol": "LAURUSLABS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "IT Services",
+    "Electronics",
+    "Pharma"
+   ],
+   "impact": 10,
+   "confidence": 20,
+   "category": "technical",
+   "action": "No action required; this is a routine technical pattern alert.",
+   "reason": [
+    "White Marubozu is a common technical indicator, not fundamental news.",
+    "Scanner alerts are generic and do not guarantee price movement."
+   ],
+   "risks": [
+    "Technical patterns can fail without volume confirmation."
+   ],
+   "plain": "A computer program found a specific shape in the price charts of three companies.",
+   "why": "This is just a chart pattern, not new business news, so it does not change the company's value.",
+   "check": "",
+   "original": "Nine Nifty 200 stocks featured in StockEdge's White Marubozu bullish scanner on December 8, 2026. Laurus Labs, Coforge and Dixon Technologies were among the stocks displaying this candlestick pattern, which signals strong buying momentum.",
+   "latency": 1716.5,
+   "lane": "fast"
   },
   {
    "id": "0a8bfd2e28b67f9d",
@@ -755,6 +802,35 @@
    "check": "",
    "original": "The Exchange has sought clarification from Lead Reclaim And Rubber Products Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The",
    "latency": 1539.3,
+   "lane": "fast"
+  },
+  {
+   "id": "2d7b1d82eed8337a",
+   "time": "2026-12-08T07:05:52+05:30",
+   "headline": "Stock Market Live Updates: Sensex rises over 200 points, Nifty above 25,950; PSU bank stocks rally",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-lg-electronics-tips-share-price-08-december-2026/liveblog/136545521.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 5,
+   "confidence": 10,
+   "category": "market_colour",
+   "action": "No action required; this is a general market update.",
+   "reason": [
+    "General market movement without specific new information.",
+    "No specific company news to act upon."
+   ],
+   "risks": [],
+   "plain": "The overall stock market went up a little bit today.",
+   "why": "This is just a general update on how the market is doing, not news about a specific company.",
+   "check": "",
+   "original": "Stock Market Live Updates: Sensex rises over 200 points, Nifty above 25,950; PSU bank stocks rally",
    "lane": "fast"
   },
   {
@@ -2182,64 +2258,6 @@
    "why": "This is a standard daily report that does not signal any new business news or market movement.",
    "check": "",
    "original": "HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Mutual Fund - HDFC NIFTY Growth Sectors 15 ETF as on December 07, 2026 is Rs. 129.45. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "934e8f92d9d38b79",
-   "time": "2026-12-08T07:00:00+05:30",
-   "headline": "HDFC Mutual Fund - HDFC NIFTY50 Value 20 ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "HDFCAMC",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Financials"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Fund NAV",
-   "action": "No action required.",
-   "reason": [
-    "Routine daily NAV disclosure for a mutual fund.",
-    "No direct impact on listed stocks."
-   ],
-   "risks": [],
-   "plain": "A mutual fund published its daily value per unit.",
-   "why": "This is a standard daily report that does not signal any new business news or market movement.",
-   "check": "",
-   "original": "HDFCVALUE : HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Mutual Fund - HDFC NIFTY50 Value 20 ETF as on December 07, 2026 is Rs. 136.26. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "bf77c1a24b09284e",
-   "time": "2026-12-08T07:00:00+05:30",
-   "headline": "SBI Mutual Fund - SBI FMP S61 - SFMP61GD-DP-Growth Option",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "ignore",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "SBI Funds Management reported the net asset value of its mutual fund scheme.",
-   "why": "Routine NAV disclosure has no impact on listed stocks, so it can be skipped.",
-   "check": "",
-   "original": "SFMP61GD : SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Mutual Fund - SBI FMP S61 - SFMP61GD-DP-Growth Option as on December 07, 2026 is Rs. 13.4914. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
