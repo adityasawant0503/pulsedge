@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-08T10:59:34+05:30",
+ "updated": "2026-12-08T11:03:05+05:30",
  "items": [
   {
    "id": "d834ad3656b69db0",
@@ -1073,6 +1073,53 @@
    "original": "Gold, silver prices todday: The MCX gold rate today in India opnened higher and soon regained the psychological ₹1,30,000 per 10 gm level",
    "latency": 197.8,
    "lane": "fast"
+  },
+  {
+   "id": "4544de52999aed00",
+   "time": "2026-12-08T09:41:35+05:30",
+   "headline": "Larsen & Toubro Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/AB_08122026094112_SE_PressRelease_08122026.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "LT",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Infrastructure",
+    "Construction"
+   ],
+   "impact": 60,
+   "confidence": 70,
+   "category": "Order Book",
+   "action": "Monitor the stock's reaction to the specific order value and client details in the full filing.",
+   "reason": [
+    "New orders directly increase future revenue visibility.",
+    "Large contracts often signal strong demand in the infrastructure sector."
+   ],
+   "risks": [
+    "Order value may be small relative to total backlog.",
+    "Execution delays or cost overruns could impact margins."
+   ],
+   "plain": "The company announced it has secured new business contracts.",
+   "why": "More contracts mean more future work and potential income for the business.",
+   "check": "Read the full announcement to see how much money the new contracts are worth.",
+   "original": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
+   "lane": "fast",
+   "quotes": {
+    "LT": {
+     "px": 4176.0,
+     "prev": 4150.0,
+     "move": 0.63,
+     "at": "2026-12-08T11:03:05+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "684f0760c7b98c18",
@@ -2375,30 +2422,6 @@
    "why": "",
    "check": "",
    "original": "NETF : Tata Asset Management Private Limited has informed the Exchange that the Net Asset Value (per unit) of Tata Nifty Exchange Traded Fund as on December 07, 2026 is Rs. 282.7558. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "114784a6dd84cab4",
-   "time": "2026-12-08T07:00:00+05:30",
-   "headline": "Tata Nifty Private Bank Exchange Traded Fund",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "news",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "",
-   "why": "",
-   "check": "",
-   "original": "NPBET : Tata Asset Management Private Limited has informed the Exchange that the Net Asset Value (per unit) of Tata Nifty Private Bank Exchange Traded Fund as on December 07, 2026 is Rs. 330.1103. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
