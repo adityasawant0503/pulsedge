@@ -1,8 +1,8 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-07T21:00+05:30",
+ "updated": "2026-12-08T08:44+05:30",
  "nifty50": {
-  "updated": "2026-12-02",
+  "updated": "2026-12-08",
   "symbols": [
    "ADANIENT",
    "ADANIPORTS",
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "Bajaj Finance raised its long‑term asset‑growth target, signalling confidence in future lending. Centum Electronics partnered with Israel’s Rafael to build defence products in India. Fortis Healthcare announced a purchase of Gleneagles Healthcare, while Mahanagar Telephone missed debt payments, raising liquidity concerns. The IT sector led gains, with banks and media barely moving, and foreign funds added 24% to long positions.",
+  "summary": "PulsEdge flagged that Fortis Healthcare announced a purchase of another company, while Adani Green said new power projects are now running. Asian markets fell as oil prices slipped, which can affect Indian oil producers and fuel‑related firms. SEBI is looking at changing how alternative investment funds are overseen, and cybersecurity alerts are keeping IT services on alert. Global cues such as the Fed’s next rate move and oil price swings added extra uncertainty.",
   "themes": [
-   "Growth and expansion moves",
-   "Financial distress signals",
-   "Sector performance"
+   "M&A and project roll‑outs driving growth prospects",
+   "Falling oil prices influencing energy and broader market sentiment",
+   "Regulatory and cybersecurity developments affecting finance and IT sectors"
   ],
   "watch": [
-   "SpiceJet auditor resignation and potential regulatory scrutiny",
-   "Tips Films voluntary delisting at ₹400/share",
-   "Foreign funds increasing long positions"
+   "Adani Enterprises’ upcoming NCD issue, which could raise debt",
+   "Potential SEBI changes to AIF oversight that may affect fund costs",
+   "Continued oil price volatility and Fed policy as they shape market direction"
   ],
-  "date": "2026-12-07",
-  "basis": "e5dd8062b602",
-  "updated": "2026-12-07T19:01+05:30",
-  "model": "openai/gpt-oss-20b",
-  "items": 169
+  "date": "2026-12-08",
+  "basis": "7e5078b27c54",
+  "updated": "2026-12-08T08:44+05:30",
+  "model": "openai/gpt-oss-120b",
+  "items": 11
  },
  "stocks": {
   "BAJFINANCE": {
@@ -91,20 +91,36 @@
    "updated": "2026-12-07T12:30+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "BSE": {
+   "summary": "PulsEdge flagged BSE after promoters of Tips Films offered ₹400 per share, an 18% premium, to buy out public shareholders and delist the company. The sector index for Financials was slightly up at +0.2% in the last session but down 0.8% over five sessions.",
+   "why": "Shareholders could receive a premium on their holdings, but the deal might be delayed or cancelled, affecting the stock price.",
+   "upside": "If the delisting offer is completed, shareholders receive the premium.",
+   "downside": "The deal could be delayed or cancelled, reducing the expected benefit.",
+   "watch": [
+    "Progress on the Tips Films delisting and offer completion",
+    "Any further announcements regarding Karnika Industries Limited",
+    "Movement of the Financials sector index"
+   ],
+   "about": "BSE Ltd. operates India's primary stock exchange and provides related financial market services.",
+   "basis": "a8bb20e6b924",
+   "items": 2,
+   "updated": "2026-12-08T08:44+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "FORTIS": {
-   "summary": "Fortis Healthcare announced it will acquire Gleneagles Healthcare India and has issued a preferential share issue. These moves could expand the company’s footprint but also raise costs and dilution. The company is listed in the Nifty 500.",
-   "why": "Shareholders should note that the acquisition may increase the company’s market presence, while the preferential issue could dilute existing shares.",
-   "upside": "The acquisition could increase Fortis' market presence and earnings.",
-   "downside": "Acquisition costs could strain cash flow and the preferential issue could dilute ownership.",
+   "summary": "Fortis Healthcare announced it will acquire 99.20% of Gleneagles Healthcare India and has issued new shares to specific investors.",
+   "why": "The acquisition could expand the company’s hospital network, while the preferential share issue may dilute existing shareholders’ ownership.",
+   "upside": "The purchase could increase Fortis’ market presence and earnings.",
+   "downside": "Acquisition costs could strain cash flow and integration challenges may delay benefits.",
    "watch": [
     "Progress of the Gleneagles acquisition",
-    "Impact of the preferential share issue on share price and dilution",
-    "Cash flow and integration challenges"
+    "Impact of acquisition costs on cash flow",
+    "Effect of the preferential share issue on share dilution"
    ],
-   "about": "Fortis Healthcare Ltd. is a hospital company.",
-   "basis": "dd9717d2729b",
-   "items": 6,
-   "updated": "2026-12-07T16:33+05:30",
+   "about": "Fortis Healthcare operates hospitals and provides healthcare services.",
+   "basis": "6583f8ea182e",
+   "items": 7,
+   "updated": "2026-12-08T08:44+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "ASHOKLEY": {
@@ -406,6 +422,22 @@
    "updated": "2026-12-07T09:01+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "OIL": {
+   "summary": "Oil India Ltd. shares are facing pressure as global crude oil prices have fallen for three straight days. This drop follows concerns about rising oil supplies and a weaker US economy, which can reduce revenue for oil producers.",
+   "why": "Since Oil India sells crude oil, lower global prices mean less income per barrel, which could lower the company's profits and affect the value of its shares.",
+   "upside": "Geopolitical tensions in the Middle East could quickly push oil prices back up, supporting the company's revenue.",
+   "downside": "If global demand stays weak and oil supplies remain high, the company may face continued pressure on its earnings.",
+   "watch": [
+    "Crude oil price trends",
+    "Middle East geopolitical developments",
+    "Global economic demand signals"
+   ],
+   "about": "Oil India Ltd. is an Indian company in the oil and gas sector that produces crude oil.",
+   "basis": "ee078d873bdb",
+   "items": 7,
+   "updated": "2026-12-08T08:44+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "BAJAJHFL": {
    "summary": "Bajaj Housing Finance Ltd. has announced ambitious long-term goals, including tripling its monthly home loan sales and increasing its market share. The company plans to grow its total assets to ₹3.5 lakh crore by FY31 and expand its lending to real estate developers.",
    "why": "These growth targets suggest the company expects higher future profits, which can influence how investors view its potential. However, achieving such rapid expansion requires careful management and may take time to show results in earnings.",
@@ -597,21 +629,21 @@
    "updated": "2026-12-07T11:00+05:30",
    "model": "openai/gpt-oss-120b"
   },
-  "OIL": {
-   "summary": "Oil India Ltd. (OIL) has no recent company‑specific news. The company is part of the Nifty 500 and its sector, Oil & Gas, is showing mixed performance – up 0.5% in the last session but down 1.0% over five sessions.",
-   "why": "Shareholders may be affected by changes in oil prices and currency movements, which can influence the company’s earnings and stock value.",
+  "ADANIENT": {
+   "summary": "Adani Enterprises is raising 1,000 crore rupees by selling debt certificates to investors. This new borrowing will add to the company's existing debt load.",
+   "why": "Taking on more debt means the company must pay higher interest costs, which can reduce its future profits.",
    "upside": "",
-   "downside": "",
+   "downside": "The increased debt could pressure future earnings due to higher interest payments.",
    "watch": [
-    "Rupee strengthening against the dollar, which can affect import costs",
-    "Crude oil price trend, as lower prices may pressure earnings",
-    "Sector index performance, reflecting broader oil‑gas market sentiment"
+    "The opening of the new debt certificate issue",
+    "The company's upcoming earnings reports",
+    "Movements in the Metals & Mining sector index"
    ],
    "about": "",
-   "basis": "1d59c8765482",
-   "items": 3,
-   "updated": "2026-12-07T17:00+05:30",
-   "model": "openai/gpt-oss-20b"
+   "basis": "dfc82d4b51f2",
+   "items": 2,
+   "updated": "2026-12-08T08:44+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "M&MFIN": {
    "summary": "Mahindra & Mahindra Financial Services Limited recently informed the stock exchange about a new credit rating update. Credit ratings help shape how people view a company's financial reliability.",
