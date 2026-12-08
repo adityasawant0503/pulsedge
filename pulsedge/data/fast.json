@@ -1,7 +1,55 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-08T14:19:09+05:30",
+ "updated": "2026-12-08T14:24:35+05:30",
  "items": [
+  {
+   "id": "12c06b61443e1f30",
+   "time": "2026-12-08T14:20:53+05:30",
+   "headline": "Stock to buy: Up 13% in one month! Angel One predicts 28% gains in 12 months; should you buy? Target price, rationale",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/stock-to-buy-up-13-in-one-month-angel-one-predicts-28-gains-in-12-months-should-you-buy-target-price-rationale-11796716246230.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "ANGELONE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "impact": 20,
+   "confidence": 60,
+   "category": "analyst coverage",
+   "action": "Watch for any price reaction after the coverage note is released",
+   "reason": [
+    "Brokerage firm gave a buy rating on a pharma stock",
+    "Potential increase in trading activity for the broker"
+   ],
+   "risks": [
+    "Rating may not translate into price movement",
+    "Market may have already priced in the coverage",
+    ")"
+   ],
+   "plain": "",
+   "why": "",
+   "check": "",
+   "original": "Stock to buy: Brokerage firm Angel One has initiated coverage on this pharma stock, giving a ‘buy’ rating with a target price of ₹2,210 apiece, seeing a further upside potential up to 28%.",
+   "latency": 222.9,
+   "lane": "fast",
+   "quotes": {
+    "ANGELONE": {
+     "px": 386.9,
+     "prev": 384.5,
+     "move": 0.62,
+     "at": "2026-12-08T14:24:35+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "b564c31910980860",
    "time": "2026-12-08T14:18:17+05:30",
@@ -2581,33 +2629,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "2afefa44a0a92cf9",
-   "time": "2026-12-08T12:27:25+05:30",
-   "headline": "Oriana Power Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/ORIANA_08122026122654_Oriana_Newspaper_Postalballot_081226.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Oriana Power Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
-   "latency": 128.2,
-   "lane": "fast"
   }
  ]
 }
