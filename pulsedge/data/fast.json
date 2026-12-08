@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-08T17:43:45+05:30",
+ "updated": "2026-12-08T17:44:15+05:30",
  "items": [
   {
    "id": "c6dd845eb2c329f1",
@@ -340,6 +340,36 @@
    "check": "",
    "original": "Berger Paints (I) Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
    "latency": 264.9,
+   "lane": "fast"
+  },
+  {
+   "id": "cb06bc4b75e6a9c4",
+   "time": "2026-12-08T17:30:01+05:30",
+   "headline": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "IT"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: AI and chips, US tech",
+   "action": "Check how these sectors open",
+   "reason": [
+    "AI and chips news usually moves Indian IT",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about AI and chips abroad often moves Indian IT shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
+   "latency": 854.4,
    "lane": "fast"
   },
   {
@@ -2401,38 +2431,6 @@
    "check": "",
    "original": "US Fed is likely to hike interest rates by 25 basis points on Wednesday, taking its benchmark rate to around 4.1%.",
    "latency": 1721.2,
-   "lane": "fast"
-  },
-  {
-   "id": "12770557ab3cd8d7",
-   "time": "2026-12-08T16:09:46+05:30",
-   "headline": "Rupee closes at one-week high on foreign inflows, exporter hedging",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-closes-at-one-week-high-on-foreign-inflows-exporter-hedging/articleshow/136557366.cms",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "OIL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "The Indian rupee closed at its strongest level in a week, influenced by foreign buying of local stocks. Dollar sales from foreign banks increased, aiding the rupee alongside lower oil prices below $90 per barrel. Policymakers are considering tax incentives to attract foreign investors to corporate d",
-   "latency": 1802.2,
    "lane": "fast"
   }
  ]
