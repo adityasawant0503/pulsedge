@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-08T11:55:06+05:30",
+ "updated": "2026-12-08T11:56:05+05:30",
  "items": [
   {
    "id": "ac55693e43e499c6",
@@ -194,6 +194,53 @@
    "original": "Apcotex Industries share price has rallied from ₹483 to ₹555 per share on the NSE in one week",
    "latency": 186.0,
    "lane": "fast"
+  },
+  {
+   "id": "ad2b6f4e4c3dde1e",
+   "time": "2026-12-08T11:38:43+05:30",
+   "headline": "Indian bonds rally alongside Treasuries as oil slips",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-rally-alongside-treasuries-as-oil-slips/articleshow/136550128.cms",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "OIL",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Energy"
+   ],
+   "impact": 40,
+   "confidence": 60,
+   "category": "macro",
+   "action": "Watch for OIL’s price reaction if oil falls further.",
+   "reason": [
+    "Oil price decline may pressure earnings of oil producers.",
+    "Bond rally could affect financing costs for the sector."
+   ],
+   "risks": [
+    "Oil prices could rebound quickly.",
+    "Company‑specific issues may offset macro trends."
+   ],
+   "plain": "Oil prices fell, pushing Indian government bond yields lower.",
+   "why": "Lower oil prices can reduce revenue for oil producers, affecting their share price.",
+   "check": "Watch recent oil price trends and OIL’s earnings guidance.",
+   "original": "Declining crude oil prices and stronger US Treasuries are boosting confidence in Indian government bonds. The benchmark 10-year bond yield is nearing a two-week low, igniting optimism among investors. As traders keenly await the Federal Reserve's policy announcement this Wednesday, several Indian st",
+   "latency": 1042.9,
+   "lane": "fast",
+   "quotes": {
+    "OIL": {
+     "px": 434.8,
+     "prev": 433.65,
+     "move": 0.27,
+     "at": "2026-12-08T11:56:05+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "bab39bcf10bf3a8a",
@@ -2623,35 +2670,6 @@
    "why": "This is a standard daily report that does not signal any new business news or market movement.",
    "check": "",
    "original": "QSIFAARR : quant Money Managers Limited has informed the Exchange that the Net Asset Value (per unit) of quant Mutual Fund - qsif Active Asset Allocator Long-Short Fund RR as on December 07, 2026 is Rs. 12.9166. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "5f8ad98bb315fc3b",
-   "time": "2026-12-08T08:31:00+05:30",
-   "headline": "quant Mutual Fund - qsif Hybrid Long-Short Fund - RP - IDCW RO",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financials"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Fund NAV",
-   "action": "No action required.",
-   "reason": [
-    "Routine daily NAV disclosure for a mutual fund.",
-    "No direct impact on listed stocks."
-   ],
-   "risks": [],
-   "plain": "A mutual fund published its daily value per unit.",
-   "why": "This is a standard daily report that does not signal any new business news or market movement.",
-   "check": "",
-   "original": "QSIFHRR : quant Money Managers Limited has informed the Exchange that the Net Asset Value (per unit) of Quant Mutual Fund - qsif Hybrid Long-Short Fund - RP - IDCW RO as on December 07, 2026 is Rs. 12.9671. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
