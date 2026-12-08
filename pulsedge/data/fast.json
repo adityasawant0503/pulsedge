@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-08T19:14:16+05:30",
+ "updated": "2026-12-08T19:14:45+05:30",
  "items": [
+  {
+   "id": "085d5716a2a3a04c",
+   "time": "2026-12-08T19:14:05+05:30",
+   "headline": "Peterson: Why this could be the last boring Fed meeting",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Banks",
+    "IT",
+    "Realty"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: US rates",
+   "action": "Check how these sectors open",
+   "reason": [
+    "US rates news usually moves Indian Banks, IT, Realty",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about US rates abroad often moves Indian Banks, IT, Realty shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+   "latency": 41.0,
+   "lane": "fast"
+  },
   {
    "id": "aecbc3135a026253",
    "time": "2026-12-08T19:12:42+05:30",
@@ -2260,38 +2292,6 @@
    "check": "",
    "original": "AVRO INDIA LIMITED has informed the Exchange regarding Proceedings of Extraordinary General Meeting held on December 08, 2026. Further, the company has submitted the Exchange a copy of Srutinizers report along with voting results. |SUBJECT: Shareholders meeting",
    "latency": 175.7,
-   "lane": "fast"
-  },
-  {
-   "id": "5ddc92a89210e7e5",
-   "time": "2026-12-08T17:31:57+05:30",
-   "headline": "IndusInd Bank Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/INDUSINDBK1_08122026172957_SEIntimationScheduleofAnalystMeetsigned.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "INDUSINDBK",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "IndusInd Bank Limited has informed the Exchange about Schedule of analysts/institutional investors meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "latency": 198.9,
    "lane": "fast"
   }
  ]
