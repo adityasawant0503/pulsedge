@@ -1,7 +1,40 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-08T09:44:04+05:30",
+ "updated": "2026-12-08T09:52:34+05:30",
  "items": [
+  {
+   "id": "0a8bfd2e28b67f9d",
+   "time": "2026-12-08T09:51:54+05:30",
+   "headline": "China’s November import growth hit five-year high, outpacing exports for second month",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+   "section": "global",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Global Trade"
+   ],
+   "impact": 10,
+   "confidence": 20,
+   "category": "Global Macro",
+   "action": "Monitor global risk sentiment for potential spillover into Indian markets.",
+   "reason": [
+    "China's import surge suggests strong domestic demand but export slowdown indicates global demand weakness.",
+    "No direct impact on specific Indian listed stocks; broad macro signal only."
+   ],
+   "risks": [
+    "Potential slowdown in global trade could indirectly affect Indian exporters.",
+    "Currency fluctuations may impact import costs for Indian companies."
+   ],
+   "plain": "China bought more goods than it sold in November, with imports rising sharply.",
+   "why": "This shows China's economy is active, but it does not directly change the value of Indian companies.",
+   "check": "",
+   "original": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
+   "latency": 40.6,
+   "lane": "fast"
+  },
   {
    "id": "c34d3edf79895631",
    "time": "2026-12-08T09:35:11+05:30",
@@ -2068,38 +2101,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "HDFC Life Insurance Company Limited has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
    "latency": 78.6,
-   "lane": "fast"
-  },
-  {
-   "id": "12fa6051d3a88839",
-   "time": "2026-12-07T20:38:29+05:30",
-   "headline": "Biocon Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/BIOCON_07122026203814_InvestorMeeting.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "BIOCON",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Biocon Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "latency": 43.5,
    "lane": "fast"
   }
  ]
