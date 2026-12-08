@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-08T10:26:03+05:30",
+ "updated": "2026-12-08T10:26:34+05:30",
  "items": [
   {
    "id": "94a9f0a30cbbe14d",
@@ -863,6 +863,35 @@
    "why": "This describes the general market mood for the day, not a specific event affecting one company.",
    "check": "",
    "original": "Stock Market Live Updates: Sensex rises over 100 points, Nifty above 25,950; PSU bank stocks rally",
+   "lane": "fast"
+  },
+  {
+   "id": "fbbadb58b93a2a6e",
+   "time": "2026-12-08T07:00:00+05:30",
+   "headline": "HDFC Mutual Fund - HDFC NIFTY NEXT 50 ETF",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Mutual Funds"
+   ],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Routine Filing",
+   "action": "No action required; this is a standard daily disclosure.",
+   "reason": [
+    "Routine NAV disclosure for an ETF.",
+    "No new material information affecting the parent company's stock price."
+   ],
+   "risks": [],
+   "plain": "The fund manager published the daily value of its stock market fund.",
+   "why": "This is a standard daily update that does not change the company's business or value.",
+   "check": "",
+   "original": "HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Mutual Fund - HDFC NIFTY NEXT 50 ETF as on December 07, 2026 is Rs. 75.46. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   },
   {
@@ -2172,40 +2201,6 @@
    "why": "This is a standard daily report that does not signal any new business news or market movement.",
    "check": "",
    "original": "HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Mutual Fund - HDFC NIFTY Midcap 150 ETF as on December 07, 2026 is Rs. 23.13. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "3318b100e0e30e5b",
-   "time": "2026-12-08T07:00:00+05:30",
-   "headline": "HDFC Nifty 1D Rate Liquid ETF - Growth",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "HDFCAMC",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Financials"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Fund NAV",
-   "action": "No action required.",
-   "reason": [
-    "Routine daily NAV disclosure for a mutual fund.",
-    "No direct impact on listed stocks."
-   ],
-   "risks": [],
-   "plain": "A mutual fund published its daily value per unit.",
-   "why": "This is a standard daily report that does not signal any new business news or market movement.",
-   "check": "",
-   "original": "HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Mutual Fund - HDFC Nifty 1D Rate Liquid ETF as on December 07, 2026 is Rs. 1090.8. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
