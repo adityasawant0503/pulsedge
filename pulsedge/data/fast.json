@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T15:19:10+05:30",
+ "updated": "2026-12-09T15:19:41+05:30",
  "items": [
+  {
+   "id": "abcf752c643418cd",
+   "time": "2026-12-09T15:17:33+05:30",
+   "headline": "Jm Financial Services Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/JMFSL_09122026151712_Redemption.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "JMFINANCIL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
+   "latency": 128.5,
+   "lane": "fast"
+  },
   {
    "id": "9e669ee814dbd444",
    "time": "2026-12-09T15:13:49+05:30",
@@ -2487,39 +2519,6 @@
    "check": "",
    "original": "HDFC Asset Management Company Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
    "latency": 68.2,
-   "lane": "fast"
-  },
-  {
-   "id": "e7af6caf7bf39c68",
-   "time": "2026-12-09T12:29:50+05:30",
-   "headline": "Can Synopsys sustain its rally after strong FY27 guidance?",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-synopsys-sustain-its-rally-after-strong-fy27-guidance/slideshow/136583809.cms",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [],
-   "sectors": [
-    "Semiconductors",
-    "US Tech"
-   ],
-   "impact": 10,
-   "confidence": 50,
-   "category": "Global Tech",
-   "action": "Monitor US tech sentiment for potential spillover into Indian IT and semiconductor supply chains.",
-   "reason": [
-    "Synopsys is a US-listed company with no direct NSE candidate symbol provided.",
-    "Positive US chip news can indirectly boost Indian IT and hardware sentiment."
-   ],
-   "risks": [
-    "Indirect impact may be muted if domestic factors dominate."
-   ],
-   "plain": "A major US chip design company reported strong results and raised its future sales forecast.",
-   "why": "It shows global demand for computer chips is healthy, which can indirectly help Indian tech companies.",
-   "check": "Look at how Indian IT stocks react to US tech news.",
-   "original": "Synopsys shares surged nearly 7% after strong Q4 earnings, record FY26 revenue and upbeat FY27 guidance. AI-driven chip demand and the Ansys acquisition strengthen its growth outlook.",
-   "latency": 1057.9,
    "lane": "fast"
   }
  ]
