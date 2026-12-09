@@ -1,7 +1,77 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T12:05:26+05:30",
+ "updated": "2026-12-09T12:08:57+05:30",
  "items": [
+  {
+   "id": "2bb4daecdae40256",
+   "time": "2026-12-09T12:08:33+05:30",
+   "headline": "Dollar Industries Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/DOLLAR_09122026120813_Newspaper_Publication09122026.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "regulatory",
+   "action": "",
+   "reason": [],
+   "risks": [],
+   "plain": "A reminder was issued to transfer and dematerialise physical share certificates.",
+   "why": "It’s a routine administrative notice with no effect on share price.",
+   "check": "",
+   "original": "Dollar Industries Limited has informed the Exchange about Copy of Newspaper Publication w.r.t 6th Reminder for transfer and Dematerialisation of physical securities. |SUBJECT: Copy of Newspaper Publication",
+   "latency": 24.2,
+   "lane": "fast"
+  },
+  {
+   "id": "76970f2e3f32e453",
+   "time": "2026-12-09T12:08:07+05:30",
+   "headline": "Hy-Tech Engineers Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/HYTECH_09122026114246_Outcome_04Nov2026_.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "ENGINERSIN",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Engineering"
+   ],
+   "impact": 40,
+   "confidence": 30,
+   "category": "company",
+   "action": "Watch for earnings details and market reaction after results are released.",
+   "reason": [
+    "Results could reveal revenue or profit trends."
+   ],
+   "risks": [
+    "If earnings miss expectations, the stock may fall."
+   ],
+   "plain": "Hy‑Tech Engineers filed its quarterly results for the period ending 30 Sept 2026.",
+   "why": "Earnings data can move the share price, so investors should monitor the numbers.",
+   "check": "Look for the posted profit and revenue figures in the filing.",
+   "original": "Hy-Tech Engineers Limited has informed the Exchange regarding submission of financial results for the period ended 30-Sep-2026 in Machine Readable Form / Legible copy, pursuant to a communication received from the Exchange. There are no changes in the Results. |SUBJECT: Updates",
+   "latency": 50.2,
+   "lane": "fast",
+   "quotes": {
+    "ENGINERSIN": {
+     "px": 313.4,
+     "prev": 302.85,
+     "move": 3.48,
+     "at": "2026-12-09T12:08:57+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "8966adcb65b0b6a0",
    "time": "2026-12-09T12:04:35+05:30",
@@ -2546,86 +2616,6 @@
    "check": "",
    "original": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
    "latency": 32.5,
-   "lane": "fast"
-  },
-  {
-   "id": "a85169ad94ac06df",
-   "time": "2026-12-09T08:25:27+05:30",
-   "headline": "Negative Breakout: These 4 stocks closed below their 200 DMA",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-4-stocks-closed-below-their-200-dma/slideshow/136578616.cms",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "BEL",
-     "direction": "down"
-    },
-    {
-     "symbol": "GILLETTE",
-     "direction": "down"
-    },
-    {
-     "symbol": "LTFOODS",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Defence",
-    "Consumer",
-    "Food Processing"
-   ],
-   "impact": 40,
-   "confidence": 60,
-   "category": "technical",
-   "action": "Monitor if prices stabilize above the 200-day average to confirm a false signal.",
-   "reason": [
-    "Closing below the 200-day moving average is a common technical indicator of a long-term downtrend.",
-    "This suggests potential weakness in these specific stocks over the coming weeks."
-   ],
-   "risks": [
-    "Technical signals can fail if strong fundamental news emerges.",
-    "Market-wide rallies can quickly reverse short-term technical breaks."
-   ],
-   "plain": "Three major companies ended the day trading below their long-term average price.",
-   "why": "This often signals that the stock's value might continue to fall in the near future.",
-   "check": "Look at the stock's recent news to see if there is a specific reason for the drop.",
-   "original": "Four Nifty 500 stocks, including Gillette India, Bharat Electronics and LT Foods, closed below their respective 200-day moving averages on December 8, signalling a potential weakening in their long-term price trends.",
-   "latency": 928.6,
-   "lane": "fast"
-  },
-  {
-   "id": "9c9dea8246bbedee",
-   "time": "2026-12-09T08:07:09+05:30",
-   "headline": "BAT sees profit growth at lower end of target as taxes, inflation bite",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/bat-sees-profit-growth-at-lower-end-of-target-as-taxes-inflation-bite/articleshow/136578089.cms",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "FMCG"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "International",
-   "action": "No specific action required for Indian listed stocks.",
-   "reason": [
-    "News concerns British American Tobacco (UK), not an Indian listed entity.",
-    "No direct candidate symbols provided or implied for this specific headline."
-   ],
-   "risks": [
-    "Potential indirect sentiment impact on Indian tobacco peers, but too weak to act on."
-   ],
-   "plain": "A British tobacco company expects its profits to grow slowly because costs are rising.",
-   "why": "This is news about a foreign company, so it does not directly change the value of Indian stocks.",
-   "check": "",
-   "original": "British American Tobacco is forecasting a profit growth of 4% to 6% for the current fiscal year. The company is facing challenges from rising costs and a decline in smoking rates globally. It will also implement a £1.5 billion share buyback program in the upcoming year. Demand for traditional cigare",
-   "latency": 977.3,
    "lane": "fast"
   }
  ]
