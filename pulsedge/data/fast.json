@@ -1,7 +1,40 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T11:14:27+05:30",
+ "updated": "2026-12-09T11:15:26+05:30",
  "items": [
+  {
+   "id": "3bbba76be1608d2a",
+   "time": "2026-12-09T11:13:54+05:30",
+   "headline": "TechEra Engineering (India) Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/TECHERA_09122026111341_NSE_Order_announcement.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "Engineering"
+   ],
+   "impact": 40,
+   "confidence": 50,
+   "category": "Order Win",
+   "action": "Check if the order value is significant relative to the company's annual revenue.",
+   "reason": [
+    "New orders can boost future revenue.",
+    "No specific financial details provided in the headline."
+   ],
+   "risks": [
+    "Order value might be small.",
+    "Execution delays could impact margins."
+   ],
+   "plain": "A company announced it received new business contracts.",
+   "why": "New contracts can mean more future sales, but the size is not yet known.",
+   "check": "Look for the total value of the new orders in the company's full announcement.",
+   "original": "TechEra Engineering (India) Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
+   "latency": 92.2,
+   "lane": "fast"
+  },
   {
    "id": "a297fff1bc7cc004",
    "time": "2026-12-09T11:13:16+05:30",
@@ -35,6 +68,41 @@
    "check": "Look for official government press releases naming specific projects or companies involved.",
    "original": "🔹 Objective Of Project Is To Reduce Logistics Costs 🔹 Focus Is On Shipbuilding, Ship Repair, Shipbreaking, And Recycling",
    "latency": 71.1,
+   "lane": "fast"
+  },
+  {
+   "id": "bdfd4bb12985caa2",
+   "time": "2026-12-09T11:11:46+05:30",
+   "headline": "Jyoti CNC Automation Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_22466_WebXMLFile_20261209_111144967.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "JYOTICNC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Capital Goods"
+   ],
+   "impact": 5,
+   "confidence": 90,
+   "category": "Routine Filing",
+   "action": "No immediate action required for this routine notice.",
+   "reason": [
+    "Scheduling an investor meet is a standard administrative task.",
+    "No new financial or operational information is disclosed."
+   ],
+   "risks": [],
+   "plain": "A company announced the date for a meeting with investors.",
+   "why": "This is a routine administrative notice that does not change the company's business.",
+   "check": "",
+   "original": "Jyoti CNC Automation Limited has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
+   "latency": 220.2,
    "lane": "fast"
   },
   {
@@ -2536,74 +2604,6 @@
    "check": "",
    "original": "Samvardhana Motherson International Limited has informed the Exchange about Schedule of meet on December 11, 2026 from 1400 Hours (IST) |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
    "latency": 283.2,
-   "lane": "fast"
-  },
-  {
-   "id": "1f1cdad0bb42d1d7",
-   "time": "2026-12-08T19:40:42+05:30",
-   "headline": "ACME SOLAR HOLDINGS: CO INCORPORATES ACME SOLAR ENERGY TWO AS WHOLLY OWNED SUBSIDIARY TO DEVELOP AND OPERATE RENEWABLE ENERGY PROJECTS",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10945",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "ACMESOLAR",
-     "direction": "up"
-    },
-    {
-     "symbol": "SOLARINDS",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "ACME SOLAR HOLDINGS: CO INCORPORATES ACME SOLAR ENERGY TWO AS WHOLLY OWNED SUBSIDIARY TO DEVELOP AND OPERATE RENEWABLE ENERGY PROJECTS",
-   "latency": 63.2,
-   "lane": "fast"
-  },
-  {
-   "id": "4a1f77eaf15ec360",
-   "time": "2026-12-08T19:40:20+05:30",
-   "headline": "COHANCE LIFESCIENCES: CO TGPCB REVOKES CLOSURE DIRECTIONS FOR SURYAPET MANUFACTURING FACILITY FOR 3 MONTHS; CO TO RESUME PERMITTED OPERATIONS SUBJECT TO CONDITIONS",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10944",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "COHANCE",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "COHANCE LIFESCIENCES: CO TGPCB REVOKES CLOSURE DIRECTIONS FOR SURYAPET MANUFACTURING FACILITY FOR 3 MONTHS; CO TO RESUME PERMITTED OPERATIONS SUBJECT TO CONDITIONS",
-   "latency": 85.2,
    "lane": "fast"
   }
  ]
