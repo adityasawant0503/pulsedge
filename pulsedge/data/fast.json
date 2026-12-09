@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T15:23:12+05:30",
+ "updated": "2026-12-09T15:23:41+05:30",
  "items": [
   {
    "id": "7911405cae098a0a",
@@ -27,6 +27,38 @@
    "check": "",
    "original": "Oswal Agro Mills Limited has informed the Exchange regarding 'Intimation regarding the successful credit of interim dividend to eligible shareholders for the Financial Year 2026 2027 and communication to shareholders with pending KYC updates'. |SUBJECT: Updates",
    "latency": 53.3,
+   "lane": "fast"
+  },
+  {
+   "id": "f8b0d362d515e0bb",
+   "time": "2026-12-09T15:18:57+05:30",
+   "headline": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Banks",
+    "IT",
+    "Realty"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: US rates",
+   "action": "Check how these sectors open",
+   "reason": [
+    "US rates news usually moves Indian Banks, IT, Realty",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about US rates abroad often moves Indian Banks, IT, Realty shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "Treasury yields fell on Wednesday as investors await the Federal Reserve's final interest rate decision of 2026 later in the session.",
+   "latency": 284.5,
    "lane": "fast"
   },
   {
@@ -2493,34 +2525,6 @@
    "check": "Look for official company announcements explaining the reason for the price rise.",
    "original": "Sammaan Capital shares rose as much as 13.1% to ₹134.75 on Wednesday amid unusually heavy trading. The rally followed disclosures that the company had paid about ₹6.58 crore in interest on multiple NCD issues ahead of schedule, though no direct link to the share-price jump was confirmed.",
    "latency": 150.3,
-   "lane": "fast"
-  },
-  {
-   "id": "870c2a70a0a212e2",
-   "time": "2026-12-09T12:35:21+05:30",
-   "headline": "B.A.G Films and Media Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/BAGFILMS_09122026123157_BAGFILMSRUFR3009202609122026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "filing",
-   "action": "No specific action required for this routine filing.",
-   "reason": [
-    "Routine submission of unaudited financial results.",
-    "No specific listed stock impact identified."
-   ],
-   "risks": [],
-   "plain": "A company filed its latest financial results with the stock exchange.",
-   "why": "This is a standard paperwork requirement and does not signal a sudden change in the company's value.",
-   "check": "",
-   "original": "B.A.G Films and Media Limited has informed the Exchange regarding 'Submission of Machine Readable Form/Legible Copy of Un-audited Financial Results for the Quarter and Six Months Ended September 30, 2026'. |SUBJECT: Updates",
-   "latency": 65.4,
    "lane": "fast"
   }
  ]
