@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T11:22:24+05:30",
+ "updated": "2026-12-09T11:25:57+05:30",
  "items": [
   {
    "id": "474fa0961bad6d95",
@@ -120,6 +120,39 @@
    "check": "",
    "original": "Baba Food Processing (India) Limited has informed the Exchange regarding 'Submission of Financial Result in a Machine Readable Format'. |SUBJECT: Updates",
    "latency": 160.2,
+   "lane": "fast"
+  },
+  {
+   "id": "e60d0b37a29242eb",
+   "time": "2026-12-09T11:14:17+05:30",
+   "headline": "India bonds bolted in place as Fed decision looms",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-bolted-in-place-as-fed-decision-looms/articleshow/136581489.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Bonds",
+    "Macro"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Market Colour",
+   "action": "Monitor global bond yields for broader market sentiment shifts.",
+   "reason": [
+    "Routine market commentary on bond yields.",
+    "No specific new information affecting listed stocks."
+   ],
+   "risks": [
+    "Fed decision could cause volatility, but this is already priced in."
+   ],
+   "plain": "Indian bond prices stayed steady while traders waited for the US Federal Reserve's interest rate decision.",
+   "why": "This is general market news that does not point to a specific company or new event affecting stock prices directly.",
+   "check": "",
+   "original": "Indian government bond yields remained steady while traders anticipated the Federal Reserve's policy decision. The Reserve Bank of India recently raised rates, which affects market expectations. Elevated oil prices and upcoming bond auctions create cautious sentiment among investors. Central banks g",
+   "latency": 700.3,
    "lane": "fast"
   },
   {
@@ -1963,6 +1996,38 @@
    "lane": "fast"
   },
   {
+   "id": "09c02febc853cd8c",
+   "time": "2026-12-09T07:27:09+05:30",
+   "headline": "Stock Market Live Updates: Sensex gains 100 pts, Nifty below 25,900; PSU bank stocks rally",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-power-hudco-share-price-09-december-2026/liveblog/136577602.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "Banking",
+    "PSU"
+   ],
+   "impact": 5,
+   "confidence": 50,
+   "category": "Live Blog",
+   "action": "No specific action required as this is a general market update.",
+   "reason": [
+    "Live blog update with no new fundamental information.",
+    "General market movement without specific catalysts."
+   ],
+   "risks": [
+    "Market sentiment can change rapidly."
+   ],
+   "plain": "The main stock market index went up slightly, and government-owned bank shares rose in price.",
+   "why": "This is a real-time status update, not a new event or news story that changes the value of the companies.",
+   "check": "",
+   "original": "Stock Market Live Updates: Sensex gains 100 pts, Nifty below 25,900; PSU bank stocks rally",
+   "lane": "fast"
+  },
+  {
    "id": "0e97f97aa257652e",
    "time": "2026-12-09T07:27:09+05:30",
    "headline": "Stock Market Live Updates: Sensex gains 50 pts, Nifty below 25,900; PSU bank stocks rally",
@@ -2547,65 +2612,6 @@
    "check": "",
    "original": "Dhampur Bio Organics Limited has informed the Exchange about Agreements |SUBJECT: Agreements",
    "latency": 300.6,
-   "lane": "fast"
-  },
-  {
-   "id": "6db584705cbea452",
-   "time": "2026-12-08T19:55:13+05:30",
-   "headline": "Salasar Techno Engineering Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/NOTICE_OF_SHAREHOLDERS_MEETINGS_15362_WebXMLFile_20261208_195512607.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "SALASAR TECHNO ENGINEERING LIMITED has informed the Exchange about Notice of Shareholders Meeting for Postal Ballot |SUBJECT: Notice Of Shareholders Meetings-XBRL",
-   "latency": 335.6,
-   "lane": "fast"
-  },
-  {
-   "id": "a903f0e697a96f08",
-   "time": "2026-12-08T19:48:23+05:30",
-   "headline": "Indian Bank",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/INDIANB_08122026194741_SE_Analyst_Meet_outcome081222026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "INDIANB",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Indian Bank has informed the Exchange about Investors / Analysts interaction / meet - Outcome |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "latency": 120.5,
    "lane": "fast"
   }
  ]
