@@ -1,7 +1,45 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T08:46:56+05:30",
+ "updated": "2026-12-09T08:58:55+05:30",
  "items": [
+  {
+   "id": "28d30b074121aa9a",
+   "time": "2026-12-09T08:55:35+05:30",
+   "headline": "Adani Power share price falls 5.5% after block deals; should you buy, sell or hold? Stock up 32% in 1 year",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/adani-power-share-price-falls-5-5-after-block-deals-should-you-buy-sell-or-hold-stock-up-32-in-1-year-11796786141923.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "ADANIPOWER",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Power"
+   ],
+   "impact": 20,
+   "confidence": 60,
+   "category": "Market Colour",
+   "action": "Observe if the stock stabilizes after the initial drop caused by large seller exits.",
+   "reason": [
+    "Block deals indicate large institutional selling, creating immediate supply pressure.",
+    "The headline reports the price has already fallen, so the news is reactive rather than predictive."
+   ],
+   "risks": [
+    "Further selling pressure if other large holders follow suit.",
+    "Market sentiment may remain cautious despite long-term growth."
+   ],
+   "plain": "Large investors sold a significant amount of shares, causing the stock price to drop today.",
+   "why": "It shows big sellers are exiting, which can pressure the price, but it doesn't change the company's business.",
+   "check": "Look at the trading volume to see if the selling continues or stops.",
+   "original": "Adani Power share price: According to NSE data, GQG Partners and Goldman Sacha Trust II sold Adani Power shares via block trades on Tuesday. Post this, Adani Power stock came under heavy selling pressure and closed 5.5 per cent lower at ₹186.94.",
+   "latency": 200.3,
+   "lane": "fast"
+  },
   {
    "id": "5d6bf1fb0376440c",
    "time": "2026-12-09T08:44:26+05:30",
@@ -2356,35 +2394,6 @@
    "check": "",
    "original": "KRN HEAT EXCHANGER AND REFRIGERATION LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
    "latency": 229.9,
-   "lane": "fast"
-  },
-  {
-   "id": "f11188fd43817e6f",
-   "time": "2026-12-08T18:27:54+05:30",
-   "headline": "Ashapura Intimates Fashion Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/AIFL2020_08122026182731_Outcome_of_Board_Meeting.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Apparel"
-   ],
-   "impact": 10,
-   "confidence": 50,
-   "category": "Management",
-   "action": "",
-   "reason": [
-    "Routine appointment of statutory auditor."
-   ],
-   "risks": [],
-   "plain": "The company appointed a new firm as its statutory auditor.",
-   "why": "Auditor changes happen periodically due to regulations and rarely impact the company's stock price.",
-   "check": "",
-   "original": "Ashapura Intimates Fashion Limited has informed the Exchange regarding Appointment of M/s. VSSB & Associates as Statutory Auditor of the company w.e.f. December 08, 2026. |SUBJECT: Appointment",
-   "latency": 297.9,
    "lane": "fast"
   }
  ]
