@@ -1,7 +1,42 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T18:05:11+05:30",
+ "updated": "2026-12-09T18:05:47+05:30",
  "items": [
+  {
+   "id": "0685f1bc632b6e9b",
+   "time": "2026-12-09T18:05:01+05:30",
+   "headline": "INDIAN BANK: CO FIXES JANUARY 11, 2027, AS RECORD DATE FOR ₹1,000 CRORE TIER 2 BONDS REDEMPTION AND INTEREST PAYMENT AT MATURITY ON JANUARY 25",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/11012",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "INDIANB",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 10,
+   "confidence": 90,
+   "category": "Corporate Action",
+   "action": "Ignore routine bond redemption notices scheduled far in advance.",
+   "reason": [
+    "Routine bond redemption and interest payment date announcement.",
+    "Set far in advance with negligible impact on stock price."
+   ],
+   "risks": [],
+   "plain": "The bank announced the specific dates for bond repayment and interest payouts occurring far in the future.",
+   "why": "This is a routine administrative notice that has already been accounted for in the bank's long-term financial planning.",
+   "check": "",
+   "original": "INDIAN BANK: CO FIXES JANUARY 11, 2027, AS RECORD DATE FOR ₹1,000 CRORE TIER 2 BONDS REDEMPTION AND INTEREST PAYMENT AT MATURITY ON JANUARY 25",
+   "latency": 46.0,
+   "lane": "fast"
+  },
   {
    "id": "e398d1d998039f34",
    "time": "2026-12-09T18:03:02+05:30",
@@ -2237,38 +2272,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "Manaksia Steels Limited has informed the Exchange that 'National Stock Exchange of India Limited vide its e-mail dated 9th December, 2026 has requested Manaksia Steels Limited to re-submit the copy of financial results for the period ended 30th September, 2026 in Machine Readable Form/ Legible Form ",
    "latency": 56.9,
-   "lane": "fast"
-  },
-  {
-   "id": "db7db510880f878b",
-   "time": "2026-12-09T17:09:12+05:30",
-   "headline": "IRB Infrastructure Developers Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/IRB_09122026170814_IRBIDL_disclosure_Toll_Revenue_November2026_sd.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "IRB",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "IRB Infrastructure Developers Limited has informed the Exchange regarding 'Project-wise toll revenue for the month of November 2026 '. |SUBJECT: Updates",
-   "latency": 58.9,
    "lane": "fast"
   }
  ]
