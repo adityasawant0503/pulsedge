@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T10:45:26+05:30",
+ "updated": "2026-12-09T10:52:26+05:30",
  "items": [
   {
    "id": "5e91659d38ec4390",
@@ -144,6 +144,53 @@
      "prev": 174.7,
      "move": 7.99,
      "at": "2026-12-09T10:45:26+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "66a58f1c41b51560",
+   "time": "2026-12-09T10:36:31+05:30",
+   "headline": "Rupee rises 3 paise to 92.61 against US dollar in early trade",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-3-paise-to-92-61-against-us-dollar-in-early-trade/articleshow/136580725.cms",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "OIL",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Energy"
+   ],
+   "impact": 30,
+   "confidence": 40,
+   "category": "macro",
+   "action": "Watch for further rupee strength and its impact on oil earnings.",
+   "reason": [
+    "Rupee appreciation reduces dollar‑denominated revenue when converted to rupees.",
+    "Oil India's earnings are linked to global oil prices in USD."
+   ],
+   "risks": [
+    "If the rupee weakens again, the effect could reverse.",
+    "Global oil price volatility may dominate."
+   ],
+   "plain": "The rupee rose slightly to 92.61 per dollar.",
+   "why": "A stronger rupee can lower the rupee value of Oil India's dollar earnings, potentially hurting its profit.",
+   "check": "Track the rupee’s next moves and Oil India's quarterly earnings guidance.",
+   "original": "The Indian rupee appreciated by 3 paise, reaching 92.61 against the US dollar during the morning trading session. This movement can be attributed to a decline in crude oil prices and US Treasury yields, with a weaker dollar further benefiting the rupee. The dollar index saw a minor dip to 104.70, ev",
+   "latency": 955.8,
+   "lane": "fast",
+   "quotes": {
+    "OIL": {
+     "px": 429.95,
+     "prev": 435.55,
+     "move": -1.29,
+     "at": "2026-12-09T10:52:26+05:30",
      "delay": 900
     }
    }
@@ -1501,6 +1548,30 @@
    "lane": "fast"
   },
   {
+   "id": "fb3e7fe6f999316f",
+   "time": "2026-12-09T07:27:09+05:30",
+   "headline": "Stock Market Live Updates: Sensex gains 100 pts, Nifty below 25,950; PSU bank stocks rally",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-power-hudco-share-price-09-december-2026/liveblog/136577602.cms",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "news",
+   "action": "",
+   "reason": [],
+   "risks": [],
+   "plain": "Sensex rose 100 points while Nifty stayed below 25,950 and PSU banks rallied.",
+   "why": "No specific company is mentioned, so the news has no direct impact on individual stocks.",
+   "check": "",
+   "original": "Stock Market Live Updates: Sensex gains 100 pts, Nifty below 25,950; PSU bank stocks rally",
+   "lane": "fast"
+  },
+  {
    "id": "3d6f675076d60f0e",
    "time": "2026-12-09T07:27:09+05:30",
    "headline": "Stock Market Live Updates: Sensex jumps over 450 pts, Nifty above 26,000; Eternal, Infosys rise 1% each",
@@ -2484,67 +2555,6 @@
    "check": "",
    "original": "Moksh Ornaments Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
    "latency": 146.4,
-   "lane": "fast"
-  },
-  {
-   "id": "6442482c6a66171e",
-   "time": "2026-12-08T19:30:01+05:30",
-   "headline": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
-   "source": "CNBC World Markets",
-   "url": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
-   "section": "global",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "IT"
-   ],
-   "impact": 35,
-   "confidence": 30,
-   "category": "Global: US tech",
-   "action": "Check how these sectors open",
-   "reason": [
-    "US tech news usually moves Indian IT",
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "News about US tech abroad often moves Indian IT shares the next day.",
-   "check": "See how these sectors open in the morning.",
-   "original": "Amazon signs Kai Cenat to a multiyear creator deal spanning Twitch, Prime Video, original shows, livestreams and ad sales.",
-   "latency": 794.9,
-   "lane": "fast"
-  },
-  {
-   "id": "3d193512fdfb26bb",
-   "time": "2026-12-08T19:28:30+05:30",
-   "headline": "Nifty 50 eyes positive 2026 close after sharp November recovery: How close is Dalal Street to a comeback?",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/nifty-50-eyes-positive-2026-close-after-sharp-november-recovery-how-close-is-dalal-street-to-a-comeback-11796737767063.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "positional",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Broad Market"
-   ],
-   "impact": 20,
-   "confidence": 50,
-   "category": "Market Outlook",
-   "action": "Watch broader market trends without reacting to long-term index predictions.",
-   "reason": [
-    "Broad market outlook report with no specific company impact."
-   ],
-   "risks": [
-    "Macro forecasts can change quickly based on global events."
-   ],
-   "plain": "The stock market index recovered some losses after a sharp monthly gain and renewed foreign investor interest.",
-   "why": "It gives a general view of market health but does not tell you what to do with specific stocks you own.",
-   "check": "",
-   "original": "India’s Nifty 50 has recovered sharply from a 2026 low, narrowing its year-to-date decline to 0.76% after a 13.44% November gain. Foreign investors have resumed buying, while major brokerages expect stronger earnings and further index gains through 2027.",
-   "latency": 200.8,
    "lane": "fast"
   }
  ]
