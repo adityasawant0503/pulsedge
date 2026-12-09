@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T11:05:55+05:30",
+ "updated": "2026-12-09T11:07:54+05:30",
  "items": [
   {
    "id": "8adfa2d6918a1ee9",
@@ -1629,6 +1629,38 @@
    "lane": "fast"
   },
   {
+   "id": "0e97f97aa257652e",
+   "time": "2026-12-09T07:27:09+05:30",
+   "headline": "Stock Market Live Updates: Sensex gains 50 pts, Nifty below 25,900; PSU bank stocks rally",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-power-hudco-share-price-09-december-2026/liveblog/136577602.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Banks"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Market Colour",
+   "action": "No specific trade setup; observe if PSU bank strength persists after the opening hour.",
+   "reason": [
+    "General market movement with no specific company news.",
+    "PSU bank rally is a sector trend, not a fundamental event."
+   ],
+   "risks": [
+    "Market sentiment can reverse quickly.",
+    "Lack of specific catalyst for the rally."
+   ],
+   "plain": "The main stock market index went up slightly, and government-owned bank shares rose.",
+   "why": "This is just a daily market update without new information about any specific company.",
+   "check": "",
+   "original": "Stock Market Live Updates: Sensex gains 50 pts, Nifty below 25,900; PSU bank stocks rally",
+   "lane": "fast"
+  },
+  {
    "id": "fb3e7fe6f999316f",
    "time": "2026-12-09T07:27:09+05:30",
    "headline": "Stock Market Live Updates: Sensex gains 100 pts, Nifty below 25,950; PSU bank stocks rally",
@@ -2549,38 +2581,6 @@
    "check": "",
    "original": "INDIAN ENERGY EXCHANGE LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
    "latency": 107.8,
-   "lane": "fast"
-  },
-  {
-   "id": "1b6c57b9ce3f3e05",
-   "time": "2026-12-08T19:33:53+05:30",
-   "headline": "Adani Power shares: Up 26% in 2026 | Bernstein remains bullish with ‘outperform’ rating | Here's what it said",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/adani-power-shares-up-26-in-2026-bernstein-remains-bullish-with-outperform-rating-heres-what-it-said-11796735705904.html",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "ADANIPOWER",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Adani Power shares: Bernstein has maintained its 'Outperform' rating on Adani Power, describing the recent correction in its share price as an opportunity to accumulate the stock ahead of the summer season.",
-   "latency": 127.8,
    "lane": "fast"
   }
  ]
