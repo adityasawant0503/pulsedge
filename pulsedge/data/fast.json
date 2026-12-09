@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T16:41:42+05:30",
+ "updated": "2026-12-09T16:42:12+05:30",
  "items": [
   {
    "id": "bc87fece1f829b9e",
@@ -54,6 +54,38 @@
    "check": "",
    "original": "Cantabil Retail India Limited has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
    "latency": 30.4,
+   "lane": "fast"
+  },
+  {
+   "id": "fa655533147752fa",
+   "time": "2026-12-09T16:38:17+05:30",
+   "headline": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Banks",
+    "IT",
+    "Realty"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: US rates",
+   "action": "Check how these sectors open",
+   "reason": [
+    "US rates news usually moves Indian Banks, IT, Realty",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about US rates abroad often moves Indian Banks, IT, Realty shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "French bond yields swung as David Lisnard gained in 2027 election polls and investors watched France’s budget fight and no-confidence risk.",
+   "latency": 235.0,
    "lane": "fast"
   },
   {
@@ -2312,53 +2344,6 @@
    "original": "The Exchange has sought clarification from ABC Industries India Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of",
    "latency": 43.0,
    "lane": "fast"
-  },
-  {
-   "id": "39eca1cc1f2e1b08",
-   "time": "2026-12-09T14:31:32+05:30",
-   "headline": "DEFENCE MINISTRY INKS 6.50 BLN RUPEES CONTRACT WITH HAL FOR PROCUREMENT, INSTALLATION & INTEGRATION OF ELECTRO OPTICAL INFRA-RED SYSTEM",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10990",
-   "section": "news",
-   "call": "buy",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "HAL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Defence"
-   ],
-   "impact": 80,
-   "confidence": 90,
-   "category": "Order Win",
-   "action": "Watch for follow-through in defense stocks during morning trade.",
-   "reason": [
-    "Secured a significant Rs 6.50 billion contract with the Defence Ministry.",
-    "Strengthens the company's order book and revenue visibility in the defense sector."
-   ],
-   "risks": [
-    "Execution delays could impact projected timelines.",
-    "Broader market sentiment might overshadow company-specific news."
-   ],
-   "plain": "The defense ministry signed a major contract with the company worth billions of rupees for advanced equipment.",
-   "why": "Large government orders boost the company's future revenue and show its strong position in the defense sector.",
-   "check": "Look at the company's total order book size and delivery timelines in official announcements.",
-   "original": "DEFENCE MINISTRY INKS 6.50 BLN RUPEES CONTRACT WITH HAL FOR PROCUREMENT, INSTALLATION & INTEGRATION OF ELECTRO OPTICAL INFRA-RED SYSTEM",
-   "latency": 39.4,
-   "lane": "fast",
-   "quotes": {
-    "HAL": {
-     "px": 5455.0,
-     "prev": 5505.0,
-     "move": -0.91,
-     "at": "2026-12-09T14:32:12+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
