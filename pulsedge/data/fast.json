@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T21:23:57+05:30",
+ "updated": "2026-12-09T21:24:28+05:30",
  "items": [
+  {
+   "id": "8e71d840e7931059",
+   "time": "2026-12-09T21:22:12+05:30",
+   "headline": "Blackstone puts $450 million worth of Mphasis shares on the block",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/blackstone-puts-450-million-worth-of-mphasis-shares-on-the-block-11796826616654.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "MPHASIS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Blackstone affiliate BCP Topco IX Pte Ltd is selling the shares, representing about 9% of Mphasis, at a floor price of ₹2,390 apiece.",
+   "latency": 136.5,
+   "lane": "fast"
+  },
   {
    "id": "1fc73ec35a674aee",
    "time": "2026-12-09T21:20:14+05:30",
@@ -2317,33 +2349,6 @@
    "check": "See how these sectors open in the morning.",
    "original": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
    "latency": 460.1,
-   "lane": "fast"
-  },
-  {
-   "id": "09ac08174ed4dedc",
-   "time": "2026-12-09T18:30:00+05:30",
-   "headline": "Second Meeting of Payments Regulatory Board",
-   "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Second Meeting of Payments Regulatory Board",
-   "latency": 371.6,
    "lane": "fast"
   }
  ]
