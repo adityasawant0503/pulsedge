@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T17:13:45+05:30",
+ "updated": "2026-12-09T17:14:15+05:30",
  "items": [
   {
    "id": "6c92e571e422ee9c",
@@ -312,6 +312,43 @@
    "check": "",
    "original": "Mallcom (India) Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
    "latency": 46.7,
+   "lane": "fast"
+  },
+  {
+   "id": "b2b346787fbd6f2f",
+   "time": "2026-12-09T16:53:58+05:30",
+   "headline": "Investors pile into Adani’s latest retail bond sale on first day",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/investors-pile-into-adanis-latest-retail-bond-sale-on-first-day/articleshow/136590737.cms",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "ADANIENT",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Financials"
+   ],
+   "impact": 40,
+   "confidence": 70,
+   "category": "Corporate Bond",
+   "action": "Watch for overall debt market sentiment and retail participation trends.",
+   "reason": [
+    "Retail bond issue oversubscribed on day one.",
+    "Indicates strong investor confidence in the company's debt."
+   ],
+   "risks": [
+    "Bond demand does not always translate to equity performance."
+   ],
+   "plain": "Investors heavily subscribed to Adani Enterprises' latest retail bond sale on the very first day.",
+   "why": "Strong demand for company debt shows lenders have confidence in its financial stability.",
+   "check": "Look at how the company manages its overall debt levels in the next quarterly report.",
+   "original": "Adani Enterprises’ latest retail bond issue was oversubscribed on the first day, signalling strong investor demand for the company’s debt offering. The response comes as retail investors look beyond traditional bank deposits for higher returns. The issue also offers Adani another opportunity to tap ",
+   "latency": 1217.8,
    "lane": "fast"
   },
   {
@@ -2336,33 +2373,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "7911405cae098a0a",
-   "time": "2026-12-09T15:20:48+05:30",
-   "headline": "Oswal Agro Mills Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/OSWALAGRO_09122026151922_Intimation_Dividend_Credit_intimation_Signed.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Oswal Agro Mills Limited has informed the Exchange regarding 'Intimation regarding the successful credit of interim dividend to eligible shareholders for the Financial Year 2026 2027 and communication to shareholders with pending KYC updates'. |SUBJECT: Updates",
-   "latency": 53.3,
-   "lane": "fast"
   }
  ]
 }
