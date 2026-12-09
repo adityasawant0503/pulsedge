@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T11:07:54+05:30",
+ "updated": "2026-12-09T11:08:56+05:30",
  "items": [
+  {
+   "id": "6cd2678587fb34dc",
+   "time": "2026-12-09T11:07:15+05:30",
+   "headline": "US Fed Meeting Today Live Update: FOMC interest rate hike decision tonight; time in India, impact on Gold, Sensex, Nifty",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-live-updates-fomc-interest-rate-decision-today-fed-chair-kevin-warsh-dow-jones-stock-markets-latestupdate-11796791962600.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "macro"
+   ],
+   "impact": 0,
+   "confidence": 0,
+   "category": "market_colour",
+   "action": "Monitor global cues for broader market sentiment shifts.",
+   "reason": [
+    "Routine live blog of a scheduled event.",
+    "No new specific information provided in the snippet."
+   ],
+   "risks": [
+    "Market volatility if the decision deviates from expectations."
+   ],
+   "plain": "The US central bank is meeting today to decide on interest rates.",
+   "why": "This is a regular scheduled event, so there is no new surprise to act on right now.",
+   "check": "",
+   "original": "US Fed Meeting Live Updates: The US Fed meeting today is in focus as investors await the Fed interest rate decision today. The FOMC meeting today will offer clues on the Federal Reserve’s 2027 policy outlook, including the possibility of rate hikes. Check FOMC meeting today live updates for cues.",
+   "latency": 101.5,
+   "lane": "fast"
+  },
   {
    "id": "8adfa2d6918a1ee9",
    "time": "2026-12-09T11:02:39+05:30",
@@ -2549,38 +2581,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "Cohance Lifesciences Limited has informed the Exchange about Revocation of TGPCB closure directions for the Company s manufacturing site at Suryapet |SUBJECT: General Updates",
    "latency": 264.3,
-   "lane": "fast"
-  },
-  {
-   "id": "798bc51b5ed11676",
-   "time": "2026-12-08T19:34:13+05:30",
-   "headline": "Indian Energy Exchange Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_15538_WebXMLFile_20261208_193411987.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "IEX",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "INDIAN ENERGY EXCHANGE LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
-   "latency": 107.8,
    "lane": "fast"
   }
  ]
