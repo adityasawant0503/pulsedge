@@ -1,7 +1,41 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T08:40:55+05:30",
+ "updated": "2026-12-09T08:44:54+05:30",
  "items": [
+  {
+   "id": "5d6bf1fb0376440c",
+   "time": "2026-12-09T08:44:26+05:30",
+   "headline": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+   "section": "global",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Macro",
+    "China"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Global Macro",
+   "action": "Monitor global risk sentiment for spillover effects on Indian export-oriented sectors.",
+   "reason": [
+    "China's economic slowdown may reduce global demand for commodities and exports.",
+    "No direct impact on specific Indian listed stocks mentioned."
+   ],
+   "risks": [
+    "Potential slowdown in global trade volumes.",
+    "Reduced demand for Indian exports to China."
+   ],
+   "plain": "China's economy is slowing down, which might affect global trade.",
+   "why": "It could lower demand for goods from other countries, but it does not directly change Indian company results.",
+   "check": "",
+   "original": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
+   "latency": 28.6,
+   "lane": "fast"
+  },
   {
    "id": "c431d736a9634dff",
    "time": "2026-12-09T08:31:08+05:30",
@@ -2353,33 +2387,6 @@
    "check": "",
    "original": "INDIA ALLOWS STATE REFINERS TO USE CHINESE, HONG KONG VESSELS FOR SIX MONTHS OR UNTIL MIDDLE EAST CRISIS ENDS :RTRS",
    "latency": 38.8,
-   "lane": "fast"
-  },
-  {
-   "id": "c17a48e435184f11",
-   "time": "2026-12-08T18:26:54+05:30",
-   "headline": "Zodiac Energy Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_15599_WebXMLFile_20261208_182654031.xml",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "ZODIAC ENERGY LIMITED has informed the Exchange regarding Acquisition of to be incorporated companies |SUBJECT: Acquisition of 'to be incorporated companies'-XBRL",
-   "latency": 54.5,
    "lane": "fast"
   }
  ]
