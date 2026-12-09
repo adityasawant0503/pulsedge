@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T20:01:28+05:30",
+ "updated": "2026-12-09T20:01:58+05:30",
  "items": [
   {
    "id": "11e79b7e45d8ccf4",
@@ -91,6 +91,38 @@
    "check": "Open the source and read what the company actually said.",
    "original": "Tata Sons plans to tell the RBI it intends to list within six months of shareholder approval, Reuters reported. The move could focus investor attention on listed group companies Tata Investment Corporation and Tata Chemicals, as Tata Sons faces regulatory requirements and legal challenges.",
    "latency": 92.4,
+   "lane": "fast"
+  },
+  {
+   "id": "c7d7afd1f8aac51a",
+   "time": "2026-12-09T19:50:43+05:30",
+   "headline": "Sundrex Oil Company Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/SUNDREXOILIPO_09122026195033_Reg_30.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "OIL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Sundrex Oil Company Limited has informed the Exchange regarding Trading Plan pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Plan under PIT",
+   "latency": 675.0,
    "lane": "fast"
   },
   {
@@ -2274,33 +2306,6 @@
    "check": "",
    "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
    "latency": 3197.9,
-   "lane": "fast"
-  },
-  {
-   "id": "68645ffbd795c33f",
-   "time": "2026-12-09T18:10:46+05:30",
-   "headline": "Awfis Space Solutions Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_22977_WebXMLFile_20261209_181044335.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 95,
-   "category": "Corporate Updates",
-   "action": "",
-   "reason": [
-    "Analyst meets are routine scheduling announcements and contain no material price-sensitive information on their own."
-   ],
-   "risks": [],
-   "plain": "The company scheduled upcoming meetings with financial analysts and institutional investors.",
-   "why": "Investor meetings are standard communication events and rarely cause sudden price movements on their own.",
-   "check": "",
-   "original": "AWFIS SPACE SOLUTIONS LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
-   "latency": 61.3,
    "lane": "fast"
   }
  ]
