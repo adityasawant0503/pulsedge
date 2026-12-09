@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T18:37:11+05:30",
+ "updated": "2026-12-09T18:37:41+05:30",
  "items": [
   {
    "id": "bd3a4ef84c0d62ef",
@@ -113,6 +113,36 @@
    "check": "Open the source and read what the company actually said.",
    "original": "The tribunal allowed Jane Street’s appeal in part, ordering Sebi to share missing trade and order-log data and anonymised counterparty details, but denied its broader demand for access to documents from the ongoing investigation.",
    "latency": 182.0,
+   "lane": "fast"
+  },
+  {
+   "id": "168f6410493d69e0",
+   "time": "2026-12-09T18:30:01+05:30",
+   "headline": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "IT"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: AI and chips",
+   "action": "Check how these sectors open",
+   "reason": [
+    "AI and chips news usually moves Indian IT",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about AI and chips abroad often moves Indian IT shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
+   "latency": 460.1,
    "lane": "fast"
   },
   {
@@ -2246,33 +2276,6 @@
    "check": "",
    "original": "DSP Asset Managers Private Limited has informed the Exchange that the Net Asset Value (per unit) of DSP Mutual Fund - DSP Nifty 50 Equal Weight ETF as on December 08, 2026 is Rs. 358.5437. |SUBJECT: Declaration of NAV",
    "latency": 3371.8,
-   "lane": "fast"
-  },
-  {
-   "id": "4032c675baf4a676",
-   "time": "2026-12-09T17:34:00+05:30",
-   "headline": "DSP Mutual Fund - DSP Nifty 50 ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "NIFTYADD : DSP Asset Managers Private Limited has informed the Exchange that the Net Asset Value (per unit) of DSP Mutual Fund - DSP Nifty 50 ETF as on December 08, 2026 is Rs. 273.7634. |SUBJECT: Declaration of NAV",
-   "latency": 3340.8,
    "lane": "fast"
   }
  ]
