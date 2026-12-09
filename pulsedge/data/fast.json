@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T12:38:55+05:30",
+ "updated": "2026-12-09T12:39:55+05:30",
  "items": [
   {
    "id": "a364a10c127f4114",
@@ -28,6 +28,44 @@
    "check": "",
    "original": "Beacon Trusteeship Limited has informed the exchange for Telangana State Industrial Infrastructure Corporation Limited regarding Security Cover Certificate of ISIN INE1C3207040 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
    "latency": 46.4,
+   "lane": "fast"
+  },
+  {
+   "id": "b11177ec352988c9",
+   "time": "2026-12-09T12:37:25+05:30",
+   "headline": "Small-cap stock Sammaan Capital surges 13% on high trading volumes following gains on Dalal Street. Do you own?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-sammaan-capital-surges-13-on-high-trading-volumes-following-gains-on-dalal-street-do-you-own-11796798419820.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "SAMMAANCAP",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Financials"
+   ],
+   "impact": 40,
+   "confidence": 60,
+   "category": "price_move",
+   "action": "Observe if the stock holds its new level or reverts to previous averages.",
+   "reason": [
+    "Headline reports a price surge rather than new fundamental news.",
+    "Mentions 'shares jump' which is explicitly excluded from buy/sell calls."
+   ],
+   "risks": [
+    "High volatility in small-cap stocks can lead to sharp reversals.",
+    "Lack of detailed fundamental catalyst in the provided text."
+   ],
+   "plain": "A small finance company's stock price rose sharply by 13% during trading hours.",
+   "why": "The news only describes the price movement, not the underlying business reason, so it is not a signal to trade.",
+   "check": "Look for official company announcements explaining the reason for the price rise.",
+   "original": "Sammaan Capital shares rose as much as 13.1% to ₹134.75 on Wednesday amid unusually heavy trading. The rally followed disclosures that the company had paid about ₹6.58 crore in interest on multiple NCD issues ahead of schedule, though no direct link to the share-price jump was confirmed.",
+   "latency": 150.3,
    "lane": "fast"
   },
   {
@@ -2523,31 +2561,6 @@
    "why": "",
    "check": "",
    "original": "Invesco Asset Management (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Invesco MF-Summit Active Asset Allocator Long-Short Fund-RegularGrowth as on December 08, 2026 is Rs. 10.1108. |SUBJECT: Declaration of NAV",
-   "latency": 387.0,
-   "lane": "fast"
-  },
-  {
-   "id": "4d1ac777c01667f9",
-   "time": "2026-12-09T09:46:00+05:30",
-   "headline": "Invesco MF-Summit Active Asset Allocator Long-Short Fund-Direct Growth",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "regulatory",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "",
-   "why": "",
-   "check": "",
-   "original": "Invesco Asset Management (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Invesco MF-Summit Active Asset Allocator Long-Short Fund-Direct Growth as on December 08, 2026 is Rs. 10.1212. |SUBJECT: Declaration of NAV",
    "latency": 387.0,
    "lane": "fast"
   }
