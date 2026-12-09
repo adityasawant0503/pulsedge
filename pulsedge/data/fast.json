@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T10:33:25+05:30",
+ "updated": "2026-12-09T10:33:55+05:30",
  "items": [
   {
    "id": "1a47cbd0244b9bf5",
@@ -252,6 +252,53 @@
    "original": "Jindal Stainless Limited has informed the Exchange regarding a press release dated December 09, 2026, titled \"Jindal Stainless receives Diamond recognition at CII Industry-Academia Partnership Awards 2026\". |SUBJECT: Press Release",
    "latency": 64.3,
    "lane": "fast"
+  },
+  {
+   "id": "bc60fba512f5b9d2",
+   "time": "2026-12-09T10:00:10+05:30",
+   "headline": "Stocks to buy: 7 bank bets can deliver up to 18% returns in 2027. Own any?",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-7-bank-bets-can-deliver-up-to-18-returns-in-2027-own-any/slideshow/136580336.cms",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "HDFCBANK",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 45,
+   "confidence": 65,
+   "category": "analyst",
+   "action": "Watch for price reaction after the recommendation is published",
+   "reason": [
+    "Nomura’s positive outlook could attract new buyers",
+    "The market may have already priced in the expected upside"
+   ],
+   "risks": [
+    "Target may be overly optimistic",
+    "Banking sector volatility could offset gains"
+   ],
+   "plain": "Nomura recommends buying HDFC Bank shares with a target price of Rs 990.",
+   "why": "The note could boost demand for the stock, but the recommendation may already be reflected in the price.",
+   "check": "Check HDFC Bank’s price and volume movement after the article",
+   "original": "Nomura has a Buy call on HDFC Bank shares, with a target price of Rs 990 apiece",
+   "latency": 2025.8,
+   "lane": "fast",
+   "quotes": {
+    "HDFCBANK": {
+     "px": 863.2,
+     "prev": 870.9,
+     "move": -0.88,
+     "at": "2026-12-09T10:33:55+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "8cfb496669741143",
@@ -2473,33 +2520,6 @@
    "check": "See how these sectors open in the morning.",
    "original": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
    "latency": 41.0,
-   "lane": "fast"
-  },
-  {
-   "id": "aecbc3135a026253",
-   "time": "2026-12-08T19:12:42+05:30",
-   "headline": "Sunrest Lifescience Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/SUNRESTLIFESCIENCE_08122026191216_Notice_of_Shareholders_Meeting.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Sunrest Lifescience Limited has informed the Exchange regarding Notice of Extraordinary General Meeting to be held on December 30, 2026 |SUBJECT: Shareholders meeting",
-   "latency": 64.1,
    "lane": "fast"
   }
  ]
