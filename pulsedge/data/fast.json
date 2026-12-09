@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T11:56:57+05:30",
+ "updated": "2026-12-09T11:58:56+05:30",
  "items": [
   {
    "id": "fc216dc364d9eb3d",
@@ -51,6 +51,53 @@
    "original": "Unihealth Hospitals Limited has informed the Exchange regarding a press release dated December 09, 2026, titled \"UniHealth Hospitals Founders Dr. Akshay Parmar and Dr. Anurag Shah Feature in the 2026 Indulge Global Hurun India Self-made 500\". |SUBJECT: Press Release",
    "latency": 101.4,
    "lane": "fast"
+  },
+  {
+   "id": "e2b0e03dfa0b4627",
+   "time": "2026-12-09T11:54:15+05:30",
+   "headline": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "OIL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Energy"
+   ],
+   "impact": 60,
+   "confidence": 55,
+   "category": "macro",
+   "action": "Watch for oil price reaction and any policy updates",
+   "reason": [
+    "Escalation may tighten global oil supply",
+    "Sanctions could reduce Iranian exports, supporting prices"
+   ],
+   "risks": [
+    "De‑escalation could reverse sentiment",
+    "Global demand slowdown may limit price gains"
+   ],
+   "plain": "A Houthi attack in Riyadh and new US sanctions on Iran raise concerns about oil supply.",
+   "why": "Higher oil prices could boost earnings for Indian oil companies, but the situation may change quickly.",
+   "check": "Monitor global oil price movements and any further sanctions announcements.",
+   "original": "A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia.",
+   "latency": 281.6,
+   "lane": "fast",
+   "quotes": {
+    "OIL": {
+     "px": 434.05,
+     "prev": 435.55,
+     "move": -0.34,
+     "at": "2026-12-09T11:58:56+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "70d48f8a2f020a68",
@@ -2577,38 +2624,6 @@
    "why": "No specific company news, so it doesn’t affect individual share decisions.",
    "check": "",
    "original": "Stock Market Live Updates: Sensex gains over 100 pts, Nifty below 25,900; PSU bank stocks rally",
-   "lane": "fast"
-  },
-  {
-   "id": "09c02febc853cd8c",
-   "time": "2026-12-09T07:27:09+05:30",
-   "headline": "Stock Market Live Updates: Sensex gains 100 pts, Nifty below 25,900; PSU bank stocks rally",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-power-hudco-share-price-09-december-2026/liveblog/136577602.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [],
-   "sectors": [
-    "Banking",
-    "PSU"
-   ],
-   "impact": 5,
-   "confidence": 50,
-   "category": "Live Blog",
-   "action": "No specific action required as this is a general market update.",
-   "reason": [
-    "Live blog update with no new fundamental information.",
-    "General market movement without specific catalysts."
-   ],
-   "risks": [
-    "Market sentiment can change rapidly."
-   ],
-   "plain": "The main stock market index went up slightly, and government-owned bank shares rose in price.",
-   "why": "This is a real-time status update, not a new event or news story that changes the value of the companies.",
-   "check": "",
-   "original": "Stock Market Live Updates: Sensex gains 100 pts, Nifty below 25,900; PSU bank stocks rally",
    "lane": "fast"
   }
  ]
