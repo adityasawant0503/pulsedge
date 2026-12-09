@@ -1,7 +1,54 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T11:09:54+05:30",
+ "updated": "2026-12-09T11:12:55+05:30",
  "items": [
+  {
+   "id": "d2bd59820eaea306",
+   "time": "2026-12-09T11:09:28+05:30",
+   "headline": "Fortis Healthcare bets on Gleneagles’ profitability improvement to unlock value",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/mark-to-market/fortis-healthcare-gleneagles-deal-fortis-healthcare-share-price-health-industry-11796790933236.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "positional",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "FORTIS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Healthcare"
+   ],
+   "impact": 40,
+   "confidence": 60,
+   "category": "Corporate Strategy",
+   "action": "Monitor quarterly earnings for evidence of improved margins and patient volume growth.",
+   "reason": [
+    "Management expects profitability gains from the Gleneagles acquisition.",
+    "Synergies like doctor retention and cross-referrals could boost long-term revenue."
+   ],
+   "risks": [
+    "Integration challenges may delay expected benefits.",
+    "Healthcare sector remains sensitive to regulatory and cost pressures."
+   ],
+   "plain": "Fortis expects its new hospital acquisition to become more profitable and help the company grow.",
+   "why": "Better profits and more patients could make the company more valuable over time.",
+   "check": "Look at the next earnings report to see if profits actually improved.",
+   "original": "Fortis expects to benefit from higher patient referrals between hospitals, better access to specialized treatments and higher retention of doctors.",
+   "latency": 207.5,
+   "lane": "fast",
+   "quotes": {
+    "FORTIS": {
+     "px": 879.35,
+     "prev": 885.8,
+     "move": -0.73,
+     "at": "2026-12-09T11:12:55+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "beaf76e9f478018c",
    "time": "2026-12-09T11:08:59+05:30",
@@ -2549,38 +2596,6 @@
    "check": "",
    "original": "Ugro Capital Limited has informed the Exchange about Credit Rating |SUBJECT: Credit Rating",
    "latency": 31.3,
-   "lane": "fast"
-  },
-  {
-   "id": "c01b570863c3a29b",
-   "time": "2026-12-08T19:37:22+05:30",
-   "headline": "Waaree Energies Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/WAAREE_08122026193708_ESGRating_signed.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "WAAREEENER",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Waaree Energies Limited has informed the Exchange about ESG Rating. |SUBJECT: Credit Rating- Others",
-   "latency": 115.3,
    "lane": "fast"
   }
  ]
