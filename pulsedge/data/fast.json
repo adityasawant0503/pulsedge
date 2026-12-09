@@ -1,7 +1,44 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T10:33:55+05:30",
+ "updated": "2026-12-09T10:35:25+05:30",
  "items": [
+  {
+   "id": "f0eb3186d9968fbb",
+   "time": "2026-12-09T10:33:41+05:30",
+   "headline": "L&T Finance Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/IDBITSL_09122026103339_Signed_Security_Cover_Certificate_LFL_Q2.pdf",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "LTF",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Financials"
+   ],
+   "impact": 5,
+   "confidence": 95,
+   "category": "Routine Filing",
+   "action": "No action required; this is a standard regulatory compliance update.",
+   "reason": [
+    "Routine quarterly security cover certificate filing.",
+    "No new business or financial information disclosed."
+   ],
+   "risks": [
+    "None"
+   ],
+   "plain": "The company filed a standard quarterly document with the stock exchange.",
+   "why": "This is a routine paperwork requirement that does not change the company's business or value.",
+   "check": "",
+   "original": "IDBI Trusteeship Services Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE027E08046 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
+   "latency": 104.4,
+   "lane": "fast"
+  },
   {
    "id": "1a47cbd0244b9bf5",
    "time": "2026-12-09T10:31:15+05:30",
@@ -46,6 +83,39 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "bd505a745935596a",
+   "time": "2026-12-09T10:26:35+05:30",
+   "headline": "Aurionpro Solutions Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/AURIONPRO_09122026102617_ASL_Press_Release_Nagpur_Metro_sd.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "IT Services"
+   ],
+   "impact": 40,
+   "confidence": 80,
+   "category": "Business Development",
+   "action": "Monitor for analyst updates or further contract details to confirm revenue impact.",
+   "reason": [
+    "Aurionpro secured a significant ₹150 Crore contract.",
+    "No listed company symbol is provided in the candidate list to tag."
+   ],
+   "risks": [
+    "Contract execution risks.",
+    "Potential margin pressure on large government projects."
+   ],
+   "plain": "A software company won a large contract worth 150 crore rupees for a metro project.",
+   "why": "Winning a big contract can boost future sales, but the company is not in the provided list of stocks to track.",
+   "check": "Look for the company's official announcement to see how much this adds to their total business.",
+   "original": "Aurionpro Solutions Limited has informed the Exchange regarding a press release dated December 09, 2026, titled \"Aurionpro Bags Landmark ₹150 Crore Nagpur Metro Order, Further Cementing its Leadership in India's Metro AFC Solutions Market.\". |SUBJECT: Press Release",
+   "latency": 530.4,
+   "lane": "fast"
   },
   {
    "id": "1cc06241e032f305",
@@ -2452,74 +2522,6 @@
    "check": "",
    "original": "US EASES ACCESS TO PRIVATE MARKETS IN 401(K) RETIREMENT PLANS",
    "latency": 21.1,
-   "lane": "fast"
-  },
-  {
-   "id": "dfe433a01cadfc47",
-   "time": "2026-12-08T19:14:25+05:30",
-   "headline": "Acme Solar Holdings Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/ACMECS_08122026191343_Intimation.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "ACMESOLAR",
-     "direction": "up"
-    },
-    {
-     "symbol": "SOLARINDS",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Acme Solar Holdings Limited has informed the Exchange about Incorporation of Wholly Owned Subsidiary |SUBJECT: Acquisition",
-   "latency": 140.4,
-   "lane": "fast"
-  },
-  {
-   "id": "085d5716a2a3a04c",
-   "time": "2026-12-08T19:14:05+05:30",
-   "headline": "Peterson: Why this could be the last boring Fed meeting",
-   "source": "CNBC World Markets",
-   "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-   "section": "global",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Banks",
-    "IT",
-    "Realty"
-   ],
-   "impact": 35,
-   "confidence": 30,
-   "category": "Global: US rates",
-   "action": "Check how these sectors open",
-   "reason": [
-    "US rates news usually moves Indian Banks, IT, Realty",
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "News about US rates abroad often moves Indian Banks, IT, Realty shares the next day.",
-   "check": "See how these sectors open in the morning.",
-   "original": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
-   "latency": 41.0,
    "lane": "fast"
   }
  ]
