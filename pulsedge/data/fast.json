@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T08:31:25+05:30",
+ "updated": "2026-12-09T08:40:55+05:30",
  "items": [
   {
    "id": "c431d736a9634dff",
@@ -66,6 +66,54 @@
    "check": "",
    "original": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
    "latency": 32.5,
+   "lane": "fast"
+  },
+  {
+   "id": "a85169ad94ac06df",
+   "time": "2026-12-09T08:25:27+05:30",
+   "headline": "Negative Breakout: These 4 stocks closed below their 200 DMA",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-4-stocks-closed-below-their-200-dma/slideshow/136578616.cms",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "BEL",
+     "direction": "down"
+    },
+    {
+     "symbol": "GILLETTE",
+     "direction": "down"
+    },
+    {
+     "symbol": "LTFOODS",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Defence",
+    "Consumer",
+    "Food Processing"
+   ],
+   "impact": 40,
+   "confidence": 60,
+   "category": "technical",
+   "action": "Monitor if prices stabilize above the 200-day average to confirm a false signal.",
+   "reason": [
+    "Closing below the 200-day moving average is a common technical indicator of a long-term downtrend.",
+    "This suggests potential weakness in these specific stocks over the coming weeks."
+   ],
+   "risks": [
+    "Technical signals can fail if strong fundamental news emerges.",
+    "Market-wide rallies can quickly reverse short-term technical breaks."
+   ],
+   "plain": "Three major companies ended the day trading below their long-term average price.",
+   "why": "This often signals that the stock's value might continue to fall in the near future.",
+   "check": "Look at the stock's recent news to see if there is a specific reason for the drop.",
+   "original": "Four Nifty 500 stocks, including Gillette India, Bharat Electronics and LT Foods, closed below their respective 200-day moving averages on December 8, signalling a potential weakening in their long-term price trends.",
+   "latency": 928.6,
    "lane": "fast"
   },
   {
@@ -2332,33 +2380,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "ZODIAC ENERGY LIMITED has informed the Exchange regarding Acquisition of to be incorporated companies |SUBJECT: Acquisition of 'to be incorporated companies'-XBRL",
    "latency": 54.5,
-   "lane": "fast"
-  },
-  {
-   "id": "3fc628c575a24cb3",
-   "time": "2026-12-08T18:26:05+05:30",
-   "headline": "CRYSTAL CROP PROTECTION: CO APPROVES SETTING UP A NEW MANUFACTURING FACILITY AT JHAGADIA, GUJARAT",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/10934",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "CRYSTAL CROP PROTECTION: CO APPROVES SETTING UP A NEW MANUFACTURING FACILITY AT JHAGADIA, GUJARAT",
-   "latency": 71.1,
    "lane": "fast"
   }
  ]
