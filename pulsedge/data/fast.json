@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T15:23:41+05:30",
+ "updated": "2026-12-09T15:24:11+05:30",
  "items": [
+  {
+   "id": "247694f139b7480a",
+   "time": "2026-12-09T15:23:03+05:30",
+   "headline": "The Indian Hotels Company Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/harshmalik_09122026152207_IHCL_BSE_NSE_DIVIDEND_REMINDER_2026.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "INDHOTEL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "The Indian Hotels Company Limited has informed the Exchange regarding Specimen copy of the Intimation letter sent to the shareholders of the Company to claim their unclaimed dividend(s). |SUBJECT: Updates",
+   "latency": 68.4,
+   "lane": "fast",
+   "quotes": {
+    "INDHOTEL": {
+     "px": 920.6,
+     "prev": 904.5,
+     "move": 1.78,
+     "at": "2026-12-09T15:24:11+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "7911405cae098a0a",
    "time": "2026-12-09T15:20:48+05:30",
@@ -2487,44 +2528,6 @@
    "check": "",
    "original": "Beacon Trusteeship Limited has informed the exchange for Telangana State Industrial Infrastructure Corporation Limited regarding Security Cover Certificate of ISIN INE1C3207040 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
    "latency": 46.4,
-   "lane": "fast"
-  },
-  {
-   "id": "b11177ec352988c9",
-   "time": "2026-12-09T12:37:25+05:30",
-   "headline": "Small-cap stock Sammaan Capital surges 13% on high trading volumes following gains on Dalal Street. Do you own?",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-sammaan-capital-surges-13-on-high-trading-volumes-following-gains-on-dalal-street-do-you-own-11796798419820.html",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "SAMMAANCAP",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Financials"
-   ],
-   "impact": 40,
-   "confidence": 60,
-   "category": "price_move",
-   "action": "Observe if the stock holds its new level or reverts to previous averages.",
-   "reason": [
-    "Headline reports a price surge rather than new fundamental news.",
-    "Mentions 'shares jump' which is explicitly excluded from buy/sell calls."
-   ],
-   "risks": [
-    "High volatility in small-cap stocks can lead to sharp reversals.",
-    "Lack of detailed fundamental catalyst in the provided text."
-   ],
-   "plain": "A small finance company's stock price rose sharply by 13% during trading hours.",
-   "why": "The news only describes the price movement, not the underlying business reason, so it is not a signal to trade.",
-   "check": "Look for official company announcements explaining the reason for the price rise.",
-   "original": "Sammaan Capital shares rose as much as 13.1% to ₹134.75 on Wednesday amid unusually heavy trading. The rally followed disclosures that the company had paid about ₹6.58 crore in interest on multiple NCD issues ahead of schedule, though no direct link to the share-price jump was confirmed.",
-   "latency": 150.3,
    "lane": "fast"
   }
  ]
