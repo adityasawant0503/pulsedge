@@ -1,7 +1,65 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T16:36:10+05:30",
+ "updated": "2026-12-09T16:36:43+05:30",
  "items": [
+  {
+   "id": "9350002faab8b1c3",
+   "time": "2026-12-09T16:35:54+05:30",
+   "headline": "Axis Asset Management Company Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/AXISAMC_09122026163422_Monthly_Portfolio_NSE_November_30_2026.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "Routine",
+   "action": "",
+   "reason": [
+    "Routine monthly portfolio disclosure by mutual fund.",
+    "No direct impact on any single listed stock price."
+   ],
+   "risks": [],
+   "plain": "A mutual fund company released its monthly list of investments.",
+   "why": "This is routine information for investors tracking that specific fund, not a reason to trade stocks.",
+   "check": "",
+   "original": "Monthly Portfolio as on November 30, 2026 |SUBJECT: Portfolio",
+   "latency": 49.7,
+   "lane": "fast"
+  },
+  {
+   "id": "da3f0a3b591b901e",
+   "time": "2026-12-09T16:35:30+05:30",
+   "headline": "Krishca Strapping Solutions Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/KSSLIPO_09122026163515_KSSLRegulation30listingwithexchanges.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [],
+   "impact": 30,
+   "confidence": 50,
+   "category": "Corporate Action",
+   "action": "Watch for exchange approval updates regarding the migration.",
+   "reason": [
+    "Company applied to migrate from SME board to the main board.",
+    "Main board migration usually improves liquidity and visibility."
+   ],
+   "risks": [
+    "Regulatory approval is pending."
+   ],
+   "plain": "A smaller company has applied to move its shares to the main stock exchange platform.",
+   "why": "Moving to the main exchange can attract more investors and improve trading activity over time.",
+   "check": "Check if the exchange officially approves the migration application.",
+   "original": "Krishca Strapping Solutions Limited has informed the Exchange regarding 'Application for migration to the Main Board of NSE and direct listing on the Main Board of BSE Limited'. |SUBJECT: Updates",
+   "latency": 73.7,
+   "lane": "fast"
+  },
   {
    "id": "32b0e80ecd1632d4",
    "time": "2026-12-09T16:34:38+05:30",
@@ -2347,65 +2405,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "4d6ba5edda955d5d",
-   "time": "2026-12-09T14:19:21+05:30",
-   "headline": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
-   "source": "CNBC World Markets",
-   "url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
-   "section": "global",
-   "call": "ignore",
-   "horizon": "positional",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Automobile"
-   ],
-   "impact": 0,
-   "confidence": 90,
-   "category": "Global Auto",
-   "action": "",
-   "reason": [
-    "Foreign company news with no direct exposure to listed Indian stocks.",
-    "Moody's rating action and cash burn concerns are specific to Stellantis."
-   ],
-   "risks": [],
-   "plain": "A major international car company saw its stock price drop to a multi-year low due to growing financial worries.",
-   "why": "This news is about a foreign company that does not trade on the Indian stock market, so it has no direct impact on your local investments.",
-   "check": "",
-   "original": "Moody’s recently lowered its outlook on Stellantis’ bond ratings to negative, warning that continued cash burn in 2027 could strain its balance sheet.",
-   "latency": 180.4,
-   "lane": "fast"
-  },
-  {
-   "id": "49e4877904180de2",
-   "time": "2026-12-09T14:17:51+05:30",
-   "headline": "Hackers can now strike in under three hours as AI speeds up attacks, FBI warns",
-   "source": "CNBC World Markets",
-   "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
-   "section": "global",
-   "call": "ignore",
-   "horizon": "positional",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "IT"
-   ],
-   "impact": 20,
-   "confidence": 50,
-   "category": "Cybersecurity",
-   "action": "",
-   "reason": [
-    "Broad macroeconomic warning on AI-driven cyber threats without specific stock impacts."
-   ],
-   "risks": [],
-   "plain": "Intelligence agencies warn that artificial intelligence is helping hackers launch cyber attacks much faster than before.",
-   "why": "It highlights a growing risk for technology and security firms, but gives no specific information about individual companies.",
-   "check": "",
-   "original": "\"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Deputy Assistant Director Jason Bilnoski told CNBC.",
-   "latency": 30.6,
-   "lane": "fast"
   }
  ]
 }
