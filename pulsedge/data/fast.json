@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-09T16:18:10+05:30",
+ "updated": "2026-12-09T16:18:41+05:30",
  "items": [
+  {
+   "id": "d67445f3a81bc05f",
+   "time": "2026-12-09T16:18:11+05:30",
+   "headline": "BSE Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/BSE1_09122026161707_NSEIntimation14.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BSE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "BSE Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+   "latency": 30.4,
+   "lane": "fast"
+  },
   {
    "id": "50404ecc2b3c1d4b",
    "time": "2026-12-09T16:16:00+05:30",
@@ -2427,33 +2459,6 @@
    "check": "",
    "original": "Shekhawati Industries Limited has informed the Exchange regarding Proceedings of Postal Ballot. Further, the company has submitted the Exchange a copy of Srutinizers report along with voting results. |SUBJECT: Shareholders meeting",
    "latency": 82.1,
-   "lane": "fast"
-  },
-  {
-   "id": "4fc3461a4075f485",
-   "time": "2026-12-09T13:37:11+05:30",
-   "headline": "Finbud Financial Services Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/FINBUD_09122026133657_Intimation_investor_meet.pdf",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 90,
-   "category": "corporate_action",
-   "action": "",
-   "reason": [
-    "Routine intimation of analyst or institutional investor meet."
-   ],
-   "risks": [],
-   "plain": "A company is holding a routine meeting with financial analysts and institutional investors.",
-   "why": "These meetings usually share previously discussed business updates rather than new price-sensitive information.",
-   "check": "",
-   "original": "Finbud Financial Services Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "latency": 75.8,
    "lane": "fast"
   }
  ]
