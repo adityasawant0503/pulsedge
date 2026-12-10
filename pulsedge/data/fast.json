@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-10T15:15:41+05:30",
+ "updated": "2026-12-10T15:16:13+05:30",
  "items": [
   {
    "id": "bb3f8b1ae0b55f72",
@@ -39,6 +39,47 @@
      "prev": 411.7,
      "move": 1.82,
      "at": "2026-12-10T15:15:13+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "e6d2786684ec28ce",
+   "time": "2026-12-10T15:10:00+05:30",
+   "headline": "Alteration in the name of “JSC VTB Bank” to “VTB Bank (Public Joint-Stock Company)” in the Second Schedule to the Reserve Bank of India Act, 1934",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64169",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BANKINDIA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Macro",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Alteration in the name of “JSC VTB Bank” to “VTB Bank (Public Joint-Stock Company)” in the Second Schedule to the Reserve Bank of India Act, 1934",
+   "latency": 373.9,
+   "lane": "fast",
+   "quotes": {
+    "BANKINDIA": {
+     "px": 180.72,
+     "prev": 181.57,
+     "move": -0.47,
+     "at": "2026-12-10T15:16:13+05:30",
      "delay": 900
     }
    }
@@ -2599,47 +2640,6 @@
      "prev": 421.6,
      "move": -0.32,
      "at": "2026-12-10T12:45:25+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "79e1315af46e25d3",
-   "time": "2026-12-10T12:43:38+05:30",
-   "headline": "POSITIVE FOR TATA MOTORS PV (JLR)",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/11079",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "TMCV",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "The US House has passed a bill proposing a 15-year ban on Chinese automakers accessing the US market. The bill now requires Senate approval to become law. JLR contributes around 70% of Tata Motors’ consolidated revenue. The US accounts for 32% of JLR’s volumes and 30% of its revenue. Range Rover, Ra",
-   "latency": 50.8,
-   "lane": "fast",
-   "quotes": {
-    "TMCV": {
-     "px": 420.25,
-     "prev": 421.6,
-     "move": -0.32,
-     "at": "2026-12-10T12:44:28+05:30",
      "delay": 900
     }
    }
