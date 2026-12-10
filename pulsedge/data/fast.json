@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-10T12:25:29+05:30",
+ "updated": "2026-12-10T12:25:59+05:30",
  "items": [
   {
    "id": "ff7c9d2c5a131a4d",
@@ -58,6 +58,37 @@
    "check": "",
    "original": "MD & CEO Presentation at the 1St AGM of the Company |SUBJECT: General Updates",
    "latency": 121.7,
+   "lane": "fast"
+  },
+  {
+   "id": "a54f2e1faf7ff9d1",
+   "time": "2026-12-10T12:22:13+05:30",
+   "headline": "HPL Electric & Power share price hits 20% upper circuit: Stock gains 326% in 5 years; what's driving the rally?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/hpl-electric-power-share-price-hits-20-upper-circuit-stock-gains-326-in-5-years-whats-driving-the-rally-key-11796883184201.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "Power"
+   ],
+   "impact": 30,
+   "confidence": 70,
+   "category": "Market Action",
+   "action": "",
+   "reason": [
+    "Stock hit upper circuit purely on technical buying without fresh fundamental triggers."
+   ],
+   "risks": [
+    "Rapid circuit-level rallies can reverse sharply if momentum fades."
+   ],
+   "plain": "A power equipment maker's share price hit the maximum daily limit due to technical buying.",
+   "why": "When shares jump without company news, the move is driven by trading momentum rather than fundamental business growth.",
+   "check": "",
+   "original": "HPL Electric &amp; Power shares hit the 20% upper circuit at ₹288.40, buoyed by technical buying rather than a fresh company announcement. Analysts see support at ₹265 and resistance at ₹320, while the company reported 40% year-on-year Q2 FY27 revenue growth to ₹608.31 crore.",
+   "latency": 226.6,
    "lane": "fast"
   },
   {
@@ -2520,53 +2551,6 @@
    "original": "NEPHROCARE HEALTH SERVICES LIMITED: CO. ENTERS ASSET TRANSFER AGREEMENT FOR DIALYSIS CENTER ACQUISITION IN PHILIPPINES; TRANSACTION VALUE EXCEEDS MATERIALITY THRESHOLD; CONSIDERATION NOT DISCLOSED DUE TO CONFIDENTIALITY.",
    "latency": 27.7,
    "lane": "fast"
-  },
-  {
-   "id": "92b415095f3e5da2",
-   "time": "2026-12-10T10:44:51+05:30",
-   "headline": "Indian bonds lose steam ahead of new 10-year supply",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-lose-steam-ahead-of-new-10-year-supply/articleshow/136611609.cms",
-   "section": "macro",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "BANKINDIA",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Financials"
-   ],
-   "impact": 30,
-   "confidence": 40,
-   "category": "macro",
-   "action": "Watch for any surprise in bank stocks if bond yields move sharply.",
-   "reason": [
-    "Bond yields can affect banks' funding costs.",
-    "Market awaiting 10‑year auction may cause volatility."
-   ],
-   "risks": [
-    "Yield spikes could hurt bank margins.",
-    "Unexpected auction results may reverse sentiment."
-   ],
-   "plain": "Indian government bond yields steadied as investors awaited a new 10‑year auction.",
-   "why": "Bond market moves can influence bank financing costs, so bank shares may react.",
-   "check": "Monitor the 10‑year bond auction results and yield changes.",
-   "original": "Indian government bonds saw an initial uptick but soon stabilized ahead of the anticipated 10-year bond auction. The benchmark yield for the 6.94% 2036 India bond climbed to 7.259%, highlighting previous two-week lows. Traders are exercising caution due to liquidity challenges and the Reserve Bank o",
-   "latency": 692.8,
-   "lane": "fast",
-   "quotes": {
-    "BANKINDIA": {
-     "px": 180.23,
-     "prev": 181.57,
-     "move": -0.74,
-     "at": "2026-12-10T10:56:23+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
