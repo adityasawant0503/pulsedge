@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-10T10:08:51+05:30",
+ "updated": "2026-12-10T10:10:01+05:30",
  "items": [
   {
    "id": "1a01ff6f4371683b",
@@ -31,6 +31,40 @@
    "original": "MINI DIAMONDS: CO. SECURES ₹14.50 CRORE DOMESTIC ORDER FOR CUT AND POLISHED LAB-GROWN DIAMONDS, EXPANDING INDIAN MARKET PRESENCE",
    "latency": 21.8,
    "lane": "fast"
+  },
+  {
+   "id": "8ef09d4526066e00",
+   "time": "2026-12-10T10:03:22+05:30",
+   "headline": "SpiceJet shares suspended from trading on BSE for non-compliance",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/spicejet-shares-suspended-from-trading-on-bse-for-non-compliance-126121000196_1.html",
+   "section": "news",
+   "call": "sell",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Aviation"
+   ],
+   "impact": 70,
+   "confidence": 80,
+   "category": "news",
+   "action": "Watch for price reaction when trading resumes.",
+   "reason": [
+    "Regulatory suspension signals compliance issues",
+    "Potential further penalties may weigh on the stock"
+   ],
+   "risks": [
+    "Suspension could be extended",
+    "Broader market sentiment may amplify move"
+   ],
+   "plain": "SpiceJet’s shares were halted on the BSE because the company didn’t meet exchange rules.",
+   "why": "A trading halt signals problems and can push the stock lower when it reopens.",
+   "check": "Look for the resumption notice and any statements from the company.",
+   "original": "BSE website showed that trading in SpiceJet shares was suspended due to penal reasons.",
+   "latency": 400.0,
+   "lane": "fast",
+   "checked": "confirmed by a second AI check"
   },
   {
    "id": "46fb8d906b9b52bb",
@@ -178,6 +212,31 @@
    }
   },
   {
+   "id": "8dc6e4155e349b16",
+   "time": "2026-12-10T09:52:21+05:30",
+   "headline": "Lalbaba Engineering IPO: Check price band, review and key other details",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/lalbaba-engineering-ipo-check-price-band-review-and-key-other-details-126121000188_1.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "news",
+   "action": "",
+   "reason": [],
+   "risks": [],
+   "plain": "Lalbaba Engineering announced details of its upcoming public offering.",
+   "why": "It’s a new issue, not affecting current listed stocks.",
+   "check": "",
+   "original": "Lalbaba Engineering's IPO is a book-built issue worth ₹967 crore. It comprises a fresh issue of 1.61 crore shares aggregating to ₹680 crore and an offer for sale (OFS) of 68.01 lakh shares worth ₹287",
+   "latency": 1061.0,
+   "lane": "fast"
+  },
+  {
    "id": "d0f6dfc61330ffe0",
    "time": "2026-12-10T09:48:23+05:30",
    "headline": "Dharani Sugars & Chemicals Limited",
@@ -204,6 +263,55 @@
    "original": "Dharani Sugars & Chemicals Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
    "latency": 29.6,
    "lane": "fast"
+  },
+  {
+   "id": "e5be15c6657d6e33",
+   "time": "2026-12-10T09:38:45+05:30",
+   "headline": "Mphasis shares fall 4% after ₹5,545 crore worth of shares change hands",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/mphasis-shares-fall-4-after-5-545-crore-worth-of-shares-change-hands-126121000175_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "MPHASIS",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "IT Services"
+   ],
+   "impact": 65,
+   "confidence": 75,
+   "category": "news",
+   "action": "Watch for further price movement after the block deal settles.",
+   "reason": [
+    "Kept at Watch: Price already fell 4%",
+    "Large promoter stake sale may dilute existing shareholders",
+    "Sale size indicates significant supply pressure"
+   ],
+   "risks": [
+    "Deal could be priced at a premium reducing impact",
+    "Market may absorb the shares without large move"
+   ],
+   "plain": "Mphasis stock slipped after Blackstone announced it would sell up to 9.5% of the company.",
+   "why": "A big share sale can increase supply and push the price lower.",
+   "check": "Check the filing details of the block deal for pricing.",
+   "original": "The transaction comes amid a proposed stake sale by promoter Blackstone, which is looking to offload up to 9.5 per cent of the IT services company.",
+   "latency": 1877.0,
+   "lane": "fast",
+   "checked": "Price already fell 4%",
+   "quotes": {
+    "MPHASIS": {
+     "px": 2435.8,
+     "prev": 2523.9,
+     "move": -3.49,
+     "at": "2026-12-10T10:10:03+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "0c62e9073c954082",
@@ -278,6 +386,53 @@
      "prev": 4146.9,
      "move": 0.17,
      "at": "2026-12-10T09:35:23+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "a4e0da1bd5a9ed6c",
+   "time": "2026-12-10T09:22:34+05:30",
+   "headline": "Oil prices fall as US crude inventories rise, stronger dollar weighs",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/commodities/oil-prices-fall-as-us-crude-inventories-rise-stronger-dollar-weighs-126121000098_1.html",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "OIL",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Oil & Gas"
+   ],
+   "impact": 40,
+   "confidence": 60,
+   "category": "macro",
+   "action": "Watch oil‑related stocks for a dip in the next session.",
+   "reason": [
+    "Falling crude prices can hurt earnings of oil companies",
+    "Currency strength adds pressure"
+   ],
+   "risks": [
+    "Oil prices may rebound quickly",
+    "Domestic demand could offset price fall"
+   ],
+   "plain": "U.S. crude inventories rose, pushing global oil prices lower.",
+   "why": "Lower oil prices can hurt Indian oil‑related companies’ profits.",
+   "check": "Look at the performance of major oil stocks like Reliance Industries.",
+   "original": "Brent slips to $89.55 a barrel and WTI falls to $81.74 after US crude stocks rise by 2.4 million barrels, exceeding market expectations",
+   "latency": 2848.0,
+   "lane": "fast",
+   "quotes": {
+    "OIL": {
+     "px": 429.0,
+     "prev": 436.0,
+     "move": -1.61,
+     "at": "2026-12-10T10:10:03+05:30",
      "delay": 900
     }
    }
@@ -431,6 +586,30 @@
    "lane": "fast"
   },
   {
+   "id": "3004419a85dfdc84",
+   "time": "2026-12-10T09:07:04+05:30",
+   "headline": "Asian stocks mixed as investors weigh Fed rate hike, Nvidia results",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/asian-stocks-rise-as-fed-hikes-rates-nvidia-and-broadcom-lift-sentiment-126121000034_1.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "macro",
+   "action": "",
+   "reason": [],
+   "risks": [],
+   "plain": "Asian markets moved sideways as investors digested U.S. rate‑hike expectations and Nvidia’s earnings.",
+   "why": "Broad market sentiment, not tied to any Indian stock.",
+   "check": "",
+   "original": "MSCI's Asia-Pacific index rises 0.8 per cent, led by South Korea, while US stock futures fall 0.6 per cent as investors assess AI chipmakers' outlooks after the Fed's 25-basis-point rate hike",
+   "lane": "fast"
+  },
+  {
    "id": "d1989bac68767b7f",
    "time": "2026-12-10T08:57:10+05:30",
    "headline": "Gold Silver Rate Today Live: MCX Gold slips Rs 400/10g, silver drops Rs 1,200/kg as Fed signals further rate hikes",
@@ -579,6 +758,76 @@
    "lane": "fast"
   },
   {
+   "id": "35250748a45e0f0f",
+   "time": "2026-12-10T08:05:27+05:30",
+   "headline": "Stock Market LIVE: Sensex trades choppy, down 100 pts; SpiceJet suspended from trading on BSE",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "news",
+   "action": "",
+   "reason": [],
+   "risks": [],
+   "plain": "The Sensex slipped slightly while SpiceJet remained halted on the BSE.",
+   "why": "General market movement without specific company news.",
+   "check": "",
+   "original": "Sensex Today | Stock Market LIVE Updates Thursday: In the broader markets, the Nifty MidCap 100 fell 0.04 per cent and the Nifty SmallCap 100 rose 0.06 per cent",
+   "lane": "fast"
+  },
+  {
+   "id": "d3510fb01b5b5bc1",
+   "time": "2026-12-10T08:02:57+05:30",
+   "headline": "Stock to watch: Coal India, DCB Bank, SAIL, Power Grid, Mphasis",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-to-watch-coal-india-dcb-bank-paytm-power-grid-mphasis-126121000030_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "MPHASIS",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "IT Services"
+   ],
+   "impact": 55,
+   "confidence": 70,
+   "category": "news",
+   "action": "Monitor the block‑deal filing for exact pricing and timing.",
+   "reason": [
+    "Promoter stake sale adds supply pressure",
+    "Block deal size is sizable"
+   ],
+   "risks": [
+    "If priced at a premium impact may be muted",
+    "Regulatory approval could delay execution"
+   ],
+   "plain": "Mphasis may see a promoter stake sale of up to 9.5% as Blackstone looks to offload shares.",
+   "why": "Large share sale can increase supply and pressure the stock price.",
+   "check": "Monitor the block‑deal filing for exact pricing.",
+   "original": "Blackstone is looking to sell up to 17.4 million shares, or a 9.5 per cent stake, in the Mphasis through a block deal worth around ₹4,159 crore.",
+   "lane": "fast",
+   "quotes": {
+    "MPHASIS": {
+     "px": 2435.8,
+     "prev": 2523.9,
+     "move": -3.49,
+     "at": "2026-12-10T10:10:03+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
    "id": "ab154c97ad8e7897",
    "time": "2026-12-10T07:58:54+05:30",
    "headline": "Rupee buoyed by flows, retreat in US yields despite hawkish Fed",
@@ -601,6 +850,152 @@
    "check": "",
    "original": "The Indian rupee is anticipated to open with modest gains as it benefits from lower US Treasury yields. Following the recent Federal Reserve interest rate increase, the dollar saw initial strength but has since stabilized. Notable foreign inflows and increased dollar selling by exporters are likely ",
    "latency": 1198.1,
+   "lane": "fast"
+  },
+  {
+   "id": "1f9f340267ee5b06",
+   "time": "2026-12-10T07:51:23+05:30",
+   "headline": "Nifty remains rangebound; Nykaa, MOFSL among 3 stocks ideas by Ajit Mishra",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/nifty-remains-rangebound-nykaa-mofsl-among-3-stocks-ideas-by-ajit-mishra-126121000028_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "NYKAA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "E‑commerce"
+   ],
+   "impact": 30,
+   "confidence": 50,
+   "category": "news",
+   "action": "Watch Nykaa for any catalyst that could move it higher.",
+   "reason": [
+    "Analyst highlighted it as a potential pick",
+    "No concrete event yet"
+   ],
+   "risks": [
+    "Stock may stay flat if broader market stays range‑bound",
+    "Analyst sentiment can change quickly"
+   ],
+   "plain": "Analyst Ajit Mishra highlighted Nykaa as a potential pick in a range‑bound market.",
+   "why": "Analyst mentions may spark interest but no firm catalyst yet.",
+   "check": "See if Nykaa releases any earnings or news soon.",
+   "original": "Ajit Mishra of Religare Broking says the near-term Nifty structure remains range-bound, with a sustained breakout above 26,000 required to signal a fresh upward move.",
+   "lane": "fast",
+   "quotes": {
+    "NYKAA": {
+     "px": 379.1,
+     "prev": 381.4,
+     "move": -0.6,
+     "at": "2026-12-10T10:10:03+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "fe4b885569212d64",
+   "time": "2026-12-10T07:43:51+05:30",
+   "headline": "US stocks fall as US Federal Reserve signals two more rate hikes in 2027",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/us-stocks-fall-as-us-federal-reserve-signals-two-more-rate-hikes-in-2027-126121000010_1.html",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [],
+   "impact": 35,
+   "confidence": 60,
+   "category": "macro",
+   "action": "Watch Indian market reaction to the Fed’s stance.",
+   "reason": [
+    "Higher U.S. rates can pressure Indian equities and the rupee",
+    "Investor sentiment may turn cautious"
+   ],
+   "risks": [
+    "Markets may have priced in the news already",
+    "Currency moves could offset equity impact"
+   ],
+   "plain": "The Federal Reserve hinted at two more interest‑rate hikes by 2027.",
+   "why": "Higher rates can weigh on Indian equities and the rupee.",
+   "check": "Track the Nifty’s movement after the Fed announcement.",
+   "original": "The US stock market is falling Wednesday after the Federal Reserve hiked its main interest rate to get inflation under control and indicated more increases, which can slow the economy, are on the way. The S&P 500 fell 0.8 per cent after flipping between modest gains and losses earlier in the day. Th",
+   "lane": "fast"
+  },
+  {
+   "id": "7c08a34106a54386",
+   "time": "2026-12-10T07:37:15+05:30",
+   "headline": "Analyst explains why Nifty, Bank Nifty are trapped in consolidation zone",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stocks-to-buy-today-analyst-explains-why-nifty-bank-nifty-are-trapped-in-consolidation-zone-126121000024_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "NYKAA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "E‑commerce"
+   ],
+   "impact": 30,
+   "confidence": 55,
+   "category": "news",
+   "action": "Watch for any earnings or policy news that could break the range.",
+   "reason": [
+    "Analyst bullish on Nykaa amid consolidation",
+    "Market is in a tight range"
+   ],
+   "risks": [
+    "If range persists stock may stay stagnant",
+    "Bullish sentiment may reverse"
+   ],
+   "plain": "An analyst said the market is stuck in a tight range but remains positive on Nykaa.",
+   "why": "Commentary may influence sentiment but lacks a firm catalyst.",
+   "check": "Watch for any earnings or policy news that could break the range.",
+   "original": "The divergence between daily and weekly momentum oscillators is causing the consolidation, says Jatin Gedia of Teji Mandi. Among stocks he is bullish on Nykaa, Azad Engineering and Astra Microwave.",
+   "lane": "fast",
+   "quotes": {
+    "NYKAA": {
+     "px": 379.1,
+     "prev": 381.4,
+     "move": -0.6,
+     "at": "2026-12-10T10:10:03+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "af6adfecc2a9f667",
+   "time": "2026-12-10T07:15:33+05:30",
+   "headline": "More Indians can now afford a ₹1 crore home: NoBroker survey",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/more-indians-can-now-afford-a-rs-1-crore-home-nobroker-survey-126121000020_1.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "macro",
+   "action": "",
+   "reason": [],
+   "risks": [],
+   "plain": "A survey shows more Indians can afford homes priced at ₹1 crore.",
+   "why": "Reflects housing demand but doesn’t directly affect any listed stock now.",
+   "check": "",
+   "original": "The growing appetite for upgrades and relocation is also contributing to the resale market. One in five buyers (20 per cent) is either upgrading or relocating, NoBroker 2026 trend report suggests.",
    "lane": "fast"
   },
   {
@@ -2072,308 +2467,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "Om Power Transmission Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
    "latency": 92.7,
-   "lane": "fast"
-  },
-  {
-   "id": "e1510d4272d1f790",
-   "time": "2026-12-09T19:26:19+05:30",
-   "headline": "FINE ORGANIC INDUSTRIES: CO INVESTS $3.5 MILLION IN US SUBSIDIARY TO SET UP SPECIALTY CHEMICALS MANUFACTURING UNIT IN SOUTH CAROLINA",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/11017",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "FINE ORGANIC INDUSTRIES: CO INVESTS $3.5 MILLION IN US SUBSIDIARY TO SET UP SPECIALTY CHEMICALS MANUFACTURING UNIT IN SOUTH CAROLINA",
-   "latency": 56.8,
-   "lane": "fast"
-  },
-  {
-   "id": "1c744646150ddf00",
-   "time": "2026-12-09T19:25:15+05:30",
-   "headline": "US Fed meeting rate hike outcome announcement speech: When and where to watch LIVE in India; check platform, IST timings",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-rate-hike-outcome-announcement-speech-when-and-where-to-watch-live-in-india-check-platform-ist-timings-11796822086248.html",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "US Fed meeting rate hike outcome announcement speech: The central bank is widely expected to raise interest rates by 25 basis points, taking the target range to 4%-4.25%",
-   "latency": 120.8,
-   "lane": "fast"
-  },
-  {
-   "id": "acc04af56dde18f7",
-   "time": "2026-12-09T19:21:39+05:30",
-   "headline": "Krishna Defence and Allied Industries Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/KRISHNA_09122026192021_BM_OUTCOME_09122026_SIGNED.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Krishna Defence And Allied Industries Limited has informed the Exchange regarding Outcome of Board Meeting held on December 09, 2026. |SUBJECT: Outcome of Board Meeting",
-   "latency": 65.4,
-   "lane": "fast"
-  },
-  {
-   "id": "e1b60d4ea0504063",
-   "time": "2026-12-09T19:21:11+05:30",
-   "headline": "Fine Organic Industries Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/FINEORG_09122026192005_Intimation_on_Further_Investment_in_WOS.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Fine Organic Industries Limited has informed the Exchange about Investment in Fine Organics Americas LLC, a wholly owned subsidiary |SUBJECT: General Updates",
-   "latency": 93.4,
-   "lane": "fast"
-  },
-  {
-   "id": "104bd2bddcd5266b",
-   "time": "2026-12-09T19:19:56+05:30",
-   "headline": "Smartworks Coworking Spaces Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/SMARTWORKS_09122026191939_Intimation_for_ESOP_Allotment.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Smartworks Coworking Spaces Limited has informed the Exchange regarding allotment of 5000 securities pursuant to ESOP/ESPS at its meeting held on December 09, 2026 |SUBJECT: Allotment of Securities",
-   "latency": 46.7,
-   "lane": "fast"
-  },
-  {
-   "id": "830a640db5eb367a",
-   "time": "2026-12-09T19:19:30+05:30",
-   "headline": "Dr. Agarwal's Health Care Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/DRAGARWALS_09122026191834_C061_Settlement_Demand_Notice_sd.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Material Update Receipt of Assessment Order for FY 2022-23 from the State Tax Officer, Nungambakkam Assessment Circle, Chennai |SUBJECT: Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-   "latency": 72.7,
-   "lane": "fast"
-  },
-  {
-   "id": "ab073dd872d91819",
-   "time": "2026-12-09T19:19:16+05:30",
-   "headline": "Madhucon Projects Limited",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "The Exchange has sought clarification from Madhucon Projects Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: -1. Standalone lim",
-   "latency": 25.7,
-   "lane": "fast"
-  },
-  {
-   "id": "50bfbecb8fa3617c",
-   "time": "2026-12-09T19:17:01+05:30",
-   "headline": "Ansal Properties & Infrastructure Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/ANSALAPI_09122026191644_Outcome_of_BM_signed.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI LODR ), we wish to inform you that the Board of Directors of the Company at its meeting held today i.e. 09th December, 2026, has, inter-alia,",
-   "latency": 1000.6,
-   "lane": "fast"
-  },
-  {
-   "id": "73d60030777817bf",
-   "time": "2026-12-09T19:16:55+05:30",
-   "headline": "Talwalkars Better Value Fitness Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/TALWALKARS1_09122026191642_Outcome_of_BM.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Talwalkars Better Value Fitness Limited has informed the Exchange about General Updates regarding the held of Extra ordinary General Meeting of the Company as on 04.01.2027 |SUBJECT: General Updates",
-   "latency": 76.6,
-   "lane": "fast"
-  },
-  {
-   "id": "68b321a88bc5ab33",
-   "time": "2026-12-09T19:16:06+05:30",
-   "headline": "Oberoi Realty Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/OBEROIRLTY_09122026191550_Changeinmangement_Nikhil.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "OBEROIRLTY",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Oberoi Realty Limited has informed the Exchange regarding Appointment of Mr Nikhil Kulshreshtha as Business Head - Hospitality w.e.f. December 09, 2026. |SUBJECT: Appointment",
-   "latency": 65.5,
-   "lane": "fast"
-  },
-  {
-   "id": "ee4e1dc16158102d",
-   "time": "2026-12-09T19:13:01+05:30",
-   "headline": "Capital India Finance Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_25303_WebXMLFile_20261209_191300506.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "CAPITAL INDIA FINANCE LIMITED has informed the Exchange regarding Issuance of securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
-   "latency": 1240.6,
    "lane": "fast"
   }
  ]
