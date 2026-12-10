@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-10T17:56:16+05:30",
+ "updated": "2026-12-10T17:57:15+05:30",
  "items": [
   {
    "id": "da260c04248fd0bd",
@@ -59,6 +59,36 @@
    "check": "",
    "original": "INDIA-UK JOINT STATEMENT: INDIA, BRITAIN TO SET UP CRITICAL MINERALS MINING FINANCE FORUM",
    "latency": 14.9,
+   "lane": "fast"
+  },
+  {
+   "id": "c106ede58ddbb0c4",
+   "time": "2026-12-10T17:55:54+05:30",
+   "headline": "PNB Housing Finance Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/PNBHOUSING_10122026175542_Investor_Meet_Outcome_Dec_10_2026_sd.pdf",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Financials"
+   ],
+   "impact": 0,
+   "confidence": 90,
+   "category": "Corporate Action",
+   "action": "",
+   "reason": [
+    "Routine intimation of institutional investor meet outcome.",
+    "No material financial or operational updates provided."
+   ],
+   "risks": [],
+   "plain": "The housing finance company shared routine details about a meeting with institutional investors.",
+   "why": "This is a standard administrative update that does not contain any new financial results or business developments.",
+   "check": "",
+   "original": "PNB Housing Finance Limited has informed the Exchange about Analysts or institutional investors meet - Outcome |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+   "latency": 81.6,
    "lane": "fast"
   },
   {
@@ -221,6 +251,38 @@
    "check": "Look out for the official announcement after the board meeting concludes.",
    "original": "Camlin Fine Sciences Limited has informed the Exchange about Board Meeting to be held on 15-Dec-2026 to consider Fund raising. |SUBJECT: Board Meeting Intimation",
    "latency": 34.8,
+   "lane": "fast"
+  },
+  {
+   "id": "7244159566068d37",
+   "time": "2026-12-10T17:48:38+05:30",
+   "headline": "Indian bonds inch lower ahead of new 10-year note supply",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-inch-lower-ahead-of-new-10-year-note-supply/articleshow/136623480.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Bonds"
+   ],
+   "impact": 10,
+   "confidence": 80,
+   "category": "Macroeconomic",
+   "action": "",
+   "reason": [
+    "Routine bond market movement ahead of a government debt auction.",
+    "Broad market news with no specific single-stock impact."
+   ],
+   "risks": [
+    "Higher yields could impact overall market sentiment."
+   ],
+   "plain": "Indian government bonds dipped slightly as the market prepared for a large new debt sale.",
+   "why": "Bond yields influence borrowing costs across the economy, but daily pre-auction movements rarely create single-stock trading opportunities.",
+   "check": "",
+   "original": "The market turned cautious ahead of New Delhi's 340 billion-rupee ($3.68 billion) sale of the new 10-year note on Friday, as the auction cutoff yield will be key to whether the bond rally resumes, traders said.",
+   "latency": 517.6,
    "lane": "fast"
   },
   {
@@ -497,6 +559,43 @@
    "check": "Watch if trading volumes remain high over the next few sessions.",
    "original": "Mphasis shares opened at ₹2,486.40 apiece and closed at ₹2,459 on NSE. The IT stock touched an intraday low of ₹2,424 on December 10.",
    "latency": 160.4,
+   "lane": "fast"
+  },
+  {
+   "id": "cfd4f9ef1f6eb470",
+   "time": "2026-12-10T17:33:08+05:30",
+   "headline": "Inox Wind among 6 stocks hitting 52-week low; slipped up to 24% in a month",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/inox-wind-among-6-stocks-hitting-52-week-low-slipped-up-to-24-in-a-month/slideshow/136623282.cms",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "INOXWIND",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Energy"
+   ],
+   "impact": 40,
+   "confidence": 75,
+   "category": "Price Action",
+   "action": "Watch for signs of buying support near long-term technical levels.",
+   "reason": [
+    "Stock hit a 52-week low following a significant monthly correction.",
+    "Round-up of weak performers indicates ongoing selling pressure."
+   ],
+   "risks": [
+    "Downward momentum could continue if overall sector weakness persists."
+   ],
+   "plain": "Several stocks, including a major wind energy player, dropped to new 52-week lows after sliding over the past month.",
+   "why": "Hitting a yearly low shows persistent selling pressure, signaling that buyers are currently avoiding the stock.",
+   "check": "Look at the trading volume to see if heavy selling is continuing.",
+   "original": "Inox Wind among 6 stocks hitting 52-week low; slipped up to 24% in a month",
+   "latency": 1447.6,
    "lane": "fast"
   },
   {
@@ -2321,96 +2420,6 @@
    "check": "",
    "original": "Kapston Services Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
    "latency": 65.9,
-   "lane": "fast"
-  },
-  {
-   "id": "a3276d53b9ea7c4e",
-   "time": "2026-12-10T16:10:38+05:30",
-   "headline": "Hikal Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/HIKAL_10122026161020_SEIntESGDec2026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Hikal Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
-   "latency": 64.6,
-   "lane": "fast"
-  },
-  {
-   "id": "f9032367e7d6861d",
-   "time": "2026-12-10T16:08:19+05:30",
-   "headline": "Sirca Paints India Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/SIRCA_10122026160736_Intimation.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Sirca Paints India Limited has informed the Exchange regarding 'Intimation regarding Voluntary Strike off of Wholly owned Subsidiary of the Company'. |SUBJECT: Updates",
-   "latency": 25.7,
-   "lane": "fast"
-  },
-  {
-   "id": "60a2579369abe0b7",
-   "time": "2026-12-10T16:07:22+05:30",
-   "headline": "OIL & NATURAL GAS: CO SAYS STEP-DOWN WHOLLY OWNED SUBSIDIARY PETRO CARABOBO GANGA B.V. INCORPORATES SUBSIDIARY OVIO PCB B.V. IN NETHERLANDS FOR ENERGY BUSINESS VALUE CHAINS",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/11118",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "ONGC",
-     "direction": "up"
-    },
-    {
-     "symbol": "OIL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "OIL & NATURAL GAS: CO SAYS STEP-DOWN WHOLLY OWNED SUBSIDIARY PETRO CARABOBO GANGA B.V. INCORPORATES SUBSIDIARY OVIO PCB B.V. IN NETHERLANDS FOR ENERGY BUSINESS VALUE CHAINS",
-   "latency": 20.9,
    "lane": "fast"
   }
  ]
