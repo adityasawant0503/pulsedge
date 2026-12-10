@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-10T16:49:46+05:30",
+ "updated": "2026-12-10T16:52:13+05:30",
  "items": [
   {
    "id": "6a2250c40aa364bb",
@@ -54,6 +54,33 @@
    "check": "",
    "original": "Bharat Road Network Limited has informed the Exchange regarding Appointment of Mr Sourav Sen and Mr. Saubhik Goswami as Non- Executive Director of the company w.e.f. December 10, 2026. |SUBJECT: Appointment",
    "latency": 79.0,
+   "lane": "fast"
+  },
+  {
+   "id": "72b56339ad45b353",
+   "time": "2026-12-10T16:45:20+05:30",
+   "headline": "Putin pledges to beef up defense of Kaliningrad exclave in annual televised news conference",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
+   "section": "global",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Global: no clear India link",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "World news with no clear link to Indian shares.",
+   "check": "",
+   "original": "Putin predicted in his annual year-end news conference that Russia would seize all of Ukraine’s eastern Donbas region “imminently.”",
+   "latency": 413.4,
    "lane": "fast"
   },
   {
@@ -2447,47 +2474,6 @@
    "original": "US markets today: On Wednesday, the Dow Jones Industrial Average edged down 3.63 points, or 0.01%, to settle at 50,735.17. Meanwhile, the S&amp;P 500 gained 0.99 points, or 0.01%, to close at 7,258.07, while the Nasdaq Composite advanced 37.28 points, or 0.16%, to 24,063.38.",
    "latency": 130.0,
    "lane": "fast"
-  },
-  {
-   "id": "664e0a7abb12d0bc",
-   "time": "2026-12-10T15:03:36+05:30",
-   "headline": "Adani Enterprises Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/ADANIENT_10122026150321_AEL_-3_Intimation_for_early_closure_of_the_Issue.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "ADANIENT",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Intimation in relation to early closure of the public issuance of non-convertible debenture. |SUBJECT: General Updates",
-   "latency": 67.3,
-   "lane": "fast",
-   "quotes": {
-    "ADANIENT": {
-     "px": 2516.3,
-     "prev": 2514.0,
-     "move": 0.09,
-     "at": "2026-12-10T15:04:43+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
