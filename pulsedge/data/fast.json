@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-10T15:58:42+05:30",
+ "updated": "2026-12-10T15:59:12+05:30",
  "items": [
   {
    "id": "8b6120f24df43b2a",
@@ -27,6 +27,68 @@
    "check": "",
    "original": "EPL Limited has informed the Exchange regarding 'Violation of Company's Insider Trading Code of Conduct'. |SUBJECT: Updates",
    "latency": 69.3,
+   "lane": "fast"
+  },
+  {
+   "id": "7bf98447417200a6",
+   "time": "2026-12-10T15:57:03+05:30",
+   "headline": "Hindustan Petroleum Corporation Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/MJHPCL_10122026155655_Redemption_Letter.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "HINDPETRO",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
+   "latency": 129.8,
+   "lane": "fast"
+  },
+  {
+   "id": "db58f41d4a796b52",
+   "time": "2026-12-10T15:55:30+05:30",
+   "headline": "Assassin’s Creed maker Ubisoft jumps 18% as Tencent pledges to help refinance its debt",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Metals"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: China and metals",
+   "action": "Check how these sectors open",
+   "reason": [
+    "China and metals news usually moves Indian Metals",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about China and metals abroad often moves Indian Metals shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "Assassin's Creed maker Ubisoft has soared after Chinese tech giant Tencent pledged to help refinance the company's debt.",
+   "latency": 222.8,
    "lane": "fast"
   },
   {
@@ -2557,60 +2619,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "cc662ebde86c0697",
-   "time": "2026-12-10T14:01:33+05:30",
-   "headline": "Bonlon Industries Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/BONLON_10122026135819_Submission_of_Financial_Results-Bonlon-30092026-Resubmitted.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "filing",
-   "action": "No action required for this routine filing.",
-   "reason": [
-    "Routine submission of financial results."
-   ],
-   "risks": [],
-   "plain": "The company submitted its standard financial report for the last quarter.",
-   "why": "This is a normal paperwork update that does not change the company's business or value.",
-   "check": "",
-   "original": "Bonlon Industries Limited has informed the Exchange about General Updates regarding Machine Readable Copy of Financial Results for quarter ended September 30, 2026 pursuant to NSE email dated December 08, 2026 |SUBJECT: General Updates",
-   "latency": 72.5,
-   "lane": "fast"
-  },
-  {
-   "id": "872ba62688be78f4",
-   "time": "2026-12-10T13:58:26+05:30",
-   "headline": "Tvs Credit Services Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/content/debt/WDM/tvscs2008_10122026135808_TVSCS_Confirmation_of_Payment_-_INE729N08063sd.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
-   "latency": 90.2,
-   "lane": "fast"
   }
  ]
 }
