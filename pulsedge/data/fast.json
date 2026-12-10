@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-10T15:11:43+05:30",
+ "updated": "2026-12-10T15:12:12+05:30",
  "items": [
   {
    "id": "1f8a3539fb39766b",
@@ -66,6 +66,58 @@
      "prev": 2514.0,
      "move": 0.09,
      "at": "2026-12-10T15:04:43+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "259c314744dea898",
+   "time": "2026-12-10T14:57:16+05:30",
+   "headline": "Reliance slips 3%, trades lower for third day; down 8% thus far in December",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/reliance-slips-3-trades-lower-for-third-day-down-8-thus-far-in-december-126121000642_1.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BSE",
+     "direction": "up"
+    },
+    {
+     "symbol": "RELIANCE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "At 02:32 PM, RIL was trading 2.9% lower at ₹1,282.90 on the BSE and was the top loser among the BSE Sensex and Nifty 50 stocks on Thursday.",
+   "latency": 896.8,
+   "lane": "fast",
+   "quotes": {
+    "BSE": {
+     "px": 4032.8,
+     "prev": 4114.5,
+     "move": -1.99,
+     "at": "2026-12-10T15:12:12+05:30",
+     "delay": 900
+    },
+    "RELIANCE": {
+     "px": 1278.6,
+     "prev": 1324.9,
+     "move": -3.49,
+     "at": "2026-12-10T15:12:12+05:30",
      "delay": 900
     }
    }
@@ -2018,6 +2070,32 @@
    "lane": "fast"
   },
   {
+   "id": "a20375f9561bb526",
+   "time": "2026-12-10T13:13:23+05:30",
+   "headline": "Gold outlook: US Fed turns hawkish for 2027; projections restrict upside",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/us-fed-turns-hawkish-for-2027-projections-restricts-upside-in-commodities-126121000480_1.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "No listed-stock impact",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "No listed company is clearly affected.",
+   "check": "",
+   "original": "Fed projections, higher interest rate outlook weighs on investor sentiment, tightens global liquidity, and raises the opportunity cost of holding assets like gold, says Anup Sahu of ICICI Direct.",
+   "lane": "fast"
+  },
+  {
    "id": "7cb7f276b6548530",
    "time": "2026-12-10T13:12:30+05:30",
    "headline": "OM POWER TRANSMISSION: CO. RECEIVES NOTIFICATION OF AWARD FROM NTPC RENEWABLE ENERGY FOR 110 MW WIND ENERGY PROJECT; CONTRACT TO BE EXECUTED IN 13 MONTHS.",
@@ -2550,66 +2628,6 @@
    "check": "",
    "original": "Dhoot Transmission Limited has informed the Exchange regarding Allotment of 99017 Shares. |SUBJECT: ESOP/ESOS/ESPS",
    "latency": 66.2,
-   "lane": "fast"
-  },
-  {
-   "id": "c0a077d6b49f9f11",
-   "time": "2026-12-10T12:42:13+05:30",
-   "headline": "240% and 140% multibagger returns! Jojo, Avenique set for stock split and 6:1 bonus issue: Last day to buy today",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/240-and-140-multibagger-returns-jojo-avenique-set-for-stock-split-and-6-1-bonus-issue-last-day-to-buy-today-11796884453582.html",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "PATANJALI",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Jojo’s 1:5 stock split, Avenique’s 6:1 bonus issue and Patanjali Foods’ ₹1.25 interim dividend have a December 11 record date. Under India’s T+1 settlement cycle, Thursday, December 10, is the last buying opportunity for eligible investors.&nbsp;",
-   "latency": 163.0,
-   "lane": "fast"
-  },
-  {
-   "id": "491e1963869d4cf8",
-   "time": "2026-12-10T12:36:29+05:30",
-   "headline": "Insecticides (India) Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/INSECTICID_10122026123543_STX_Allotement_ESPS_signed.pdf",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 10,
-   "confidence": 90,
-   "category": "Corporate Action",
-   "action": "",
-   "reason": [
-    "Routine employee stock option allotment.",
-    "Minimal equity dilution impact."
-   ],
-   "risks": [],
-   "plain": "A company allotted new shares to its employees under their stock purchase scheme.",
-   "why": "This is a routine administrative process that does not change the core business value for regular shareholders.",
-   "check": "",
-   "original": "Insecticides (India) Limited has informed the Exchange about Allotment of Shares under Insecticides (India) Limited Employees Stock Purchase Scheme 2026 (\"IIL ESPS Scheme 2026\") |SUBJECT: General Updates",
-   "latency": 91.2,
    "lane": "fast"
   }
  ]
