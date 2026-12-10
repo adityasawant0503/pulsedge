@@ -1,7 +1,37 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-10T11:26:52+05:30",
+ "updated": "2026-12-10T11:27:21+05:30",
  "items": [
+  {
+   "id": "5e2daa68b45d487c",
+   "time": "2026-12-10T11:26:26+05:30",
+   "headline": "TSMC’s November sales jump as AI chip demand stays strong",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "IT"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: AI and chips",
+   "action": "Check how these sectors open",
+   "reason": [
+    "AI and chips news usually moves Indian IT",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about AI and chips abroad often moves Indian IT shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "TSMC's November sales jump as global demand for AI chips remains strong.",
+   "latency": 56.0,
+   "lane": "fast"
+  },
   {
    "id": "b830b98b5522f965",
    "time": "2026-12-10T11:23:32+05:30",
@@ -1147,6 +1177,47 @@
    "original": "The Exchange has sought clarification from Paramount Dye Tec Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of th",
    "latency": 37.8,
    "lane": "fast"
+  },
+  {
+   "id": "21a9e9b981698233",
+   "time": "2026-12-10T10:33:58+05:30",
+   "headline": "Dividend stocks: Nuvama lists 11 stocks that can offer good dividend comfort in FY28",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/dividend-stocks-nuvama-lists-11-stocks-that-can-offer-good-dividend-comfort-in-fy28/slideshow/136612522.cms",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "NUVAMA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Nuvama identifies 11 stocks that could offer dividend yields of over 3.5% in FY28, backed by low business cyclicality, improving free cash flow and ongoing capital expenditure cycles.",
+   "latency": 3204.0,
+   "lane": "fast",
+   "quotes": {
+    "NUVAMA": {
+     "px": 1731.9,
+     "prev": 1730.1,
+     "move": 0.1,
+     "at": "2026-12-10T11:27:21+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "4bc283e1964f3d12",
@@ -2568,66 +2639,6 @@
    "risks": [],
    "plain": "The Sensex slipped slightly while SpiceJet remained halted on the BSE.",
    "why": "General market movement without specific company news.",
-   "check": "",
-   "original": "Sensex Today | Stock Market LIVE Updates Thursday: In the broader markets, the Nifty MidCap 100 fell 0.04 per cent and the Nifty SmallCap 100 rose 0.06 per cent",
-   "lane": "fast"
-  },
-  {
-   "id": "2fff9b4e3a74ce79",
-   "time": "2026-12-10T08:05:25+05:30",
-   "headline": "Stock Market LIVE: Sensex trades choppy, Nifty around 25,900; SpiceJet suspended from trading on BSE",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Aviation"
-   ],
-   "impact": 20,
-   "confidence": 80,
-   "category": "Market Update",
-   "action": "No specific action for general market indices; SpiceJet holders should check BSE announcements.",
-   "reason": [
-    "General market color (Sensex/Nifty levels) is routine.",
-    "SpiceJet suspension is specific to that stock, but no candidate symbol is provided for SpiceJet, and 'BSE' is an exchange, not a tradeable stock in this context."
-   ],
-   "risks": [
-    "SpiceJet shareholders face liquidity risk due to trading suspension."
-   ],
-   "plain": "The main stock market indices moved slightly, and one airline company's trading was paused.",
-   "why": "General market moves are normal daily activity, and the airline pause only affects its specific shareholders.",
-   "check": "",
-   "original": "Sensex Today | Stock Market LIVE Updates Thursday: In the broader markets, the Nifty MidCap 100 fell 0.04 per cent and the Nifty SmallCap 100 rose 0.06 per cent",
-   "lane": "fast"
-  },
-  {
-   "id": "458809ccf5ef12ac",
-   "time": "2026-12-10T08:05:22+05:30",
-   "headline": "Stock Market LIVE: Sensex down 100 pts, Nifty around 25,900; Nifty IT falls 2%",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [],
-   "sectors": [
-    "IT"
-   ],
-   "impact": 10,
-   "confidence": 50,
-   "category": "Market Colour",
-   "action": "No specific action required as this is general market movement.",
-   "reason": [
-    "General market update with no specific company news.",
-    "IT sector weakness is noted but no specific catalyst provided."
-   ],
-   "risks": [],
-   "plain": "The overall stock market is slightly down, with technology stocks falling more than others.",
-   "why": "This is just a snapshot of the day's trading and does not signal a specific company problem.",
    "check": "",
    "original": "Sensex Today | Stock Market LIVE Updates Thursday: In the broader markets, the Nifty MidCap 100 fell 0.04 per cent and the Nifty SmallCap 100 rose 0.06 per cent",
    "lane": "fast"
