@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-10T17:30:44+05:30",
+ "updated": "2026-12-10T17:31:18+05:30",
  "items": [
   {
    "id": "de3efb036e662eb2",
@@ -77,6 +77,36 @@
    "check": "Look at upcoming announcements regarding production quotas.",
    "original": "OPEC OIL OUTPUT FALLS BY 70,000 BPD TO 23.05 MILLION BPD IN NOVEMBER FROM OCTOBER, SURVEY FINDS",
    "latency": 38.3,
+   "lane": "fast"
+  },
+  {
+   "id": "464fde3a28910cf8",
+   "time": "2026-12-10T17:30:00+05:30",
+   "headline": "Developments in India’s Balance of Payments for the Month of October 2026",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Economy"
+   ],
+   "impact": 20,
+   "confidence": 50,
+   "category": "Macroeconomic Data",
+   "action": "",
+   "reason": [
+    "Routine publication of balance of payments data.",
+    "Broad macroeconomic indicator with no direct single-stock impact."
+   ],
+   "risks": [],
+   "plain": "The central bank released preliminary data on India's financial transactions with the rest of the world for October 2026.",
+   "why": "This helps economists track the country's currency stability and foreign trade balance over time.",
+   "check": "",
+   "original": "Preliminary data on India’s balance of payments (BoP) for October 2026 are presented in the following table. Major Items of India's Balance of Payments (US$ billion) Item October 2025 PR October 2026 P April-October 2025 PR April-October 2026 P A. Current Account (Net) [A.1 to A.4] -20.0 -18.9 -42.7",
+   "latency": 78.5,
    "lane": "fast"
   },
   {
@@ -2332,42 +2362,6 @@
    "check": "",
    "original": "AMIC FORGING: CO TO CONSIDER FUNDRAISING THROUGH EQUITY SHARES/WARRANTS VIA RIGHTS ISSUE, PREFERENTIAL ISSUE OR QIP ON DEC 15",
    "latency": 61.7,
-   "lane": "fast"
-  },
-  {
-   "id": "1f85e768635cc77c",
-   "time": "2026-12-10T15:43:39+05:30",
-   "headline": "Siemens Energy India Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/ENRIN3_10122026154249_Jefferiesinvestormeetintimation10122026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "ENRIN",
-     "direction": "up"
-    },
-    {
-     "symbol": "SIEMENS",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Siemens Energy India Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "latency": 33.4,
    "lane": "fast"
   }
  ]
