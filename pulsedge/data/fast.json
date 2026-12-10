@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-10T14:40:13+05:30",
+ "updated": "2026-12-10T14:40:41+05:30",
  "items": [
   {
    "id": "7c5d1d0499e6730a",
@@ -56,6 +56,47 @@
      "prev": 1127.4,
      "move": 0.51,
      "at": "2026-12-10T14:39:45+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "cbb4cb89261a4d73",
+   "time": "2026-12-10T14:33:55+05:30",
+   "headline": "SpiceJet shares suspended from BSE trading: What it means for shareholders",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/spicejet-shares-trading-bse-suspended-shareholders-financial-crisis-flights-126121000596_1.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BSE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "SpiceJet's financial troubles and operational disruptions have added to investor concerns, with the BSE trading suspension leaving shareholders with limited options to sell their holdings",
+   "latency": 406.6,
+   "lane": "fast",
+   "quotes": {
+    "BSE": {
+     "px": 4019.7,
+     "prev": 4114.5,
+     "move": -2.3,
+     "at": "2026-12-10T14:40:41+05:30",
      "delay": 900
     }
    }
@@ -270,6 +311,33 @@
    "check": "",
    "original": "UNO Minda Limited has informed the Exchange regarding 'Record dates for redemption of Commercial Papers''.'. |SUBJECT: Updates",
    "latency": 54.6,
+   "lane": "fast"
+  },
+  {
+   "id": "d6938e4a25292c8e",
+   "time": "2026-12-10T14:22:04+05:30",
+   "headline": "HEG share price rallies 5%, hits new high in weak market",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/heg-share-price-rallies-5-hits-new-high-in-weak-market-126121000575_1.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "No listed-stock impact",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "No listed company is clearly affected.",
+   "check": "",
+   "original": "With higher realisation-led Ebitda/tonne on the anvil, ICICI Securities said it remains structurally positive on HEG and sees healthy double-digit gains going forward.",
+   "latency": 1117.6,
    "lane": "fast"
   },
   {
@@ -2597,60 +2665,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "a5632d0a100d1c01",
-   "time": "2026-12-10T12:17:32+05:30",
-   "headline": "PTC INDUSTRIES: CO SAYS NO FURTHER PLANS OF PROMOTERS TO SELL STAKE; PROMOTER GRP MEMBER WHO SOLD SHRS IS A NON-EXEC, NOT INVOLVED IN DAY-TO-DAY OPS OF CO",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/11074",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "PTC INDUSTRIES: CO SAYS NO FURTHER PLANS OF PROMOTERS TO SELL STAKE; PROMOTER GRP MEMBER WHO SOLD SHRS IS A NON-EXEC, NOT INVOLVED IN DAY-TO-DAY OPS OF CO",
-   "latency": 83.5,
-   "lane": "fast"
-  },
-  {
-   "id": "0909fe1a334aaf5d",
-   "time": "2026-12-10T12:17:25+05:30",
-   "headline": "Galaxy Surfactants Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/GALAXYSURF_10122026121603_Outcome_of_BMds.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Galaxy Surfactants Limited has informed the Exchange that the Board of Directors at its meeting held on December 10, 2026, has considered and approved subdivision/split of 1 equity shares of Rs. 10 each into 5 equity shares of Rs. 2 each. |SUBJECT: Stock split",
-   "latency": 90.5,
-   "lane": "fast"
   }
  ]
 }
