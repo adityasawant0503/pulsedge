@@ -1,7 +1,35 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-10T11:52:51+05:30",
+ "updated": "2026-12-10T11:53:54+05:30",
  "items": [
+  {
+   "id": "7cb360cbee152f23",
+   "time": "2026-12-10T11:52:37+05:30",
+   "headline": "SMC Global Securities Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/SMCGLOBAL_10122026115214_FINALCOVER.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "routine_filing",
+   "action": "No specific action required for this routine update.",
+   "reason": [
+    "Routine general update from a broker.",
+    "No specific financial data or material change disclosed."
+   ],
+   "risks": [],
+   "plain": "A stockbroker sent a standard update to the exchange with no new details.",
+   "why": "This is a routine administrative notice that does not change the company's business or value.",
+   "check": "",
+   "original": "Smc Global Securities Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
+   "latency": 77.4,
+   "lane": "fast"
+  },
   {
    "id": "6dfa13f070bceae9",
    "time": "2026-12-10T11:52:10+05:30",
@@ -33,6 +61,53 @@
    "original": "Aether Industries Limited has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
    "latency": 41.3,
    "lane": "fast"
+  },
+  {
+   "id": "fb5c42d23e40a55e",
+   "time": "2026-12-10T11:52:09+05:30",
+   "headline": "NSE's market value crosses ₹6 trillion for first time on record rally",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/nse-s-market-value-crosses-6-trillion-for-first-time-on-record-rally-126121000329_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "BSE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Financials"
+   ],
+   "impact": 40,
+   "confidence": 60,
+   "category": "market_milestone",
+   "action": "Monitor if BSE shares follow the NSE rally or if the move is isolated to NSE.",
+   "reason": [
+    "NSE hitting a record high often boosts sentiment for the rival exchange, BSE.",
+    "Indicates strong overall market liquidity and investor confidence."
+   ],
+   "risks": [
+    "BSE may not match NSE's performance if the rally is NSE-specific.",
+    "Market sentiment can reverse quickly after record highs."
+   ],
+   "plain": "The main stock exchange in India reached a new record value for the first time.",
+   "why": "When one major exchange does well, it often makes investors feel positive about the other one too.",
+   "check": "Look at how the other major exchange's stock is moving today.",
+   "original": "The National Stock Exchange crossed a Rs 6 lakh crore market capitalisation milestone for the first time on Thursday as its shares rallied to a record high, bucking a broader domestic market decline. Rising for the third day, the exchange's stock climbed 1.55 per cent to Rs 2,432 apiece on the BSE, ",
+   "latency": 105.4,
+   "lane": "fast",
+   "quotes": {
+    "BSE": {
+     "px": 4020.0,
+     "prev": 4114.5,
+     "move": -2.3,
+     "at": "2026-12-10T11:53:54+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "af38a63c4fd84a8d",
@@ -271,6 +346,34 @@
    "check": "",
    "original": "Marine Electricals (India) Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
    "latency": 90.8,
+   "lane": "fast"
+  },
+  {
+   "id": "d21a5510401558d7",
+   "time": "2026-12-10T11:43:22+05:30",
+   "headline": "AI trade revival unlikely to alter India growth story: Mythili Balakrishnan",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/interviews/nifty-50-in-2027-what-are-the-key-triggers-and-risks-indian-stock-market-mythili-balakrishnan-126121000145_1.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 10,
+   "confidence": 50,
+   "category": "market_commentary",
+   "action": "No immediate action needed as this is general market commentary.",
+   "reason": [
+    "General opinion on India's growth story.",
+    "No specific company or sector impact mentioned."
+   ],
+   "risks": [],
+   "plain": "An expert said India's economy will likely keep growing well despite global changes.",
+   "why": "This is a general opinion about the country's economy, not news about a specific company.",
+   "check": "",
+   "original": "As long as Indian companies keep delivering on both, India may continue to hold its place in global portfolios, said Mythili Balakrishnan of Alchemy Capital Management.",
+   "latency": 632.4,
    "lane": "fast"
   },
   {
@@ -2509,118 +2612,6 @@
    "original": "MINI DIAMONDS: CO. SECURES ₹14.50 CRORE DOMESTIC ORDER FOR CUT AND POLISHED LAB-GROWN DIAMONDS, EXPANDING INDIAN MARKET PRESENCE",
    "latency": 21.8,
    "lane": "fast"
-  },
-  {
-   "id": "8ce80fa18c61820f",
-   "time": "2026-12-10T10:07:12+05:30",
-   "headline": "Encube Ethicals shares make stellar debut, list 45% above IPO price",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/encube-ethicals-shares-make-stellar-debut-list-45-above-ipo-price-126121000205_1.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [],
-   "sectors": [
-    "FMCG"
-   ],
-   "impact": 10,
-   "confidence": 90,
-   "category": "IPO",
-   "action": "No action required for existing portfolio holders as this is a new listing event.",
-   "reason": [
-    "Encube Ethicals is a new IPO listing, not a move in an existing large-cap stock.",
-    "No candidate symbols provided, and IPO debut news is routine market color."
-   ],
-   "risks": [],
-   "plain": "A new company's shares started trading at a price much higher than its issue price.",
-   "why": "This is normal for popular new listings and does not affect other existing stocks in your portfolio.",
-   "check": "",
-   "original": "The listing came after strong investor demand for the company's ₹2,830-crore initial public offering, which was subscribed 85.96 times by the close of the issue on December 7.",
-   "latency": 1121.2,
-   "lane": "fast"
-  },
-  {
-   "id": "8ef09d4526066e00",
-   "time": "2026-12-10T10:03:22+05:30",
-   "headline": "SpiceJet shares suspended from trading on BSE for non-compliance",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/spicejet-shares-suspended-from-trading-on-bse-for-non-compliance-126121000196_1.html",
-   "section": "news",
-   "call": "sell",
-   "horizon": "swing",
-   "direction": "down",
-   "tickers": [],
-   "sectors": [
-    "Aviation"
-   ],
-   "impact": 70,
-   "confidence": 80,
-   "category": "news",
-   "action": "Watch for price reaction when trading resumes.",
-   "reason": [
-    "Regulatory suspension signals compliance issues",
-    "Potential further penalties may weigh on the stock"
-   ],
-   "risks": [
-    "Suspension could be extended",
-    "Broader market sentiment may amplify move"
-   ],
-   "plain": "SpiceJet’s shares were halted on the BSE because the company didn’t meet exchange rules.",
-   "why": "A trading halt signals problems and can push the stock lower when it reopens.",
-   "check": "Look for the resumption notice and any statements from the company.",
-   "original": "BSE website showed that trading in SpiceJet shares was suspended due to penal reasons.",
-   "latency": 400.0,
-   "lane": "fast",
-   "checked": "confirmed by a second AI check"
-  },
-  {
-   "id": "46fb8d906b9b52bb",
-   "time": "2026-12-10T09:58:01+05:30",
-   "headline": "Hindalco Industries Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/HINDALCOIND_10122026095729_Novelis_8K_signed.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "HINDALCO",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Metals",
-    "Aluminium"
-   ],
-   "impact": 40,
-   "confidence": 60,
-   "category": "Corporate Action",
-   "action": "Monitor volume and price reaction in the first hour to confirm if the market views this as a positive long-term signal.",
-   "reason": [
-    "Entry into a Material Definitive Agreement by a key subsidiary suggests new business or strategic expansion.",
-    "Novelis is a major global player, so this could indicate improved future revenue streams for the parent company."
-   ],
-   "risks": [
-    "The specific financial terms or scale of the agreement are not detailed in the headline.",
-    "Market may have already priced in expectations for such deals."
-   ],
-   "plain": "A major company owned by Hindalco signed a new important business agreement.",
-   "why": "This could mean more future income for the company, which is generally good for shareholders.",
-   "check": "Look for the official press release to see how much money is involved.",
-   "original": "Novelis Inc. a wholly owned subsidiary announced entry into a Material Definitive Agreement by Novelis Corporation, its wholly owned subsidiary. |SUBJECT: General Updates",
-   "latency": 51.0,
-   "lane": "fast",
-   "quotes": {
-    "HINDALCO": {
-     "px": 922.5,
-     "prev": 928.25,
-     "move": -0.62,
-     "at": "2026-12-10T09:58:52+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
