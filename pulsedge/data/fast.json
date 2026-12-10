@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-10T09:23:52+05:30",
+ "updated": "2026-12-10T09:32:53+05:30",
  "items": [
   {
    "id": "92ddb8992e06e63c",
@@ -51,6 +51,42 @@
    }
   },
   {
+   "id": "f5de7034d1505df2",
+   "time": "2026-12-10T09:19:25+05:30",
+   "headline": "Godrej Industries among 5 stocks showing RSI Trending Up",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/godrej-industries-among-5-stocks-showing-rsi-trending-up/slideshow/136610353.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "GODREJIND",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Consumer"
+   ],
+   "impact": 10,
+   "confidence": 20,
+   "category": "technical",
+   "action": "No immediate action required for this technical signal.",
+   "reason": [
+    "RSI trending up is a generic technical indicator, not fundamental news."
+   ],
+   "risks": [
+    "Technical signals can reverse quickly."
+   ],
+   "plain": "A technical chart pattern suggests the stock's momentum is currently rising.",
+   "why": "This is a chart reading, not new company news, so it does not change the business outlook.",
+   "check": "",
+   "original": "“RSI trending up” means that the Relative Strength Index (RSI) values are increasing, indicating strengthening momentum in the stock's price. The RSI is a technical indicator commonly used by traders to assess price momentum and trend strength.",
+   "latency": 808.7,
+   "lane": "fast"
+  },
+  {
    "id": "484b301ac2ab5f10",
    "time": "2026-12-10T09:16:41+05:30",
    "headline": "Smarten Power Systems Limited",
@@ -76,6 +112,42 @@
    "check": "",
    "original": "Smarten Power Systems Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
    "latency": 41.0,
+   "lane": "fast"
+  },
+  {
+   "id": "696895fb59044a2b",
+   "time": "2026-12-10T09:12:19+05:30",
+   "headline": "JSW Infrastructure among 5 stocks that rose above their VWAPs",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/jsw-infrastructure-among-5-stocks-that-rose-above-their-vwaps/slideshow/136610182.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "JSWINFRA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Infrastructure"
+   ],
+   "impact": 10,
+   "confidence": 20,
+   "category": "technical",
+   "action": "No immediate action required for this technical signal.",
+   "reason": [
+    "Closing above VWAP is a routine intraday technical observation."
+   ],
+   "risks": [
+    "VWAP levels are dynamic and change daily."
+   ],
+   "plain": "The stock ended the day trading higher than its average price for the day.",
+   "why": "This is a normal daily market mechanic and does not indicate a specific company event.",
+   "check": "",
+   "original": "When the closing price is above the VWAP, it means the stock closed at a price higher than its volume-weighted average traded price during the day. The VWAP gives greater weight to prices at which higher trading volumes occurred.",
+   "latency": 1234.7,
    "lane": "fast"
   },
   {
@@ -249,6 +321,36 @@
    "check": "",
    "original": "The Indian rupee is anticipated to open with modest gains as it benefits from lower US Treasury yields. Following the recent Federal Reserve interest rate increase, the dollar saw initial strength but has since stabilized. Notable foreign inflows and increased dollar selling by exporters are likely ",
    "latency": 1198.1,
+   "lane": "fast"
+  },
+  {
+   "id": "6739842e74e39015",
+   "time": "2026-12-10T07:08:03+05:30",
+   "headline": "Sensex Today | Nifty 50 | Stock Market Live Updates: Sensex gains over 50 pts, Nifty holds 25,900; IT index drops 2%",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-coal-india-sail-share-price-10-december-2026/liveblog/136608534.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Market"
+   ],
+   "impact": 5,
+   "confidence": 10,
+   "category": "market_colour",
+   "action": "Monitor broader market sentiment for any sudden shifts.",
+   "reason": [
+    "General market index movement with no specific new catalyst."
+   ],
+   "risks": [
+    "Sector rotation (IT down) may continue."
+   ],
+   "plain": "The main stock market indices moved slightly, with technology stocks falling.",
+   "why": "This is a general snapshot of the market day, not news about a specific company.",
+   "check": "",
+   "original": "Sensex Today | Nifty 50 | Stock Market Live Updates: Sensex gains over 50 pts, Nifty holds 25,900; IT index drops 2%",
    "lane": "fast"
   },
   {
@@ -2225,90 +2327,6 @@
    "check": "",
    "original": "Reply/Clarification to Notice regarding non-compliance/delayed compliance with Regulation 33 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and non-submission of Reconciliation of Share Capital Audit Report |SUBJECT: Corporate Insolvency Resolution Process",
    "latency": 33.7,
-   "lane": "fast"
-  },
-  {
-   "id": "8c63b5ebf979df19",
-   "time": "2026-12-09T18:58:29+05:30",
-   "headline": "Global Pet Industries Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/GLOBALPET_09122026185823_Clarification_Note_and_Financials.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Global Pet Industries Limited has informed the Exchange regarding 'Half Yearly Financials as on September 30, 2026 in Machine Readable Form'. |SUBJECT: Updates",
-   "latency": 42.6,
-   "lane": "fast"
-  },
-  {
-   "id": "de928db15ac2c7eb",
-   "time": "2026-12-09T18:58:20+05:30",
-   "headline": "Credo Brands Marketing Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/CREDONSE_09122026185409_20261209_NRC_Intimation_ESOP_Allotment.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Credo Brands Marketing Limited has informed the Exchange regarding allotment of 24000 securities pursuant to ESOP |SUBJECT: Allotment of Securities",
-   "latency": 51.6,
-   "lane": "fast"
-  },
-  {
-   "id": "3a4fe5346494bb93",
-   "time": "2026-12-09T18:55:39+05:30",
-   "headline": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
-   "source": "CNBC World Markets",
-   "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
-   "section": "global",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "IT"
-   ],
-   "impact": 35,
-   "confidence": 30,
-   "category": "Global: AI and chips",
-   "action": "Check how these sectors open",
-   "reason": [
-    "AI and chips news usually moves Indian IT",
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "News about AI and chips abroad often moves Indian IT shares the next day.",
-   "check": "See how these sectors open in the morning.",
-   "original": "\"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Deputy Assistant Director Jason Bilnoski told CNBC.",
-   "latency": 32.5,
    "lane": "fast"
   }
  ]
