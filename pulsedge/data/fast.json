@@ -1,7 +1,75 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-10T12:14:55+05:30",
+ "updated": "2026-12-10T12:15:26+05:30",
  "items": [
+  {
+   "id": "cd4a36ef5cefed73",
+   "time": "2026-12-10T12:14:30+05:30",
+   "headline": "Venky's (India) Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/NOTICE_OF_SHAREHOLDERS_MEETINGS_1003_WebXMLFile_20261210_121429552.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Venky's (India) Limited has informed the Exchange about Notice of Shareholders Meeting for Postal Ballot |SUBJECT: Notice Of Shareholders Meetings-XBRL",
+   "latency": 56.3,
+   "lane": "fast"
+  },
+  {
+   "id": "75a5eacefe1e615d",
+   "time": "2026-12-10T12:14:25+05:30",
+   "headline": "Pidilite Industries Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/Nisha_10122026121301_SEintimationOrderGujarat10Dec2026signed.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "PIDILITIND",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Pidilite Industries Limited has informed the Exchange about Action(s) taken or orders passed |SUBJECT: Action(s) taken or orders passed",
+   "latency": 61.3,
+   "lane": "fast",
+   "quotes": {
+    "PIDILITIND": {
+     "px": 1605.4,
+     "prev": 1560.0,
+     "move": 2.91,
+     "at": "2026-12-10T12:15:26+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "2027e31fb4f38691",
    "time": "2026-12-10T12:10:33+05:30",
@@ -2440,86 +2508,6 @@
    "check": "",
    "original": "The Exchange has sought clarification from C2C Advanced Systems Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of",
    "latency": 43.3,
-   "lane": "fast"
-  },
-  {
-   "id": "ec973260d2788bbb",
-   "time": "2026-12-10T10:32:08+05:30",
-   "headline": "GOCOMET ANNOUNCES STRATEGIC PARTNERSHIP WITH REDINGTON TO BRING AI-NATIVE SUPPLY CHAIN CONTROL TO ENTERPRISES ACROSS INDIA, THE MIDDLE EAST, AFRICA AND SOUTHEAST ASIA",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/11058",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "REDINGTON",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "IT Services",
-    "Enterprise Software"
-   ],
-   "impact": 40,
-   "confidence": 60,
-   "category": "Partnership",
-   "action": "Monitor for follow-through in trading volume to confirm market interest in the new AI supply chain initiative.",
-   "reason": [
-    "Strategic partnership with GOCOMET expands Redington's enterprise AI footprint in key regions.",
-    "Potential for new revenue streams in the supply chain management sector."
-   ],
-   "risks": [
-    "Partnership is at the announcement stage with no immediate financial impact.",
-    "Execution risk in integrating new AI solutions into existing enterprise workflows."
-   ],
-   "plain": "A major tech distributor has partnered with a software firm to sell AI tools for supply chains in India and other regions.",
-   "why": "This could help the distributor sell more advanced software, potentially boosting future sales, but it is too early to see money coming in.",
-   "check": "Look for news about actual customer contracts or revenue reports in the coming months.",
-   "original": "GOCOMET ANNOUNCES STRATEGIC PARTNERSHIP WITH REDINGTON TO BRING AI-NATIVE SUPPLY CHAIN CONTROL TO ENTERPRISES ACROSS INDIA, THE MIDDLE EAST, AFRICA AND SOUTHEAST ASIA",
-   "latency": 46.4,
-   "lane": "fast",
-   "quotes": {
-    "REDINGTON": {
-     "px": 318.0,
-     "prev": 324.0,
-     "move": -1.85,
-     "at": "2026-12-10T10:32:54+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "a291d54ced7e3ad2",
-   "time": "2026-12-10T10:31:59+05:30",
-   "headline": "Kore Digital Limited",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "IT Services"
-   ],
-   "impact": 10,
-   "confidence": 20,
-   "category": "Regulatory",
-   "action": "No specific trading action required; monitor for formal exchange orders.",
-   "reason": [
-    "Routine regulatory clarification request.",
-    "No immediate financial impact indicated."
-   ],
-   "risks": [
-    "Potential compliance penalty if unresolved."
-   ],
-   "plain": "The stock exchange asked the company to explain its recent financial reports.",
-   "why": "This is a standard paperwork check and does not change the company's business or value right now.",
-   "check": "",
-   "original": "The Exchange has sought clarification from Kore Digital Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Com",
-   "latency": 84.3,
    "lane": "fast"
   }
  ]
