@@ -1,7 +1,40 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-10T19:45:51+05:30",
+ "updated": "2026-12-10T19:51:41+05:30",
  "items": [
+  {
+   "id": "a1e44309f922d784",
+   "time": "2026-12-10T19:50:34+05:30",
+   "headline": "US NATURAL GAS FUTURES JUMP 6% AS OUTLOOKS SHIFT COLDER",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/11169",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Energy"
+   ],
+   "impact": 10,
+   "confidence": 20,
+   "category": "Global Commodities",
+   "action": "Monitor global energy sentiment for potential spillover into Indian fuel costs.",
+   "reason": [
+    "US natural gas prices are not a direct driver for most listed Indian stocks.",
+    "No specific Indian company or sector is named in the headline."
+   ],
+   "risks": [
+    "Indirect impact on fuel-intensive sectors if sustained.",
+    "Market noise from global commodity moves."
+   ],
+   "plain": "US natural gas prices rose sharply because weather forecasts got colder.",
+   "why": "This mostly affects US markets and has little direct impact on Indian stock prices.",
+   "check": "",
+   "original": "US NATURAL GAS FUTURES JUMP 6% AS OUTLOOKS SHIFT COLDER",
+   "latency": 67.2,
+   "lane": "fast"
+  },
   {
    "id": "3245df017c42b55a",
    "time": "2026-12-10T19:44:55+05:30",
@@ -2329,33 +2362,6 @@
    "check": "",
    "original": "Capital Infra Trust has informed the Exchange regarding 'Appointment of Additional Independent Director'. |SUBJECT: Updates",
    "latency": 65.7,
-   "lane": "fast"
-  },
-  {
-   "id": "adcbab0afdaca3e8",
-   "time": "2026-12-10T18:00:35+05:30",
-   "headline": "Retail sales growth hits 18-month low, but shoppers are spending for the holidays, CNBC/NRF Retail Monitor shows",
-   "source": "CNBC Economy",
-   "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
-   "section": "global",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Global: no clear India link",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "World news with no clear link to Indian shares.",
-   "check": "",
-   "original": "U.S. retail sales rose 0.2% in November and 3.4% from a year earlier as holiday shopping began, according to the CNBC/NRF Retail Monitor.",
-   "latency": 676.6,
    "lane": "fast"
   }
  ]
