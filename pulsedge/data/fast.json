@@ -1,7 +1,54 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-10T10:40:22+05:30",
+ "updated": "2026-12-10T10:41:22+05:30",
  "items": [
+  {
+   "id": "31e5bf293fe6d961",
+   "time": "2026-12-10T10:41:00+05:30",
+   "headline": "HAL share price jumps 5% to 52-week high after ₹650-crore defence contract, stock up 32% in 6 months | What lies ahead",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/hal-share-price-jumps-5-to-52-week-high-after-rs-650-crore-defence-contract-stock-up-32-in-6-months-what-lies-ahead-11796877400423.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "HAL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Defence"
+   ],
+   "impact": 60,
+   "confidence": 80,
+   "category": "Contract Award",
+   "action": "Watch for follow-through above the first 15-min high to confirm sustained buying interest.",
+   "reason": [
+    "New ₹650-crore contract adds to order book.",
+    "Stock already at 52-week high, indicating strong momentum."
+   ],
+   "risks": [
+    "Profit-taking pressure after a 32% rise in 6 months.",
+    "Potential gap-down if broader market weakens."
+   ],
+   "plain": "The company won a new government contract worth 650 crore rupees, boosting its stock price.",
+   "why": "New business orders are generally good for future revenue, but the stock has already risen significantly.",
+   "check": "Check if the stock holds its new high during the first hour of trading.",
+   "original": "HAL shares rose 5% to a 52-week high after the Defence Ministry awarded the company a ₹650-crore contract to upgrade electro-optical and infrared systems on 32 Coast Guard Dornier aircraft. The project will enhance surveillance capabilities and involve indigenous equipment integration.",
+   "latency": 23.0,
+   "lane": "fast",
+   "quotes": {
+    "HAL": {
+     "px": 5568.0,
+     "prev": 5438.0,
+     "move": 2.39,
+     "at": "2026-12-10T10:41:22+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "2c6a13d370dfa301",
    "time": "2026-12-10T10:39:17+05:30",
@@ -2540,33 +2587,6 @@
    "check": "",
    "original": "SHREESIDHI Shree Siddhivinayak Greentech Industries Limited has informed the Exchange about the appointment of Stellar IR Advisors Private Limited as Investor Relations Advisor for providing Investor Relations Advisory |SUBJECT: General Updates",
    "latency": 18.0,
-   "lane": "fast"
-  },
-  {
-   "id": "8ceea99e165a348c",
-   "time": "2026-12-09T20:29:44+05:30",
-   "headline": "NDR INVIT Trust",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/NDRINVIT_09122026202925_IntimationofBM.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "NDR INVIT Trust has informed the Exchange regarding 'Intimation of the meeting of the Board of Directors of NDR Invit Managers PrivateLimited (the Investment Manager of NDR InvIT Trust ) to be held onThursday, December 10, 2026'. |SUBJECT: Updates",
-   "latency": 44.3,
    "lane": "fast"
   }
  ]
