@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-10T15:27:41+05:30",
+ "updated": "2026-12-10T15:28:12+05:30",
  "items": [
+  {
+   "id": "dfac5e9b02b8daec",
+   "time": "2026-12-10T15:27:38+05:30",
+   "headline": "Finolex Cables Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/CSChandan_10122026152727_GST_REG_30_Intimation_signed.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "FINCABLES",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Finolex Cables Limited has informed the Exchange about Action(s) initiated or orders passed |SUBJECT: Action(s) initiated or orders passed",
+   "latency": 34.4,
+   "lane": "fast",
+   "quotes": {
+    "FINCABLES": {
+     "px": 1192.7,
+     "prev": 1198.4,
+     "move": -0.48,
+     "at": "2026-12-10T15:28:12+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "35a1ad964e7dc707",
    "time": "2026-12-10T15:23:57+05:30",
@@ -2714,38 +2755,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "bad6192f2861d2ab",
-   "time": "2026-12-10T13:09:18+05:30",
-   "headline": "SpiceJet trading halt unlikely to hurt Indian mutual funds, data shows",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/mutual-fund/spicejet-trading-suspension-indian-mutual-funds-exposure-sat-appeal-bse-126121000475_1.html",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "BSE",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Indian mutual funds have limited exposure to SpiceJet as the airline challenges its BSE trading suspension before the Securities Appellate Tribunal, with a hearing set for December 11",
-   "latency": 943.3,
-   "lane": "fast"
   }
  ]
 }
