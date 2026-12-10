@@ -1,14 +1,17 @@
 {
- "updated": "2026-12-10T21:30:36+05:30",
+ "updated": "2026-12-10T22:44:50+05:30",
  "source": "NSE (bulk and block deals, provisional FII/DII cash, participant-wise open interest); NSDL (daily FPI investment, when NSE's report can't be reached)",
  "cash": {
   "date": "2026-12-10",
-  "source": "NSDL",
-  "dii": null,
+  "dii": {
+   "buy": 18962.28,
+   "sell": 15017.89,
+   "net": 3944.39
+  },
   "fii": {
-   "buy": 23451.47,
-   "sell": 18077.86,
-   "net": 5373.61
+   "buy": 19896.43,
+   "sell": 14910.87,
+   "net": 4985.56
   }
  },
  "cash_history": [
@@ -116,9 +119,9 @@
   },
   {
    "date": "2026-12-10",
-   "fii": 5373.61,
-   "dii": null,
-   "src": "NSDL"
+   "fii": 4985.56,
+   "dii": 3944.39,
+   "src": "NSE"
   }
  ],
  "fno": {
@@ -2856,7 +2859,7 @@
   "nifty_5d": 0.28,
   "fii_long_now": 26.2,
   "fii_long_5d_ago": 22.2,
-  "fii_cash_5d": -1217.22,
-  "dii_cash_5d": 18312.75
+  "fii_cash_5d": -1605.27,
+  "dii_cash_5d": 22257.14
  }
 }

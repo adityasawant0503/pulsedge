@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-10T21:30+05:30",
+ "updated": "2026-12-10T22:44+05:30",
  "nifty50": {
   "updated": "2026-12-08",
   "symbols": [
@@ -219,22 +219,6 @@
    "updated": "2026-12-10T12:45+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "HFCL": {
-   "summary": "PulsEdge flagged that HFCL's board has approved the demerger of its EPC and system integration business into a separate entity called HFCL Connectivity Systems. Shareholders are set to receive 1 share in the new entity for every 10 shares they hold in HFCL. This major corporate restructuring is splitting the company into two separate businesses.",
-   "why": "This matters to shareholders because splitting a business changes how the company is valued, affects existing share ownership structures, and can cause short-term price swings or uncertainty as the market adjusts.",
-   "upside": "Separating the connectivity unit could improve business focus and potentially unlock shareholder value.",
-   "downside": "The company faces execution risks, potential delays in regulatory approvals, and possible dilution of focus or resources during the transition.",
-   "watch": [
-    "The progress and regulatory approvals of the demerger process.",
-    "Details regarding the share swap ratio and how the two separate businesses perform.",
-    "Updates from the recent investor presentation and overall market reactions."
-   ],
-   "about": "HFCL Ltd. is a telecommunication company included in the Nifty 500 index.",
-   "basis": "29a8ad86bb74",
-   "items": 9,
-   "updated": "2026-12-10T11:15+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "OLECTRA": {
    "summary": "Olectra Greentech is expanding its electric vehicle lineup by planning to produce 28‑tonne and 38‑tonne electric trucks and by aiming to double its electric bus production in FY28. The company expects to deliver 500‑600 vehicles in Q4 and has an order book of 8,000 electric buses. It is also exploring exports to Nepal, Africa and the Gulf region.",
    "why": "Shareholders may see increased sales and revenue as the company diversifies into heavier trucks and expands bus production.",
@@ -250,6 +234,22 @@
    "items": 7,
    "updated": "2026-12-10T15:30+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "HFCL": {
+   "summary": "HFCL's board has approved splitting its connectivity unit into a separate company called HFCL Connectivity Systems. This decision caused the stock price to hit its daily upper limit, meaning it rose as much as it legally could in one day.",
+   "why": "This split changes how the company is valued and may cause short-term price swings as investors adjust to the new structure.",
+   "upside": "Separating the unit could improve business focus and make the stock more attractive to investors.",
+   "downside": "The complex restructuring process carries execution risks and could lead to short-term uncertainty or dilution of focus.",
+   "watch": [
+    "The specific share swap ratio for the demerger",
+    "How the market reacts to the investor presentation",
+    "Progress of the restructuring during the transition period"
+   ],
+   "about": "HFCL is a telecommunications company listed in the Nifty 500 index.",
+   "basis": "32dd2f634a29",
+   "items": 7,
+   "updated": "2026-12-10T22:44+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "GLAND": {
    "summary": "Gland Pharma has received a USFDA prior approval supplement for an additional formulation manufacturing site in Pashamylaram and Sanda approval for levetiracetam infusion bags.",
@@ -426,22 +426,6 @@
    "updated": "2026-12-10T17:31+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "ETERNAL": {
-   "summary": "Eternal Ltd. shares recently extended a rally, gaining up to 8% in a weak market alongside Swiggy. The company also filed an ESG (Environmental, Social, and Governance) rating assigned by CFC Finlease Private Limited with the stock exchange.",
-   "why": "PulsEdge flagged that ESG ratings can affect fund allocations, and share price rallies highlight strong market interest that investors should note.",
-   "upside": "The quick commerce sector might be turning a corner, which could support continued positive momentum for the company.",
-   "downside": "Ratings could be revised later, and stocks hitting recent highs can sometimes face sudden profit booking.",
-   "watch": [
-    "Future updates or revisions to the company's ESG rating",
-    "Performance trends in the quick commerce sector",
-    "Broader market movements and potential profit booking"
-   ],
-   "about": "Eternal Ltd. operates in the consumer services sector and is one of India's 50 largest listed companies.",
-   "basis": "543da2c6ea42",
-   "items": 6,
-   "updated": "2026-12-10T20:00+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "COALINDIA": {
    "summary": "Coal India recently signed a non-binding agreement with a Canadian firm to explore investing in a nickel mining project and securing a long-term supply. The company also announced management changes at a key coal-producing unit, while traders keep an eye on energy and metal stocks amid high oil prices.",
    "why": "These updates show the company is exploring new areas like critical minerals while managing leadership shifts and broader market trends.",
@@ -457,6 +441,22 @@
    "items": 5,
    "updated": "2026-12-10T20:09+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "ETERNAL": {
+   "summary": "Eternal Ltd. has recently received an ESG rating from CFC Finlease and its shares have rallied alongside Swiggy in a weak market, while an analyst article highlighted it as a pick for healthy returns.",
+   "why": "The ESG rating could influence fund allocations, and the rally suggests market interest, which matters to current shareholders.",
+   "upside": "A strong ESG rating could attract more investment from funds that prioritize sustainability.",
+   "downside": "If the ESG rating is revised downward, it could reduce fund interest and weigh on the share price.",
+   "watch": [
+    "Future ESG rating updates from CFC Finlease",
+    "Continued price movement alongside Swiggy",
+    "Analyst commentary or recommendations on Eternal"
+   ],
+   "about": "Eternal Ltd. operates in the consumer services sector, providing services to Indian consumers.",
+   "basis": "f7d0c8c9169a",
+   "items": 5,
+   "updated": "2026-12-10T22:44+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "TVSMOTOR": {
    "summary": "TVS Motor Company announced an acquisition agreement. Its wholly owned subsidiary is buying a 50 percent stake in Italy-based Reds S.R.L. for Euro 1.2 million. This move is aimed at expanding the company's global motorcycle racing business.",
@@ -889,36 +889,36 @@
    "model": "gemini-flash-lite-latest"
   },
   "BSE": {
-   "summary": "PulsEdge flagged recent market news involving BSE, including the suspension of SpiceJet shares from trading on the exchange and approvals for company fundraising. Meanwhile, the broader market faced pressure from an IT selloff and a rate hike.",
-   "why": "This matters because exchange actions like trading suspensions and fundraising approvals are core to how the platform operates, while broader market drops can influence overall investor sentiment.",
-   "upside": "Positive momentum across the wider stock market could help lift sentiment for exchange operators.",
-   "downside": "A broader market decline and specific trading halts could create uncertainty for the exchange.",
+   "summary": "BSE Ltd. is seeing its share outlook influenced by a broader market pullback, with the Financials index down 0.9% and broader indices slipping due to IT sell‑off and Reliance declines. At the same time, the NSE hit a record market value of ₹6 trillion, raising questions about whether BSE can keep pace with that rally.",
+   "why": "Shareholders watch BSE closely because overall market sentiment and the relative performance of India’s two major exchanges can affect the stock’s momentum.",
+   "upside": "If investor confidence rises from the NSE’s record rally and spills over to the broader market, BSE could benefit from improved sentiment.",
+   "downside": "If BSE fails to match the NSE’s strong performance, its shares may lag behind the broader market gains.",
    "watch": [
-    "Updates on the SpiceJet trading suspension and appeal",
-    "Broader stock market trends and sector performance",
-    "Further company filings and approvals handled by the exchange"
+    "NSE market value trends and any spill‑over effect on BSE",
+    "Financials sector index movement",
+    "Broader market sentiment from IT sell‑off and Reliance price changes"
    ],
-   "about": "BSE Ltd. operates a stock exchange where investors buy and sell shares of listed companies.",
-   "basis": "5d4006bc2ca5",
-   "items": 8,
-   "updated": "2026-12-10T19:00+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "BSE Ltd. operates the Bombay Stock Exchange, providing trading and related financial services.",
+   "basis": "6a4952c2f771",
+   "items": 7,
+   "updated": "2026-12-10T22:44+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "BANKINDIA": {
-   "summary": "Bank of India recently hit a 52-week high, rallying up to 25% over the past month as strong market interest surrounded the stock. Meanwhile, broader financial sector trends and banking updates, such as changes in loan benchmark rates and bond market movements, continue to shape the operating environment.",
-   "why": "For someone who owns the shares, tracking these developments helps show how broader market momentum and industry-wide banking changes might influence the stock after a strong recent rally.",
-   "upside": "Continued strong market interest could help the stock maintain its positive momentum following its recent rally.",
-   "downside": "Stocks hitting 52-week highs can face sudden profit booking, and shifting bond yields or loan rates could pressure margins.",
+   "summary": "Bank of India has no specific corporate announcements recently, while its Financials sector fell 0.9% in the last session and 0.3% over five sessions.",
+   "why": "Sector moves and broader interest‑rate trends can affect the bank’s earnings and share price.",
+   "upside": "If bond yields stay steady, the bank’s funding costs could remain low, supporting margins.",
+   "downside": "Rising bond yields or stricter RBI rules on NBFC acquisitions could pressure margins.",
    "watch": [
-    "Whether the stock faces profit booking after reaching a 52-week high",
-    "Broader bond market shifts and their effect on bank financing costs",
-    "Sector-wide loan rate and regulatory updates"
+    "RBI’s draft amendment on NBFC share acquisitions",
+    "Upcoming 10‑year government bond auction and yields",
+    "Financials sector index performance"
    ],
-   "about": "Bank of India is a financial services company included in the Nifty 500 index of India's largest listed companies.",
-   "basis": "34524a06c3a5",
-   "items": 7,
-   "updated": "2026-12-10T19:00+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "Bank of India is a commercial bank that offers banking and financial services across India.",
+   "basis": "a2fe212c4091",
+   "items": 6,
+   "updated": "2026-12-10T22:44+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "ONGC": {
    "summary": "Oil & Natural Gas Corporation Ltd. recently reported that regulators have taken some action against it. At the same time, the company is setting up new subsidiary companies, including one in the Netherlands for energy business value chains. Meanwhile, its sector index dropped in recent trading sessions.",
@@ -968,6 +968,22 @@
    "updated": "2026-12-10T12:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "KOTAKBANK": {
+   "summary": "Kotak Mahindra Bank has reported other restructuring activities and announced it will acquire non‑treasury investments from its investment arm. Both moves could change the bank’s operations and asset mix.",
+   "why": "These changes may affect earnings, margins and capital ratios, which are important for shareholders.",
+   "upside": "If the restructuring and integration improve efficiency, margins could rise.",
+   "downside": "Unfavourable restructuring or integration issues could hurt margins and earnings.",
+   "watch": [
+    "Progress of the announced restructuring",
+    "Integration of the acquired non‑treasury investments",
+    "Financials sector index movement"
+   ],
+   "about": "Kotak Mahindra Bank Ltd. is a major Indian bank offering a range of financial services.",
+   "basis": "b600805a30f8",
+   "items": 3,
+   "updated": "2026-12-10T22:44+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "UNIONBANK": {
    "summary": "Union Bank of India is considering issuing long-term bonds to raise 7,000 crore rupees and has announced a new allotment of securities. These moves come as its sector index shows small declines over the recent sessions.",
    "why": "Raising money through bonds can change the bank's debt levels and servicing costs, while new security issues can affect existing holdings.",
@@ -984,21 +1000,21 @@
    "updated": "2026-12-10T19:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "KOTAKBANK": {
-   "summary": "Kotak Mahindra Bank is acquiring non‑treasury investments from its investment arm, Kotak Mahindra Investments Limited. The move changes the bank’s asset mix and may affect earnings and capital ratios. The acquisition is part of an internal group transaction aimed at simplifying the corporate structure.",
-   "why": "Shareholders should note that the deal could influence the bank’s earnings and capital ratios, and integration risks or tax implications could impact financial performance.",
-   "upside": "If the integration proceeds smoothly, the bank could benefit from a more streamlined asset structure.",
-   "downside": "Integration friction or unforeseen tax implications could negatively affect earnings.",
+  "LUPIN": {
+   "summary": "Lupin has reported a pending legal dispute while also announcing the settlement of another litigation, indicating active legal matters.",
+   "why": "Legal issues can affect the company’s finances and management focus, which matters to shareholders.",
+   "upside": "The settlement removes uncertainty and could improve the financial outlook.",
+   "downside": "The pending litigation may lead to financial penalties or higher settlement costs.",
    "watch": [
-    "Completion of the acquisition and integration progress",
-    "Impact on earnings and capital ratios",
-    "Any tax implications reported"
+    "Details of the pending litigation",
+    "Settlement amount and terms",
+    "Healthcare sector index movement"
    ],
-   "about": "Kotak Mahindra Bank Ltd. is a major Indian bank listed in the Nifty 50.",
-   "basis": "fed50bbd9057",
+   "about": "Lupin Ltd. is a pharmaceutical company in India’s healthcare sector.",
+   "basis": "4b3c773b6906",
    "items": 2,
-   "updated": "2026-12-10T21:00+05:30",
-   "model": "openai/gpt-oss-20b"
+   "updated": "2026-12-10T22:44+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "GODFRYPHLP": {
    "summary": "Godfrey Phillips India Ltd. has received an additional ₹120 crore insurance payment for a fire incident at its Andhra Pradesh plant, bringing total receipts to ₹220 crore against a claim of ₹344.49 crore. The company also issued an update on the fire incident, signalling ongoing concerns about damage and potential downtime. These events influence the company’s cash flow and earnings outlook.",
