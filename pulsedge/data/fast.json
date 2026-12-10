@@ -1,7 +1,45 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-10T17:34:13+05:30",
+ "updated": "2026-12-10T17:36:44+05:30",
  "items": [
+  {
+   "id": "f181bb9bd6f43b76",
+   "time": "2026-12-10T17:34:04+05:30",
+   "headline": "Mphasis shares fall 3% on Blackstone stake sale reports | Check details, stock returns",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/mphasis-shares-fall-3-on-blackstone-stake-sale-reports-check-details-stock-returns-11796903064299.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "MPHASIS",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "IT"
+   ],
+   "impact": 60,
+   "confidence": 70,
+   "category": "Block Deal",
+   "action": "Watch if the stock holds key support levels after the large block sale.",
+   "reason": [
+    "Reports of a major shareholder offloading stake can create near-term supply pressure.",
+    "Price drop reflects immediate reaction to potential large volume selling."
+   ],
+   "risks": [
+    "Further block deals could extend the downward pressure.",
+    "Broader IT sector sentiment might amplify losses."
+   ],
+   "plain": "Mphasis shares fell after reports that a major investor planned to sell a stake in the company.",
+   "why": "When a large investor sells many shares at once, the increased supply can push the price down temporarily.",
+   "check": "Watch if trading volumes remain high over the next few sessions.",
+   "original": "Mphasis shares opened at ₹2,486.40 apiece and closed at ₹2,459 on NSE. The IT stock touched an intraday low of ₹2,424 on December 10.",
+   "latency": 160.4,
+   "lane": "fast"
+  },
   {
    "id": "c5199e979b962630",
    "time": "2026-12-10T17:32:48+05:30",
@@ -2338,33 +2376,6 @@
    "check": "",
    "original": "HVAX Technologies Limited has informed the Exchange regarding a press release dated December 10, 2026, titled \"Press Release\". |SUBJECT: Press Release",
    "latency": 88.8,
-   "lane": "fast"
-  },
-  {
-   "id": "072a9edb7bd603a9",
-   "time": "2026-12-10T15:46:04+05:30",
-   "headline": "Prism Johnson Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/PRSMJOHNSN_10122026154452_SEIntimationSpecialWindowfortransferanddematerialisation.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Prism Johnson Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
-   "latency": 99.8,
    "lane": "fast"
   }
  ]
