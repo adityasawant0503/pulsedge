@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-10T10:47+05:30",
+ "updated": "2026-12-10T11:00+05:30",
  "nifty50": {
   "updated": "2026-12-08",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "The US Federal Reserve raised interest rates by 25 basis points, signaling that borrowing costs will stay high for a while. This global move caused gold and silver prices to drop and made traders expect two more rate hikes by April. In India, SpiceJet shares were suspended from trading due to rule violations, while Mphasis shares fell after a major investor announced plans to sell a large portion of its stake.",
+  "summary": "PulsEdge flagged a trading halt for SpiceJet on the BSE due to non‑compliance, which could keep the stock down if the suspension extends. The government’s sale of a small stake in SAIL and Blackstone’s planned sale of up to 9.5% of Mphasis added new shares to the market, putting downward pressure on those stocks. HAL’s new defence contract lifted its price to a 52‑week high, while LT Foods reported higher profits and lower capital spending, signalling operational improvement. Global factors such as the US Fed’s 25‑basis‑point rate hike and falling gold and silver prices also influenced market sentiment.",
   "themes": [
-   "Higher global interest rates are creating pressure on markets and borrowing costs.",
-   "Corporate governance issues led to a trading halt for SpiceJet.",
-   "Large-scale share sales by major investors are affecting stock prices."
+   "Supply changes from new share issuances and sales",
+   "Company‑specific events affecting individual stocks",
+   "Global economic moves impacting Indian markets"
   ],
   "watch": [
-   "How SpiceJet shares perform when trading resumes after the suspension.",
-   "Whether the Mphasis share sale is priced at a premium to limit price drops.",
-   "The impact of the HFCL company split on its stock price and investor focus."
+   "SpiceJet’s trading suspension could be extended",
+   "Further selling of SAIL shares may occur if sentiment turns negative",
+   "Fed tightening could continue to weigh on Indian equities"
   ],
   "date": "2026-12-10",
-  "basis": "4b8120093896",
-  "updated": "2026-12-10T10:15+05:30",
-  "model": "qwen/qwen3.8-27b",
-  "items": 30
+  "basis": "2321cd0c8a01",
+  "updated": "2026-12-10T11:00+05:30",
+  "model": "openai/gpt-oss-20b",
+  "items": 45
  },
  "stocks": {
   "HAL": {
@@ -475,20 +475,20 @@
    "model": "openai/gpt-oss-120b"
   },
   "BSE": {
-   "summary": "BSE Ltd. is part of a broader rally in Indian capital market stocks, with the sector index showing slight gains. Recent news highlights strong performance in the exchange and brokerage segment, though specific headlines often focus on other companies in the group.",
-   "why": "As a major stock exchange, BSE benefits when overall market activity and trading volumes increase, which can support its revenue from listing and transaction fees.",
-   "upside": "Continued high levels of market participation could boost trading volumes and fees for the exchange.",
-   "downside": "Valuations in the capital market sector are currently high, which may lead to price corrections if market interest slows down.",
+   "summary": "PulsEdge flagged BSE after Kotak Institutional Equities kept an 'add' rating on the stock while downgrading NSE. The broader capital markets segment showed strong gains, with the Nifty Capital Markets index up 2% and broker‑related shares hitting new highs.",
+   "why": "These moves could affect BSE's trading‑fee revenue and investor sentiment, which matters for current shareholders.",
+   "upside": "Higher market participation could boost BSE's fee income.",
+   "downside": "Elevated valuations and profit‑booking risk at 52‑week highs could pressure the stock.",
    "watch": [
-    "Changes in overall market trading volumes",
-    "Regulatory updates affecting stock exchanges",
-    "Performance of other capital market peers like NSE"
+    "Hubtown Limited's QIP approval by BSE and NSE (potential fee impact)",
+    "Performance of the Nifty Capital Markets index",
+    "Any change in Kotak Institutional Equities' stance on BSE"
    ],
-   "about": "BSE Ltd. operates one of India's primary stock exchanges.",
-   "basis": "74257c3cb88c",
-   "items": 6,
-   "updated": "2026-12-10T10:15+05:30",
-   "model": "qwen/qwen3.8-27b"
+   "about": "BSE Ltd. runs India's oldest stock exchange, offering trading, clearing and depository services.",
+   "basis": "27750fc8d38b",
+   "items": 5,
+   "updated": "2026-12-10T11:00+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "GROWW": {
    "summary": "Billionbrains Garage Ventures Ltd. (GROWW) is part of the Financial Services sector, which has seen slight gains recently. The broader capital markets sector is currently strong, with many brokerage stocks hitting new highs.",
@@ -921,6 +921,22 @@
    "updated": "2026-12-10T09:00+05:30",
    "model": "qwen/qwen3.8-27b"
   },
+  "INDIGO": {
+   "summary": "InterGlobe Aviation Ltd. (INDIGO) is one of India’s 50 largest listed companies. Recent coverage highlighted struggles at rival SpiceJet, suggesting broader airline sector challenges that could affect Indigo.",
+   "why": "Sector pressure can influence investor sentiment and share performance for listed carriers like Indigo.",
+   "upside": "A rebound in travel demand could ease sector pressure and support Indigo’s performance.",
+   "downside": "Continued difficulties in the airline industry could weigh on Indigo’s stock.",
+   "watch": [
+    "Overall health of the Indian airline sector",
+    "Trends in domestic travel demand",
+    "Any specific financial or operational updates from Indigo"
+   ],
+   "about": "InterGlobe Aviation operates IndiGo, a low‑cost airline serving domestic and international routes in India.",
+   "basis": "bf48863d2190",
+   "items": 1,
+   "updated": "2026-12-10T11:00+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "ZYDUSLIFE": {
    "summary": "Zydus Lifesciences signed an exclusive agreement with Polpharma Biologics for a new product licence, supply, and commercialisation. This move involves expanding their product pipeline through partnerships.",
    "why": "New product deals matter to shareholders because they can open up fresh streams of revenue if the products reach the market successfully.",
@@ -1050,20 +1066,20 @@
    "model": "openai/gpt-oss-20b"
   },
   "BANKINDIA": {
-   "summary": "Bank of India has reached a 52‑week high and its share price has risen up to 25% in the last month.",
-   "why": "For shareholders, the recent rally shows strong market interest but also signals that the stock may be more volatile.",
-   "upside": "If market sentiment remains positive, the rally could continue.",
-   "downside": "Being at a 52‑week high, the stock may face profit‑booking and a pullback.",
+   "summary": "Bank of India shares have climbed to 52‑week highs, rallying about 25% over the past month. At the same time, Indian government bond yields have steadied as investors await a new 10‑year auction, which can affect the bank's financing costs.",
+   "why": "Share price moves directly impact the value of shareholders' holdings, and changes in bond yields can influence the bank's profit margins.",
+   "upside": "If bond yields remain stable, the bank may keep financing costs low, supporting its margins.",
+   "downside": "A sudden spike in bond yields could increase financing costs and pressure the bank's margins.",
    "watch": [
-    "Whether the 52‑week high holds or reverses",
-    "The trend of the 25% monthly rally",
-    "The performance of the Financials sector index"
+    "Movement in Indian government bond yields, especially the upcoming 10‑year auction",
+    "Any profit‑booking activity as the stock sits at its 52‑week high",
+    "Performance of the Financials sector index"
    ],
-   "about": "Bank of India is a financial services company.",
-   "basis": "c21ccc6bc92d",
-   "items": 3,
-   "updated": "2026-12-09T21:30+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "Bank of India is a commercial bank that provides banking and financial services across India.",
+   "basis": "195df118bd4c",
+   "items": 4,
+   "updated": "2026-12-10T11:00+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "HYUNDAI": {
    "summary": "Hyundai Motor India is building a new research and development center in the country. This new facility aims to advance global development capabilities. The auto sector index recently went up by 1.0 percent in the last session.",
