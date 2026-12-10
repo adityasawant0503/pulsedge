@@ -290,6 +290,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .tk{font:500 13.5px/1.4 var(--mono);color:var(--pur-l);border:1px solid var(--pur-edge);background:var(--pur-soft);border-radius:4px;padding:1px 8px}
 .tk.down{color:var(--red-l);border-color:#ef444466;background:var(--red-soft)}
 .tk.mine{box-shadow:0 0 0 1px var(--pur-l)}
+.inpf{font:600 11.5px/1.4 var(--sans);color:var(--pur-l);background:var(--pur-soft);border:1px solid var(--pur-edge);border-radius:999px;padding:1px 9px;white-space:nowrap}
 /* how far the stock had already moved when the alert went out (price recorded at alert time) */
 .mv{font:500 12.5px/1.4 var(--mono);color:var(--mute);border:1px dashed var(--line);border-radius:4px;padding:1px 7px}
 .mv.late{color:var(--amber-l);border-color:#f59e0b66;background:var(--amber-soft)}
@@ -621,6 +622,8 @@ document.getElementById("fb").onclick=function(){if(window.PulseAccess)PulseAcce
 
   var hold=[];try{hold=JSON.parse(store("pe_hold")||"[]")||[]}catch(e){hold=[]}
   function mine(sym){return hold.some(function(h){return h.s===sym})}
+  // a small tag on any news card that names a stock in the client's own list (My stocks), whichever tab it appears in
+  function inPortfolio(s){var m=(s.tickers||[]).filter(function(t){return mine(t.symbol)}).map(function(t){return t.symbol});return m.length?el("span","inpf","\u25cf In your portfolio"+(m.length===1?" \u00b7 "+m[0]:" \u00b7 "+m.length+" stocks")):null}
 
   // ---------- status bar ----------
   function ist(){return new Date(Date.now()+(330+new Date().getTimezoneOffset())*60000)}
@@ -1030,6 +1033,7 @@ document.getElementById("fb").onclick=function(){if(window.PulseAccess)PulseAcce
     h.appendChild(el("span","tm",s.t?s.t.toLocaleTimeString("en-IN",{timeZone:"Asia/Kolkata",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false}):""));
     if(s.source)h.appendChild(el("span","srcb",s.source));
     var act=s.call==="buy"||s.call==="sell";h.appendChild(el("span","call "+(act?"act":s.call),act?"ACT":s.call.toUpperCase()));
+    var pf=inPortfolio(s);if(pf)h.appendChild(pf);
     if(s.horizon)h.appendChild(el("span","hz",HZ[s.horizon]||s.horizon));
     h.appendChild(el("span","dir "+(s.dir==="mixed"?"mixed":s.dir),ARROW[s.dir]+" "+s.dir.toUpperCase()));
     if(s.latency!=null)h.appendChild(el("span","lat",s.latency.toFixed(1)+"s"));
@@ -1411,6 +1415,7 @@ document.getElementById("fb").onclick=function(){if(window.PulseAccess)PulseAcce
     var act=isAct(s),li=el("li","sig simple "+s.call+(!firstLoad&&!seen[s.id]?" fresh":""));seen[s.id]=1;
     var open=!!openIds[s.id],h=el("div","sh");
     h.appendChild(el("span","call "+(act?"act":s.call),act?"ACT · worth reading now":s.call==="watch"?"WATCH · keep an eye on it":"IGNORE · safe to skip"));
+    var pf=inPortfolio(s);if(pf)h.appendChild(pf);
     h.appendChild(el("span","tm",when(s)));
     h.appendChild(askBtn(s));
     var mb=el("button","more",open?"less":"details");mb.type="button";mb.setAttribute("aria-expanded",open?"true":"false");
