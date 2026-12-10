@@ -1,7 +1,54 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-10T09:32:53+05:30",
+ "updated": "2026-12-10T09:35:23+05:30",
  "items": [
+  {
+   "id": "8cefac2085ea93b3",
+   "time": "2026-12-10T09:31:04+05:30",
+   "headline": "Gold, silver prices today, 10 Dec 2026: MCX gold, silver rates in India dips after US Fed meet, hawkish 2027 dot print",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/commodities/gold-silver-prices-today-10-dec-2026-mcx-gold-silver-rates-in-india-dips-after-us-fed-meet-hawkish-2027-dot-print-11796872873441.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "MCX",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "impact": 40,
+   "confidence": 60,
+   "category": "macro",
+   "action": "Watch for MCX price reaction if gold and silver futures volumes shift",
+   "reason": [
+    "Gold and silver futures prices fell after the Fed signaled a possible rate hike next year",
+    "MCX earnings are linked to trading volumes in these metals"
+   ],
+   "risks": [
+    "Fed may change its stance, easing rate concerns",
+    "Commodity price volatility could reverse quickly"
+   ],
+   "plain": "Gold and silver prices fell after the Fed signaled a possible rate hike next year.",
+   "why": "Lower metal prices could reduce trading activity on the exchange, potentially pressuring its share price.",
+   "check": "Check MCX's next‑day trading volume and price movement.",
+   "original": "Gold, silver rates today, 10 December 2026: The US Fed's 2027 dot print signals 50 bps rate hike next year, which is negative for gold and silver prices, say experts",
+   "latency": 259.4,
+   "lane": "fast",
+   "quotes": {
+    "MCX": {
+     "px": 4154.0,
+     "prev": 4146.9,
+     "move": 0.17,
+     "at": "2026-12-10T09:35:23+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "92ddb8992e06e63c",
    "time": "2026-12-10T09:22:29+05:30",
@@ -2300,33 +2347,6 @@
    "check": "",
    "original": "Gretex Industries Limited has informed the Exchange about the investment in it's subsidiary Arpan Tie Up Pvt Limited through Right Issue. |SUBJECT: General Updates",
    "latency": 68.9,
-   "lane": "fast"
-  },
-  {
-   "id": "a2d408ec3ee71b12",
-   "time": "2026-12-09T18:59:37+05:30",
-   "headline": "Astron Paper & Board Mill Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/ASTRON_09122026185911_Non-Compliance.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Reply/Clarification to Notice regarding non-compliance/delayed compliance with Regulation 33 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and non-submission of Reconciliation of Share Capital Audit Report |SUBJECT: Corporate Insolvency Resolution Process",
-   "latency": 33.7,
    "lane": "fast"
   }
  ]
