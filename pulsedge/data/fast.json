@@ -1,7 +1,41 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-10T11:24:51+05:30",
+ "updated": "2026-12-10T11:25:23+05:30",
  "items": [
+  {
+   "id": "b830b98b5522f965",
+   "time": "2026-12-10T11:23:32+05:30",
+   "headline": "SpiceJet shares suspended from trading on BSE over penal reasons",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/spicejet-shares-suspended-from-trading-on-bse-over-penal-reasons-11796881530923.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "BSE",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "impact": 20,
+   "confidence": 80,
+   "category": "Regulatory",
+   "action": "",
+   "reason": [
+    "SpiceJet suspension handled as routine exchange compliance enforcement."
+   ],
+   "risks": [],
+   "plain": "SpiceJet shares were suspended from trading on the exchange due to delayed financial results.",
+   "why": "This is a routine regulatory action by the exchange to protect investors when a company fails to follow reporting rules.",
+   "check": "",
+   "original": "SpiceJet published its March-quarter results on Sunday, several months after the deadline. However, its auditors said they could not express an opinion on the financial statements. The airline also disclosed the resignation of its external auditor on Monday.",
+   "latency": 111.3,
+   "lane": "fast"
+  },
   {
    "id": "e902f53908524e21",
    "time": "2026-12-10T11:23:15+05:30",
@@ -2601,52 +2635,6 @@
    "original": "The Indian rupee is anticipated to open with modest gains as it benefits from lower US Treasury yields. Following the recent Federal Reserve interest rate increase, the dollar saw initial strength but has since stabilized. Notable foreign inflows and increased dollar selling by exporters are likely ",
    "latency": 1198.1,
    "lane": "fast"
-  },
-  {
-   "id": "1f9f340267ee5b06",
-   "time": "2026-12-10T07:51:23+05:30",
-   "headline": "Nifty remains rangebound; Nykaa, MOFSL among 3 stocks ideas by Ajit Mishra",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/nifty-remains-rangebound-nykaa-mofsl-among-3-stocks-ideas-by-ajit-mishra-126121000028_1.html",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "NYKAA",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "E‑commerce"
-   ],
-   "impact": 30,
-   "confidence": 50,
-   "category": "news",
-   "action": "Watch Nykaa for any catalyst that could move it higher.",
-   "reason": [
-    "Analyst highlighted it as a potential pick",
-    "No concrete event yet"
-   ],
-   "risks": [
-    "Stock may stay flat if broader market stays range‑bound",
-    "Analyst sentiment can change quickly"
-   ],
-   "plain": "Analyst Ajit Mishra highlighted Nykaa as a potential pick in a range‑bound market.",
-   "why": "Analyst mentions may spark interest but no firm catalyst yet.",
-   "check": "See if Nykaa releases any earnings or news soon.",
-   "original": "Ajit Mishra of Religare Broking says the near-term Nifty structure remains range-bound, with a sustained breakout above 26,000 required to signal a fresh upward move.",
-   "lane": "fast",
-   "quotes": {
-    "NYKAA": {
-     "px": 379.1,
-     "prev": 381.4,
-     "move": -0.6,
-     "at": "2026-12-10T10:10:03+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
