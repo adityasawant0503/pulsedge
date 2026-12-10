@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PulsEdge Money Moves: last time America did this</title>
+<!-- Eight 1080x1350 Instagram carousel slides, told as a story in the PulsEdge look. Brand voice: descriptive explainer, no personal views, no buy/sell calls, no forecasts of our own. Smallest text 20px. Figures as of 10 Dec 2026: Fed statement, NSE close, NSDL FPI data via press. -->
+<style>
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:PlexMono;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:PlexMono;src:url(fonts/ibm-plex-mono-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Rupee;src:local("Inter Bold"),local("Inter-Bold"),local("Inter");unicode-range:U+20B9}
+@page{size:1080px 1350px;margin:0}
+:root{--bg:#09080e;--ink:#f6f5fb;--mute:#b9b5c8;--dim:#8c889b;--acc:#a58bff;--deep:#6c43f0;--green:#2ee6a0;--red:#ff4d5e;--amber:#ffc24d;--line:rgba(255,255,255,.12)}
+html,body{margin:0;background:var(--bg)}
+*{box-sizing:border-box}
+.s{width:1080px;height:1350px;padding:62px 80px 54px;background:var(--bg);color:var(--ink);font-family:Rupee,Plex,sans-serif;display:flex;flex-direction:column;position:relative;overflow:hidden;break-after:page;-webkit-font-smoothing:antialiased}
+.s>*{position:relative;z-index:1}
+.s>.bgl{position:absolute;inset:0;z-index:0}
+.grid{position:absolute;inset:0;z-index:0;opacity:.22;background:linear-gradient(#ffffff10 1px,transparent 1px) 0 0/90px 90px,linear-gradient(90deg,#ffffff10 1px,transparent 1px) 0 0/90px 90px;-webkit-mask-image:radial-gradient(80% 60% at 50% 45%,#000 30%,transparent 85%)}
+.top{display:flex;justify-content:space-between;align-items:center;font:600 22px/1 PlexMono,monospace;letter-spacing:.18em}
+.top .b{display:flex;align-items:center;gap:14px}
+.top .b i{width:16px;height:16px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 6px #a58bff33,0 0 22px var(--acc)}
+.top .b span{color:var(--mute);letter-spacing:.14em}
+.top .pg{color:var(--dim);letter-spacing:.08em}
+.tag{align-self:flex-start;margin-top:40px;display:inline-flex;align-items:center;gap:12px;font:600 22px/1 PlexMono,monospace;letter-spacing:.12em;padding:12px 18px;border-radius:10px}
+.tag.g{background:var(--green);color:#03140d}.tag.r{background:var(--red);color:#2a0007}.tag.a{background:var(--amber);color:#2a1d00}.tag.p{background:var(--acc);color:#150c33}
+.h{margin:22px 0 0;font-weight:700;font-size:68px;line-height:1.04;letter-spacing:-.025em}
+.sub{margin:16px 0 0;font-size:30px;line-height:1.4;color:var(--mute);font-weight:500}
+.mid{flex:1 1 auto;display:flex;flex-direction:column;justify-content:center;padding:26px 0 18px}
+.card{background:rgba(255,255,255,.04);border:1.5px solid var(--line);border-radius:20px}
+.mono{font-family:Rupee,PlexMono,monospace}
+.lbl{font:600 20px/1.2 PlexMono,monospace;letter-spacing:.14em;color:var(--dim)}
+.big{font-weight:700;letter-spacing:-.035em;line-height:.95}
+.src{font-size:20px;line-height:1.42;color:var(--dim);margin:14px 0 18px}
+.foot{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-size:20px;color:var(--dim)}
+.foot b{color:var(--ink);font-weight:600}
+.g{color:var(--green)}.tag.r{background:var(--red);color:#2a0007}.r{color:var(--red)}.a{color:var(--amber)}.p{color:var(--acc)}
+.chip{display:inline-block;font:600 20px/1 PlexMono,monospace;letter-spacing:.04em;padding:8px 12px;border-radius:8px;white-space:nowrap}
+.chip.r{background:rgba(255,77,94,.14);color:#ff8a95;border:1px solid rgba(255,77,94,.45)}
+.chip.n{background:rgba(165,139,255,.14);color:#c9b8ff;border:1px solid rgba(165,139,255,.45)}
+.tv{display:grid;grid-template-columns:248px 156px 226px 1fr;align-items:center}
+.tv>div{padding:20px 0;border-bottom:1px solid var(--line)}
+.row3>div{display:grid;grid-template-columns:230px 1fr;align-items:center;gap:20px;padding:26px 30px}
+.step{display:flex;align-items:center;gap:24px}
+.step .n{width:52px;height:52px;flex:0 0 auto;border-radius:26px;border:2px solid var(--acc);display:flex;align-items:center;justify-content:center;font:600 20px/1 PlexMono,monospace;color:var(--acc);background:var(--bg)}
+.dl{display:grid;grid-template-columns:200px 1fr;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.dl .d{font:600 22px/1.2 PlexMono,monospace;letter-spacing:.06em;color:var(--green)}
+.dl .e{font-size:28px;font-weight:600}
+</style>
+</head>
+<body>
+<style>
+.mbar{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:end;height:520px;border-bottom:2px solid rgba(255,255,255,.35);position:relative}
+.mbar .col{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;position:relative}
+.mbar .v{font:700 34px/1 PlexMono,monospace;margin-bottom:12px}
+.mbar .b{width:150px;border-radius:12px 12px 0 0}
+.mlab{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:14px;text-align:center}
+.mlab div{font:600 26px/1.25 PlexMono,monospace;color:var(--mute)}
+.mlab div b{display:block;color:var(--amber);font-size:22px;margin-top:6px;letter-spacing:.06em}
+.why{display:flex;flex-direction:column;gap:18px}
+.why .card{display:grid;grid-template-columns:90px 1fr;gap:22px;align-items:center;padding:26px 28px}
+.why .ic{width:90px;height:90px;border-radius:22px;display:flex;align-items:center;justify-content:center;font:600 34px/1 PlexMono,monospace;border:2px solid var(--green);color:var(--green);background:rgba(46,230,160,.08)}
+.why .t{font-size:31px;font-weight:700;line-height:1.25}
+.why .t span{display:block;margin-top:8px;font-size:25px;font-weight:500;color:var(--mute);line-height:1.38}
+.gap{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:end;height:460px}
+.gap .col{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.gap .b{width:300px;border-radius:16px 16px 0 0;display:flex;align-items:flex-start;justify-content:center;padding-top:22px;font:700 56px/1 Plex,sans-serif}
+.gap .l{margin-top:16px;font:600 26px/1.3 PlexMono,monospace;color:var(--mute);text-align:center}
+</style>
+
+<!-- 1 · HOOK -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(55% 35% at 50% 40%,#ff4d5e40,transparent 70%),radial-gradient(60% 40% at 85% 5%,#6c43f04d,transparent 70%),linear-gradient(170deg,#140a0d 0%,#09080e 60%)"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· MONEY MOVES</span></div><div class="pg">01/08</div></div>
+  <div class="mid">
+    <div class="tag a" style="margin-top:0">⏪ THE LAST TIME AMERICA DID THIS</div>
+    <div class="big r" style="margin-top:30px;font-size:200px;text-shadow:0 0 80px rgba(255,77,94,.4)">₹1.2 L Cr</div>
+    <h1 class="h" style="font-size:72px;margin-top:22px">of foreign money walked out of Indian shares.</h1>
+    <p class="sub" style="font-size:36px;margin-top:24px">Last night, America raised rates again. <b style="color:var(--ink)">Is it about to happen twice?</b></p>
+    <div style="align-self:flex-start;margin-top:40px;display:inline-flex;align-items:center;gap:16px;background:var(--ink);color:var(--bg);font-weight:700;font-size:36px;border-radius:999px;padding:24px 40px;box-shadow:0 20px 60px -10px #ff4d5e66">Swipe <span style="font-size:34px">→</span></div>
+  </div>
+  <p class="src">FPI net selling of Indian equities in calendar 2022, NSDL via press (Business Standard, Free Press Journal).</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 2 · LAST NIGHT -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(60% 40% at 80% 20%,#ff4d5e33,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· MONEY MOVES</span></div><div class="pg">02/08</div></div>
+  <div class="tag r">LAST NIGHT, 12:30 AM</div>
+  <h2 class="h">The US raised rates again. India felt it by lunch.</h2>
+  <div class="mid">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+      <div class="card" style="padding:28px 28px"><div class="lbl">US FED RATE</div><div class="big r" style="font-size:72px;margin-top:14px">4.00–4.25%</div><div style="margin-top:12px;font-size:25px;color:var(--mute);line-height:1.38">+0.25%, vote 12–0. More hikes signalled for 2027</div></div>
+      <div class="card" style="padding:28px 28px;border-color:rgba(255,77,94,.5)"><div class="lbl" style="color:#ff8a95">NIFTY 50 · 10 DEC</div><div class="big r" style="font-size:72px;margin-top:14px">−0.94%</div><div style="margin-top:12px;font-size:25px;color:var(--mute);line-height:1.38">Every sector closed red. A 4-day winning run ended</div></div>
+    </div>
+    <div class="card" style="margin-top:22px;padding:28px 30px;border-color:rgba(255,194,77,.5);background:rgba(255,194,77,.07)"><div style="font-size:33px;font-weight:700;line-height:1.3">The real question isn't today's fall. It's what <span class="a">foreign investors</span> do next.</div></div>
+  </div>
+  <p class="src">Sources: US Federal Reserve statement (9 Dec, Washington); NSE close via Business Standard and Deccan Herald, 10 Dec 2026.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 3 · FLASHBACK 2022 -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(60% 40% at 30% 30%,#6c43f04d,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· MONEY MOVES</span></div><div class="pg">03/08</div></div>
+  <div class="tag p">FLASHBACK · 2022</div>
+  <h2 class="h">The year safe money got interesting again.</h2>
+  <div class="mid">
+    <div class="card" style="padding:30px 30px">
+      <div class="lbl">US FED RATE IN 2022</div>
+      <div style="display:flex;align-items:baseline;gap:22px;margin-top:16px"><div class="big" style="font-size:84px;color:var(--mute)">~0%</div><div style="font-size:56px;color:var(--amber)">→</div><div class="big r" style="font-size:84px">4.25–4.50%</div></div>
+      <div style="margin-top:12px;font-size:26px;color:var(--mute)">In one year</div>
+    </div>
+    <div class="card" style="margin-top:18px;padding:30px 30px;border-color:rgba(255,77,94,.5);background:rgba(255,77,94,.07)">
+      <div class="lbl" style="color:#ff8a95">FOREIGN INVESTORS IN INDIAN SHARES, 2022</div>
+      <div class="big r" style="font-size:96px;margin-top:16px">−₹1.2 lakh Cr</div>
+      <div style="margin-top:12px;font-size:26px;color:var(--mute)">The biggest yearly exit on record</div>
+    </div>
+    <div style="margin-top:28px;font-size:31px;font-weight:700;line-height:1.32">When a US bond pays you well for zero risk, a foreign fund asks: <span class="a">why take India's risk?</span></div>
+  </div>
+  <p class="src">Sources: US Federal Reserve (2022 decisions); FPI 2022 outflow per NSDL via press (~₹1.21–1.22 lakh Cr; figures vary by cut-off).</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 4 · 2026: SAME START, THEN A FLIP -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(60% 40% at 80% 20%,#2ee6a033,transparent 70%),radial-gradient(60% 40% at 20% 70%,#ff4d5e26,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· MONEY MOVES</span></div><div class="pg">04/08</div></div>
+  <div class="tag a">PLOT TWIST · 2026</div>
+  <h2 class="h">It started the same way. Then November flipped.</h2>
+  <div class="mid">
+    <div class="lbl">FOREIGN INVESTORS IN INDIAN SHARES · ₹ CRORE</div>
+    <!-- scale: 1,56,489 = 440px; 35,861 = 101px -->
+    <div class="mbar" style="margin-top:20px">
+      <div class="col"><div class="v r">−35,861</div><div class="b" style="height:101px;background:#ff4d5e"></div></div>
+      <div class="col"><div class="v r">−34,843</div><div class="b" style="height:98px;background:#ff4d5e"></div></div>
+      <div class="col"><div class="v g">+1,56,489</div><div class="b" style="height:440px;background:linear-gradient(180deg,#2ee6a0,#1fbf85);box-shadow:0 0 40px #2ee6a044"></div></div>
+    </div>
+    <div class="mlab"><div>SEP<b>US HIKE</b></div><div>OCT</div><div>NOV<b>RECORD</b></div></div>
+  </div>
+  <p class="src">Sources: NSDL FPI data via press (Free Press Journal, The Week, NationPress). Bars show size of flow; red bars are outflows.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 5 · WHAT FLIPPED IT -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(60% 40% at 85% 15%,#2ee6a02e,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· MONEY MOVES</span></div><div class="pg">05/08</div></div>
+  <div class="tag g">WHAT FLIPPED IT</div>
+  <h2 class="h">Three things 2022 didn't have.</h2>
+  <div class="mid">
+    <div class="why">
+      <div class="card"><div class="ic">01</div><div class="t">The US AI sell-off<span>When AI stocks tumbled in November, global funds went looking for a market that isn't an AI bet. India fit.</span></div></div>
+      <div class="card"><div class="ic">02</div><div class="t">India's own rate hikes<span>The RBI raised rates 0.75% in two meetings, to 6.00%, so Indian rates kept pace.</span></div></div>
+      <div class="card"><div class="ic">03</div><div class="t">Growth<span>India's economy grew 7.9% in July–September.</span></div></div>
+    </div>
+  </div>
+  <p class="src">Sources: analysts quoted by Hans India, Free Press Journal and IANS (AI sell-off); RBI (7 Oct, 4 Dec 2026); NSO (30 Nov 2026).</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 6 · THE GAP -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(60% 40% at 50% 40%,#6c43f04d,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· MONEY MOVES</span></div><div class="pg">06/08</div></div>
+  <div class="tag p">THE NUMBER TO WATCH</div>
+  <h2 class="h">India still pays about 2 points more.</h2>
+  <div class="mid">
+    <!-- 6.00% = 400px; 4.125% = 275px -->
+    <div class="gap">
+      <div class="col"><div class="b" style="height:400px;background:linear-gradient(180deg,#2ee6a0,#1a9e70);color:#03140d">6.00%</div><div class="l">INDIA · RBI REPO</div></div>
+      <div class="col"><div class="b" style="height:275px;background:linear-gradient(180deg,#ff6b78,#c23545);color:#2a0007;font-size:44px">4.00–4.25%</div><div class="l">US · FED RATE</div></div>
+    </div>
+    <div class="card" style="margin-top:34px;padding:26px 30px;border-color:rgba(165,139,255,.5);background:rgba(108,67,240,.12)"><div style="font-size:31px;font-weight:700;line-height:1.3">That gap is part of why foreign money stays. The Fed has signalled more hikes for 2027. If the gap shrinks, the pull home gets stronger.</div></div>
+  </div>
+  <p class="src">Policy rates as of 10 Dec 2026 (RBI, US Federal Reserve). A simplified comparison; investors also weigh bond yields, the rupee and growth.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 7 · SIGNPOSTS -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(60% 40% at 85% 10%,#ffc24d22,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· MONEY MOVES</span></div><div class="pg">07/08</div></div>
+  <div class="tag g">SAVE THIS</div>
+  <h2 class="h">How you'll know if they're leaving.</h2>
+  <div class="mid">
+    <div style="border-top:1px solid rgba(255,255,255,.3)">
+      <div class="dl" style="grid-template-columns:220px 1fr"><div class="d">EVERY EVENING</div><div class="e">Daily FII buy/sell numbers</div></div>
+      <div class="dl" style="grid-template-columns:220px 1fr"><div class="d">MON 14 DEC</div><div class="e">India's November inflation</div></div>
+      <div class="dl" style="grid-template-columns:220px 1fr"><div class="d">MID-DEC</div><div class="e">NSDL's sector data for 1–15 Dec</div></div>
+      <div class="dl" style="grid-template-columns:220px 1fr"><div class="d">ANY DAY</div><div class="e">A comeback in US AI stocks</div></div>
+      <div class="dl" style="grid-template-columns:220px 1fr"><div class="d">28 JAN · 5 FEB</div><div class="e">Next Fed and RBI decisions</div></div>
+    </div>
+    <div style="margin-top:30px;font-size:27px;color:var(--mute);line-height:1.4">One red day isn't an exit. A string of big selling days, and a weaker rupee, would be.</div>
+  </div>
+  <p class="src">Dates: NSE, MoSPI, NSDL, US Federal Reserve and RBI calendars. A checklist, not a prediction.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 8 · CLIFFHANGER -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(70% 50% at 50% 40%,#6c43f055,transparent 70%),#09080e"></div><div class="grid"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· MONEY MOVES</span></div><div class="pg">08/08</div></div>
+  <div class="mid" style="align-items:flex-start">
+    <div class="tag a" style="margin-top:0">TO BE CONTINUED</div>
+    <h2 class="h" style="font-size:76px;margin-top:26px">2022 or 2026: which story will December tell?</h2>
+    <p class="sub" style="font-size:34px;margin-top:22px">We'll track the foreign money every fortnight, with the receipts.</p>
+    <div style="margin-top:44px;display:inline-flex;align-items:center;gap:14px;background:var(--ink);color:var(--bg);font-weight:700;font-size:34px;border-radius:999px;padding:24px 40px">Follow @pulsedge.in</div>
+    <div style="margin-top:22px;font-size:27px;color:var(--mute)">Send this to the friend who checks the Nifty every hour.</div>
+  </div>
+  <p class="src">For information and education only. Not investment advice or a recommendation to buy or sell any security. FPI figures are NSDL data as reported by the press; 2022 totals vary slightly by source. Investments in securities markets are subject to market risks.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+</body></html>
