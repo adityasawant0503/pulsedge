@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-10T14:44:45+05:30",
+ "updated": "2026-12-10T14:45:12+05:30",
  "items": [
   {
    "id": "82c6dc772727151c",
@@ -506,6 +506,58 @@
    "original": "Investment bankers expect momentum to carry into 2027 on the back of a deep pipeline, strong H2 recovery and broadening investor demand.",
    "latency": 109.2,
    "lane": "fast"
+  },
+  {
+   "id": "7a48cb837791ed8b",
+   "time": "2026-12-10T14:20:07+05:30",
+   "headline": "Kitex, Gokaldas Exports, Trident among textile stocks that gained up to 33% in one month. Do you own any?",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/kitex-gokaldas-exports-trident-among-textile-stocks-that-gained-up-to-33-in-one-month-do-you-own-any/slideshow/136617159.cms",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "TRIDENT",
+     "direction": "up"
+    },
+    {
+     "symbol": "WELSPUNLIV",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Textile stocks have rallied up to 33% in a month, with Kitex Garments, Gokaldas Exports, Trident, Welspun Living and Indo Count Industries among the biggest gainers. The rally comes amid labour unrest in Bangladesh, order shifts to India and expectations of a five-year extension of the RoSCTL export",
+   "latency": 1505.4,
+   "lane": "fast",
+   "quotes": {
+    "TRIDENT": {
+     "px": 27.9,
+     "prev": 25.26,
+     "move": 10.45,
+     "at": "2026-12-10T14:45:12+05:30",
+     "delay": 900
+    },
+    "WELSPUNLIV": {
+     "px": 290.8,
+     "prev": 291.9,
+     "move": -0.38,
+     "at": "2026-12-10T14:45:12+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "831d26562329b6bd",
@@ -2591,35 +2643,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "d1322c143fcf6829",
-   "time": "2026-12-10T12:19:12+05:30",
-   "headline": "Blue Star Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/content/debt/WDM/BLUESTARCO_10122026121901_3RecorddateDec-26.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Consumer Durables"
-   ],
-   "impact": 10,
-   "confidence": 90,
-   "category": "Corporate Action",
-   "action": "",
-   "reason": [
-    "Routine corporate action announcement regarding record date."
-   ],
-   "risks": [],
-   "plain": "The company has updated the record date for a corporate action.",
-   "why": "Record dates are routine administrative updates for existing shareholders and do not change the underlying business value.",
-   "check": "",
-   "original": "Record Date Updates |SUBJECT: Record Date Updates",
-   "latency": 105.4,
-   "lane": "fast"
   }
  ]
 }
