@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-10T11:47:22+05:30",
+ "updated": "2026-12-10T11:48:22+05:30",
  "items": [
   {
    "id": "661e00c7697cfab2",
@@ -76,6 +76,33 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "df9eb510ec13b7af",
+   "time": "2026-12-10T11:45:31+05:30",
+   "headline": "PC Jeweller shares: Up 75% in 6 months; stock dips as hawkish US Fed puts pressure on gold, silver rates — buy or sell?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/pc-jeweller-shares-up-75-in-6-months-stock-dips-as-hawkish-us-fed-puts-pressure-on-gold-silver-rates-buy-or-sell-11796878603184.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "No listed-stock impact",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "No listed company is clearly affected.",
+   "check": "",
+   "original": "PC Jeweller share price today opened flat at ₹15.50 per share on the NSE and touched an intraday low of ₹15 per share, logging 3% dip against the previous close of ₹15.49",
+   "latency": 171.4,
+   "lane": "fast"
   },
   {
    "id": "42bf379ef4cf2a5f",
@@ -2585,53 +2612,6 @@
    "original": "The Exchange has sought clarification from Dhruv Consultancy Services Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The respo",
    "latency": 62.9,
    "lane": "fast"
-  },
-  {
-   "id": "2a4188ca95a74c9e",
-   "time": "2026-12-10T09:54:05+05:30",
-   "headline": "Rupee rises 12 paise to 92.46 against US dollar in early trade",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-12-paise-to-92-46-against-us-dollar-in-early-trade/articleshow/136610686.cms",
-   "section": "macro",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "OIL",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Energy"
-   ],
-   "impact": 30,
-   "confidence": 55,
-   "category": "macro",
-   "action": "Watch OIL price reaction to the rupee strengthening and lower crude oil prices.",
-   "reason": [
-    "Rupee strength and falling crude may pressure earnings of integrated oil producers.",
-    "Market may already price in the move; confirmation needed."
-   ],
-   "risks": [
-    "Unexpected rebound in global oil demand could lift prices again.",
-    "Currency volatility could reverse the rupee gain."
-   ],
-   "plain": "The rupee rose slightly as crude oil prices fell, affecting the broader market.",
-   "why": "A stronger rupee and cheaper oil can hurt earnings of oil producers like OIL, so investors should stay alert.",
-   "check": "Check OIL's next earnings guidance and crude price trends.",
-   "original": "In early trading on Thursday, the rupee gained 12 paise, bringing it to 92.46 per US dollar as lower crude oil prices and diminished demand for the dollar influenced its value. The US Federal Reserve's recent decision to hike key interest rates by 25 basis points has set the tone for the markets.",
-   "latency": 768.6,
-   "lane": "fast",
-   "quotes": {
-    "OIL": {
-     "px": 429.05,
-     "prev": 436.0,
-     "move": -1.59,
-     "at": "2026-12-10T10:06:53+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
