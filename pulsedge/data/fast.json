@@ -1,7 +1,79 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-10T14:03:24+05:30",
+ "updated": "2026-12-10T14:03:44+05:30",
  "items": [
+  {
+   "id": "7b79370405981623",
+   "time": "2026-12-10T14:03:05+05:30",
+   "headline": "Geekay Wires Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/GEEKAYWIRE_10122026140251_Form_C.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 50,
+   "category": "Corporate Disclosure",
+   "action": "",
+   "reason": [
+    "Vague disclosure with no clear listed company impact."
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "",
+   "check": "",
+   "original": "Geekay Wires Limited has informed regarding Disclosure of material issue |SUBJECT: Disclosure of material issue",
+   "latency": 39.6,
+   "lane": "fast"
+  },
+  {
+   "id": "c92e7f208cc0525f",
+   "time": "2026-12-10T14:03:05+05:30",
+   "headline": "Asian Paints Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_10122026140244_ESG_Rating_CFC_Finlease_Signed.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "ASIANPAINT",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Paints"
+   ],
+   "impact": 30,
+   "confidence": 60,
+   "category": "ESG Update",
+   "action": "Watch for stock reaction to the new ESG rating.",
+   "reason": [
+    "Company received a new ESG rating which may interest sustainable funds."
+   ],
+   "risks": [
+    "Rating agency is relatively small and may not move institutional sentiment."
+   ],
+   "plain": "The paint maker received a new environmental and social governance rating from a rating agency.",
+   "why": "Good environmental scores can attract more long-term institutional investors who focus on sustainability.",
+   "check": "Look for any official statements on how the company plans to improve its score further.",
+   "original": "Find enclosed the communication pertaining to the ESG rating received by the Company from CFC Finlease Private Limited. |SUBJECT: General Updates",
+   "latency": 39.6,
+   "lane": "fast",
+   "quotes": {
+    "ASIANPAINT": {
+     "px": 2559.9,
+     "prev": 2575.8,
+     "move": -0.62,
+     "at": "2026-12-10T14:03:45+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "cc662ebde86c0697",
    "time": "2026-12-10T14:01:33+05:30",
@@ -2581,81 +2653,6 @@
    "original": "Axis Trustee Services Limited has informed the exchange for GMR Pochanpalli Expressways Limited regarding NOC for refund of REF of ISIN INE808H07010 for the FY 2026-2027 |SUBJECT: NOC for refund of REF",
    "latency": 41.4,
    "lane": "fast"
-  },
-  {
-   "id": "661e00c7697cfab2",
-   "time": "2026-12-10T11:45:32+05:30",
-   "headline": "CARYSIL LIMITED",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/ACRYSIL_10122026114521_Intimatiom101226sd.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "CARYSIL LIMITED has informed the Exchange about General Updates |SUBJECT: General Updates",
-   "latency": 110.9,
-   "lane": "fast"
-  },
-  {
-   "id": "eb6b3b8adfff0ca7",
-   "time": "2026-12-10T11:45:32+05:30",
-   "headline": "MARINE ELECTRICALS (INDIA) LIMITED: CO. AWARDED ORDERS TOTALING ₹25.93 CRORES EXCLUDING TAXES; INCLUDES ORDERS FROM ADANICONNEX, DIGITAL EDGE DC, AND COCHIN SHIPYARD FOR POWER DISTRIBUTION SYSTEMS AND MODIFICATION OF MSB",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/11067",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "COCHINSHIP",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Capital Goods",
-    "Defense"
-   ],
-   "impact": 65,
-   "confidence": 75,
-   "category": "Order Win",
-   "action": "Watch for follow-through in order execution updates.",
-   "reason": [
-    "Secured significant orders worth over 25 crores for power distribution systems.",
-    "Includes prestigious clients like Cochin Shipyard and data center operators."
-   ],
-   "risks": [
-    "Order size is relatively small compared to the overall revenue base of major partners.",
-    "Execution delays could defer revenue recognition."
-   ],
-   "plain": "A marine electrical solutions provider won multiple orders worth over twenty-five crore rupees from major industry players.",
-   "why": "New orders boost confidence in future revenue growth and show strong demand for the company's electrical systems.",
-   "check": "Look for updates on how quickly these orders are fulfilled and reflected in quarterly earnings.",
-   "original": "MARINE ELECTRICALS (INDIA) LIMITED: CO. AWARDED ORDERS TOTALING ₹25.93 CRORES EXCLUDING TAXES; INCLUDES ORDERS FROM ADANICONNEX, DIGITAL EDGE DC, AND COCHIN SHIPYARD FOR POWER DISTRIBUTION SYSTEMS AND MODIFICATION OF MSB",
-   "latency": 81.1,
-   "lane": "fast",
-   "quotes": {
-    "COCHINSHIP": {
-     "px": 1138.5,
-     "prev": 1148.9,
-     "move": -0.91,
-     "at": "2026-12-10T11:46:53+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
