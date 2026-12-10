@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-10T14:15+05:30",
+ "updated": "2026-12-10T14:30+05:30",
  "nifty50": {
   "updated": "2026-12-08",
   "symbols": [
@@ -283,22 +283,6 @@
    "updated": "2026-12-10T12:15+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "ADANIPOWER": {
-   "summary": "Adani Power's stock is trading weak amid broader pressure on Adani group shares. A prominent institutional investor recently sold a significant stake worth over ten thousand crore rupees.",
-   "why": "Heavy selling by a major backer can put downward pressure on the stock price, affecting shareholder value.",
-   "upside": "Value buying can emerge if buyers absorb the offloaded supply smoothly.",
-   "downside": "Heavy selling by a major backer can continue to put downward pressure on the stock.",
-   "watch": [
-    "Whether buyers absorb the offloaded supply",
-    "Overall trends in Adani group stocks",
-    "Broader market caution affecting listed companies"
-   ],
-   "about": "",
-   "basis": "2f5beaf1a413",
-   "items": 2,
-   "updated": "2026-12-10T13:15+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "DIXON": {
    "summary": "A market report flagged a possible breakout for Dixon Technologies as consumer appliance makers near a key chart level, while a financial advisor warned of slowing phone sales and a delayed partnership that could hurt earnings.",
    "why": "Shareholders should watch for a breakout that might attract institutional buying, but also for earnings pressure from weaker phone sales and partnership delays.",
@@ -331,21 +315,37 @@
    "updated": "2026-12-10T12:00+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "OIL": {
-   "summary": "Oil India shares are under pressure as global oil prices fell and the rupee strengthened against the dollar. The sector index dipped 0.3% in the last session.",
-   "why": "A weaker oil price and a stronger rupee can reduce the company’s earnings, affecting shareholders’ returns.",
-   "upside": "",
-   "downside": "Lower oil prices could squeeze the company’s profits and share price.",
+  "ADANIPOWER": {
+   "summary": "Adani Power's shares are under pressure after a major institutional investor sold a stake worth over ten thousand crore rupees. The broader energy index has also slipped modestly.",
+   "why": "Large sell‑offs can affect the stock’s price, which matters to current shareholders.",
+   "upside": "If other investors step in and absorb the shares, the stock could see value buying support.",
+   "downside": "The heavy selling could keep the share price under downward pressure.",
    "watch": [
-    "Global oil price movements",
-    "Rupee strength against the dollar",
-    "US crude inventory levels"
+    "Continued activity by the institutional seller",
+    "Sector index performance",
+    "Any signs of new buying interest"
    ],
-   "about": "",
-   "basis": "32db942b93aa",
-   "items": 12,
-   "updated": "2026-12-10T14:15+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "Adani Power Ltd. generates electricity in India.",
+   "basis": "896f06f67cdc",
+   "items": 1,
+   "updated": "2026-12-10T14:30+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "OIL": {
+   "summary": "Oil India’s shares are under pressure as global oil prices have slipped and the rupee has strengthened, both of which can reduce earnings. Market watchers note that the sector index fell slightly in the last session.",
+   "why": "Lower crude prices and a stronger rupee can cut the company’s profit margins, which matters to shareholders.",
+   "upside": "If global oil demand picks up and prices rebound, earnings could improve.",
+   "downside": "Continued low oil prices and a strong rupee could keep earnings under pressure.",
+   "watch": [
+    "Crude oil price trends",
+    "Rupee movement against the dollar",
+    "US crude inventories and futures"
+   ],
+   "about": "Oil India Ltd. explores and produces oil and natural gas in India.",
+   "basis": "5ae31e1fd37d",
+   "items": 11,
+   "updated": "2026-12-10T14:30+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "BEL": {
    "summary": "Bharat Electronics Limited has signed an agreement with Rail Vikas Nigam Limited to work together on long-term projects. The partnership will focus on railways, metro rail electronics, power electronics, and AI-based projects.",
@@ -1032,6 +1032,22 @@
    "updated": "2026-12-10T09:00+05:30",
    "model": "qwen/qwen3.8-27b"
   },
+  "SIGNATURE": {
+   "summary": "Signatureglobal (India) Ltd. won a bid to buy about 190 acres of land in West Delhi for ₹1,284 crores. The company plans to use this land for mid-income housing, targeting an estimated gross development value of ₹20,000 to ₹22,000 crores.",
+   "why": "This massive land purchase opens the door for future projects that could significantly impact the company's sales and profits. However, large land deals also come with major financial commitments.",
+   "upside": "The new land could create 13 to 14 million square feet of saleable area for mid-income housing.",
+   "downside": "Acquiring large plots of land involves very high upfront costs.",
+   "watch": [
+    "Finalization of the land purchase",
+    "Updates on project timelines for the West Delhi land",
+    "Movement in the realty sector"
+   ],
+   "about": "Signatureglobal (India) Ltd. is a real estate company operating in the realty sector.",
+   "basis": "4dbe33090f67",
+   "items": 4,
+   "updated": "2026-12-10T14:30+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "RVNL": {
    "summary": "Rail Vikas Nigam Ltd. has signed a memorandum of understanding (an agreement to cooperate) with Bharat Electronics Limited. The two companies plan to work together on long-term projects focused on railways, metro rail electronics, power electronics, and artificial intelligence.",
    "why": "This partnership could lead to new business opportunities for the company. However, these agreements are not binding contracts and may not bring in immediate revenue.",
@@ -1049,20 +1065,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "BANKINDIA": {
-   "summary": "Bank of India shares have climbed to 52‑week highs, rallying about 25% over the past month. At the same time, Indian government bond yields have steadied as investors await a new 10‑year auction, which can affect the bank's financing costs.",
-   "why": "Share price moves directly impact the value of shareholders' holdings, and changes in bond yields can influence the bank's profit margins.",
-   "upside": "If bond yields remain stable, the bank may keep financing costs low, supporting its margins.",
-   "downside": "A sudden spike in bond yields could increase financing costs and pressure the bank's margins.",
+   "summary": "Bank of India recently reached a 52-week high after a strong monthly rally. Meanwhile, broader bond market shifts are drawing attention because they can impact bank financing costs.",
+   "why": "This matters because big price gains can attract strong interest, but they also bring the risk of sudden profit booking by investors.",
+   "upside": "PulsEdge noted that strong market interest has helped push the stock to new yearly highs.",
+   "downside": "PulsEdge noted that stocks hitting 52-week highs can face sudden profit booking, and rising bond yields might hurt bank margins.",
    "watch": [
-    "Movement in Indian government bond yields, especially the upcoming 10‑year auction",
-    "Any profit‑booking activity as the stock sits at its 52‑week high",
-    "Performance of the Financials sector index"
+    "Bond market moves and 10-year auctions",
+    "General updates from the exchange",
+    "Whether the stock holds its recent gains"
    ],
-   "about": "Bank of India is a commercial bank that provides banking and financial services across India.",
-   "basis": "195df118bd4c",
-   "items": 4,
-   "updated": "2026-12-10T11:00+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "Bank of India is a listed financial services company included in the Nifty 500 index.",
+   "basis": "02d8c7c5f6b6",
+   "items": 3,
+   "updated": "2026-12-10T14:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "HYUNDAI": {
    "summary": "Hyundai Motor India is building a new research and development center in the country. This new facility aims to advance global development capabilities. The auto sector index recently went up by 1.0 percent in the last session.",
@@ -1127,22 +1143,6 @@
    "items": 2,
    "updated": "2026-12-10T06:31+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "BRITANNIA": {
-   "summary": "Britannia Industries has agreed to buy another business. Buying another company can help it grow, but it also costs money and carries risks.",
-   "why": "This matters because major corporate deals can change the company's financial health and future growth.",
-   "upside": "The acquisition could help the company grow further.",
-   "downside": "High acquisition costs could reduce earnings per share.",
-   "watch": [
-    "Details of the new business acquisition",
-    "Updates on the cost of the deal",
-    "Overall market conditions affecting the stock"
-   ],
-   "about": "Britannia Industries Ltd. is a fast-moving consumer goods company in India.",
-   "basis": "5c940822ff49",
-   "items": 2,
-   "updated": "2026-12-09T17:30+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "POWERGRID": {
    "summary": "Power Grid Corp. has been allotted a new electricity transmission project under the ISTS Scheme with a regulated tariff mechanism. The company will earn revenue from building and operating this line, but execution delays could affect timing of cash flows.",
