@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-10T14:45:41+05:30",
+ "updated": "2026-12-10T14:46:12+05:30",
  "items": [
   {
    "id": "98c97c2105b47ebd",
@@ -82,6 +82,47 @@
    "original": "MBL Infrastructure Limited has informed the Exchange regarding a press release dated December 10, 2026, titled \"Press Release\". |SUBJECT: Press Release",
    "latency": 51.2,
    "lane": "fast"
+  },
+  {
+   "id": "4babf04573a8994d",
+   "time": "2026-12-10T14:42:32+05:30",
+   "headline": "Gold price prediction 2027: 10% downside or 20% rally for MCX gold rate as US Fed signals 50 bps rate hikes in 2027?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/gold-price-prediction-2027-10-downside-or-20-rally-for-mcx-gold-rate-as-us-fed-signals-50-bps-rate-hikes-in-2027-11796891039000.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "MCX",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Gold and silver fell after the Federal Reserve raised rates and signalled further tightening, weighing on non-yielding metals. The World Gold Council says gold could gain 10%-20% in 2027 if economic weakness or financial stress brings lower rates and a weaker dollar.",
+   "latency": 220.4,
+   "lane": "fast",
+   "quotes": {
+    "MCX": {
+     "px": 4070.1,
+     "prev": 4146.9,
+     "move": -1.85,
+     "at": "2026-12-10T14:46:12+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "56de86975e08ecbf",
@@ -2590,36 +2631,6 @@
    "check": "",
    "original": "HPL Electric &amp; Power shares hit the 20% upper circuit at ₹288.40, buoyed by technical buying rather than a fresh company announcement. Analysts see support at ₹265 and resistance at ₹320, while the company reported 40% year-on-year Q2 FY27 revenue growth to ₹608.31 crore.",
    "latency": 226.6,
-   "lane": "fast"
-  },
-  {
-   "id": "2a763ff48c56bc06",
-   "time": "2026-12-10T12:21:47+05:30",
-   "headline": "Aavas Financiers Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_16760_WebXMLFile_20261210_122146191.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financials"
-   ],
-   "impact": 0,
-   "confidence": 90,
-   "category": "Corporate Updates",
-   "action": "",
-   "reason": [
-    "Routine intimation of analyst or institutional investor meet.",
-    "No material financial or operational information disclosed in this filing."
-   ],
-   "risks": [],
-   "plain": "The housing finance company shared details about an upcoming meeting with financial analysts and institutional investors.",
-   "why": "These meetings are routine updates for big investors and rarely contain new information that changes the stock price immediately.",
-   "check": "",
-   "original": "Aavas Financiers Limited has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
-   "latency": 39.5,
    "lane": "fast"
   }
  ]
