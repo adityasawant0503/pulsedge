@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-11T12:30+05:30",
+ "updated": "2026-12-11T12:45+05:30",
  "nifty50": {
   "updated": "2026-12-08",
   "symbols": [
@@ -92,20 +92,20 @@
    "model": "qwen/qwen3.8-27b"
   },
   "MPHASIS": {
-   "summary": "BCP Topco IX Pte Ltd, a major investor, sold 2.26 crore shares of MphasiS in a block deal worth about ₹5,544.64 crore. Following this news, MphasiS shares fell 3%. At the same time, other large institutional investors like ICICI Prudential Mutual Fund and BNP Paribas Arbitrage bought shares in the same transaction.",
-   "why": "When a large investor sells many shares at once, the increased supply can push the price down temporarily. However, buying by other large institutions shows there is also demand for the stock.",
-   "upside": "Other large institutional investors stepped in to buy millions of shares during the block deal.",
-   "downside": "Further block deals from major investors could extend the downward pressure on the share price.",
+   "summary": "MphasiS shares fell 3% after reports that a major investor, BCP Topco IX, sold a large stake worth about ₹5,545 crore. At the same time, several other large institutions bought shares in separate trades, with total purchases reported at over ₹2,100 crore.",
+   "why": "This matters because a large sale can temporarily push the share price down due to increased supply, while simultaneous buying by other big investors suggests some still see value in the stock.",
+   "upside": "The fact that multiple large institutions bought shares at the same price point may indicate continued confidence in the company's fundamentals.",
+   "downside": "Further block deals or additional selling by large investors could extend the downward pressure on the share price.",
    "watch": [
-    "Whether more big investors decide to sell their stakes",
-    "How the stock price reacts after the large block deal",
-    "Further trading activity from the institutions that bought shares"
+    "Any further block deals or bulk trades involving MphasiS shares.",
+    "Official statements or filings from MphasiS regarding the stake sale.",
+    "The performance of the broader IT sector index, which recently moved -1.9% in one session."
    ],
-   "about": "",
-   "basis": "6aa84baf0df2",
-   "items": 21,
-   "updated": "2026-12-10T19:30+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "MphasiS is an Information Technology company listed in the Nifty 500 index.",
+   "basis": "ea0565cc0112",
+   "items": 20,
+   "updated": "2026-12-11T12:45+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "RAILTEL": {
    "summary": "Railtel Corporation recently won a new contract worth 525 crore rupees from the Indian Navy. The company also announced it received other new orders, which adds to its business pipeline.",
@@ -137,22 +137,6 @@
    "basis": "76a4319d363f",
    "items": 2,
    "updated": "2026-12-10T18:00+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
-  "SAIL": {
-   "summary": "Steel Authority of India Ltd. (SAIL) is undergoing a government offer for sale (OFS) that has opened to retail investors, with the government exercising a full 3.5% oversubscription option and raising the total offer size to 7% of the company. The share price fell about 5% when the OFS began, reflecting the impact of discounted share sales and new share supply.",
-   "why": "Existing shareholders should watch how the discounted OFS and the addition of new shares affect the stock’s short‑term price and ownership dilution.",
-   "upside": "The full oversubscription of the OFS could support the share price and signal investor demand.",
-   "downside": "Discount pricing and the addition of new shares may continue to weigh on the secondary market price and dilute existing holdings.",
-   "watch": [
-    "Level of oversubscription and any price stabilisation",
-    "Effect of discount pricing on short‑term secondary market movements",
-    "Sector index performance and oil price influence on metal stocks"
-   ],
-   "about": "Steel Authority of India Ltd. is a state‑owned steel company.",
-   "basis": "43df6f845938",
-   "items": 9,
-   "updated": "2026-12-11T12:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "TMCV": {
@@ -251,6 +235,22 @@
    "updated": "2026-12-10T18:00+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "SAIL": {
+   "summary": "SAIL has launched a government‑backed offer for sale (OFS) of up to 7% of its shares, causing the stock to drop about 5% as the discounted issue hits the market. The offering includes a 3.5% oversubscription option and comes amid recent leadership changes, adding short‑term uncertainty.",
+   "why": "Existing shareholders face dilution from the new shares and potential price pressure, while leadership exits could create further uncertainty.",
+   "upside": "If the OFS is oversubscribed, the share price could stabilise or improve.",
+   "downside": "The discounted share sale and added supply may keep the stock under pressure, and leadership changes add uncertainty.",
+   "watch": [
+    "OFS subscription levels and oversubscription",
+    "Any further management exits",
+    "Metals sector performance and oil price trends"
+   ],
+   "about": "SAIL is a major state‑owned steel producer in India.",
+   "basis": "f30782bdebff",
+   "items": 7,
+   "updated": "2026-12-11T12:45+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "BDL": {
    "summary": "Bharat Dynamics Ltd. saw its shares rally as part of a broader surge in the defence sector. At the same time, reports emerged that Chile is in talks with India to purchase BrahMos missiles.",
    "why": "These updates highlight growing industry momentum and potential new international sales that could impact the company's business.",
@@ -348,19 +348,35 @@
    "model": "qwen/qwen3.8-27b"
   },
   "MCX": {
-   "summary": "MCX is seeing its gold and silver rates move after US Fed rate hikes. The exchange’s trading activity could be affected by these price swings.",
-   "why": "Shareholders may see earnings linked to trading volumes and fees, which can rise or fall with metal prices.",
-   "upside": "A rally in gold or silver could boost trading volumes and increase fee income.",
-   "downside": "A decline in metal prices could reduce trading volumes and pressure earnings.",
+   "summary": "MCX is seeing lower trading volumes and revenue pressure as gold and silver prices fell sharply after recent US Fed rate hikes. The drop in metal prices is expected to reduce trading activity on the exchange. The company’s earnings are sensitive to these volume changes.",
+   "why": "MCX’s share price can be affected because its revenue comes from fees on commodity futures, which decline when trading activity falls.",
+   "upside": "If US rate expectations ease, metal prices could rebound, boosting trading volumes and revenues.",
+   "downside": "Further Fed tightening could deepen the decline in metal prices, further reducing trading volumes and fees.",
    "watch": [
-    "US Federal Reserve rate decisions and their impact on metal prices",
-    "Daily movements in gold and silver rates on MCX",
-    "Trading volumes and fee income reported by MCX"
+    "US Fed rate decisions",
+    "Gold and silver price movements",
+    "MCX trading volumes"
    ],
-   "about": "Multi Commodity Exchange of India Ltd. is a commodity exchange that facilitates trading in metals and other commodities.",
-   "basis": "3a118b0ae2cf",
-   "items": 5,
-   "updated": "2026-12-10T16:30+05:30",
+   "about": "MCX is a commodity exchange that facilitates trading in commodities.",
+   "basis": "215e112c53d1",
+   "items": 7,
+   "updated": "2026-12-11T12:45+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "SWIGGY": {
+   "summary": "Swiggy’s shares are rallying, up 24% in three days, with a 12% jump on high trading volume. Technical scans show its RSI trending up, indicating buying interest.",
+   "why": "The rally reflects improved operations in smaller cities and growing investor interest, but the steep rise also raises the risk of a pullback.",
+   "upside": "Better operations in smaller cities could boost profitability.",
+   "downside": "The stock’s 24% rise in three days creates pullback risk and momentum may fade quickly.",
+   "watch": [
+    "Swiggy’s grocery delivery operations in smaller cities",
+    "RSI trend and potential overbought condition",
+    "Market pullback risk after the recent rally"
+   ],
+   "about": "",
+   "basis": "619f31c325a6",
+   "items": 4,
+   "updated": "2026-12-11T12:45+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "AUBANK": {
@@ -412,20 +428,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "GROWW": {
-   "summary": "Venture capital firms Sequoia Capital and Peak XV sold a large block of Groww shares worth about $249 million. This sale happened while the broader financial sector index saw slight declines over the last few sessions.",
-   "why": "A large one-time sale of shares can sometimes create temporary pressure on the stock price, which affects the value of your holdings.",
-   "upside": "The market might absorb the large sale without causing a significant drop in the share price.",
-   "downside": "The large sale could push the share price down temporarily.",
+   "summary": "Sequoia Capital sold a large block of Groww shares, worth about $249 million, in block deals. The sale could temporarily push the share price down, while the market might absorb it without a major impact. The company is part of the Nifty 500 and its sector, Financial Services, fell 0.9% in the last session.",
+   "why": "Shareholders should be aware that a big block sale can influence the stock’s price and liquidity.",
+   "upside": "",
+   "downside": "The share price could decline if the market reacts negatively to the block sale.",
    "watch": [
-    "How the stock price reacts to the recent block deal sales.",
-    "Future movements in the Financial Services sector index.",
-    "Any further announcements regarding the company's leadership or ownership."
+    "Immediate price reaction to the block sale",
+    "Market absorption of the $249 million block",
+    "Performance of the Financial Services sector index"
    ],
    "about": "",
-   "basis": "e9c9ed0bcd1f",
-   "items": 2,
-   "updated": "2026-12-10T21:30+05:30",
-   "model": "qwen/qwen3.8-27b"
+   "basis": "d93408a40b8e",
+   "items": 1,
+   "updated": "2026-12-11T12:45+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "HAL": {
    "summary": "Hindustan Aeronautics Ltd. just won a new government contract worth 650 crore rupees. This fresh business order pushed its share price up to a 52-week high, adding to a 32 percent gain over the last six months.",
@@ -444,19 +460,19 @@
    "model": "gemini-flash-lite-latest"
   },
   "OIL": {
-   "summary": "Oil India Ltd. is part of the Oil & Gas sector, which has seen share prices fall slightly over the last week. Global oil production is recovering, which may keep crude prices lower, while the Indian rupee has strengthened against the dollar.",
-   "why": "Lower oil prices and a stronger rupee can reduce the revenue and profit margins for oil-producing companies, which may affect the value of their shares.",
-   "upside": "If global oil demand rises unexpectedly, prices could go back up, which would help the company's earnings.",
-   "downside": "Continued high oil supply and a strong rupee could keep pressure on the company's profits.",
+   "summary": "Oil India Ltd. shares are under pressure as global oil prices fall due to easing geopolitical tensions and rising supply. The broader Oil & Gas sector index has also declined recently, reflecting these market-wide headwinds.",
+   "why": "Lower oil prices can reduce the revenue potential for oil-producing companies, which may impact the value of shares held by investors.",
+   "upside": "If geopolitical tensions rise again, oil prices could increase, potentially boosting revenues for oil producers.",
+   "downside": "Continued easing of tensions and stable high oil supply could keep prices low, limiting the company's earnings growth.",
    "watch": [
+    "Developments in Middle East geopolitical conflicts",
     "Changes in global oil production levels",
-    "Movements in the rupee's value against the US dollar",
-    "Updates on the Oil & Gas sector index performance"
+    "Broader market sentiment regarding inflation and AI concerns"
    ],
-   "about": "Oil India Ltd. is a company in the Oil Gas & Consumable Fuels sector.",
-   "basis": "f61a78850dfb",
-   "items": 14,
-   "updated": "2026-12-10T21:00+05:30",
+   "about": "Oil India Ltd. operates in the Oil Gas & Consumable Fuels sector.",
+   "basis": "e804b8f8084e",
+   "items": 17,
+   "updated": "2026-12-11T12:45+05:30",
    "model": "qwen/qwen3.8-27b"
   },
   "GPIL": {
@@ -475,19 +491,19 @@
    "model": "gemini-flash-lite-latest"
   },
   "COALINDIA": {
-   "summary": "Coal India recently signed a non-binding agreement with a Canadian firm to explore investing in a nickel mining project and securing a long-term supply. The company also announced management changes at a key coal-producing unit, while traders keep an eye on energy and metal stocks amid high oil prices.",
-   "why": "These updates show the company is exploring new areas like critical minerals while managing leadership shifts and broader market trends.",
+   "summary": "Coal India has announced a management team change at a key coal-producing company. It also signed a non-binding agreement to explore investing in a nickel mining project in Canada.",
+   "why": "New leaders can shift how the company runs, while global agreements show the company is looking at new areas like critical minerals.",
    "upside": "Exploring nickel mining could help the company grow into important future technologies.",
-   "downside": "The agreement is non-binding and may not turn into a final deal, and leadership changes could cause operational disruptions.",
+   "downside": "The agreement is non-binding and may not lead to a final deal, and leadership changes can cause operational disruptions.",
    "watch": [
-    "Whether the MoU with Kinterra Capital becomes a final deal",
-    "Updates on the management transition at Bharat Coking Coal Limited",
-    "Broader market trends in energy and metal stocks"
+    "Updates on the Canadian nickel mining partnership",
+    "Changes in operational priorities from new management",
+    "Broader energy market trends and global cues"
    ],
-   "about": "Coal India Ltd. is one of India's largest listed companies operating in the fuel sector.",
-   "basis": "225d611bbc55",
-   "items": 5,
-   "updated": "2026-12-10T20:09+05:30",
+   "about": "Coal India Ltd. is one of India's largest listed companies operating in the consumable fuels sector.",
+   "basis": "9fb58a57ac5b",
+   "items": 4,
+   "updated": "2026-12-11T12:45+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "TVSMOTOR": {
@@ -664,22 +680,6 @@
    "items": 5,
    "updated": "2026-12-10T22:44+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "SWIGGY": {
-   "summary": "Swiggy shares have extended a rally, gaining up to 8% in a weak market. The rally is part of a broader trend of quick‑commerce growth. The company is listed in the Nifty 500 index.",
-   "why": "Share price movements affect the value of holdings for existing shareholders.",
-   "upside": "The quick‑commerce sector may be turning a corner, which could support further upside.",
-   "downside": "",
-   "watch": [
-    "Next share price movement in a weak market",
-    "Performance of the quick‑commerce segment",
-    "Overall market conditions affecting the Nifty 500"
-   ],
-   "about": "",
-   "basis": "8e543d73a456",
-   "items": 2,
-   "updated": "2026-12-10T18:00+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "BALKRISIND": {
    "summary": "Balkrishna Industries Ltd. has received a tax and customs order from the Office of the Commissioner (Appeals), Customs, Central Excise, Service tax and CGST in Jaipur. The order could lead to financial liabilities if the appeal is unsuccessful. The company’s share price may react to this development.",
