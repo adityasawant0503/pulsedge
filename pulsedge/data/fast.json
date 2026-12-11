@@ -1,7 +1,44 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-11T17:09:55+05:30",
+ "updated": "2026-12-11T17:10:25+05:30",
  "items": [
+  {
+   "id": "3da6941ed35c66ae",
+   "time": "2026-12-11T17:08:58+05:30",
+   "headline": "The Great Eastern Shipping Company Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/GESHIP_11122026170843_closureletter.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "GESHIP",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Shipping"
+   ],
+   "impact": 50,
+   "confidence": 70,
+   "category": "Corporate Action",
+   "action": "Watch for stock price reaction as the buyback window officially closes.",
+   "reason": [
+    "Closure of the buyback program removes the ongoing open-market support from the company.",
+    "Shareholders should monitor volume changes post-closure."
+   ],
+   "risks": [
+    "Potential reduction in buying support from the company itself."
+   ],
+   "plain": "The shipping company has announced the official closure of its share buyback program.",
+   "why": "Buybacks often support stock prices, so ending the program removes that direct buyer from the market.",
+   "check": "Check the average daily trading volumes after the buyback closure date.",
+   "original": "The Great Eastern Shipping Company Limited has informed the Exchange regarding Closure of Buy Back with effect from December 11, 2026 |SUBJECT: Closure of Buy Back",
+   "latency": 87.5,
+   "lane": "fast"
+  },
   {
    "id": "759645ca895ded05",
    "time": "2026-12-11T17:05:45+05:30",
@@ -2369,35 +2406,6 @@
    "check": "",
    "original": "Excel Industries Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
    "latency": 72.8,
-   "lane": "fast"
-  },
-  {
-   "id": "5c0291e6f8a7bb74",
-   "time": "2026-12-11T15:00:46+05:30",
-   "headline": "Housing & Urban Development Corporation Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/SBICTSL_11122026150045_HUDCO.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Finance"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "filing",
-   "action": "No action required for this routine filing.",
-   "reason": [
-    "Routine compliance filing regarding security cover certificate."
-   ],
-   "risks": [],
-   "plain": "A trustee company filed a standard certificate with the stock exchange.",
-   "why": "This is a routine paperwork update that does not change the company's business or financials.",
-   "check": "",
-   "original": "SBI CAP TRUSTEE COMPANY LIMITED has informed the exchange for Housing & Urban Development Corporation Limited regarding Security Cover Certificate of ISIN INE031A09FB7 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "latency": 56.9,
    "lane": "fast"
   }
  ]
