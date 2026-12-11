@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-11T13:54:11+05:30",
+ "updated": "2026-12-11T13:54:41+05:30",
  "items": [
   {
    "id": "185009ebfe6b7759",
@@ -42,6 +42,33 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "d51e1d5363d89d52",
+   "time": "2026-12-11T13:48:06+05:30",
+   "headline": "SpiceJet seeks relief from SAT, says trading suspension may hurt fundraise",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/spicejet-share-trading-suspension-sat-bse-capital-infusion-compliance-126121100536_1.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "No listed-stock impact",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "No listed company is clearly affected.",
+   "check": "",
+   "original": "SpiceJet seeks time until December 31 to comply with regulatory requirements and requests that its shares be placed in the Z category, warning that suspension could affect fresh investment",
+   "latency": 395.6,
+   "lane": "fast"
   },
   {
    "id": "f2a5c1b1c14ec1da",
@@ -164,6 +191,47 @@
    "original": "SUNITA TOOLS: BOARD APPROVES RIGHTS ISSUE TO RAISE UP TO ₹75 CRORE; DISCUSSED DEVELOPMENT OF ERFB-BB SHELL BODIES; APPOINTMENT OF MAJOR GENERAL AS HEAD OF FILLED READY-TO-FIRE SHELLS DIVISION",
    "latency": 75.0,
    "lane": "fast"
+  },
+  {
+   "id": "c4c7fdc5a2e997e1",
+   "time": "2026-12-11T13:39:49+05:30",
+   "headline": "Volume shocker: HPL Electric zooms 36% in two days; hits 4-month high",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/volume-shocker-hpl-electric-zooms-36-in-two-days-hits-4-month-high-126121100515_1.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BSE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Till 01:07 PM on Friday, the average trading volumes on the counter jumped an over 10-fold with a combined 36.97 million shares changing hands on the NSE and BSE.",
+   "latency": 892.6,
+   "lane": "fast",
+   "quotes": {
+    "BSE": {
+     "px": 4092.1,
+     "prev": 4039.0,
+     "move": 1.31,
+     "at": "2026-12-11T13:54:41+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "31b417d1265baa77",
@@ -2689,62 +2757,6 @@
    "why": "The company is not in your watchlist, so this general update does not affect your holdings.",
    "check": "",
    "original": "Lakshmi Finance & Industrial Corporation Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
-   "lane": "fast"
-  },
-  {
-   "id": "2c21e28626e769ef",
-   "time": "2026-12-11T10:55:00+05:30",
-   "headline": "Rajgor Castor Derivatives Limited",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Metals"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Regulatory",
-   "action": "No action required as the company is not in the candidate list.",
-   "reason": [
-    "Regulatory clarification request for a company not in the candidate list."
-   ],
-   "risks": [],
-   "plain": "The stock exchange asked a company to explain its recent financial results.",
-   "why": "The company is not in your watchlist, so this regulatory query does not affect your portfolio.",
-   "check": "",
-   "original": "The Exchange has sought clarification from Rajgor Castor Derivatives Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The respon",
-   "lane": "fast"
-  },
-  {
-   "id": "ab70194c5131deb0",
-   "time": "2026-12-11T10:54:18+05:30",
-   "headline": "Synoptics Technologies Limited",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Technology"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Regulatory",
-   "action": "No action required as the company is not in the candidate list.",
-   "reason": [
-    "Regulatory clarification request for a company not in the candidate list."
-   ],
-   "risks": [],
-   "plain": "The stock exchange asked a company to explain its recent financial results.",
-   "why": "The company is not in your watchlist, so this regulatory query does not affect your portfolio.",
-   "check": "",
-   "original": "The Exchange has sought clarification from Synoptics Technologies Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response ",
    "lane": "fast"
   }
  ]
