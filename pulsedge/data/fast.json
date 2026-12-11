@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-11T16:37:35+05:30",
+ "updated": "2026-12-11T16:38:07+05:30",
  "items": [
   {
    "id": "a5e4f17e5a3df0d3",
@@ -86,6 +86,34 @@
    "check": "Open the source and read what the company actually said.",
    "original": "AKSHAR SPINTEX LIMITED has informed the Exchange about Action(s) taken or orders passed (sub-para 20) |SUBJECT: Actions initiated/taken or orders passed-XBRL",
    "latency": 51.1,
+   "lane": "fast"
+  },
+  {
+   "id": "68216f931f600805",
+   "time": "2026-12-11T16:28:42+05:30",
+   "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+   "section": "global",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 90,
+   "category": "cybersecurity",
+   "action": "",
+   "reason": [
+    "Global cybersecurity issue affecting foreign individuals and entities.",
+    "No direct impact on listed Indian stocks."
+   ],
+   "risks": [],
+   "plain": "A researcher found security flaws that exposed passport and travel data of several global high-profile figures.",
+   "why": "This news involves international public figures and does not affect Indian companies or domestic markets.",
+   "check": "",
+   "original": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
+   "latency": 566.0,
    "lane": "fast"
   },
   {
@@ -2532,52 +2560,6 @@
      "prev": 416.6,
      "move": 2.04,
      "at": "2026-12-11T14:59:41+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "f1e5431e4b1695df",
-   "time": "2026-12-11T14:22:24+05:30",
-   "headline": "Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-   "source": "CNBC World Markets",
-   "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-   "section": "global",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "OIL",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Oil & Gas",
-    "Energy"
-   ],
-   "impact": 60,
-   "confidence": 70,
-   "category": "Commodities",
-   "action": "Watch for oil-linked stocks reacting to lower crude input costs.",
-   "reason": [
-    "Crude oil prices dropped 5% due to potential de-escalation in the Middle East."
-   ],
-   "risks": [
-    "Geopolitical situations can reverse quickly."
-   ],
-   "plain": "Global crude oil prices fell sharply by five percent following hopes of peace in the Middle East.",
-   "why": "Lower oil prices reduce raw material costs for energy-importing countries like India, benefiting oil-dependent companies.",
-   "check": "Look at daily fuel price trends and related company margins.",
-   "original": "Oil prices around 5% on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
-   "latency": 229.8,
-   "lane": "fast",
-   "quotes": {
-    "OIL": {
-     "px": 428.0,
-     "prev": 429.0,
-     "move": -0.23,
-     "at": "2026-12-11T14:26:13+05:30",
      "delay": 900
     }
    }
