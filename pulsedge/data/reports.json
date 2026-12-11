@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-11T14:31+05:30",
+ "updated": "2026-12-11T14:45+05:30",
  "nifty50": {
   "updated": "2026-12-08",
   "symbols": [
@@ -236,20 +236,20 @@
    "model": "openai/gpt-oss-20b"
   },
   "SAIL": {
-   "summary": "The government has opened an offer for retail investors in Steel Authority of India Ltd. (SAIL) and exercised its full 3.5% oversubscription option, raising the total offer size to 7% or 28.91 crore shares. The share price fell about 5% when the offer began, but the oversubscription may help stabilise the price.",
-   "why": "Existing shareholders may see dilution of their holdings and short‑term price pressure from the new shares entering the market.",
-   "upside": "The oversubscription could stabilise the share price after the initial dip.",
-   "downside": "The new shares increase supply and could keep the price under pressure, especially if sentiment turns negative.",
+   "summary": "The government is selling a portion of its stake in SAIL through an offer for sale (OFS), which has caused the share price to drop about 5%. The government exercised its option to increase the total shares being sold to 7% of the company.",
+   "why": "This sale adds new shares to the market, which can lower the value of existing shares in the short term. It also signals that the government is raising funds, which may affect how the company is managed or valued by investors.",
+   "upside": "High interest from investors in the share sale suggests confidence in the company's future performance.",
+   "downside": "The large number of new shares being sold could keep the stock price under pressure for some time.",
    "watch": [
-    "Oversubscription level and its effect on price",
-    "Share price movement after the OFS",
-    "Government’s capital receipts target and future disinvestment plans"
+    "How the share price reacts after the retail investor subscription period closes.",
+    "Any further announcements about government disinvestment plans.",
+    "Changes in company leadership or management updates."
    ],
-   "about": "Steel Authority of India Ltd. is a state‑owned steel company.",
-   "basis": "da9db8798d98",
-   "items": 6,
-   "updated": "2026-12-11T14:01+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "SAIL is a major state-owned steel maker in India.",
+   "basis": "4426763233f0",
+   "items": 5,
+   "updated": "2026-12-11T14:45+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "BDL": {
    "summary": "Bharat Dynamics Ltd. saw its shares rally as part of a broader surge in the defence sector. At the same time, reports emerged that Chile is in talks with India to purchase BrahMos missiles.",
@@ -364,20 +364,20 @@
    "model": "qwen/qwen3.8-27b"
   },
   "OIL": {
-   "summary": "Oil prices fell 5% after hopes of a Middle East peace, which could affect Oil India Ltd. The company's sector index also slipped 1.5% last session.",
-   "why": "Shareholders should note that oil price swings can influence the company's revenue and costs.",
-   "upside": "",
-   "downside": "A decline in oil prices may reduce OIL's earnings.",
+   "summary": "Global oil prices fell sharply on hopes of peace in the Middle East and reduced Russian supply forecasts. The broader Oil & Gas sector also saw a slight decline in recent trading sessions.",
+   "why": "Oil India Ltd. earns revenue from selling crude oil, so lower global prices can directly affect its income and profits.",
+   "upside": "Lower oil prices can reduce fuel costs for the wider Indian economy, which may support overall market sentiment.",
+   "downside": "If oil prices stay low, the company's revenue from oil sales could decrease, potentially impacting its financial results.",
    "watch": [
-    "Oil price movements after geopolitical shifts",
-    "Sector index performance",
-    "Potential rapid change in geopolitical situation"
+    "Updates on Middle East peace talks",
+    "Changes in Russian oil production levels",
+    "Global crude oil price movements"
    ],
-   "about": "Oil India Ltd. operates in the oil and gas sector.",
-   "basis": "6fb495af57bf",
-   "items": 12,
-   "updated": "2026-12-11T14:31+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "Oil India Ltd. is an Indian company in the Oil Gas & Consumable Fuels sector.",
+   "basis": "7ec3410e5ea2",
+   "items": 16,
+   "updated": "2026-12-11T14:45+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "SWIGGY": {
    "summary": "Swiggy’s shares are rallying, up 24% in three days, with a 12% jump on high trading volume. Technical scans show its RSI trending up, indicating buying interest.",
@@ -410,22 +410,6 @@
    "items": 4,
    "updated": "2026-12-11T13:00+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "LTFOODS": {
-   "summary": "LT Foods has started earning from new capacity, leading to faster profit growth compared to sales and lower spending on new equipment. The company also announced an outlook aiming to double its sales and profit before tax by the year 2030.",
-   "why": "This matters because higher profits, lower spending, and long-term growth targets show that the business is working to become more efficient and confident about its future.",
-   "upside": "Management's confidence and improving efficiency could make the business more stable and attractive over time.",
-   "downside": "The market may have already priced in these improvements, and there is a risk that the company might struggle to meet its aggressive growth targets.",
-   "watch": [
-    "Progress on meeting the FY30 growth targets",
-    "Future profit and revenue reports",
-    "Maintenance spending levels"
-   ],
-   "about": "LT Foods Ltd. is a fast-moving consumer goods company that is part of India's Nifty 500 index.",
-   "basis": "f84d834bf7be",
-   "items": 2,
-   "updated": "2026-12-10T14:45+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "GROWW": {
    "summary": "Sequoia Capital sold a large block of Groww shares, worth about $249 million, in block deals. The sale could temporarily push the share price down, while the market might absorb it without a major impact. The company is part of the Nifty 500 and its sector, Financial Services, fell 0.9% in the last session.",
@@ -682,22 +666,6 @@
    "updated": "2026-12-10T12:45+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "ALKEM": {
-   "summary": "Alkem Laboratories Ltd. announced it has signed an agreement to acquire another business, but the details are still pending. The healthcare sector index has risen modestly, up 0.2% in the last session and 2.8% over the past five sessions.",
-   "why": "Shareholders need to watch the deal because an acquisition can change the company’s earnings and cash flow, either positively or negatively.",
-   "upside": "If the acquisition brings new products or markets, it could boost Alkem’s revenue and profit.",
-   "downside": "The deal could be costly or dilutive, meaning it might reduce earnings per share or strain cash reserves.",
-   "watch": [
-    "Details of the acquisition, such as price and target company",
-    "Potential impact on Alkem’s earnings and cash flow",
-    "Regulatory approvals or integration progress"
-   ],
-   "about": "Alkem Laboratories Ltd. is a healthcare company listed on the NSE.",
-   "basis": "bbb97ed7ae4a",
-   "items": 1,
-   "updated": "2026-12-10T10:30+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
   "MOTHERSON": {
    "summary": "Samvardhana Motherson International Ltd. has announced it has acquired a 64.76% stake in China’s AutoCruis, which will become an indirect subsidiary. The stake is expected to rise to 67.78% after a proposed buyback, and the company’s shares recently rallied 3% to a record high before closing below VWAP.",
    "why": "Shareholders may see the China acquisition as a way to grow the company’s global footprint, but the integration of a large foreign stake can affect operations and costs.",
@@ -776,22 +744,6 @@
    "items": 2,
    "updated": "2026-12-10T16:30+05:30",
    "model": "gemini-flash-lite-latest"
-  },
-  "AUROPHARMA": {
-   "summary": "Aurobindo Pharma reported that its wholly‑owned subsidiary, APL Healthcare, passed a pre‑approval inspection by the US FDA at its Unit‑IV plant. The inspection shows the factory meets US quality standards, but it does not mean products are approved yet.",
-   "why": "Shareholders care because FDA clearance can open the large US market, potentially boosting sales, though the benefit may take time.",
-   "upside": "If the FDA later grants product approvals, the company could see higher revenues from US sales.",
-   "downside": "The inspection alone does not guarantee approval, and any delay or denial could limit growth.",
-   "watch": [
-    "Future FDA approval decisions for products from Unit‑IV",
-    "Announcements of new product launches in the US",
-    "Continued performance of the Healthcare sector index"
-   ],
-   "about": "",
-   "basis": "04848dc87914",
-   "items": 2,
-   "updated": "2026-12-10T10:30+05:30",
-   "model": "openai/gpt-oss-120b"
   },
   "NBCC": {
    "summary": "NBCC (India) Ltd. recently shared a regulatory update regarding its ongoing merger with its subsidiary, HSCC (India) Limited. This process involves combining the two companies and their respective shareholders and creditors.",
@@ -904,21 +856,37 @@
    "updated": "2026-12-10T12:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "BANKINDIA": {
-   "summary": "Bank of India is being watched as market conditions that could affect bank margins are in play. Recent headlines highlight falling government bond yields and a potential partnership with Nasdaq’s new digital trading platform.",
-   "why": "Shareholders should note that lower bond yields can squeeze the bank’s interest margins, while a new digital trading service could open additional revenue streams.",
-   "upside": "If Bank of India joins Nasdaq’s tokenised equities platform, it could benefit from increased trading activity.",
-   "downside": "Rising bond yields or a weaker rupee could raise the bank’s borrowing costs and compress its margins.",
+  "AUROPHARMA": {
+   "summary": "Aurobindo Pharma’s partner unit, APL Healthcare Limited, has successfully completed a Pre‑Approval Inspection (PAI) by the US FDA, showing it meets strict quality standards. The company highlighted this achievement as a positive step for future business opportunities. No immediate revenue impact is expected.",
+   "why": "Shareholders should note that meeting US FDA standards can open doors to new markets and products, potentially enhancing long‑term growth.",
+   "upside": "The PAI success could pave the way for future product approvals and business expansion.",
+   "downside": "The inspection does not guarantee immediate product approval or revenue, so short‑term financial gains are uncertain.",
    "watch": [
-    "Movement in government bond yields and their impact on bank margins",
-    "Progress of Nasdaq’s 23x7 digital trading platform and any participation by Bank of India",
-    "Fluctuations in the rupee against the US dollar that affect foreign borrowing costs"
+    "Updates on product approvals from Unit‑IV",
+    "Any announcements of revenue from the inspected unit",
+    "Further US FDA interactions or approvals"
    ],
-   "about": "Bank of India is a major Indian bank that provides a range of financial services.",
-   "basis": "5245b594340e",
-   "items": 10,
-   "updated": "2026-12-11T13:31+05:30",
+   "about": "",
+   "basis": "54508514979b",
+   "items": 1,
+   "updated": "2026-12-11T14:45+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "BANKINDIA": {
+   "summary": "Bank of India’s board approved a capital raise of up to ₹5,000 crore using Basel‑III compliant Tier‑I and Tier‑II bonds, with each issue planned at ₹2,500 crore in FY 2026‑27. At the same time, falling government bond yields and a stronger US dollar are creating pressure on bank margins and borrowing costs.",
+   "why": "The capital raise could change the number of shares and affect the bank’s capital strength, while margin pressure and higher foreign‑currency costs could impact earnings.",
+   "upside": "If the bond issues are well subscribed, the bank will boost its capital base and may improve lending capacity.",
+   "downside": "Lower bond yields and a weaker rupee could squeeze net interest margins and raise the cost of foreign borrowing.",
+   "watch": [
+    "Subscription and pricing of the Tier‑I and Tier‑II bond issuances",
+    "Changes in government bond yields and their effect on bank margins",
+    "USD/INR movements that could affect the cost of overseas funding"
+   ],
+   "about": "Bank of India is a commercial bank that offers a range of banking and financial services across India.",
+   "basis": "4f880c28ffd3",
+   "items": 11,
+   "updated": "2026-12-11T14:45+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "BSE": {
    "summary": "BSE Ltd. is seeing attention as rival exchange NSE hits record values and other market events unfold. At the same time, BSE recently suspended SpiceJet shares from trading while the company appeals the order.",
