@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-11T12:41:41+05:30",
+ "updated": "2026-12-11T12:42:12+05:30",
  "items": [
   {
    "id": "ac6434f6f68f0493",
@@ -165,6 +165,39 @@
    "check": "",
    "original": "UK (OCT) MONTHLY GDP MOM ACTUAL: 0.0% VS 0.2% PREVIOUS; EST 0.1%",
    "latency": 66.3,
+   "lane": "fast"
+  },
+  {
+   "id": "776e342e39b6147b",
+   "time": "2026-12-11T12:32:01+05:30",
+   "headline": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
+   "section": "global",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Market Structure"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Market Flow",
+   "action": "Monitor FII/DII daily flow data for sustained divergence.",
+   "reason": [
+    "Broad market flow data without specific stock impact.",
+    "Contextual information on investor sentiment."
+   ],
+   "risks": [
+    "Sustained domestic outflow could pressure valuations.",
+    "Reliance on foreign capital increases volatility."
+   ],
+   "plain": "Local investors are selling Indian stocks while foreign investors are buying them at a record pace.",
+   "why": "This shows a shift in who owns the market, which can affect overall stability but doesn't target specific companies.",
+   "check": "Look at daily foreign and domestic investor flow reports.",
+   "original": "Local investors play a significant role in Indian equity markets, together owning more than 43% of the free float market cap of companies listed on India's major exchange.",
+   "latency": 611.1,
    "lane": "fast"
   },
   {
@@ -2594,34 +2627,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "acdd2007563f1614",
-   "time": "2026-12-11T08:19:40+05:30",
-   "headline": "Hindware Home Innovation demerger, amalgamation: Record date today, are you eligible? Trading suspended - here's why",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/hindware-home-innovation-demerger-amalgamation-record-date-today-are-you-eligible-trading-suspended-heres-why-11796956924751.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Consumer Durables"
-   ],
-   "impact": 20,
-   "confidence": 60,
-   "category": "corporate_action",
-   "action": "",
-   "reason": [
-    "Demerger record date and temporary suspension of trading."
-   ],
-   "risks": [],
-   "plain": "Trading in a home innovation company's shares is temporarily suspended due to a corporate restructuring record date.",
-   "why": "Trading suspensions are routine parts of corporate demergers and require no action from non-holders.",
-   "check": "",
-   "original": "Hindware Home Innovation demerger record date: Trading in Hindware Home Innovation shares will be suspended from today, December 11. Hindware Home Innovation will split into two separate listed companies -- HHIL Limited and Hindware Limited.",
-   "lane": "fast"
   }
  ]
 }
