@@ -1,7 +1,59 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-11T15:04:40+05:30",
+ "updated": "2026-12-11T15:05:10+05:30",
  "items": [
+  {
+   "id": "9afb265ec694fc32",
+   "time": "2026-12-11T15:04:36+05:30",
+   "headline": "Tata Capital Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/IDBITSL_11122026150434_TCL.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "IDBI",
+     "direction": "up"
+    },
+    {
+     "symbol": "TATACAP",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "IDBI Trusteeship Services Limited has informed the exchange for Tata Capital Limited regarding Security Cover Certificate of ISIN INE976I08409 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
+   "latency": 34.8,
+   "lane": "fast",
+   "quotes": {
+    "IDBI": {
+     "px": 75.66,
+     "prev": 76.0,
+     "move": -0.45,
+     "at": "2026-12-11T15:05:10+05:30",
+     "delay": 900
+    },
+    "TATACAP": {
+     "px": 337.85,
+     "prev": 339.2,
+     "move": -0.4,
+     "at": "2026-12-11T15:05:10+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "62473ae3a326062f",
    "time": "2026-12-11T15:03:33+05:30",
@@ -2722,39 +2774,6 @@
    "check": "",
    "original": "UK (OCT) MONTHLY GDP MOM ACTUAL: 0.0% VS 0.2% PREVIOUS; EST 0.1%",
    "latency": 66.3,
-   "lane": "fast"
-  },
-  {
-   "id": "776e342e39b6147b",
-   "time": "2026-12-11T12:32:01+05:30",
-   "headline": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
-   "source": "CNBC World Markets",
-   "url": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
-   "section": "global",
-   "call": "ignore",
-   "horizon": "positional",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Market Structure"
-   ],
-   "impact": 10,
-   "confidence": 50,
-   "category": "Market Flow",
-   "action": "Monitor FII/DII daily flow data for sustained divergence.",
-   "reason": [
-    "Broad market flow data without specific stock impact.",
-    "Contextual information on investor sentiment."
-   ],
-   "risks": [
-    "Sustained domestic outflow could pressure valuations.",
-    "Reliance on foreign capital increases volatility."
-   ],
-   "plain": "Local investors are selling Indian stocks while foreign investors are buying them at a record pace.",
-   "why": "This shows a shift in who owns the market, which can affect overall stability but doesn't target specific companies.",
-   "check": "Look at daily foreign and domestic investor flow reports.",
-   "original": "Local investors play a significant role in Indian equity markets, together owning more than 43% of the free float market cap of companies listed on India's major exchange.",
-   "latency": 611.1,
    "lane": "fast"
   }
  ]
