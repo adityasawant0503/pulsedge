@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-11T13:07:41+05:30",
+ "updated": "2026-12-11T13:08:11+05:30",
  "items": [
   {
    "id": "7ebc68105953d653",
@@ -131,6 +131,33 @@
    "check": "",
    "original": "Steel City Securities Limited has informed the Exchange about Action(s) taken or orders passed |SUBJECT: Action(s) taken or orders passed",
    "latency": 67.6,
+   "lane": "fast"
+  },
+  {
+   "id": "940d60a0149092b8",
+   "time": "2026-12-11T12:54:05+05:30",
+   "headline": "Gold slumps as US Dollar rallies on hawkish Federal Reserve",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/gold-slumps-as-us-dollar-rallies-on-hawkish-federal-reserve-126121100468_1.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "No listed-stock impact",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "No listed company is clearly affected.",
+   "check": "",
+   "original": "Gold is likely to trade with a bearish tilt in short run as real rates remain elevated around 3%, says Praveen Singh of Mirae Asset Sharekhan.",
+   "latency": 846.1,
    "lane": "fast"
   },
   {
@@ -2548,50 +2575,6 @@
    "check": "",
    "original": "The listing comes after the company's ₹662.65-crore initial public offering received a total subscription of 0.96 times.",
    "lane": "fast"
-  },
-  {
-   "id": "4e531ff4d8f40c92",
-   "time": "2026-12-11T10:04:46+05:30",
-   "headline": "Nasdaq readies for 23x7 digital trading",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-readies-for-23x7-digital-trading/articleshow/136642680.cms",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "BANKINDIA",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Financial Services"
-   ],
-   "impact": 25,
-   "confidence": 55,
-   "category": "news",
-   "action": "Watch for any partnership announcements from the bank.",
-   "reason": [
-    "Collaboration with Nasdaq could enhance digital trading capabilities."
-   ],
-   "risks": [
-    "Project may face regulatory delays."
-   ],
-   "plain": "Nasdaq plans a new tokenised equities platform, potentially involving Bank of India.",
-   "why": "If the bank participates, it could benefit from new digital trading services.",
-   "check": "Check for any press release from Bank of India on the partnership.",
-   "original": "Nasdaq is preparing to introduce a new trading venue for tokenised equities in the coming year. This platform will be launched in collaboration with Bank of New York and cryptocurrency exchange Kraken. The anticipated debut is scheduled for the second quarter of next year. Nasdaq's acquisition of Le",
-   "lane": "fast",
-   "quotes": {
-    "BANKINDIA": {
-     "px": 176.25,
-     "prev": 178.45,
-     "move": -1.23,
-     "at": "2026-12-11T12:25:51+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
