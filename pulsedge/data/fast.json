@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-11T19:27:36+05:30",
+ "updated": "2026-12-11T19:28:04+05:30",
  "items": [
   {
    "id": "f28e3fa4d262d91d",
@@ -38,6 +38,41 @@
    "check": "Look at daily changes in global crude oil benchmarks and domestic fuel retailers.",
    "original": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
    "latency": 25.1,
+   "lane": "fast"
+  },
+  {
+   "id": "e4c4eb2a6862f07c",
+   "time": "2026-12-11T19:26:50+05:30",
+   "headline": "PB Fintech Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/POLICYBZR_11122026192534_DisclosureStockExchangesAllotmentofESOP111226.pdf",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "POLICYBZR",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "impact": 10,
+   "confidence": 80,
+   "category": "Corporate Action",
+   "action": "",
+   "reason": [
+    "Routine employee stock option allotment.",
+    "Dilution is minimal and already accounted for."
+   ],
+   "risks": [],
+   "plain": "The company issued a small number of new shares to its employees.",
+   "why": "Employee share allotments happen regularly and do not change the core business value or immediate stock price.",
+   "check": "",
+   "original": "PB Fintech Limited has informed the Exchange regarding Allotment of 613339 equity shares of face value of Rs. 2/- each to eligible employees upon exercise of vested options under PB Fintech Employees Stock Option Plan 2021. |SUBJECT: ESOP/ESOS/ESPS",
+   "latency": 74.4,
    "lane": "fast"
   },
   {
@@ -665,6 +700,36 @@
    "check": "",
    "original": "Anlon Healthcare Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
    "latency": 1333.8,
+   "lane": "fast"
+  },
+  {
+   "id": "3dc0742c6d5e11d0",
+   "time": "2026-12-11T19:01:00+05:30",
+   "headline": "US Stock Market Live Updates: US market futures edge higher as AI sector recovers ground",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-meta-tesla-micron-broadcom-dell-meta-treasury-yield-news-11th-december-2026/liveblog/136657375.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "Global Markets"
+   ],
+   "impact": 20,
+   "confidence": 60,
+   "category": "Global Cues",
+   "action": "",
+   "reason": [
+    "Routine live blog update on US futures.",
+    "No direct impact on specific Indian listed stocks."
+   ],
+   "risks": [],
+   "plain": "Overseas stock futures moved slightly higher as technology shares recovered some ground.",
+   "why": "Global market movements can set a general mood, but live updates do not offer actionable trading signals.",
+   "check": "",
+   "original": "US Stock Market Live Updates: US market futures edge higher as AI sector recovers ground",
+   "latency": 1624.4,
    "lane": "fast"
   },
   {
@@ -2257,60 +2322,6 @@
    "why": "A routine notice that companies must file. It rarely affects the share price.",
    "check": "",
    "original": "General Remittance Order against First Futures and Stocks Private Limited [Defaulter] PAN: AABCF1127B in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7469 of 2023",
-   "latency": 0.0,
-   "lane": "fast"
-  },
-  {
-   "id": "d37cf2ae778f93b1",
-   "time": "2026-12-11T18:00:27+05:30",
-   "headline": "General Remittance Order against R Ravichandran [Defaulter] PAN: AHJPR6079C in the matter of Teledata Technology Solutions Limited under Recovery Certificate No. 6735 of 2023",
-   "source": "SEBI",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-r-ravichandran-defaulter-pan-ahjpr6079c-in-the-matter-of-teledata-technology-solutions-limited-under-recovery-certificate-no-6735-of-2023_106236.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "General Remittance Order against R Ravichandran [Defaulter] PAN: AHJPR6079C in the matter of Teledata Technology Solutions Limited under Recovery Certificate No. 6735 of 2023",
-   "latency": 0.0,
-   "lane": "fast"
-  },
-  {
-   "id": "f82ffa418ca32de7",
-   "time": "2026-12-11T18:00:27+05:30",
-   "headline": "Notice of Attachment of Bank and Post Office Accounts 15925 of 2026 dated December 09, 2026, against Sarang Wadhawan [Defaulter] (PAN: AAAPW2530R) in the matter of Dewan Housing Finance Corporation Ltd (DHFL) under Recovery Certificate No. 9268 of 2026.",
-   "source": "SEBI",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15925-of-2026-dated-december-09-2026-against-sarang-wadhawan-defaulter-pan-aaapw2530r-in-the-matter-of-dewan-housing-finance-corporation-lt-_106234.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Notice of Attachment of Bank and Post Office Accounts 15925 of 2026 dated December 09, 2026, against Sarang Wadhawan [Defaulter] (PAN: AAAPW2530R) in the matter of Dewan Housing Finance Corporation Ltd (DHFL) under Recovery Certificate No. 9268 of 2026.",
    "latency": 0.0,
    "lane": "fast"
   }
