@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-10T22:44+05:30",
+ "updated": "2026-12-11T12:22+05:30",
  "nifty50": {
   "updated": "2026-12-08",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged major developments today, including long-term energy agreements and a semiconductor manufacturing partnership, alongside large block deals by institutional investors. Meanwhile, SpiceJet shares were suspended from trading on the BSE due to non-compliance, deepening financial troubles. Sector performance varied, with auto and PSU banks holding relatively steady while IT and media sectors saw sharper declines. Foreign funds held twenty-six percent long positions in index futures.",
+  "summary": "PulsEdge flagged several key developments on Friday, including major corporate orders and settlements. Tata Motors announced a price hike for its commercial vehicles starting January 2027, which could boost per-vehicle earnings but might also lower demand. Reliance Industries reached a settlement with the government regarding a long-running gas dispute, removing uncertainty while requiring a large payment. Meanwhile, RailTel won a significant order from the Indian Navy, and Carborundum Universal shares rose following a major new joint venture deal.",
   "themes": [
-   "Renewable energy and semiconductor partnerships driving industrial news",
-   "Large block deals involving major company shares",
-   "Regulatory and financial troubles causing trading halts"
+   "Large defence and infrastructure orders boosting public sector and manufacturing pipelines.",
+   "Major corporate settlements resolving long-standing regulatory disputes.",
+   "Strategic price adjustments and global partnerships driving specific stock movements."
   ],
   "watch": [
-   "Project execution updates for Adani Green and Carborundum Universal",
-   "Further developments regarding SpiceJet's trading suspension",
-   "Shifts in foreign fund index-futures positions"
+   "Execution timelines and supply chain hurdles for RailTel's new naval order.",
+   "The impact of the commercial vehicle price hike on Tata Motors' future sales demand.",
+   "Granules Pharmaceuticals' progress following its tentative US regulatory approval."
   ],
-  "date": "2026-12-10",
-  "basis": "ad69df71e92d",
-  "updated": "2026-12-10T20:00+05:30",
+  "date": "2026-12-11",
+  "basis": "82dbdc4e6239",
+  "updated": "2026-12-11T12:22+05:30",
   "model": "gemini-flash-lite-latest",
-  "items": 288
+  "items": 45
  },
  "stocks": {
   "MPHASIS": {
@@ -92,20 +92,36 @@
    "model": "gemini-flash-lite-latest"
   },
   "CARBORUNIV": {
-   "summary": "Carborundum Universal has partnered with Infineon Technologies to set up a silicon-carbide wafer manufacturing facility in India under ISM 2.0, with Infineon acting as technology partner and anchor customer. The company also informed the exchange about setting up a wholly owned subsidiary.",
-   "why": "These major corporate steps could boost revenue and earnings from a fast-growing semiconductor segment, though they may also affect financial reporting and valuation.",
-   "upside": "The partnership could significantly boost revenue and earnings from a fast-growing semiconductor niche.",
-   "downside": "Integration costs may rise and project execution delays could occur in the new facility.",
+   "summary": "Carborundum Universal Ltd. announced a strategic partnership with Infineon Technologies to set up a ₹1,250‑cr silicon‑carbide wafer manufacturing facility, and it is also acquiring newly incorporated businesses while creating a wholly‑owned subsidiary. The news sent the shares up about 15% in a single day.",
+   "why": "The partnership could add a fast‑growing semiconductor revenue stream, but the acquisitions and new subsidiary may bring integration costs and dilution risk.",
+   "upside": "If the silicon‑carbide wafer plant is built on schedule and captures market demand, the company could see a significant boost in earnings.",
+   "downside": "Delays in project execution, higher integration costs, or dilutive effects from the acquisitions could hurt performance.",
    "watch": [
-    "Progress on the silicon-carbide wafer manufacturing facility",
-    "Updates on the new wholly owned subsidiary and integration costs",
-    "Developments regarding the partnership with Infineon Technologies"
+    "Construction and commissioning timeline of the silicon‑carbide wafer facility",
+    "Details and performance of the acquired to‑be‑incorporated companies",
+    "Financial impact and integration of the newly formed wholly‑owned subsidiary"
    ],
    "about": "",
-   "basis": "0b99a1ccc80a",
-   "items": 5,
-   "updated": "2026-12-10T20:00+05:30",
-   "model": "gemini-flash-lite-latest"
+   "basis": "695c1a10a38b",
+   "items": 7,
+   "updated": "2026-12-11T12:22+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "RAILTEL": {
+   "summary": "PulsEdge flagged that Railtel Corporation of India Ltd. announced several new contracts, including a major order worth over Rs 525 crore from the Indian Navy. The announcements suggest a stronger order pipeline for the telecom firm.",
+   "why": "These contracts could lift future revenue, which matters to shareholders, but the company must deliver them on time.",
+   "upside": "If the Navy project and other orders are executed smoothly, earnings and cash flow could improve.",
+   "downside": "Project delays or supply‑chain problems could postpone revenue and hurt profitability.",
+   "watch": [
+    "Execution timeline and progress on the Rs 525 crore Navy contract",
+    "Any additional order announcements that expand the pipeline",
+    "Updates on supply‑chain or logistical challenges affecting project delivery"
+   ],
+   "about": "Railtel provides telecom and network infrastructure services, mainly to Indian Railways and other government customers.",
+   "basis": "c7486d1556f1",
+   "items": 3,
+   "updated": "2026-12-11T12:22+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "ADANIGREEN": {
    "summary": "Adani Green Energy Ltd. has signed 25‑year power purchase agreements (PPAs) for 410 MW of solar and wind projects with PowerPulse Trading. The company also announced new PPAs to sell electricity to buyers. These long‑term contracts are meant to provide steady revenue for the next quarter of a century.",
@@ -124,52 +140,84 @@
    "model": "openai/gpt-oss-20b"
   },
   "SAIL": {
-   "summary": "The government is selling a 7% stake in SAIL through an OFS, raising the offer size to 28.91 crore shares. Shares fell about 5% when the OFS started, but the government exercised its full 3.5% oversubscription option.",
-   "why": "Shareholders may see dilution and short‑term price pressure from the new shares, affecting their ownership percentage and earnings per share.",
-   "upside": "If the OFS is fully oversubscribed, the price could stabilise or recover.",
-   "downside": "Further selling or negative market sentiment could push the price lower.",
+   "summary": "PulsEdge flagged that the government is exercising the full 3.5% oversubscription option in SAIL's offer for sale (OFS), raising the total offer to about 7% of the company (28.91 cr shares). The announcement caused SAIL shares to drop roughly 5% as new shares entered the market.",
+   "why": "The sale adds new shares, diluting existing holdings and putting downward pressure on the stock price, which matters to current shareholders.",
+   "upside": "If the OFS is oversubscribed, the share price could stabilise or improve.",
+   "downside": "Dilution and continued selling pressure could keep the share price lower.",
    "watch": [
-    "Oversubscription status and price reaction",
-    "Government's capital receipt target and future disinvestment plans",
-    "Sector index movement and oil price influence"
+    "Level of subscription and oversubscription for the OFS",
+    "Government's broader disinvestment targets and capital receipt goals",
+    "Metals sector index movement and oil price trends"
    ],
-   "about": "Steel Authority of India Ltd. is a steel manufacturing company in India.",
-   "basis": "b00a51212120",
-   "items": 11,
-   "updated": "2026-12-10T17:31+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "Steel Authority of India Ltd. (SAIL) is a state‑owned steel producer in India.",
+   "basis": "8b67e78cdaf0",
+   "items": 8,
+   "updated": "2026-12-11T12:22+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "TMCV": {
+   "summary": "Tata Motors announced it will raise commercial vehicle prices by up to 2% starting in January 2027. Additionally, a US bill proposing a ban on Chinese automakers passed the House, which could reduce competition for Tata Motors in the US market.",
+   "why": "Higher prices may increase profit per vehicle, while reduced competition in the US could support earnings from its passenger vehicle operations.",
+   "upside": "The US bill could help Tata Motors' US sales by limiting competition from Chinese car makers.",
+   "downside": "Raising vehicle prices might lead to lower demand, and the US bill could still fail to pass the Senate.",
+   "watch": [
+    "Whether the US bill passes the Senate",
+    "Customer response to the new commercial vehicle prices",
+    "Updates on the company's US market performance"
+   ],
+   "about": "",
+   "basis": "51ed08ca3b83",
+   "items": 4,
+   "updated": "2026-12-11T12:22+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "RELIANCE": {
+   "summary": "Reliance Industries reached a settlement with the Indian government over the KG D6 gas migration case, agreeing to pay ₹16,371 crore in two installments. The news coincided with a 3% drop in the stock and an 8% decline for the month, while the oil & gas sector fell 1.5% in the last session.",
+   "why": "The settlement ends a long‑running legal dispute, removing uncertainty, but the large cash outflow could affect the company’s liquidity.",
+   "upside": "Clearing the legal case may improve confidence and reduce future regulatory risk.",
+   "downside": "The ₹16,371 crore payment could strain cash flow and limit financial flexibility.",
+   "watch": [
+    "Timing and size of the two settlement installments",
+    "Impact of the payment on Reliance’s cash reserves and earnings",
+    "Further movements in the stock and the oil & gas sector performance"
+   ],
+   "about": "Reliance Industries Ltd is a leading Indian conglomerate with major operations in oil, gas and consumable fuels.",
+   "basis": "8880975b9e7f",
+   "items": 7,
+   "updated": "2026-12-11T12:22+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "MEESHO": {
-   "summary": "Meesho saw a mix of large block trades today – two major investors sold about ₹933 crore each while several institutions bought a combined ₹946 crore. The company also announced a new senior manager and a share allotment.",
-   "why": "These events can affect shareholder value: block trades may signal confidence or concern, and new shares can dilute existing holdings.",
-   "upside": "Institutional buying may indicate confidence in the company.",
-   "downside": "Large selling by major investors could suggest a lack of confidence, and the share allotment may dilute existing shares.",
+   "summary": "PulsEdge flagged several large block deals on December 10, where investors sold about ₹1,866 crore worth of Meesho shares while others bought roughly ₹947 crore. The company also announced the appointment of a new senior manager and the issuance of new shares to raise money.",
+   "why": "These moves matter because large sales can signal that some big investors are taking profits or reducing exposure, while the new share issuance means there will be more shares in total, which can slightly lower the value of each existing share.",
+   "upside": "Several large institutions, including Goldman Sachs and Societe Generale, bought significant amounts of shares, which may indicate confidence in the company's future.",
+   "downside": "Two large investors sold nearly ₹1,900 crore worth of shares in a single day, which could put pressure on the stock price if other investors follow suit.",
    "watch": [
-    "Future block trade trends",
-    "Performance of the newly appointed senior manager",
-    "Impact of the share allotment on share price"
+    "How the market reacts to the new senior management appointment.",
+    "The total number of new shares issued and how it affects existing holdings.",
+    "Whether more large investors buy or sell in the coming days."
    ],
-   "about": "Meesho is a consumer services company listed on the NSE.",
-   "basis": "f3e29c7c5996",
-   "items": 9,
-   "updated": "2026-12-10T18:31+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "",
+   "basis": "57bea52a83c9",
+   "items": 8,
+   "updated": "2026-12-11T12:22+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "INDIGO": {
-   "summary": "INDIGO is planning to buy over 1,000 Leap‑1A engines from CFM. The move is seen as a major boost for its fleet and future growth.",
-   "why": "The engine purchase expands capacity and supports long‑term growth for shareholders.",
-   "upside": "The large engine order could increase fleet capacity and revenue potential.",
-   "downside": "Delays in engine supply could postpone the expected capacity boost.",
+   "summary": "IndiGo's shares are near their 52‑week high as the airline pushes a large fleet expansion. A US ambassador highlighted its plan to buy over 1,000 LEAP‑1A engines, while a rival airline, SpiceJet, faces a crisis.",
+   "why": "The expansion could increase capacity and revenue, but competitive pressure from the struggling SpiceJet may affect market dynamics.",
+   "upside": "If the engine deliveries and fleet growth proceed smoothly, IndiGo could capture more market share and improve earnings.",
+   "downside": "Delays in engine supply or heightened competition could hurt the airline's growth prospects.",
    "watch": [
-    "Engine delivery schedule",
-    "Supply chain status",
-    "Sector trends like SpiceJet's challenges"
+    "Timeline and receipt of the 1,000+ LEAP‑1A engines",
+    "IndiGo's share price movement around the 52‑week high",
+    "Developments in SpiceJet's financial situation and its impact on the sector"
    ],
-   "about": "InterGlobe Aviation Ltd. operates as an airline.",
-   "basis": "e72a3a14cc59",
-   "items": 2,
-   "updated": "2026-12-10T12:30+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "InterGlobe Aviation Ltd. (IndiGo) operates a low‑cost airline offering domestic and international flights in India.",
+   "basis": "7ba89ca11e55",
+   "items": 3,
+   "updated": "2026-12-11T12:22+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "BEL": {
    "summary": "Bharat Electronics Ltd. (BEL) has announced receipt of new orders worth ₹755 crore and has bagged additional contracts. It also signed a memorandum of understanding (MoU) with Rail Vikas Nigam for future cooperation and is reportedly in export talks with Chile for BrahMos missiles.",
@@ -202,22 +250,6 @@
    "items": 2,
    "updated": "2026-12-10T14:45+05:30",
    "model": "gemini-flash-lite-latest"
-  },
-  "TMCV": {
-   "summary": "Tata Motors Ltd. (TMCV) is part of the Nifty 500. A US bill proposing a 15‑year ban on Chinese automakers could benefit its US operations, which generate about 30% of revenue. The bill may stall in the Senate.",
-   "why": "Reduced competition in the US could lift Tata Motors’ earnings from that market, affecting shareholder returns.",
-   "upside": "Potential benefit from reduced competition in the US.",
-   "downside": "The bill may stall in the Senate, limiting the benefit.",
-   "watch": [
-    "US bill progress",
-    "Senate approval risk",
-    "JLR US sales performance"
-   ],
-   "about": "",
-   "basis": "82a82aeeddb8",
-   "items": 2,
-   "updated": "2026-12-10T12:45+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "OLECTRA": {
    "summary": "Olectra Greentech is expanding its electric vehicle lineup by planning to produce 28‑tonne and 38‑tonne electric trucks and by aiming to double its electric bus production in FY28. The company expects to deliver 500‑600 vehicles in Q4 and has an order book of 8,000 electric buses. It is also exploring exports to Nepal, Africa and the Gulf region.",
@@ -315,21 +347,21 @@
    "updated": "2026-12-10T16:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "GROWW": {
-   "summary": "Venture capital firms Sequoia Capital and Peak XV sold a large block of Groww shares worth about $249 million. This sale happened while the broader financial sector index saw slight declines over the last few sessions.",
-   "why": "A large one-time sale of shares can sometimes create temporary pressure on the stock price, which affects the value of your holdings.",
-   "upside": "The market might absorb the large sale without causing a significant drop in the share price.",
-   "downside": "The large sale could push the share price down temporarily.",
+  "AUBANK": {
+   "summary": "AU Small Finance Bank announced it will raise ₹6,000 crore through an equity issue to fund long‑term growth. The move could dilute existing shareholders but gives the bank fresh capital for expansion.",
+   "why": "Shareholders may see their ownership percentage fall, while the new funds could help the bank increase lending and earnings.",
+   "upside": "If the raised capital is deployed effectively, the bank could grow its loan book and profitability.",
+   "downside": "The equity issue may dilute existing shares and put short‑term pressure on the stock price.",
    "watch": [
-    "How the stock price reacts to the recent block deal sales.",
-    "Future movements in the Financial Services sector index.",
-    "Any further announcements regarding the company's leadership or ownership."
+    "Progress and pricing of the ₹6,000 crore equity issue",
+    "How the new capital is allocated to lending and other growth areas",
+    "Performance of the broader Financials sector"
    ],
-   "about": "",
-   "basis": "e9c9ed0bcd1f",
+   "about": "AU Small Finance Bank provides banking services such as loans and deposits, focusing on underserved customers in India.",
+   "basis": "fb13a1834bee",
    "items": 2,
-   "updated": "2026-12-10T21:30+05:30",
-   "model": "qwen/qwen3.8-27b"
+   "updated": "2026-12-10T21:00+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "JSWSTEEL": {
    "summary": "JSW Steel shares recently dropped about 4% as the overall stock market fell sharply. This decline reflects general market weakness rather than a specific issue with the company.",
@@ -363,6 +395,22 @@
    "updated": "2026-12-10T14:45+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "GROWW": {
+   "summary": "Venture capital firms Sequoia Capital and Peak XV sold a large block of Groww shares worth about $249 million. This sale happened while the broader financial sector index saw slight declines over the last few sessions.",
+   "why": "A large one-time sale of shares can sometimes create temporary pressure on the stock price, which affects the value of your holdings.",
+   "upside": "The market might absorb the large sale without causing a significant drop in the share price.",
+   "downside": "The large sale could push the share price down temporarily.",
+   "watch": [
+    "How the stock price reacts to the recent block deal sales.",
+    "Future movements in the Financial Services sector index.",
+    "Any further announcements regarding the company's leadership or ownership."
+   ],
+   "about": "",
+   "basis": "e9c9ed0bcd1f",
+   "items": 2,
+   "updated": "2026-12-10T21:30+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "HAL": {
    "summary": "Hindustan Aeronautics Ltd. just won a new government contract worth 650 crore rupees. This fresh business order pushed its share price up to a 52-week high, adding to a 32 percent gain over the last six months.",
    "why": "New business orders help bring in future revenue, but a fast-rising share price can sometimes lead investors to cash out their gains.",
@@ -378,22 +426,6 @@
    "items": 1,
    "updated": "2026-12-10T20:00+05:30",
    "model": "gemini-flash-lite-latest"
-  },
-  "JSWINFRA": {
-   "summary": "JSW Infrastructure Ltd. has announced that it is arranging a strategic, technical, manufacturing, or marketing tie‑up with another business. The details of the partnership are not yet disclosed, so the exact nature and benefits remain unclear.",
-   "why": "Shareholders should note that a new partnership could broaden the company’s capabilities and open up new revenue streams, but the lack of specifics means the outcome is uncertain.",
-   "upside": "If the tie‑up is successful, it could enhance JSW Infrastructure’s market position and earnings.",
-   "downside": "The partnership details are still unknown, so there is a risk it may not materialise or deliver the expected benefits.",
-   "watch": [
-    "Final terms of the tie‑up",
-    "Identity of the partner company",
-    "Any regulatory approvals required"
-   ],
-   "about": "JSW Infrastructure Ltd. provides infrastructure services.",
-   "basis": "fa4e99c4afde",
-   "items": 1,
-   "updated": "2026-12-10T18:31+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "OIL": {
    "summary": "Oil India Ltd. is part of the Oil & Gas sector, which has seen share prices fall slightly over the last week. Global oil production is recovering, which may keep crude prices lower, while the Indian rupee has strengthened against the dollar.",
@@ -458,6 +490,21 @@
    "updated": "2026-12-10T22:44+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "STLTECH": {
+   "summary": "Sterlite Technologies is a telecommunication company listed on the Nifty 500 index. Recent market reports have mentioned the company in discussions about stocks with return potential.",
+   "why": "This news keeps the company in the spotlight for investors watching the Nifty 500. Being featured in market discussions can draw more attention to the stock.",
+   "upside": "",
+   "downside": "",
+   "watch": [
+    "Future market reports and analyst commentary",
+    "Company business updates in the telecommunication sector"
+   ],
+   "about": "Sterlite Technologies Ltd. operates in the telecommunication sector.",
+   "basis": "72a9487d718a",
+   "items": 2,
+   "updated": "2026-12-10T15:45+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "TVSMOTOR": {
    "summary": "TVS Motor Company announced an acquisition agreement. Its wholly owned subsidiary is buying a 50 percent stake in Italy-based Reds S.R.L. for Euro 1.2 million. This move is aimed at expanding the company's global motorcycle racing business.",
    "why": "Corporate deals can help a business grow, but they also bring uncertainty. Shareholders need to watch how well the company manages this new investment.",
@@ -472,22 +519,6 @@
    "basis": "950c9df774f4",
    "items": 3,
    "updated": "2026-12-10T20:00+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "SYRMA": {
-   "summary": "PulsEdge flagged that Syrma SGS Technology's subsidiary, Elcome Integrated Systems, has incorporated Autocomm Navigation as a wholly owned step-down subsidiary for marine, defence, and communication systems. The company also informed the exchange about the acquisition of to-be-incorporated companies.",
-   "why": "This matters because buying new businesses and expanding through subsidiaries can help a company grow and offer more services.",
-   "upside": "Expanding into marine, defence, and communication systems through new subsidiaries could help the company grow its business.",
-   "downside": "The details of the acquisitions are not yet clear, which creates uncertainty.",
-   "watch": [
-    "More details about the new acquisitions",
-    "Updates on the newly incorporated step-down subsidiary",
-    "How the marine, defence, and communication systems business develops"
-   ],
-   "about": "",
-   "basis": "3ffde8ba7609",
-   "items": 3,
-   "updated": "2026-12-09T19:20+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "ADANIENSOL": {
@@ -634,22 +665,6 @@
    "updated": "2026-12-10T01:00+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "LT": {
-   "summary": "PulsEdge flagged that Larsen & Toubro Ltd. has announced the amalgamation of its wholly‑owned subsidiary L&T Power Development Ltd into the parent company. The move could change how the business is valued and how its shares trade.",
-   "why": "Shareholders should watch because the restructuring may affect earnings and the market’s perception of the company’s value.",
-   "upside": "If the merger delivers cost synergies or stronger cash flows, the company’s profitability could improve.",
-   "downside": "The complex restructuring could create short‑term uncertainty and affect share price volatility.",
-   "watch": [
-    "Regulatory approval and timeline for the amalgamation",
-    "Post‑merger financial performance and cost savings",
-    "Market reaction and trading volumes after the announcement"
-   ],
-   "about": "Larsen & Toubro Ltd. is a leading Indian engineering and construction conglomerate and a Nifty 50 constituent.",
-   "basis": "025a56bc331c",
-   "items": 1,
-   "updated": "2026-12-10T08:15+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
   "NTPC": {
    "summary": "NTPC Green Energy, a subsidiary of NTPC, recently announced a change in management and signed a new agreement with Telangana authorities for renewable energy projects. The company also disclosed the results of its latest board meeting.",
    "why": "Changes in leadership and new project agreements can influence how the company grows and performs financially in the future.",
@@ -681,38 +696,6 @@
    "items": 4,
    "updated": "2026-12-10T21:00+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "AUBANK": {
-   "summary": "AU Small Finance Bank announced it will raise ₹6,000 crore through an equity issue to fund long‑term growth. The move could dilute existing shareholders but gives the bank fresh capital for expansion.",
-   "why": "Shareholders may see their ownership percentage fall, while the new funds could help the bank increase lending and earnings.",
-   "upside": "If the raised capital is deployed effectively, the bank could grow its loan book and profitability.",
-   "downside": "The equity issue may dilute existing shares and put short‑term pressure on the stock price.",
-   "watch": [
-    "Progress and pricing of the ₹6,000 crore equity issue",
-    "How the new capital is allocated to lending and other growth areas",
-    "Performance of the broader Financials sector"
-   ],
-   "about": "AU Small Finance Bank provides banking services such as loans and deposits, focusing on underserved customers in India.",
-   "basis": "fb13a1834bee",
-   "items": 2,
-   "updated": "2026-12-10T21:00+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
-  "JAINREC": {
-   "summary": "Jain Resource Recycling moved its wind-power equity shares to a wholly owned subsidiary. The broader metals sector also saw recent drops, moving down in the last session and over five days.",
-   "why": "This corporate restructuring could change how the company reports its earnings.",
-   "upside": "",
-   "downside": "There is a risk of execution issues when integrating the subsidiary.",
-   "watch": [
-    "How the subsidiary integration proceeds",
-    "Updates on earnings reporting changes",
-    "Performance of the metals sector"
-   ],
-   "about": "Jain Resource Recycling Ltd. operates in the Metals & Mining sector and is part of the Nifty 500 index.",
-   "basis": "d2c5e7534743",
-   "items": 2,
-   "updated": "2026-12-10T20:00+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "BALKRISIND": {
    "summary": "Balkrishna Industries Ltd. has received a tax and customs order from the Office of the Commissioner (Appeals), Customs, Central Excise, Service tax and CGST in Jaipur. The order could lead to financial liabilities if the appeal is unsuccessful. The company’s share price may react to this development.",
@@ -776,38 +759,6 @@
    "items": 2,
    "updated": "2026-12-10T10:30+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "SAMMAANCAP": {
-   "summary": "Sammaan Capital shares saw a notable rise in trading volume on 2026-12-09, according to NSE announcements.",
-   "why": "Higher volume can signal that investors are reacting to new information, which may affect the stock’s price.",
-   "upside": "If the increased interest reflects positive news, the share price could rise.",
-   "downside": "High trading volume can also lead to price swings and increased volatility.",
-   "watch": [
-    "Check if volume trend continues in the coming days",
-    "Look for any new announcements from the company or NSE",
-    "Monitor the Financials sector index movement"
-   ],
-   "about": "",
-   "basis": "e68d1988bf15",
-   "items": 2,
-   "updated": "2026-12-09T20:00+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
-  "GRAVITA": {
-   "summary": "Gravita India Ltd. corrected a typographical error in its latest financial report. The correction was filed with the NSE and may alter how investors view the company’s performance. The Metals sector index has been down recently, falling 1.6% in the last session and 0.7% over five sessions.",
-   "why": "Shareholders should know the corrected figures could affect the company’s reported earnings and financial health.",
-   "upside": "If the corrected numbers show stronger results, it could improve investor sentiment.",
-   "downside": "If the correction reveals weaker performance, it could raise concerns about the company’s financials.",
-   "watch": [
-    "Upcoming release of the corrected financial statements",
-    "Changes in the Metals sector index trend",
-    "Any further regulatory or corporate announcements"
-   ],
-   "about": "",
-   "basis": "ca701fc8352b",
-   "items": 2,
-   "updated": "2026-12-10T21:00+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "INDUSINDBK": {
    "summary": "IndusInd Bank is facing a regulatory challenge as the Securities and Exchange Board of India (SEBI) or a similar authority (referred to as SAT in the headline) rejected a plea by Khurana for wider access to documents in an ongoing probe. This development highlights continued scrutiny of the bank's operations.",
@@ -888,22 +839,6 @@
    "updated": "2026-12-09T19:31+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "BSE": {
-   "summary": "BSE Ltd. is seeing its share outlook influenced by a broader market pullback, with the Financials index down 0.9% and broader indices slipping due to IT sell‑off and Reliance declines. At the same time, the NSE hit a record market value of ₹6 trillion, raising questions about whether BSE can keep pace with that rally.",
-   "why": "Shareholders watch BSE closely because overall market sentiment and the relative performance of India’s two major exchanges can affect the stock’s momentum.",
-   "upside": "If investor confidence rises from the NSE’s record rally and spills over to the broader market, BSE could benefit from improved sentiment.",
-   "downside": "If BSE fails to match the NSE’s strong performance, its shares may lag behind the broader market gains.",
-   "watch": [
-    "NSE market value trends and any spill‑over effect on BSE",
-    "Financials sector index movement",
-    "Broader market sentiment from IT sell‑off and Reliance price changes"
-   ],
-   "about": "BSE Ltd. operates the Bombay Stock Exchange, providing trading and related financial services.",
-   "basis": "6a4952c2f771",
-   "items": 7,
-   "updated": "2026-12-10T22:44+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
   "BANKINDIA": {
    "summary": "Bank of India has no specific corporate announcements recently, while its Financials sector fell 0.9% in the last session and 0.3% over five sessions.",
    "why": "Sector moves and broader interest‑rate trends can affect the bank’s earnings and share price.",
@@ -917,6 +852,22 @@
    "about": "Bank of India is a commercial bank that offers banking and financial services across India.",
    "basis": "a2fe212c4091",
    "items": 6,
+   "updated": "2026-12-10T22:44+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "BSE": {
+   "summary": "BSE Ltd. is seeing its share outlook influenced by a broader market pullback, with the Financials index down 0.9% and broader indices slipping due to IT sell‑off and Reliance declines. At the same time, the NSE hit a record market value of ₹6 trillion, raising questions about whether BSE can keep pace with that rally.",
+   "why": "Shareholders watch BSE closely because overall market sentiment and the relative performance of India’s two major exchanges can affect the stock’s momentum.",
+   "upside": "If investor confidence rises from the NSE’s record rally and spills over to the broader market, BSE could benefit from improved sentiment.",
+   "downside": "If BSE fails to match the NSE’s strong performance, its shares may lag behind the broader market gains.",
+   "watch": [
+    "NSE market value trends and any spill‑over effect on BSE",
+    "Financials sector index movement",
+    "Broader market sentiment from IT sell‑off and Reliance price changes"
+   ],
+   "about": "BSE Ltd. operates the Bombay Stock Exchange, providing trading and related financial services.",
+   "basis": "6a4952c2f771",
+   "items": 7,
    "updated": "2026-12-10T22:44+05:30",
    "model": "openai/gpt-oss-120b"
   },
@@ -1080,37 +1031,6 @@
    "updated": "2026-12-10T10:00+05:30",
    "model": "openai/gpt-oss-120b"
   },
-  "INOXINDIA": {
-   "summary": "PVR Inox has opened a new four-screen multiplex in Hyderabad, expanding its network to 1,806 screens across India. The company also announced a new allotment of securities.",
-   "why": "This matters because opening new multiplexes grows the business footprint, while issuing new securities can change the value of existing shares.",
-   "upside": "Expanding the screen network and adding new locations could help attract more moviegoers.",
-   "downside": "The new allotment of securities might not be well received by the market and could affect share valuation.",
-   "watch": [
-    "How the new Hyderabad multiplex performs",
-    "Updates on the allotment of securities"
-   ],
-   "about": "",
-   "basis": "cec97dd4d3cc",
-   "items": 4,
-   "updated": "2026-12-10T13:46+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "PVRINOX": {
-   "summary": "PulsEdge flagged that PVR INOX opened a new four‑screen premium multiplex in Hyderabad, taking its total to 1,806 screens across 360 properties. The company also announced an allotment of securities to raise capital.",
-   "why": "The expansion could boost future earnings, while the capital raise may dilute existing shareholders.",
-   "upside": "If the new Hyderabad multiplex attracts strong footfall, revenue and profit could improve.",
-   "downside": "The securities allotment could dilute share value if investors view the raise unfavorably.",
-   "watch": [
-    "Footfall and revenue performance of the new Hyderabad multiplex",
-    "Details of the securities allotment such as price and size",
-    "Overall demand for cinema entertainment and media sector trends"
-   ],
-   "about": "PVR INOX Ltd. operates a chain of multiplex cinemas across India.",
-   "basis": "cec97dd4d3cc",
-   "items": 4,
-   "updated": "2026-12-10T13:46+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
   "TATAELXSI": {
    "summary": "Tata Elxsi has extended its partnership with beIN Media Group. This means the company is continuing its work with a large media client.",
    "why": "Keeping a big client helps secure the company's future income. However, relying too much on just a few large clients can also be a risk.",
@@ -1223,22 +1143,6 @@
    "updated": "2026-12-10T20:09+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "RELIANCE": {
-   "summary": "Reliance shares fell 3% today, wiping ₹64,800 crore in a single day. The decline has continued for three days, with the stock down 8% so far in December. The Oil & Gas sector index also slipped, falling 1.5% in the last session.",
-   "why": "The drop in share price means shareholders see a decline in the value of their holdings.",
-   "upside": "",
-   "downside": "The share price decline and sector weakness could further reduce shareholder value.",
-   "watch": [
-    "Fed rate hike impact on markets",
-    "IT sector selloff affecting Reliance",
-    "Sector index performance in Oil & Gas"
-   ],
-   "about": "Reliance Industries Ltd. is a major player in India's oil, gas and consumable fuels sector.",
-   "basis": "1bdbd8ddfdf1",
-   "items": 3,
-   "updated": "2026-12-10T19:30+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "ZEEL": {
    "summary": "Zee Entertainment Enterprises made news after its video streaming platform Zee5 signed a big deal with Magnite. The company also shared its ESG rating, which looks at environmental, social, and governance practices, with the stock exchange.",
    "why": "Big deals for a company's main streaming platform can change how the business performs. At the same time, the broader media sector saw its index drop in recent sessions.",
@@ -1255,20 +1159,36 @@
    "updated": "2026-12-10T20:09+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "STLTECH": {
-   "summary": "Sterlite Technologies is a telecommunication company listed on the Nifty 500 index. Recent market reports have mentioned the company in discussions about stocks with return potential.",
-   "why": "This news keeps the company in the spotlight for investors watching the Nifty 500. Being featured in market discussions can draw more attention to the stock.",
-   "upside": "",
-   "downside": "",
+  "INOXINDIA": {
+   "summary": "PVR Inox has opened a new four-screen multiplex in Hyderabad, expanding its network to 1,806 screens across India. The company also announced a new allotment of securities.",
+   "why": "This matters because opening new multiplexes grows the business footprint, while issuing new securities can change the value of existing shares.",
+   "upside": "Expanding the screen network and adding new locations could help attract more moviegoers.",
+   "downside": "The new allotment of securities might not be well received by the market and could affect share valuation.",
    "watch": [
-    "Future market reports and analyst commentary",
-    "Company business updates in the telecommunication sector"
+    "How the new Hyderabad multiplex performs",
+    "Updates on the allotment of securities"
    ],
-   "about": "Sterlite Technologies Ltd. operates in the telecommunication sector.",
-   "basis": "72a9487d718a",
-   "items": 2,
-   "updated": "2026-12-10T15:45+05:30",
+   "about": "",
+   "basis": "cec97dd4d3cc",
+   "items": 4,
+   "updated": "2026-12-10T13:46+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "PVRINOX": {
+   "summary": "PulsEdge flagged that PVR INOX opened a new four‑screen premium multiplex in Hyderabad, taking its total to 1,806 screens across 360 properties. The company also announced an allotment of securities to raise capital.",
+   "why": "The expansion could boost future earnings, while the capital raise may dilute existing shareholders.",
+   "upside": "If the new Hyderabad multiplex attracts strong footfall, revenue and profit could improve.",
+   "downside": "The securities allotment could dilute share value if investors view the raise unfavorably.",
+   "watch": [
+    "Footfall and revenue performance of the new Hyderabad multiplex",
+    "Details of the securities allotment such as price and size",
+    "Overall demand for cinema entertainment and media sector trends"
+   ],
+   "about": "PVR INOX Ltd. operates a chain of multiplex cinemas across India.",
+   "basis": "cec97dd4d3cc",
+   "items": 4,
+   "updated": "2026-12-10T13:46+05:30",
+   "model": "openai/gpt-oss-120b"
   }
  }
 }
