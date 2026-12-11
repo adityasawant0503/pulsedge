@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-11T12:37:11+05:30",
+ "updated": "2026-12-11T12:37:42+05:30",
  "items": [
   {
    "id": "744ea1abb9db2d6f",
@@ -122,6 +122,86 @@
    "original": "Insolation Energy Limited has informed the Exchange regarding 'Clarification - Machine Readable Form / Legible copy of Financial Results not submitted'. |SUBJECT: Updates",
    "latency": 79.0,
    "lane": "fast"
+  },
+  {
+   "id": "a198280dc0567bdc",
+   "time": "2026-12-11T12:28:04+05:30",
+   "headline": "Shadowfax Technologies surges 5% on heavy huge volume; zooms 231% since Feb",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/shadowfax-technologies-surges-5-on-heavy-huge-volume-zooms-231-since-feb-126121100409_1.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "Logistics"
+   ],
+   "impact": 0,
+   "confidence": 0,
+   "category": "price_move",
+   "action": "No specific action required as no candidate symbols are provided.",
+   "reason": [
+    "Headline reports a price surge without new fundamental news.",
+    "No candidate NSE symbols provided for this company."
+   ],
+   "risks": [
+    "High volatility due to recent large gains."
+   ],
+   "plain": "A delivery company's share price rose sharply on high trading activity.",
+   "why": "This is just a report of the price moving, not new information about the business.",
+   "check": "",
+   "original": "The stock price of Shadowfax hit a new high of ₹325.80 on the NSE in Friday's trade, and has now gained 163% against its IPO price of ₹124 per share.",
+   "latency": 578.5,
+   "lane": "fast"
+  },
+  {
+   "id": "7e52b6ddef960b23",
+   "time": "2026-12-11T12:26:32+05:30",
+   "headline": "Swiggy extends rally, zooms 12% on huge volume; stock up 24% in three days",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/buzzing-stock-swiggy-share-extends-rally-zooms-12-on-huge-volume-stock-up-24-in-three-days-126121100410_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "SWIGGY",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Food Delivery",
+    "Quick Commerce"
+   ],
+   "impact": 60,
+   "confidence": 70,
+   "category": "operational_update",
+   "action": "Monitor if the stock holds its recent gains despite the strong rally.",
+   "reason": [
+    "Operational restructuring in Instamart may improve margins.",
+    "Stock has already risen significantly, so further upside depends on execution."
+   ],
+   "risks": [
+    "Stock is already up 24% in three days, posing a pullback risk.",
+    "Restructuring costs could temporarily hit profits."
+   ],
+   "plain": "The company is changing how it runs its grocery delivery service in smaller cities.",
+   "why": "Better operations in smaller cities could lead to more profit, but the stock has already risen a lot.",
+   "check": "Look at recent news about their grocery delivery performance.",
+   "original": "Swiggy's plan to recalibrate Instamart's operations across tier-II and tier-III cities and implement performance-based internal restructuring can boost investor confidence, says ICICI Securities.",
+   "latency": 670.5,
+   "lane": "fast",
+   "quotes": {
+    "SWIGGY": {
+     "px": 215.7,
+     "prev": 192.8,
+     "move": 11.88,
+     "at": "2026-12-11T12:37:42+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "ea84053037b3a47b",
@@ -2469,6 +2549,35 @@
    "lane": "fast"
   },
   {
+   "id": "8beed969a7c30d62",
+   "time": "2026-12-11T08:17:57+05:30",
+   "headline": "Stock Market LIVE: Sensex trades choppy, up 100 pts; Nifty tops 25,700; Nifty IT down 1%",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Market Index"
+   ],
+   "impact": 0,
+   "confidence": 0,
+   "category": "market_colour",
+   "action": "No specific action required for individual stocks.",
+   "reason": [
+    "General market update with no specific company news.",
+    "No candidate symbols provided."
+   ],
+   "risks": [],
+   "plain": "The overall stock market moved slightly up and down during the day.",
+   "why": "This is a general update about the market, not about any specific company.",
+   "check": "",
+   "original": "Sensex Today | Stock Market LIVE Updates, Friday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.65 per cent and 1.02 per cent, respectively",
+   "lane": "fast"
+  },
+  {
    "id": "26dc9eb140f4230b",
    "time": "2026-12-11T08:17:41+05:30",
    "headline": "Stock Market LIVE: Sensex trades choppy, down 40 pts; GE Vernova, Kalyan Jewellers top MidCap losers",
@@ -2512,170 +2621,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "ae574b344609065f",
-   "time": "2026-12-11T08:03:28+05:30",
-   "headline": "Top stocks to watch today: Adani Green, Aditya Birla Capital, AU Small Finance Bank, Meesho, and 10 others in focus",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-adani-green-aditya-birla-capital-au-small-finance-bank-meesho-and-10-others-in-focus-11796954939274.html",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "AUBANK",
-     "direction": "down"
-    },
-    {
-     "symbol": "ABCAPITAL",
-     "direction": "down"
-    },
-    {
-     "symbol": "MTARTECH",
-     "direction": "down"
-    },
-    {
-     "symbol": "SIGNATURE",
-     "direction": "down"
-    },
-    {
-     "symbol": "SOLARINDS",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Banking",
-    "Financials",
-    "Industrials"
-   ],
-   "impact": 40,
-   "confidence": 70,
-   "category": "market_preview",
-   "action": "Watch opening ranges for mentioned stocks.",
-   "reason": [
-    "Markets set to open lower following sharp previous sessions.",
-    "Multiple corporate developments and fundraising updates in focus."
-   ],
-   "risks": [
-    "Negative market momentum."
-   ],
-   "plain": "Domestic markets are expected to open lower following sharp losses in previous trading sessions.",
-   "why": "Weak market opens require caution for short-term traders entering new positions.",
-   "check": "Check the morning volume in highlighted stocks.",
-   "original": "Indian markets were set to open lower on Friday after the Sensex and Nifty fell sharply Thursday. Key corporate developments included fundraising by AU Small Finance Bank, a solar-storage project for NLC India, a SAIL stake sale, and major land acquisitions by Signature Global and MTAR Technologies.",
-   "lane": "fast",
-   "quotes": {
-    "AUBANK": {
-     "px": 951.4,
-     "prev": 951.0,
-     "move": 0.04,
-     "at": "2026-12-11T12:26:24+05:30",
-     "delay": 900
-    },
-    "ABCAPITAL": {
-     "px": 404.15,
-     "prev": 409.3,
-     "move": -1.26,
-     "at": "2026-12-11T12:26:24+05:30",
-     "delay": 900
-    },
-    "MTARTECH": {
-     "px": 7005.0,
-     "prev": 7186.0,
-     "move": -2.52,
-     "at": "2026-12-11T12:26:24+05:30",
-     "delay": 900
-    },
-    "SIGNATURE": {
-     "px": 882.95,
-     "prev": 895.25,
-     "move": -1.37,
-     "at": "2026-12-11T12:26:24+05:30",
-     "delay": 900
-    },
-    "SOLARINDS": {
-     "px": 19945.0,
-     "prev": 20105.0,
-     "move": -0.8,
-     "at": "2026-12-11T12:26:24+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "8f3395a07804d069",
-   "time": "2026-12-11T08:01:54+05:30",
-   "headline": "Oil prices fall after US House vote to curb Iran war, Netanyahu ouster",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/commodities/oil-prices-fall-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-126121100092_1.html",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "OIL",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Energy"
-   ],
-   "impact": 45,
-   "confidence": 70,
-   "category": "commodities",
-   "action": "Watch energy sector stocks for cost-relief reactions.",
-   "reason": [
-    "Crude oil benchmarks fell amid political developments.",
-    "Heading toward weekly losses."
-   ],
-   "risks": [
-    "Sudden geopolitical reversals."
-   ],
-   "plain": "Crude oil prices dropped following political votes and developments affecting supply outlooks.",
-   "why": "Lower oil prices can benefit oil-importing economies and consumer-facing sectors.",
-   "check": "Check if oil prices sustain losses below key psychological levels.",
-   "original": "Brent crude slipped 1.29% to $89.02 a barrel and US WTI fell 1.44% to $80.73, with both benchmarks on track for weekly losses of nearly 3%",
-   "lane": "fast",
-   "quotes": {
-    "OIL": {
-     "px": 426.25,
-     "prev": 429.0,
-     "move": -0.64,
-     "at": "2026-12-11T12:26:24+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "ffbb38ea6ce2c701",
-   "time": "2026-12-11T08:00:57+05:30",
-   "headline": "Gold heads for weekly drop as Fed signals more rate hikes",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-weekly-drop-as-fed-signals-more-rate-hikes/articleshow/136640780.cms",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "down",
-   "tickers": [],
-   "sectors": [
-    "Commodities"
-   ],
-   "impact": 20,
-   "confidence": 60,
-   "category": "commodities",
-   "action": "",
-   "reason": [
-    "Global spot gold price movements."
-   ],
-   "risks": [],
-   "plain": "Gold prices headed for weekly losses as global interest rate hike expectations persisted.",
-   "why": "Global bullion price trends are broad macroeconomic indicators rather than single-stock drivers.",
-   "check": "",
-   "original": "Gold prices have witnessed a downturn for the second day in a row, pointing towards a possible weekly loss. Spot gold prices dropped by 0.8% to $3,650.79 per ounce, the lowest recorded since early December. Following the Federal Reserve's recent rate hike of a quarter percentage point, there are exp",
-   "lane": "fast"
   }
  ]
 }
