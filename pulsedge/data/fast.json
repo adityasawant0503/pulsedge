@@ -1,7 +1,123 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-11T12:42:42+05:30",
+ "updated": "2026-12-11T12:43:14+05:30",
  "items": [
+  {
+   "id": "2d46a91804203443",
+   "time": "2026-12-11T12:42:43+05:30",
+   "headline": "Khaitan Chemicals & Fertilizers Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/KHAICHEM_11122026124224_toupload.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Chemicals"
+   ],
+   "impact": 10,
+   "confidence": 20,
+   "category": "Corporate Action",
+   "action": "No immediate trading action required for this routine filing.",
+   "reason": [
+    "Credit rating revision is a routine compliance update.",
+    "No specific direction or material change indicated in the headline."
+   ],
+   "risks": [
+    "Potential impact on borrowing costs if rating is downgraded."
+   ],
+   "plain": "A chemical company updated the stock exchange about a change in its credit score.",
+   "why": "This is a standard paperwork update that usually does not change the company's daily business or stock price immediately.",
+   "check": "",
+   "original": "Khaitan Chemicals & Fertilizers Limited has informed the Exchange about Credit Rating- Revision |SUBJECT: Credit Rating- Revision",
+   "latency": 31.1,
+   "lane": "fast"
+  },
+  {
+   "id": "da714812fd447d87",
+   "time": "2026-12-11T12:42:35+05:30",
+   "headline": "Page Industries Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/PAGEIND_11122026124000_CREDITRATING2026.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "PAGEIND",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Consumer"
+   ],
+   "impact": 10,
+   "confidence": 20,
+   "category": "Corporate Action",
+   "action": "No immediate trading action required for this routine filing.",
+   "reason": [
+    "Credit rating announcement is a routine compliance item.",
+    "Lack of specific rating details prevents assessing material impact."
+   ],
+   "risks": [
+    "Minor sentiment shift if rating is unexpectedly low."
+   ],
+   "plain": "A clothing company told the stock exchange about its credit rating status.",
+   "why": "This is a routine administrative update that typically does not affect the stock price on the day it is released.",
+   "check": "",
+   "original": "Page Industries Limited has informed the Exchange about Credit Rating |SUBJECT: Credit Rating",
+   "latency": 39.1,
+   "lane": "fast"
+  },
+  {
+   "id": "b0305fc2df908a11",
+   "time": "2026-12-11T12:42:20+05:30",
+   "headline": "Apar Industries Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/APARINDS_11122026124108_SE_Disclosure_Rumour.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "APARINDS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Industrial"
+   ],
+   "impact": 40,
+   "confidence": 50,
+   "category": "Regulatory",
+   "action": "Monitor for the specific rumor details and company clarification in the full filing.",
+   "reason": [
+    "Regulation 30(11) filings address market rumors which can cause volatility.",
+    "The specific rumor is not detailed in the headline, requiring verification."
+   ],
+   "risks": [
+    "Negative sentiment if the rumor is confirmed to be true.",
+    "Price volatility while the market digests the clarification."
+   ],
+   "plain": "A company asked the stock exchange to check a rumor circulating about it.",
+   "why": "Rumors can make stock prices jump or drop quickly, so it is important to see what the company says is true.",
+   "check": "Read the full company statement to see what rumor they are addressing.",
+   "original": "Apar Industries Limited has informed the Exchange about Rumour Verification - Regulation 30(11) |SUBJECT: Rumour Verification - Regulation 30(11)",
+   "latency": 54.1,
+   "lane": "fast",
+   "quotes": {
+    "APARINDS": {
+     "px": 14781.0,
+     "prev": 15272.0,
+     "move": -3.22,
+     "at": "2026-12-11T12:43:14+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "ac6434f6f68f0493",
    "time": "2026-12-11T12:40:47+05:30",
@@ -48,6 +164,39 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "71a5b3bcbfbdde1a",
+   "time": "2026-12-11T12:39:56+05:30",
+   "headline": "1:5 stock split bonanza! Midcap chemical stock announces first-ever split: Should you buy?Record date yet to be declared",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/15-stock-split-bonanza-midcap-chemical-stock-announces-first-ever-split-should-you-buy-record-date-yet-to-be-declared-11796970223327.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "Chemicals"
+   ],
+   "impact": 30,
+   "confidence": 60,
+   "category": "Corporate Action",
+   "action": "Wait for shareholder approval and record date announcement before assessing impact.",
+   "reason": [
+    "Stock splits can increase liquidity and attract retail investors.",
+    "No candidate symbol provided for Galaxy Surfactants, so no direct ticker mapping."
+   ],
+   "risks": [
+    "Split may not lead to sustained price appreciation.",
+    "Shareholder approval is still pending."
+   ],
+   "plain": "A chemical company approved splitting its shares into smaller, cheaper units.",
+   "why": "This makes shares easier for small investors to buy, which can sometimes boost interest in the stock.",
+   "check": "Look for news about when shareholders will vote on this change.",
+   "original": "Galaxy Surfactants’ board has approved its first stock split, converting each ₹10 share into five shares with a face value of ₹2, subject to shareholder approval. The record date is pending. The split changes the number of shares, not the overall value of an investment by itself.",
+   "latency": 198.1,
+   "lane": "fast"
   },
   {
    "id": "bc35d1ada4502603",
@@ -2457,176 +2606,6 @@
    "check": "",
    "original": "OYO IPO Allotment Live Updates: OYO's Rs 3,350 crore IPO opens for subscription. Check price band, valuation and other key details",
    "lane": "fast"
-  },
-  {
-   "id": "0d78e1c5d3f41347",
-   "time": "2026-12-11T08:49:00+05:30",
-   "headline": "Nvidia stock selloff deepens, falls 5% as Nasdaq drops 3%: Micron, AMD, Nebius drop up to 10%; why are AI stocks down?",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/nvidia-stock-selloff-deepens-falls-5-as-nasdaq-drops-3-micron-amd-nebius-drop-up-to-10-why-are-ai-stocks-down-11796958086270.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "down",
-   "tickers": [],
-   "sectors": [
-    "Technology"
-   ],
-   "impact": 30,
-   "confidence": 70,
-   "category": "global_markets",
-   "action": "",
-   "reason": [
-    "Global tech selloff driven by regulatory and filing concerns."
-   ],
-   "risks": [
-    "Spillover sentiment into domestic IT stocks."
-   ],
-   "plain": "Major global technology and artificial intelligence stocks experienced a significant selloff.",
-   "why": "Foreign tech trends can sometimes influence local market sentiment towards technology shares.",
-   "check": "",
-   "original": "Nvidia nearly erased their post-reinstatement rally, falling amid regulatory investigations, export-control concerns and a delayed quarterly filing. The stock has lost nearly 48% since its October peak, while US markets also tumbled as inflation worries and volatile AI valuations unsettled investors",
-   "lane": "fast"
-  },
-  {
-   "id": "79fcc1be88fc3120",
-   "time": "2026-12-11T08:47:00+05:30",
-   "headline": "SAIL OFS for retail investors opens today, should you subscribe? Experts answer",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/sail-ofs-for-retail-investors-opens-today-should-you-subscribe-experts-answer-11796958546738.html",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "SAIL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Metals"
-   ],
-   "impact": 50,
-   "confidence": 70,
-   "category": "offer_for_sale",
-   "action": "Watch retail participation rates during the OFS window.",
-   "reason": [
-    "Retail portion of the offer for sale opens.",
-    "Institutional portion was well subscribed earlier."
-   ],
-   "risks": [
-    "Discount pricing can weigh on the immediate secondary market price."
-   ],
-   "plain": "The share sale offering for retail investors in a major state-owned steel maker has opened.",
-   "why": "Existing shareholders should watch how discounted share sales impact short-term stock price movements.",
-   "check": "Check the final subscription levels for the retail portion.",
-   "original": "SAIL OFS for retail investors opened today for subscription. SAIL OFS price has been fixed at ₹148. SAIL OFS was subscribed 6.74 times by the institutional investors.",
-   "lane": "fast",
-   "quotes": {
-    "SAIL": {
-     "px": 157.05,
-     "prev": 158.74,
-     "move": -1.06,
-     "at": "2026-12-11T12:26:24+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "362eab7224ca00c1",
-   "time": "2026-12-11T08:41:27+05:30",
-   "headline": "Arisinfra Solutions Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/ARISINFRA2024_11122026084015_PR.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "positional",
-   "direction": "up",
-   "tickers": [],
-   "sectors": [],
-   "impact": 10,
-   "confidence": 50,
-   "category": "partnership",
-   "action": "",
-   "reason": [
-    "Press release regarding a strategic partnership by an unlisted entity."
-   ],
-   "risks": [],
-   "plain": "A company announced a new international partnership targeting expansion.",
-   "why": "Routine corporate press releases from unlisted entities require no immediate action.",
-   "check": "",
-   "original": "Arisinfra Solutions Limited has informed the Exchange regarding a press release dated December 11, 2026, titled \"ARIS to partner with Thalia Group, targeting over ₹500 crore in annual steel distribution revenue\". |SUBJECT: Press Release",
-   "lane": "fast"
-  },
-  {
-   "id": "c30e50133cf9acee",
-   "time": "2026-12-11T08:35:08+05:30",
-   "headline": "Negative breakout: These 5 stocks closed below their 200-DMAs",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-5-stocks-close-below-their-200-day-moving-averages/slideshow/136641422.cms",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "RELIANCE",
-     "direction": "down"
-    },
-    {
-     "symbol": "JINDALSTEL",
-     "direction": "down"
-    },
-    {
-     "symbol": "SBILIFE",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Diversified",
-    "Metals",
-    "Insurance"
-   ],
-   "impact": 45,
-   "confidence": 75,
-   "category": "technical",
-   "action": "Watch for acceptance below key moving averages.",
-   "reason": [
-    "Prominent stocks breached their 200-day moving averages.",
-    "Indicates potential medium-term weakness."
-   ],
-   "risks": [
-    "False breakdowns in volatile markets."
-   ],
-   "plain": "Several prominent stocks closed below their crucial long-term average price benchmarks.",
-   "why": "Long-term investors often monitor these benchmarks to gauge overall trend health.",
-   "check": "Check if prices reclaim their long-term averages in subsequent sessions.",
-   "original": "Five Nifty 200 stocks, including Reliance Industries, Jindal Steel and SBI Life Insurance, closed below their respective 200-day moving averages on December 10, according to StockEdge data. Trading below this widely tracked technical indicator is generally viewed as a negative signal, suggesting wea",
-   "lane": "fast",
-   "quotes": {
-    "RELIANCE": {
-     "px": 1276.2,
-     "prev": 1278.8,
-     "move": -0.2,
-     "at": "2026-12-11T12:26:24+05:30",
-     "delay": 900
-    },
-    "JINDALSTEL": {
-     "px": 1106.1,
-     "prev": 1122.3,
-     "move": -1.44,
-     "at": "2026-12-11T12:26:24+05:30",
-     "delay": 900
-    },
-    "SBILIFE": {
-     "px": 1783.2,
-     "prev": 1789.5,
-     "move": -0.35,
-     "at": "2026-12-11T12:26:24+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
