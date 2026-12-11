@@ -1,7 +1,35 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-11T12:49:12+05:30",
+ "updated": "2026-12-11T12:50:12+05:30",
  "items": [
+  {
+   "id": "0846dc067b2e7d6e",
+   "time": "2026-12-11T12:49:13+05:30",
+   "headline": "Ester Industries Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/ESTER_11122026124905_IntimationNewspaper.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "filing",
+   "action": "No action required; this is a routine administrative notice.",
+   "reason": [
+    "Routine filing regarding physical share dematerialisation.",
+    "No new financial or operational information disclosed."
+   ],
+   "risks": [],
+   "plain": "The company shared a newspaper notice about converting paper shares to digital form.",
+   "why": "This is a standard administrative task that does not change the company's business or value.",
+   "check": "",
+   "original": "Ester Industries Limited has informed the Exchange about Copy of Newspaper Publication for Special Window for Transfer and Dematerialisation of Physical Securities. |SUBJECT: Copy of Newspaper Publication",
+   "latency": 59.9,
+   "lane": "fast"
+  },
   {
    "id": "e45f9793cc67ad35",
    "time": "2026-12-11T12:47:54+05:30",
@@ -27,6 +55,39 @@
    "check": "",
    "original": "NAZARA TECHNOLOGIES LIMITED: CO. ACQUIRES 100% OF CAPENHURST, S.L. FOR EUR 3,000; CAPENHURST BECOMES WHOLLY OWNED SUBSIDIARY AND WILL BE RENAMED NAZARA TECHNOLOGIES SPAIN, S.L.U.",
    "latency": 78.6,
+   "lane": "fast"
+  },
+  {
+   "id": "22d99fd60e7ee186",
+   "time": "2026-12-11T12:47:45+05:30",
+   "headline": "Highway Infrastructure shares in top lane after ₹108 crore order win! Up 85% in 6 months | Should you buy?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/highway-infrastructure-shares-in-top-lane-after-rs-108-crore-order-win-up-85-in-6-months-should-you-buy-11796970100963.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "Infrastructure"
+   ],
+   "impact": 40,
+   "confidence": 60,
+   "category": "order_win",
+   "action": "Monitor if the stock holds its recent gains after the initial excitement fades.",
+   "reason": [
+    "New order win adds to the company's revenue pipeline.",
+    "Stock has already risen significantly, so much good news may be priced in."
+   ],
+   "risks": [
+    "High recent volatility could lead to sharp corrections.",
+    "Order execution takes time and may face delays."
+   ],
+   "plain": "A highway construction company won a new contract worth over 100 crore rupees.",
+   "why": "Winning new work is good for future income, but the stock price has already jumped a lot.",
+   "check": "Look at how the stock trades in the next few days to see if buyers remain interested.",
+   "original": "Highway Infrastructure shares witnessed strong buying on Friday after the announcement of ₹108.08 crore order win",
+   "latency": 147.9,
    "lane": "fast"
   },
   {
@@ -2556,78 +2617,6 @@
      "prev": 192.8,
      "move": 11.43,
      "at": "2026-12-11T12:25:51+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "03a1813228a9aaef",
-   "time": "2026-12-11T09:10:08+05:30",
-   "headline": "DiGiSPICE Technologies Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/DIGISPICE_11122026090556_STX_Intimationoforderofreservation.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "positional",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 10,
-   "confidence": 50,
-   "category": "corporate_action",
-   "action": "",
-   "reason": [
-    "NCLT order reserved for a scheme of arrangement.",
-    "Awaiting final tribunal pronouncement."
-   ],
-   "risks": [],
-   "plain": "A company announced that a court has reserved its order regarding a proposed business restructuring scheme.",
-   "why": "Investors must wait for the final court decision before knowing how the restructuring impacts the company.",
-   "check": "",
-   "original": "DiGiSPICE Technologies Limited has informed the Exchange about reservation of order for proposed Scheme by the Hon ble National Company Law Tribunal |SUBJECT: Scheme of Arrangement",
-   "lane": "fast"
-  },
-  {
-   "id": "7aec25e95a710e85",
-   "time": "2026-12-11T09:06:01+05:30",
-   "headline": "Gold, silver rates today India, 11 December: Test for MCX prices as soft inflation fails to ease US Fed rate hike buzz",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/gold-silver-rates-today-india-11-december-test-for-mcx-prices-as-soft-inflation-fails-to-ease-us-fed-rate-hike-buzz-11796956795916.html",
-   "section": "news",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "MCX",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Commodities"
-   ],
-   "impact": 40,
-   "confidence": 60,
-   "category": "commodities",
-   "action": "Watch volume trends on bullion contracts.",
-   "reason": [
-    "Sharp decline in domestic gold and silver prices on MCX.",
-    "Reflects global rate hike concerns and soft inflation data."
-   ],
-   "risks": [
-    "Volatile commodity swings."
-   ],
-   "plain": "Precious metal prices saw sharp declines in domestic markets amid shifting global interest rate expectations.",
-   "why": "Lower trading volumes and falling prices can impact revenues for commodity exchange operators.",
-   "check": "See if metal prices stabilize near key support levels.",
-   "original": "Gold, silver rates today India, 11 December: The MCX gold rate today is down by over ₹2000, whereas the MCX silver rate is down by nearly ₹5000 during the early morning session",
-   "lane": "fast",
-   "quotes": {
-    "MCX": {
-     "px": 4044.2,
-     "prev": 4100.0,
-     "move": -1.36,
-     "at": "2026-12-11T12:26:24+05:30",
      "delay": 900
     }
    }
