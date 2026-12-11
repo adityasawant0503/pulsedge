@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-11T18:01+05:30",
+ "updated": "2026-12-11T18:30+05:30",
  "nifty50": {
   "updated": "2026-12-08",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged a big defence contract for RailTel worth over Rs 525 crore, while Tata Motors announced a up‑to‑2% price rise for its commercial vehicles from Jan 2027. Reliance settled its gas‑migration case with the government, and Carborundum Universal’s partnership with Infineon sparked a sharp share jump. Granules India got tentative US FDA approval for a new drug, and oil prices fell about 5% as Middle‑East tensions eased.",
+  "summary": "On Friday 11 December 2026, several companies reported important updates. Concord Biotech finished a Japanese regulatory inspection, while RailTel won a large order from the Indian Navy. Tata Motors announced a 2% price rise for its commercial vehicles, and Reliance agreed to a settlement in a gas migration case. Other news included a tentative US FDA approval for Granules Pharmaceuticals and a legal case for Vedanta Oil and Gas.",
   "themes": [
-   "Defence and infrastructure orders boosting PSU revenues",
-   "Auto sector pricing moves and their demand risk",
-   "Regulatory developments shaping pharma and oil markets"
+   "Regulatory approvals and inspections",
+   "New contracts and price changes",
+   "Legal and settlement impacts"
   ],
   "watch": [
-   "Execution timeline and supply‑chain risks for RailTel’s navy order",
-   "Consumer response to Tata Motors’ commercial‑vehicle price hike",
-   "Final US FDA decision for Granules India’s drug and its sales impact"
+   "RailTel order execution and delivery timelines",
+   "Impact of Tata Motors' price hike on vehicle demand",
+   "Final US FDA approval for Granules Pharmaceuticals"
   ],
   "date": "2026-12-11",
-  "basis": "cf0a58d40a4c",
-  "updated": "2026-12-11T15:00+05:30",
-  "model": "openai/gpt-oss-120b",
-  "items": 134
+  "basis": "040c1fd981ea",
+  "updated": "2026-12-11T18:30+05:30",
+  "model": "openai/gpt-oss-20b",
+  "items": 241
  },
  "stocks": {
   "CARBORUNIV": {
@@ -220,36 +220,52 @@
    "model": "openai/gpt-oss-20b"
   },
   "OIL": {
-   "summary": "PulsEdge noted that global oil prices recently fell below $85 for the first time since August. At the same time, broader market news covered shifts in Russian oil production and lower global supply estimates from the IEA.",
-   "why": "For anyone tracking Oil India Ltd., changes in global oil prices and supply forecasts can heavily influence the wider oil and gas sector and market sentiment.",
+   "summary": "Oil India Ltd. has no new company‑specific announcements. The oil & gas sector index gained 0.5% in the last session but fell 0.5% over the past five sessions.",
+   "why": "Share prices can move with sector performance and global oil price trends.",
    "upside": "",
-   "downside": "Falling global oil prices could create headwinds for companies operating in the oil and gas sector.",
+   "downside": "",
    "watch": [
-    "Future global oil price movements",
-    "Updates on international oil supply forecasts",
-    "Sector index performance"
+    "Sector index trend over the next few days",
+    "Global oil price movements, especially Brent oil levels",
+    "Any future company announcements or regulatory updates"
    ],
-   "about": "",
-   "basis": "c943b8f9c4fb",
-   "items": 21,
-   "updated": "2026-12-11T18:01+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "Oil India Ltd. operates in the oil and gas sector.",
+   "basis": "2cd36ef52b40",
+   "items": 23,
+   "updated": "2026-12-11T18:30+05:30",
+   "model": "openai/gpt-oss-20b"
   },
-  "OLECTRA": {
-   "summary": "Olectra Greentech plans to manufacture electric trucks in the 28-tonne and 38-tonne categories, expanding beyond electric buses. The company also expects more electric bus procurement tenders and aims to deliver half of its 8,000 electric bus order book in FY28. Additionally, it is in talks to export buses to Nepal, Africa, and the Gulf region while continuing its technology partnership with BYD.",
-   "why": "Entering new heavy truck categories and exploring export markets can change the company's business scope and future revenue sources.",
-   "upside": "New vehicle platforms and international talks could help boost private-sector and export sales.",
-   "downside": "There is a risk of execution delays when commercializing new vehicle categories.",
+  "VEDL": {
+   "summary": "Vedanta Ltd. is dealing with a legal setback after the Delhi High Court set aside an arbitral award that allowed recovery of exploration costs beyond the PSC period. The company also has pending legal cases that could affect its business. Chairman Anil Agarwal has emphasized the company’s desire to remain dividend‑paying.",
+   "why": "Shareholders should watch because legal disputes can impact profits and the company’s ability to maintain dividend payouts.",
+   "upside": "A favorable court ruling could reduce the impact of the setback.",
+   "downside": "An adverse outcome could hurt profits and dividend prospects.",
    "watch": [
-    "Progress on electric truck manufacturing plans",
-    "Updates on bus export deals to Nepal, Africa, and the Gulf region",
-    "Delivery milestones for the electric bus order book"
+    "Court decision on the arbitral award",
+    "Outcome of pending legal cases",
+    "Any changes to dividend policy"
    ],
-   "about": "Olectra Greentech Ltd. is an automobile and auto components company that manufactures electric buses and plans to make electric trucks.",
-   "basis": "7a0ccf9e0580",
-   "items": 4,
-   "updated": "2026-12-11T18:01+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "Vedanta Ltd. is a metals and mining company.",
+   "basis": "bba058996665",
+   "items": 3,
+   "updated": "2026-12-11T18:30+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "VOGL": {
+   "summary": "Vedanta Oil and Gas Ltd. (VOGL) is currently dealing with a legal setback as the Delhi High Court has set aside an arbitral award that allowed recovery of exploration costs beyond the PSC period. The company has also reported pending litigation that could impact its finances.",
+   "why": "Shareholders need to know because legal disputes can lead to significant costs and affect the company’s profitability.",
+   "upside": "",
+   "downside": "The court decision and pending litigation could result in large fines or damages, potentially hurting the company’s financial position.",
+   "watch": [
+    "Outcome of the Delhi High Court decision on the arbitral award",
+    "Resolution of the pending litigation and any financial implications",
+    "Any updates on the company’s financial disclosures related to the legal matters"
+   ],
+   "about": "It operates in the oil and gas sector.",
+   "basis": "1319b4b96471",
+   "items": 3,
+   "updated": "2026-12-11T18:30+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "GLAND": {
    "summary": "Gland Pharma received USFDA approval to use an additional manufacturing site and Sanda approval for a specific medicine. The company also saw leadership changes that put it in focus for investors.",
@@ -347,22 +363,6 @@
    "updated": "2026-12-11T13:00+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "BEL": {
-   "summary": "Bharat Electronics Ltd. recently announced that it won a new contract to build or supply equipment. This comes as defence stocks continue to draw attention from market analysts.",
-   "why": "New contracts mean more future income for the company, which is generally good for its overall value.",
-   "upside": "Winning new contracts can help drive future business growth.",
-   "downside": "Order execution delays could impact revenue recognition, meaning the company might take longer to collect money from its projects.",
-   "watch": [
-    "Updates on the newly announced contract",
-    "Any further order wins in the defence sector",
-    "Signs of potential delays in executing current orders"
-   ],
-   "about": "Bharat Electronics Ltd. is a defense company that builds and supplies equipment.",
-   "basis": "37ac69777fd9",
-   "items": 2,
-   "updated": "2026-12-11T18:01+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "PRIVISCL": {
    "summary": "Privi Speciality Chemicals Ltd. is moving forward with a court-approved merger with another company. The National Company Law Tribunal in Mumbai issued an order regarding this scheme of amalgamation.",
    "why": "Corporate mergers can change a company's size, debt levels, and future growth potential, which directly affects its shares.",
@@ -393,6 +393,22 @@
    "basis": "d93408a40b8e",
    "items": 1,
    "updated": "2026-12-11T12:45+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "BANKINDIA": {
+   "summary": "Bank of India has approved raising up to ₹5,000 crore through Basel‑III compliant bonds. RBI released weekly data showing changes in loans and advances, and government bond yields fell ahead of a new auction.",
+   "why": "Shareholders should note that the bond issue could dilute existing shares but also strengthen the bank’s capital base, while loan growth signals potential earnings improvement and bond yields affect the bank’s interest margins.",
+   "upside": "A successful capital raise and strong loan growth could improve the bank’s financial position.",
+   "downside": "The bond issuance may dilute shareholders and falling bond yields could compress the bank’s margins.",
+   "watch": [
+    "Revisions to RBI’s weekly loan data",
+    "Progress of Nasdaq’s 23x7 digital trading platform and any involvement by Bank of India",
+    "Impact of the bond issuance on the bank’s share price and capital structure"
+   ],
+   "about": "Bank of India is a bank that provides financial services.",
+   "basis": "aef734bce5c4",
+   "items": 13,
+   "updated": "2026-12-11T18:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "CROMPTON": {
@@ -441,6 +457,22 @@
    "items": 4,
    "updated": "2026-12-11T15:30+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "TITAN": {
+   "summary": "Titan Company Ltd. is finalising a ₹2,500 crore non‑convertible debenture (NCD) issue through private placement in three series, with AAA rating and a 2–3 year tenure. Jewellery stocks, including Titan, slipped up to 5% as gold and silver prices fell.",
+   "why": "The NCD issue provides new capital that could fund expansion or debt refinancing, while falling precious‑metal prices can squeeze margins for Titan’s jewellery business.",
+   "upside": "The successful NCD issuance could strengthen Titan’s balance sheet and support future growth initiatives.",
+   "downside": "Persistently low gold and silver prices may continue to pressure Titan’s jewellery margins.",
+   "watch": [
+    "Completion details of the ₹2,500 crore NCD issue and its impact on capital structure.",
+    "Movement of gold and silver prices and their effect on jewellery profitability.",
+    "Performance of the Consumer Durables sector index, which recently dipped slightly."
+   ],
+   "about": "Titan Company Ltd. is a consumer durables company listed in the Nifty 50.",
+   "basis": "1058b6222c92",
+   "items": 3,
+   "updated": "2026-12-11T18:30+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "GESHIP": {
    "summary": "Great Eastern Shipping has finished its share buyback program, reducing the number of shares available in the market. The buyback was announced and closed on December 11, 2026.",
@@ -506,6 +538,22 @@
    "updated": "2026-12-10T20:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "ICICIBANK": {
+   "summary": "ICICI Bank announced a securities allotment to raise capital and also issued foreign currency notes raising about ₹540 crore. The bank’s sector index, Financials, moved up 1.4% in the last session and 0.7% over five sessions.",
+   "why": "The new share issue could dilute existing shareholders’ ownership, while the foreign currency notes expose the bank to currency and interest‑rate fluctuations.",
+   "upside": "The ability to borrow abroad may support future loan growth.",
+   "downside": "Dilution from the allotment and currency/interest‑rate risks could pressure the share price.",
+   "watch": [
+    "Share price reaction to the securities allotment announcement",
+    "Impact of foreign‑currency and interest‑rate changes on the newly issued notes",
+    "Trend in the Financials sector index"
+   ],
+   "about": "ICICI Bank is a large Indian bank providing financial services.",
+   "basis": "1f06204ffa18",
+   "items": 2,
+   "updated": "2026-12-11T18:30+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "KALYANKJIL": {
    "summary": "Shares fell up to 5% as gold and silver prices dropped. The company was also among the top mid‑cap losers in a broader market sell‑off.",
    "why": "Lower precious‑metal prices cut margins for jewellery makers, and market weakness can drag down even fundamentally sound companies.",
@@ -538,38 +586,6 @@
    "updated": "2026-12-10T18:00+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "FINCABLES": {
-   "summary": "Finolex Cables Limited recently informed the stock exchange that a regulator has started an action or issued an order against the company. This update from the NSE announcements highlights a potential regulatory hurdle for the firm.",
-   "why": "This matters to shareholders because regulatory actions can lead to fines or force the company to change how it operates, which might impact its profits.",
-   "upside": "",
-   "downside": "The company could face fines or operational restrictions that might hurt its profits.",
-   "watch": [
-    "Details about the regulator's order",
-    "Any potential fines or penalties",
-    "Changes to company operations"
-   ],
-   "about": "Finolex Cables Ltd. is a capital goods company that makes cables and is part of India's 500 largest listed companies.",
-   "basis": "a8b55bc701a0",
-   "items": 2,
-   "updated": "2026-12-10T15:45+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "TITAN": {
-   "summary": "Titan shares fell about 5% as gold and silver prices dropped, hurting margins for jewellery makers. The Consumer Durables sector index also slipped 0.7% in the last session.",
-   "why": "Lower precious‑metal prices reduce Titan’s profit margins, which can affect its earnings and shareholder returns.",
-   "upside": "",
-   "downside": "Gold prices could remain low, further squeezing margins.",
-   "watch": [
-    "Gold price trend",
-    "Sector index performance",
-    "Upcoming earnings release"
-   ],
-   "about": "",
-   "basis": "7a8b56b001b5",
-   "items": 1,
-   "updated": "2026-12-11T13:00+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "STLTECH": {
    "summary": "Sterlite Technologies shares have plunged 30 percent in the last three months after seeing large gains earlier. This sharp drop follows a period where the stock price rose very rapidly.",
    "why": "When stocks rise quickly, investors often sell to lock in their gains, which can lead to sudden price drops. Shareowners are seeing this swift pullback happen now.",
@@ -586,22 +602,6 @@
    "updated": "2026-12-11T17:01+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "ICICIBANK": {
-   "summary": "ICICI Bank recently raised about 540 crore rupees by borrowing money from global investors. This move shows the bank can access international funds to support its lending activities.",
-   "why": "For shareholders, this indicates the bank has strong access to cheap funding sources, which can help it grow its loan book and potentially improve profits.",
-   "upside": "The bank's ability to borrow easily abroad may help it fund future loan growth.",
-   "downside": "Changes in foreign currency values or interest rates could increase the cost of this borrowed money.",
-   "watch": [
-    "How the bank uses the new funds for loans",
-    "Movements in the Financials sector index",
-    "Changes in global interest rates"
-   ],
-   "about": "ICICI Bank is a major financial services company and one of India's 50 largest listed firms.",
-   "basis": "a0713f2c0da1",
-   "items": 1,
-   "updated": "2026-12-10T19:20+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
   "CPPLUS": {
    "summary": "Aditya Infotech announced it plans to invest in a technology company called ThroughTek in Taiwan. This move is part of the company's strategy to expand its operations.",
    "why": "This investment could help the company grow and earn more money in the future, which may benefit shareholders over time.",
@@ -617,22 +617,6 @@
    "items": 1,
    "updated": "2026-12-10T21:00+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "BANKINDIA": {
-   "summary": "Bank of India's board has approved raising up to 5,000 crore rupees through bonds during the 2026-27 financial year. Meanwhile, broader market trends like changing government bond yields and currency movements are influencing the banking sector.",
-   "why": "This matters because raising capital and shifts in bond yields can impact the bank's financial strength and profit margins.",
-   "upside": "If Bank of India participates in Nasdaq's planned digital trading platform, it could potentially benefit from new digital trading services.",
-   "downside": "A weaker rupee and shifting bond yields could increase debt costs or compress bank margins.",
-   "watch": [
-    "The upcoming capital raising through bonds",
-    "Movements in government bond yields",
-    "Updates on potential digital trading participation"
-   ],
-   "about": "Bank of India is a financial services company included in India's Nifty 500 index.",
-   "basis": "cc24c811b398",
-   "items": 12,
-   "updated": "2026-12-11T18:01+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "CUPID": {
    "summary": "Cupid Ltd. has announced that it has converted 39 lakh warrants of Baazar Style Retail Limited into ordinary shares, raising the total number of converted warrants to 84 lakh. The company also reported that it is buying another business.",
@@ -665,22 +649,6 @@
    "items": 3,
    "updated": "2026-12-11T16:28+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "M&M": {
-   "summary": "Mahindra & Mahindra has increased its stake in SML Mahindra Limited to 60.44 percent by subscribing to a rights issue. The total investment has reached 950.87 crore rupees, with shares allotted at 3,506 rupees each.",
-   "why": "This update shows how the parent company actively manages and funds its smaller business units.",
-   "upside": "Active management and increased investment in subsidiaries can be a sign of growth for the company.",
-   "downside": "The new investment may dilute returns if the subsidiary underperforms.",
-   "watch": [
-    "Updates on the performance of SML Mahindra Limited",
-    "Further announcements regarding company investments",
-    "Movements in the Auto sector index"
-   ],
-   "about": "Mahindra & Mahindra Ltd. operates in the automobile and auto components sector and is one of India's 50 largest listed companies.",
-   "basis": "0e078e84847a",
-   "items": 3,
-   "updated": "2026-12-11T15:30+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "MOTHERSON": {
    "summary": "Samvardhana Motherson International has completed a major acquisition of a majority stake in China's Autocruis. Meanwhile, the company's stock recently closed below its VWAP, which is a measure of the average trading price.",
@@ -728,6 +696,22 @@
    "basis": "02b948daca4d",
    "items": 2,
    "updated": "2026-12-11T17:31+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "M&M": {
+   "summary": "Mahindra & Mahindra Ltd. (M&M) has increased its stake in SML Mahindra Limited to 60.44% by subscribing to a rights issue, investing a total of ₹950.87 crore. The company has also issued an update on this investment to its shareholders.",
+   "why": "Shareholders should note that M&M is actively managing its business units, which can signal growth opportunities but also carries the risk that the subsidiary may not perform well.",
+   "upside": "If SML Mahindra performs well, the investment could add value to M&M.",
+   "downside": "If SML Mahindra underperforms, the investment could dilute returns for M&M shareholders.",
+   "watch": [
+    "Future performance of SML Mahindra after the investment",
+    "Any additional rights issues or capital changes by M&M",
+    "Movement of the Auto sector index"
+   ],
+   "about": "Mahindra & Mahindra Ltd. is an automobile and auto components company.",
+   "basis": "4bf685c00ba0",
+   "items": 2,
+   "updated": "2026-12-11T18:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "BALKRISIND": {
@@ -857,6 +841,22 @@
    "updated": "2026-12-10T19:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "INDIGO": {
+   "summary": "IndiGo shares are near a 52‑week high, helped by fleet expansion and a broader market rally. The stock rose about 3% as the Sensex climbed.",
+   "why": "Shareholders see potential support for the share price from operational growth, but competition could pressure margins.",
+   "upside": "Fleet expansion could strengthen the airline’s market position and support the share price.",
+   "downside": "Competitive pressure from rivals and a possible market reversal could hurt the stock.",
+   "watch": [
+    "Progress of the Airbus fleet expansion",
+    "Impact of competitive pressure from SpiceJet and other airlines",
+    "Potential reversal of the recent market rally"
+   ],
+   "about": "InterGlobe Aviation operates IndiGo, a low‑cost airline in India.",
+   "basis": "dabd733b8191",
+   "items": 2,
+   "updated": "2026-12-11T16:28+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "NAVINFLUOR": {
    "summary": "Navin Fluorine International Ltd. has announced a change in its share capital, a change of auditors, and approved a 1-to-2 stock split. These events were flagged by PulsEdge as potentially significant for shareholders. The company is in the Nifty 500 index.",
    "why": "Share capital changes can affect share value and earnings per share, auditor changes may indicate routine rotation or unexpected resignation, and a stock split can make shares more affordable and boost trading liquidity.",
@@ -966,22 +966,6 @@
    "basis": "c2e3a61fe759",
    "items": 2,
    "updated": "2026-12-11T17:31+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
-  "INDIGO": {
-   "summary": "IndiGo shares are near a 52‑week high, helped by fleet expansion and a broader market rally. The stock rose about 3% as the Sensex climbed.",
-   "why": "Shareholders see potential support for the share price from operational growth, but competition could pressure margins.",
-   "upside": "Fleet expansion could strengthen the airline’s market position and support the share price.",
-   "downside": "Competitive pressure from rivals and a possible market reversal could hurt the stock.",
-   "watch": [
-    "Progress of the Airbus fleet expansion",
-    "Impact of competitive pressure from SpiceJet and other airlines",
-    "Potential reversal of the recent market rally"
-   ],
-   "about": "InterGlobe Aviation operates IndiGo, a low‑cost airline in India.",
-   "basis": "dabd733b8191",
-   "items": 2,
-   "updated": "2026-12-11T16:28+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "ABCAPITAL": {
