@@ -1,7 +1,34 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-11T16:12:50+05:30",
+ "updated": "2026-12-11T16:13:23+05:30",
  "items": [
+  {
+   "id": "a93176059add29d9",
+   "time": "2026-12-11T16:12:52+05:30",
+   "headline": "Suven Life Sciences Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/SUVEN_11122026161139_SUVENexchange1112.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "No listed-stock impact",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "No listed company is clearly affected.",
+   "check": "",
+   "original": "Suven Life Sciences Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
+   "latency": 31.1,
+   "lane": "fast"
+  },
   {
    "id": "192e622cc0aef5a3",
    "time": "2026-12-11T16:11:29+05:30",
@@ -295,6 +322,38 @@
    "check": "",
    "original": "Electrosteel Castings Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
    "latency": 45.4,
+   "lane": "fast"
+  },
+  {
+   "id": "ca9d53a382fa38c6",
+   "time": "2026-12-11T15:50:48+05:30",
+   "headline": "Rupee gains on week as oil prices drop, AI worries draw foreign flows",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/forex/rupee-gains-on-week-as-oil-prices-drop-ai-worries-draw-foreign-flows/articleshow/136651307.cms",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "OIL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "The Indian rupee strengthened 0.4% to 92.42 against the US dollar on Friday, gaining 0.6% for the week, supported by falling crude oil prices and foreign fund inflows into domestic equities.",
+   "latency": 1355.1,
    "lane": "fast"
   },
   {
@@ -2552,79 +2611,6 @@
    "check": "",
    "original": "SUNITA TOOLS: BOARD APPROVES RIGHTS ISSUE TO RAISE UP TO ₹75 CRORE; DISCUSSED DEVELOPMENT OF ERFB-BB SHELL BODIES; APPOINTMENT OF MAJOR GENERAL AS HEAD OF FILLED READY-TO-FIRE SHELLS DIVISION",
    "latency": 75.0,
-   "lane": "fast"
-  },
-  {
-   "id": "c4c7fdc5a2e997e1",
-   "time": "2026-12-11T13:39:49+05:30",
-   "headline": "Volume shocker: HPL Electric zooms 36% in two days; hits 4-month high",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/volume-shocker-hpl-electric-zooms-36-in-two-days-hits-4-month-high-126121100515_1.html",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "BSE",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Till 01:07 PM on Friday, the average trading volumes on the counter jumped an over 10-fold with a combined 36.97 million shares changing hands on the NSE and BSE.",
-   "latency": 892.6,
-   "lane": "fast",
-   "quotes": {
-    "BSE": {
-     "px": 4092.1,
-     "prev": 4039.0,
-     "move": 1.31,
-     "at": "2026-12-11T13:54:41+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "31b417d1265baa77",
-   "time": "2026-12-11T13:38:50+05:30",
-   "headline": "NBCC (India) Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/NBCC_11122026133632_IntimationofDateofHeraingNSEBSE11122026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "NBCC",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "NBCC (India) Limited has informed the Exchange regarding 'Update in the matter of Scheme of Arrangement for Merger between HSCC (India) Limited with NBCC (India) Limited and their respective Shareholders and Creditors: Fixation of date of hearing by MCA, i.e. December 21, 2026 (Monday)'. |SUBJECT: U",
-   "latency": 50.8,
    "lane": "fast"
   }
  ]
