@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-11T15:31:36+05:30",
+ "updated": "2026-12-11T15:32:06+05:30",
  "items": [
   {
    "id": "13d9f52d04fa5e37",
@@ -2109,6 +2109,32 @@
    "lane": "fast"
   },
   {
+   "id": "068d748bc547b866",
+   "time": "2026-12-11T13:25:00+05:30",
+   "headline": "Government Stock - Auction Results: Cut-off",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64178",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "Macro",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "New GS 2036 I. Notified Amount ₹34,000 crore II. Cut off Yield 7.21% III. Amount accepted in the auction ₹34,000 crore IV. Devolvement on Primary Dealers NIL Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1700",
+   "lane": "fast"
+  },
+  {
    "id": "c69c75342cc7020e",
    "time": "2026-12-11T13:23:16+05:30",
    "headline": "Canara HSBC Life Insurance Company Limited",
@@ -2725,36 +2751,6 @@
    "check": "",
    "original": "Jamna Auto Industries Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
    "latency": 82.8,
-   "lane": "fast"
-  },
-  {
-   "id": "f8728bbdb398726e",
-   "time": "2026-12-11T12:51:33+05:30",
-   "headline": "Mangalam Global Enterprise Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/MGEL_11122026125045_Stock_Exchange_announcement_regarding_execution_of_MOU_Signed.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "corporate",
-   "action": "No immediate action required for listed investors.",
-   "reason": [
-    "No listed company symbol provided in the candidate list.",
-    "MoU with a university is generally non-material for immediate price impact without specific revenue details."
-   ],
-   "risks": [
-    "Potential overreaction if market misinterprets the MoU as immediate revenue."
-   ],
-   "plain": "A company signed a cooperation agreement with a university.",
-   "why": "This is a standard business step that does not immediately change the company's value or earnings.",
-   "check": "",
-   "original": "Mangalam Global Enterprise Limited has informed the Exchange about the execution of Memorandum of Understanding (MoU) with Gujarat Biotechnology University, Gandhinagar, Gujarat, India, under the NEAT EVERYDAY brand. |SUBJECT: Memorandum of Understanding/Agreements",
-   "latency": 38.6,
    "lane": "fast"
   }
  ]
