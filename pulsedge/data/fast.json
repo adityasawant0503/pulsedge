@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-11T18:02:27+05:30",
+ "updated": "2026-12-11T18:03:00+05:30",
  "items": [
   {
    "id": "b485cb3649970ad7",
@@ -1806,6 +1806,37 @@
    "lane": "fast"
   },
   {
+   "id": "78fb6471947fcf5c",
+   "time": "2026-12-11T17:00:00+05:30",
+   "headline": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64180",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BANKINDIA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Macro",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "1. Reserve Bank of India - Liabilities and Assets* (₹ Crore) Item 2025 2026 Variation Dec. 5 Nov. 27 Dec. 4 Week Year 1 2 3 4 5 4 Loans and Advances 4.1 Central Government 0 0 0 0 0 4.2 State Governments 40349 15934 34444 18509 -5906 * Data are provisional; difference, if any, is due to rounding off",
+   "lane": "fast"
+  },
+  {
    "id": "46dedc5c55d498ef",
    "time": "2026-12-11T16:56:47+05:30",
    "headline": "National Highways Infra Trust",
@@ -2307,33 +2338,6 @@
    "check": "",
    "original": "Kalahridhaan Trendz Limited has informed the Exchange about Corporate Insolvency Resolution Process |SUBJECT: Corporate Insolvency Resolution Process",
    "latency": 75.1,
-   "lane": "fast"
-  },
-  {
-   "id": "ffb4e7b4c87ff310",
-   "time": "2026-12-11T16:30:28+05:30",
-   "headline": "Akshar Spintex Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/AIATOP_20672_WebXMLFile_20261211_163026485.xml",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "AKSHAR SPINTEX LIMITED has informed the Exchange about Action(s) taken or orders passed (sub-para 20) |SUBJECT: Actions initiated/taken or orders passed-XBRL",
-   "latency": 51.1,
    "lane": "fast"
   }
  ]
