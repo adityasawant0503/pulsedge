@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-11T12:34:11+05:30",
+ "updated": "2026-12-11T12:35:43+05:30",
  "items": [
   {
    "id": "744ea1abb9db2d6f",
@@ -394,6 +394,38 @@
    "lane": "fast"
   },
   {
+   "id": "22c322bc5d60fb1a",
+   "time": "2026-12-11T11:58:21+05:30",
+   "headline": "Why is SanDisk stock falling? 5 key factors explained",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/why-is-sandisk-stock-falling-5-key-factors-explained/slideshow/136645884.cms",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Semiconductors"
+   ],
+   "impact": 0,
+   "confidence": 0,
+   "category": "Global Tech",
+   "action": "No direct action required for Indian listed stocks.",
+   "reason": [
+    "SanDisk is a US-listed company not present in the candidate list.",
+    "News is specific to US semiconductor sector dynamics."
+   ],
+   "risks": [
+    "Potential indirect sentiment impact on global tech, but no direct listed Indian stock impact."
+   ],
+   "plain": "A US memory chip maker's stock price dropped due to weak demand and competition.",
+   "why": "This company is not listed in India, so it does not directly affect Indian stock prices.",
+   "check": "",
+   "original": "SanDisk stock extends its decline as weaker consumer demand, rising Chinese competition, potential NAND price peaks and concerns over AI spending weigh on investor sentiment and memory chip valuations.",
+   "latency": 2242.5,
+   "lane": "fast"
+  },
+  {
    "id": "a5de2b8c674dd168",
    "time": "2026-12-11T11:51:35+05:30",
    "headline": "Century Extrusions Limited",
@@ -455,6 +487,65 @@
    "original": "SBI CARDS AND PAYMENT SERVICES LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
    "latency": 2759.0,
    "lane": "fast"
+  },
+  {
+   "id": "ddc76e7394a4c616",
+   "time": "2026-12-11T11:35:57+05:30",
+   "headline": "ICICI Direct picks 9 stocks for Nifty’s march towards 30,000 in 2027. Do you own any?",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/icici-direct-picks-9-stocks-for-niftys-march-towards-30000-in-2027-do-you-own-any/slideshow/136645804.cms",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "ITCHOTELS",
+     "direction": "up"
+    },
+    {
+     "symbol": "ITC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Hotels",
+    "FMCG"
+   ],
+   "impact": 30,
+   "confidence": 40,
+   "category": "Brokerage Note",
+   "action": "Monitor if the stock reacts to the positive analyst view, but do not chase the move.",
+   "reason": [
+    "Brokerage note with a specific price target for ITC Hotels.",
+    "ICICI Direct is bullish on the stock, suggesting potential upside."
+   ],
+   "risks": [
+    "Brokerage targets are opinions, not guarantees.",
+    "Market sentiment may not align with the analyst's view."
+   ],
+   "plain": "A bank's research team thinks a hotel company's shares are undervalued and could rise.",
+   "why": "Positive analyst opinions can sometimes boost investor confidence, but they are just predictions.",
+   "check": "Look at recent hotel booking trends to see if they support the positive outlook.",
+   "original": "ICICI Direct sees a 24% upside in ITC Hotels, with a target price of Rs 245",
+   "latency": 3586.5,
+   "lane": "fast",
+   "quotes": {
+    "ITCHOTELS": {
+     "px": 202.56,
+     "prev": 202.65,
+     "move": -0.04,
+     "at": "2026-12-11T12:35:43+05:30",
+     "delay": 900
+    },
+    "ITC": {
+     "px": 301.55,
+     "prev": 301.1,
+     "move": 0.15,
+     "at": "2026-12-11T12:35:43+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "46f82ba7ea3d20bc",
@@ -2584,60 +2675,6 @@
    "why": "Global bullion price trends are broad macroeconomic indicators rather than single-stock drivers.",
    "check": "",
    "original": "Gold prices have witnessed a downturn for the second day in a row, pointing towards a possible weekly loss. Spot gold prices dropped by 0.8% to $3,650.79 per ounce, the lowest recorded since early December. Following the Federal Reserve's recent rate hike of a quarter percentage point, there are exp",
-   "lane": "fast"
-  },
-  {
-   "id": "361473ed0feea613",
-   "time": "2026-12-11T08:00:46+05:30",
-   "headline": "K-shaped recovery continues; urban-rural consumption gap may widen: Upasana Chachra of Morgan Stanley",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/mark-to-market/kshaped-recovery-continues-urban-rural-consumption-gap-may-widen-says-upasana-chachra-of-morgan-stanley-11796895214413.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "positional",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Macro"
-   ],
-   "impact": 15,
-   "confidence": 50,
-   "category": "economy",
-   "action": "",
-   "reason": [
-    "Expert commentary on consumption patterns and weather impact."
-   ],
-   "risks": [],
-   "plain": "Economists note that urban and rural consumption disparities may persist depending on agricultural output.",
-   "why": "Macroeconomic commentary helps long-term perspective but offers no immediate trading signals.",
-   "check": "",
-   "original": "A stronger or more prolonged El Niño could weigh on agricultural output, and the impact on rural spending is likely to emerge with a lag, says Upasana Chachra, chief India economist at Morgan Stanley",
-   "lane": "fast"
-  },
-  {
-   "id": "0b9131ee40689ae1",
-   "time": "2026-12-11T08:00:42+05:30",
-   "headline": "Oyo parent PRISM allots ₹1,507 cr shares to anchor investors ahead of IPO",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/ipo/oyo-parent-prism-allots-1-507-cr-shares-to-anchor-investors-ahead-of-ipo-126121100017_1.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 20,
-   "confidence": 60,
-   "category": "ipo",
-   "action": "",
-   "reason": [
-    "Anchor investor share allotments for an upcoming IPO."
-   ],
-   "risks": [],
-   "plain": "An unlisted company allotted shares to anchor investors ahead of its public offering.",
-   "why": "Anchor allotments for unlisted firms have no direct impact on secondary market equities.",
-   "check": "",
-   "original": "LIC and Singapore government among anchor investors allotted 1.16 billion shares at ₹13 apiece; PRISM aims to raise $360.25 million at a valuation of up to $2.5 billion",
    "lane": "fast"
   }
  ]
