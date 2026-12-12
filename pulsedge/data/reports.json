@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-12T00:08+05:30",
+ "updated": "2026-12-12T12:19+05:30",
  "nifty50": {
   "updated": "2026-12-08",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "The market saw modest gains with auto, financials and realty leading, while IT, metals and media fell. Foreign investors kept a slightly higher long position in index futures, rising to 27%. Nazara Technologies announced it will acquire another gaming business, a move that could expand its size but may face regulator approval.",
+  "summary": "Global oil prices dropped sharply by about 6% due to hopes of reduced conflict in the Middle East, which may pressure Indian oil companies. In the corporate news, OnMobile Global reported a cyber security breach at a subsidiary, while RBL Bank announced a new share allotment. The Indian stock market saw strength in Auto and Financials sectors, though IT and Metals lagged behind. Foreign investors slightly increased their long positions, showing a modest rise in confidence.",
   "themes": [
-   "Auto and financial stocks drove the market higher",
-   "IT and metals under pressure",
-   "M&A activity highlighted by Nazara's acquisition plan"
+   "Oil price volatility driven by geopolitical shifts",
+   "Corporate actions including cyber breaches and capital raises",
+   "Sectoral divergence with Auto leading and IT lagging"
   ],
   "watch": [
-   "Regulatory clearance for Nazara's deal",
-   "Future foreign fund positioning in futures",
-   "Earnings updates from auto and financial sectors"
+   "GAIL's dividend payout details expected on 16 December",
+   "Potential rebound in oil prices if Middle East tensions rise",
+   "Market reaction to SAIL's under-subscribed share issue"
   ],
   "date": "2026-12-12",
-  "basis": "323763d40591",
-  "updated": "2026-12-12T00:08+05:30",
-  "model": "openai/gpt-oss-120b",
-  "items": 1
+  "basis": "8ceace38d878",
+  "updated": "2026-12-12T12:19+05:30",
+  "model": "qwen/qwen3.8-27b",
+  "items": 15
  },
  "stocks": {
   "CARBORUNIV": {
@@ -137,22 +137,6 @@
    "basis": "f0945c76c07c",
    "items": 3,
    "updated": "2026-12-11T18:01+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
-  "ADANIGREEN": {
-   "summary": "Adani Green Energy Ltd. has signed 25‑year power purchase agreements (PPAs) for 410 MW of solar and wind projects with PowerPulse Trading. The company also announced new PPAs to sell electricity to buyers. These long‑term contracts are meant to provide steady revenue for the next quarter of a century.",
-   "why": "For shareholders, the PPAs mean a predictable income stream that can support the company’s financial stability and potentially improve its valuation.",
-   "upside": "Long‑term PPAs could secure steady revenue and strengthen the company’s balance sheet.",
-   "downside": "Execution delays in building the solar and wind projects could affect the expected revenue.",
-   "watch": [
-    "Progress on the 410 MW solar & wind project execution",
-    "Updates on new PPA contracts and their implementation",
-    "Trend in the Energy sector index, which fell 0.6% last session and 1.4% over five sessions"
-   ],
-   "about": "Adani Green Energy Ltd. develops and operates solar and wind power projects in India.",
-   "basis": "76a4319d363f",
-   "items": 2,
-   "updated": "2026-12-10T18:00+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "TMCV": {
@@ -220,20 +204,20 @@
    "model": "openai/gpt-oss-20b"
   },
   "OIL": {
-   "summary": "Oil India Ltd. (OIL) has no recent company‑specific news. The oil sector index rose 0.5% in the last session. Oil prices have been volatile, with Brent falling below $85.",
-   "why": "Shareholders may be affected by changes in oil prices, which influence the company’s costs and revenues.",
-   "upside": "",
-   "downside": "",
+   "summary": "Global oil prices dropped sharply by about 6% due to hopes for peace in the Middle East. This sudden fall in crude prices creates uncertainty for Indian oil producers like Oil India Ltd.",
+   "why": "Oil India earns money by selling oil, so lower global prices can reduce its profits. Shareholders may see their stock value move down if the company's earnings fall.",
+   "upside": "If tensions in the Middle East rise again, oil prices could go back up, which would help the company's earnings.",
+   "downside": "If oil prices stay low, the company will earn less money, which could hurt its share price.",
    "watch": [
-    "Oil price movements (e.g., Brent oil falling below $85)",
-    "Sector index performance (+0.5% last session)",
-    "Any future OIL announcements"
+    "Updates on the conflict between the US and Iran",
+    "Daily changes in global crude oil prices",
+    "The company's next earnings report"
    ],
-   "about": "Oil India Ltd. is an Indian oil company.",
-   "basis": "f481946e080b",
-   "items": 20,
-   "updated": "2026-12-11T21:00+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "Oil India Ltd. is an Indian company that produces oil and gas.",
+   "basis": "0d12ac7a58ca",
+   "items": 25,
+   "updated": "2026-12-12T12:19+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "VEDL": {
    "summary": "Vedanta Iron and Steel has filed a notice under Regulation 30 of LODR, signalling a merger or amalgamation scheme, while Vedanta Oil and Gas has reported pending litigation and a recent Delhi High Court setback that set aside an arbitral award. The company remains part of the Nifty 500 and its sector index has slipped 0.9% in the last session and 1.4% over five sessions.",
@@ -396,20 +380,20 @@
    "model": "openai/gpt-oss-20b"
   },
   "BANKINDIA": {
-   "summary": "Bank of India announced plans to raise up to 5,000 crore rupees through specific types of bonds during the 2026-27 financial year. Meanwhile, broader banking conditions showed changing loan data from the Reserve Bank of India and shifts in government bond yields.",
-   "why": "Raising capital and changes in bond yields can impact how much money a bank makes and its overall financial strength.",
-   "upside": "Higher loan growth across the banking sector could help boost bank earnings.",
-   "downside": "Lower bond yields can squeeze bank margins, and the economic data could be revised later.",
+   "summary": "Bank of India's board approved raising up to ₹5,000 crore through new bonds in the current fiscal year. This move comes as the broader financial sector index has risen slightly over the last week.",
+   "why": "Raising capital helps the bank meet regulatory requirements and supports its lending activities, which can influence its long-term stability and earnings potential for shareholders.",
+   "upside": "Stronger loan growth reported by the RBI could boost bank earnings, potentially benefiting Bank of India.",
+   "downside": "Falling government bond yields may compress the bank's profit margins, and overall market weakness could limit share price gains.",
    "watch": [
-    "The upcoming bond issues for capital raising",
-    "Future updates on loan growth from the Reserve Bank of India",
-    "Movements in government bond yields"
+    "The timing and details of the new bond issuance.",
+    "Future RBI data on loan growth trends.",
+    "Changes in government bond yields."
    ],
-   "about": "Bank of India is a financial services company included in the Nifty 500 index of India's largest listed companies.",
-   "basis": "0eafc1970572",
-   "items": 13,
-   "updated": "2026-12-11T20:02+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "Bank of India is a financial services company listed on the NSE.",
+   "basis": "44514ab641a5",
+   "items": 14,
+   "updated": "2026-12-12T12:19+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "CROMPTON": {
    "summary": "Crompton Greaves Consumer Electricals has announced new business orders and launched a new range of energy‑efficient industrial induction motors. The company is expanding beyond household appliances into the industrial motor segment.",
@@ -459,6 +443,22 @@
    "updated": "2026-12-11T19:01+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "SAIL": {
+   "summary": "SAIL recently opened a share sale for retail investors, but the issue was only 16.5% subscribed. This low participation suggests weaker interest from individual investors in the offering.",
+   "why": "For existing shareholders, the low subscription rate and the discounted price of the new shares could put downward pressure on the stock's market price in the short term.",
+   "upside": "If institutional investors step in to buy the remaining shares, the negative impact on the stock price may be limited.",
+   "downside": "The lack of retail interest and the discounted pricing of the new shares could weigh on the immediate stock price.",
+   "watch": [
+    "Whether institutional investors increase their demand for the remaining shares.",
+    "How the stock price reacts to the discounted share sale in the coming days.",
+    "Any further updates on leadership changes or management exits."
+   ],
+   "about": "SAIL is a major state-owned steel maker in India.",
+   "basis": "7fd8195082ba",
+   "items": 3,
+   "updated": "2026-12-12T12:19+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "TITAN": {
    "summary": "Titan Company Ltd. is finalising a ₹2,500 crore non‑convertible debenture (NCD) issue through private placement in three series, with AAA rating and a 2–3 year tenure. Jewellery stocks, including Titan, slipped up to 5% as gold and silver prices fell.",
    "why": "The NCD issue provides new capital that could fund expansion or debt refinancing, while falling precious‑metal prices can squeeze margins for Titan’s jewellery business.",
@@ -490,22 +490,6 @@
    "items": 3,
    "updated": "2026-12-11T17:31+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "ADANIENSOL": {
-   "summary": "PulsEdge flagged that Adani Energy Solutions Ltd. has signed new power purchase agreements for its energy projects, securing future revenue streams. The company also appeared in a recent list of stocks highlighted for potential high returns. Its sector index has slipped modestly in recent sessions.",
-   "why": "Long‑term power agreements can provide steady cash flow for shareholders, but execution risks remain.",
-   "upside": "If the new projects are built on schedule and the agreed tariffs hold, cash flow and earnings could improve.",
-   "downside": "Delays in project execution or problems with transmission connectivity could hurt revenue.",
-   "watch": [
-    "Progress on the newly signed power purchase agreements",
-    "Details on tariffs and execution timelines",
-    "Sector index performance and any transmission‑grid updates"
-   ],
-   "about": "Adani Energy Solutions Ltd. develops, builds and operates power generation projects.",
-   "basis": "34ceeb4be791",
-   "items": 3,
-   "updated": "2026-12-11T13:31+05:30",
-   "model": "openai/gpt-oss-120b"
   },
   "SUNPHARMA": {
    "summary": "Sun Pharmaceutical Industries Ltd. has finished acquiring Organon & Co., a move that could broaden its business and revenue streams. The company is listed in the Nifty 50 and operates in the healthcare sector.",
@@ -555,22 +539,6 @@
    "updated": "2026-12-11T13:00+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "SAIL": {
-   "summary": "Steel Authority of India Ltd. (SAIL) opened an offer for sale (OFS) for retail investors today, and the company has seen a leadership change that has drawn attention. The Metals sector index fell 0.9% in the last session and 1.4% over five sessions.",
-   "why": "Existing shareholders should note how the discounted OFS and leadership changes could affect the stock’s short‑term price and investor sentiment.",
-   "upside": "The OFS could bring new capital into the company.",
-   "downside": "Discount pricing in the OFS may put downward pressure on the secondary market price.",
-   "watch": [
-    "OFS subscription levels and final pricing",
-    "Impact of the recent leadership changes on company operations",
-    "Performance of the Metals sector index"
-   ],
-   "about": "Steel Authority of India Ltd. is a major state‑owned steel maker.",
-   "basis": "046fb8083768",
-   "items": 2,
-   "updated": "2026-12-11T20:02+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "STLTECH": {
    "summary": "Sterlite Technologies shares have plunged 30 percent in the last three months after seeing large gains earlier. This sharp drop follows a period where the stock price rose very rapidly.",
    "why": "When stocks rise quickly, investors often sell to lock in their gains, which can lead to sudden price drops. Shareowners are seeing this swift pullback happen now.",
@@ -603,6 +571,22 @@
    "updated": "2026-12-11T19:22+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "NTPC": {
+   "summary": "NTPC’s renewable arm, NTPC Green Energy, began commercial operation of a 6.3 MW wind farm, bringing its total installed capacity to about 91.7 GW. The subsidiary also reported board meeting outcomes and a change in management.",
+   "why": "The added capacity could boost revenue, while new leadership may shape future project execution.",
+   "upside": "Successful rollout of more renewable projects could enhance earnings.",
+   "downside": "The modest capacity gain may already be priced in and the management transition could cause short‑term disruption.",
+   "watch": [
+    "Further renewable capacity announcements",
+    "Impact of the new management team",
+    "Energy sector index movement"
+   ],
+   "about": "NTPC Ltd. generates and sells electricity across India.",
+   "basis": "3ad535ad2028",
+   "items": 4,
+   "updated": "2026-12-12T12:19+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "SAILIFE": {
    "summary": "Sai Life Sciences received a tax order from the Deputy Commissioner of GST in Telangana. The order could change the company's tax obligations and affect its profits. The company is part of the Nifty 500 and its sector index moved slightly in recent sessions.",
    "why": "The tax order may alter the company's tax liabilities, which can impact its profitability and cash flow.",
@@ -619,21 +603,21 @@
    "updated": "2026-12-11T16:28+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "NTPC": {
-   "summary": "NTPC Ltd. is currently in focus due to developments in its subsidiary NTPC Green Energy Limited. The subsidiary has announced board meeting outcomes and a change in management, which could affect its projects and performance. The energy sector index has seen a slight decline recently.",
-   "why": "These changes matter to shareholders because they could influence NTPC’s future projects and financial results.",
-   "upside": "Positive board decisions or effective new management could boost project pipelines.",
-   "downside": "Uncertainty around the outcomes or management transition could cause volatility.",
+  "RBLBANK": {
+   "summary": "RBL Bank announced an allotment of securities to raise capital and disclosed an employee stock option allocation of about 288,000 shares.",
+   "why": "Existing shareholders may see dilution, but the raised funds could support growth.",
+   "upside": "If the capital is deployed for profitable growth, the bank’s performance could improve.",
+   "downside": "The increase in share count may dilute earnings per share and put downward pressure on the stock.",
    "watch": [
-    "Board meeting outcomes of NTPC Green Energy",
-    "Change in management at NTPC Green Energy",
-    "Energy sector index performance"
+    "Details on how the raised capital will be used",
+    "Investor reaction to the dilution",
+    "Financials sector index movement"
    ],
-   "about": "NTPC Ltd. is a major Indian power company.",
-   "basis": "0fa83005cddd",
-   "items": 3,
-   "updated": "2026-12-11T16:28+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "RBL Bank Ltd. is a commercial bank that provides banking and financial services in India.",
+   "basis": "395c7d251034",
+   "items": 2,
+   "updated": "2026-12-12T12:19+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "RUBICON": {
    "summary": "Rubicon Research Ltd. has received an FDA inspection report (EIR) for its Satara manufacturing facility, a regulatory event that could influence product approvals and earnings.",
@@ -827,6 +811,22 @@
    "updated": "2026-12-11T13:31+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "GAIL": {
+   "summary": "GAIL has scheduled a board meeting for December 16 to decide on a dividend payout. Recent reports suggest the dividend may be up 16% compared to three months ago, though the final amount is not yet confirmed.",
+   "why": "A dividend is a cash payment made to shareholders, so this decision directly affects the income owners receive from their investment.",
+   "upside": "If the final dividend amount meets or exceeds expectations, it could make the stock more attractive to investors seeking regular income.",
+   "downside": "If the dividend is lower than what the market expects, some investors might sell their shares to lock in profits, which could put pressure on the price.",
+   "watch": [
+    "The outcome of the December 16 board meeting regarding the dividend amount.",
+    "The specific record date for the dividend payment.",
+    "How the stock reacts once the dividend details are officially announced."
+   ],
+   "about": "GAIL operates in the Oil Gas & Consumable Fuels sector.",
+   "basis": "d7262b62dba6",
+   "items": 4,
+   "updated": "2026-12-12T12:19+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "HDBFS": {
    "summary": "HDB Financial Services Ltd. has informed the stock exchange about a board meeting scheduled for December 16, 2026, to consider raising fresh funds. The company also recently released an asset and liability management statement.",
    "why": "Raising fresh funds can support loan growth, but it also carries the risk of diluting the value for existing shareholders if new equity is issued.",
@@ -858,22 +858,6 @@
    "items": 3,
    "updated": "2026-12-11T19:30+05:30",
    "model": "gemini-flash-lite-latest"
-  },
-  "GAIL": {
-   "summary": "PulsEdge flagged that GAIL (India) Ltd. announced a board meeting on 16-Dec-2026 to consider a dividend and other general updates. The company also issued general updates to the Exchange.",
-   "why": "PulsEdge flagged that the dividend decision can affect shareholder returns.",
-   "upside": "A dividend payout could provide cash returns to shareholders.",
-   "downside": "If the dividend is lower than expected, it could lead to profit taking.",
-   "watch": [
-    "Board meeting on 16-Dec-2026 to decide dividend",
-    "Dividend amount announced",
-    "General updates from the company"
-   ],
-   "about": "GAIL operates in the oil and gas sector.",
-   "basis": "34eab2275013",
-   "items": 3,
-   "updated": "2026-12-11T20:02+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "NAVINFLUOR": {
    "summary": "Navin Fluorine International Ltd. has announced a change in its share capital, a change of auditors, and approved a 1-to-2 stock split. These events were flagged by PulsEdge as potentially significant for shareholders. The company is in the Nifty 500 index.",
@@ -922,6 +906,38 @@
    "items": 3,
    "updated": "2026-12-10T22:44+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "MAHABANK": {
+   "summary": "Bank of Maharashtra was recently highlighted in an analyst’s buy list and has disclosed its latest credit rating. The broader financial sector index has shown modest gains recently.",
+   "why": "A credit rating can affect the bank’s borrowing costs and how the market values its shares, while analyst picks can draw investor attention.",
+   "upside": "If the rating stays stable or improves, borrowing costs could stay low and support the share price.",
+   "downside": "A future downgrade of the rating could raise borrowing costs and weigh on the stock.",
+   "watch": [
+    "Analyst recommendation impact on investor interest",
+    "Any change in the bank’s credit rating",
+    "Performance of the financial sector index"
+   ],
+   "about": "Bank of Maharashtra is a commercial bank providing banking and financial services in India.",
+   "basis": "e8d24a76eb92",
+   "items": 2,
+   "updated": "2026-12-12T12:19+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "ADANIENSOL": {
+   "summary": "Adani Energy Solutions Ltd. recently signed new power purchase agreements for its energy projects. These agreements help secure long-term revenue streams for the company.",
+   "why": "This matters because new power agreements affect the core business of generating and supplying energy. At the same time, the broader energy sector has seen slight drops recently.",
+   "upside": "",
+   "downside": "Delays in project execution or transmission connectivity could create challenges for the company.",
+   "watch": [
+    "Progress on new power purchase agreements",
+    "Updates on project execution and transmission connectivity",
+    "Movement in the broader energy sector index"
+   ],
+   "about": "Adani Energy Solutions Ltd. operates in the power sector as part of India's large companies.",
+   "basis": "770ff9d67299",
+   "items": 2,
+   "updated": "2026-12-12T12:19+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "APARINDS": {
    "summary": "Apar Industries has asked the stock exchange to investigate a circulating rumor, and it has clarified that it is in talks with European partners about possible acquisitions, strategic partnerships and joint ventures to boost its technology and product range.",
