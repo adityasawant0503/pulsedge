@@ -57,6 +57,7 @@ Two channels, two voices, one production system. Claude drafts and renders on a 
 
 ## Checklist before anything is sent
 
+- [ ] Never imply PulsEdge's calls predict prices. Its own tracking (track.json, 26 Oct–12 Dec 2026) shows a 47% hit rate at 1 and 5 days, and most of a move happens before the alert reaches readers.
 - [ ] Educational only. No buy, sell or "apply" calls, price targets, return scenarios, grey-market premium or allocation sizing. SEBI restricts unregistered individuals from giving recommendations.
 - [ ] No forecasts. Use signposts ("what would change the picture") instead.
 - [ ] No company logos.
@@ -94,7 +95,8 @@ Event anchors to date: RBI policy (4 Dec, done) · US Fed (10 Dec, 00:30 IST) ·
 | 23–29 Nov | Thu 26: "Your 2-minute market routine" reel (already scheduled) · weekend carousel: "What is a bulk deal?" (the Big money tab, explained) | "The number that matters: 27%". Two weeks of foreign buying reversed about a quarter of ten months of selling. One exhibit. |
 | 30 Nov – 6 Dec (RBI) | Before: "RBI week: what to watch" carousel · after: "The repo rate in 30 seconds" reel | Tue 2 Dec: Decoded No. 4, silver ("A deficit is not a floor") · after the RBI decision: event note, text + one exhibit, on the RBI and food-led inflation |
 | 7–13 Dec (Fed, NOAA) | Mon 7: "The November receipt" FII story carousel · Wed 9: El Niño story carousel ("4 of 5 hottest years") · Thu 10: "While India slept" Fed reaction reel + NOAA Story frame | Mon 7: the RBI event note (text + exhibit on food-led inflation) |
-| 14–20 Dec (CPI) | Mon 14: "November inflation in 30 seconds" reaction reel · glossary carousel: FII, DII, repo, VIX | Decoded No. 5: "2026 in five exhibits" (year-end) |
+| 14–20 Dec (CPI) | Mon 14 eve: November inflation reaction reel, continuing the El Niño "vegetable bill" thread · carousel slot: the Fed story carousel if not yet posted (glossary dropped: too generic) | Tue 15: text + one exhibit on November CPI (food vs headline) |
+| 21–27 Dec | Year-end story carousel: "2026 in your wallet" | Wed 23: Decoded No. 5, "2026 in five exhibits" |
 
 ## What to measure (every Sunday)
 
