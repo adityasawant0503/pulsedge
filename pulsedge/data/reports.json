@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-14T14:16+05:30",
+ "updated": "2026-12-14T14:30+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -156,20 +156,20 @@
    "model": "qwen/qwen3.8-27b"
   },
   "OIL": {
-   "summary": "Oil India Ltd. shares are reacting to sharp swings in global crude oil prices. Recent news shows oil prices falling due to hopes of peace in the Middle East, but they have started to rise again on fears of new attacks.",
-   "why": "Oil India makes money by drilling and producing oil, so its profits go up when oil prices are high and down when they are low. Shareholders see their stock value move closely with these daily changes in oil prices.",
-   "upside": "If tensions in the Middle East increase again, oil prices could rise, which would likely boost the company's earnings.",
-   "downside": "If peace talks succeed and tensions ease, oil prices may stay low, which would reduce the company's profits.",
+   "summary": "Oil India Ltd. (OIL) is currently influenced by volatile global oil prices, which have been swinging due to geopolitical tensions in the Middle East. Recent news shows crude prices rebounding from lows after fears of Houthi attacks and potential US-Iran escalations, while also falling when hopes of de‑escalation rise. These price swings affect OIL’s earnings outlook.",
+   "why": "Shareholders of OIL should note that changes in crude oil prices directly impact the company’s revenue and profitability, as it is an upstream oil producer.",
+   "upside": "Higher crude prices driven by geopolitical tensions could boost OIL’s earnings.",
+   "downside": "Lower crude prices resulting from de‑escalation or market corrections could reduce OIL’s earnings.",
    "watch": [
-    "News about safety in the Strait of Hormuz shipping route",
-    "Updates on U.S. and Iran diplomatic relations",
-    "Daily changes in global crude oil prices"
+    "Global oil price movements linked to Middle East tensions",
+    "US-Iran diplomatic developments that may affect shipping routes",
+    "US crude oil futures trends that signal market sentiment"
    ],
-   "about": "Oil India Ltd. is an Indian company in the oil and gas sector that drills and produces oil.",
-   "basis": "cdbe9f2b57f1",
-   "items": 20,
-   "updated": "2026-12-14T12:17+05:30",
-   "model": "qwen/qwen3.8-27b"
+   "about": "Oil India Ltd. is an Indian oil and gas company listed in the Oil Gas & Consumable Fuels sector.",
+   "basis": "604b8cd128c2",
+   "items": 19,
+   "updated": "2026-12-14T14:30+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "VEDL": {
    "summary": "Vedanta Aluminium shares rose about 3% after the company announced a major expansion push, putting the stock in focus. At the same time, a Vedanta Group steel subsidiary disclosed a merger of three units to simplify its structure.",
@@ -347,20 +347,36 @@
    "updated": "2026-12-14T14:01+05:30",
    "model": "openai/gpt-oss-120b"
   },
-  "CROMPTON": {
-   "summary": "Crompton Greaves Consumer Electricals has announced new business orders and launched a new range of energy‑efficient industrial induction motors. The company is expanding beyond household appliances into the industrial motor segment.",
-   "why": "These developments could broaden the company’s revenue base, which matters to shareholders looking for growth opportunities.",
-   "upside": "New orders and the industrial motor launch could boost future earnings.",
-   "downside": "Delays in order execution and strong competition in the industrial motor market could limit expected gains.",
+  "BSE": {
+   "summary": "BSE shares swung between gains and losses this week as rumors about capital gains tax changes lifted capital‑market stocks, while a broader market dip later pushed them down. The financial‑services sector showed modest strength, up 1.4% in the last session.",
+   "why": "Tax policy and overall market sentiment directly affect trading volumes, which drive BSE’s fee‑based revenue.",
+   "upside": "If the government confirms a reduction in capital‑gains tax, trading activity could rise and support BSE’s earnings.",
+   "downside": "If the tax‑change speculation fades or market selling pressure continues, BSE’s share price could face further declines.",
    "watch": [
-    "New business orders announced on 2026‑12‑11",
-    "Launch of EnerGion induction motor range on 2026‑12‑11",
-    "Competition in the industrial motor segment"
+    "Official clarification on any capital‑gains tax reforms",
+    "Broad market moves, especially Sensex trends",
+    "Regulatory signals on derivative‑trading volumes"
    ],
-   "about": "Crompton Greaves Consumer Electricals Ltd. manufactures consumer electrical products, including household appliances.",
-   "basis": "5dfb48e29a0e",
-   "items": 3,
-   "updated": "2026-12-11T19:22+05:30",
+   "about": "BSE Ltd. runs India’s oldest stock exchange, offering trading, clearing and market data services.",
+   "basis": "12d84a3db8b7",
+   "items": 9,
+   "updated": "2026-12-14T14:30+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "ANGELONE": {
+   "summary": "Angel One shares were volatile today, rising on speculation that long‑term capital gains tax may be removed, but falling in a broader market dip that saw brokerages drop up to 6%. The company also announced changes to its board of directors.",
+   "why": "Shareholders are affected because tax policy changes can boost trading volumes and revenue for brokerages, while leadership changes can influence future strategy.",
+   "upside": "If the government confirms removal of LTCG tax, trading volumes and revenue could rise.",
+   "downside": "If the tax change is denied or a key executive departs abruptly, the stock could face volatility or decline.",
+   "watch": [
+    "Government clarification on LTCG tax changes",
+    "Board of directors changes and any key departures",
+    "Overall market movements affecting brokerages"
+   ],
+   "about": "Angel One Ltd. is a financial services company listed on the NSE.",
+   "basis": "11ffb276e5fe",
+   "items": 5,
+   "updated": "2026-12-14T14:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "IRFC": {
@@ -427,38 +443,6 @@
    "updated": "2026-12-14T12:31+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "BSE": {
-   "summary": "BSE shares fell up to 6% in morning trade as the Sensex dropped, while the broader financial services index rose modestly.",
-   "why": "The price swing directly impacts shareholders’ portfolio value and reflects market sentiment toward capital‑market firms.",
-   "upside": "If broader market sentiment improves or concerns over derivative‑volume restrictions ease, BSE could see a rebound.",
-   "downside": "Further selling pressure could resume if worries about a clampdown on derivative trading re‑emerge.",
-   "watch": [
-    "Sensex and overall market direction",
-    "Any regulatory news on derivative‑volume limits",
-    "Corporate announcements from BSE such as board meetings or buybacks"
-   ],
-   "about": "BSE Ltd. runs India’s primary stock exchange, providing trading platforms and market infrastructure.",
-   "basis": "b3221fbefaa5",
-   "items": 8,
-   "updated": "2026-12-14T14:01+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
-  "ANGELONE": {
-   "summary": "Angel One shares fell up to 6% recently as part of a broader drop in brokerage and capital market stocks. The company also announced changes to its board of directors or senior management team.",
-   "why": "Leadership changes can shift a company's future strategy, while sharp price drops in the sector may reflect short-term caution or profit-taking by investors.",
-   "upside": "The Financials sector index has shown a slight gain over the last five sessions, suggesting some stability in the broader market group.",
-   "downside": "There is a risk of further selling pressure if concerns about trading volumes or regulatory changes resurface.",
-   "watch": [
-    "Details on which specific directors or executives are leaving or joining the team.",
-    "Whether the recent drop in brokerage shares continues or stabilizes.",
-    "Any new announcements regarding trading volumes or market regulations."
-   ],
-   "about": "Angel One is a financial services company that operates as a stock brokerage firm.",
-   "basis": "ddbab5b32cf3",
-   "items": 4,
-   "updated": "2026-12-14T12:31+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
   "VAML": {
    "summary": "Vedanta Aluminium shares rose 3% on 14 December 2026 after a major expansion push led by Anil Agarwal. The company’s stock is in focus as the move comes amid broader sector weakness, with the Metals index down 0.9% in the last session and 1.4% over five sessions.",
    "why": "Shareholders may be interested because the expansion could affect the company’s future earnings and growth prospects.",
@@ -507,22 +491,6 @@
    "updated": "2026-12-14T12:31+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "MOTHERSON": {
-   "summary": "Samvardhana Motherson completed the acquisition of a 64.76% stake in China's Autocruis, making it an indirect subsidiary. On the same day, the company also announced the sale or disposal of a unit or division.",
-   "why": "These moves change the company's business structure, potentially altering its revenue sources and strategic focus in the auto components sector.",
-   "upside": "The acquisition of Autocruis could expand the company's presence in the Chinese market if integrated successfully.",
-   "downside": "The sale of a division may reduce revenue, and the acquisition carries risks related to execution and increased debt.",
-   "watch": [
-    "Details on which specific unit or division is being sold",
-    "How the Autocruis acquisition will be integrated into the existing business",
-    "Any changes in debt levels resulting from the acquisition"
-   ],
-   "about": "Samvardhana Motherson is an Indian company in the automobile and auto components sector.",
-   "basis": "58860285c23a",
-   "items": 3,
-   "updated": "2026-12-14T14:16+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
   "SAILIFE": {
    "summary": "Sai Life Sciences received a tax order from the Deputy Commissioner of GST in Telangana. The order could change the company's tax obligations and affect its profits. The company is part of the Nifty 500 and its sector index moved slightly in recent sessions.",
    "why": "The tax order may alter the company's tax liabilities, which can impact its profitability and cash flow.",
@@ -569,6 +537,22 @@
    "basis": "5eee03505850",
    "items": 2,
    "updated": "2026-12-11T21:00+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "CROMPTON": {
+   "summary": "Crompton Greaves Consumer Electricals has announced new business orders and a 6% share rise after entering the industrial motor segment.",
+   "why": "New orders could secure future revenue, and the move into industrial motors may broaden its product range.",
+   "upside": "Winning new orders and expanding into industrial motors could boost revenue.",
+   "downside": "Delays in executing the new orders could affect expected revenue.",
+   "watch": [
+    "Timeline of order execution",
+    "Performance of the industrial motor segment",
+    "Sector index movement"
+   ],
+   "about": "Crompton Greaves Consumer Electricals Ltd. operates in the consumer durables sector.",
+   "basis": "5189069a2493",
+   "items": 2,
+   "updated": "2026-12-14T14:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "EMAMILTD": {
@@ -682,6 +666,22 @@
    "items": 2,
    "updated": "2026-12-14T13:15+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "MOTHERSON": {
+   "summary": "Samvardhana Motherson International Ltd. (MOTHERSON) has announced an acquisition update and a sale of a division in the last days.",
+   "why": "These corporate actions can alter the company’s revenue mix and debt profile, affecting shareholder value.",
+   "upside": "If the acquisition is integrated successfully, it could enhance long‑term growth.",
+   "downside": "The sale of a division may reduce revenue streams and the acquisition carries execution and debt risks.",
+   "watch": [
+    "Progress of acquisition integration",
+    "Impact of division sale on earnings",
+    "Changes in debt levels"
+   ],
+   "about": "It is an automobile and auto components company.",
+   "basis": "f8aecfc6da98",
+   "items": 2,
+   "updated": "2026-12-14T14:30+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "NTPC": {
    "summary": "NTPC’s subsidiary, NTPC Green Energy, has begun commercial operation of a 6.3 MW wind farm at Vanki, increasing the group’s total installed capacity to 91,674 MW. The company remains a Nifty 50 constituent and its sector index has slipped slightly in recent sessions.",
