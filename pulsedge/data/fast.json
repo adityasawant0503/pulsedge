@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-14T13:27:44+05:30",
+ "updated": "2026-12-14T13:28:13+05:30",
  "items": [
   {
    "id": "50d0c6d6d68c3569",
@@ -28,6 +28,58 @@
    "original": "AKME FINTRADE: CO. EXPANDS TWO-WHEELER FINANCING BUSINESS INTO GUJARAT, MAHARASHTRA AND MADHYA PRADESH WITH SIX NEW LOCATIONS",
    "latency": 10.7,
    "lane": "fast"
+  },
+  {
+   "id": "f379630226a9ea6d",
+   "time": "2026-12-14T13:23:18+05:30",
+   "headline": "Vedanta Aluminium share price rises 3% after major expansion push: What lies ahead? Check analyst views, key levels",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-price-rises-3-after-major-expansion-push-whats-driving-rally-check-analyst-views-key-levels-11797230752368.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "VAML",
+     "direction": "up"
+    },
+    {
+     "symbol": "VEDL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Vedanta Aluminium Metal shares rose over 3% on Monday as investors responded to plans to expand BALCO’s billet capacity to 12.5 lakh tonnes a year and strong quarterly results. Q2 net profit more than doubled year on year to ₹5,167 crore, while revenue climbed 41% to ₹22,066 crore.",
+   "latency": 295.5,
+   "lane": "fast",
+   "quotes": {
+    "VAML": {
+     "px": 380.6,
+     "prev": 371.95,
+     "move": 2.33,
+     "at": "2026-12-14T13:28:13+05:30",
+     "delay": 900
+    },
+    "VEDL": {
+     "px": 233.14,
+     "prev": 233.99,
+     "move": -0.36,
+     "at": "2026-12-14T13:28:13+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "7f8286c74a540747",
@@ -2324,38 +2376,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "42d0d4bea266e07c",
-   "time": "2026-12-14T12:07:48+05:30",
-   "headline": "INDIA (NOV) OUTPUT PPI YOY ACTUAL: 11.60% VS 12.07% PREVIOUS",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/11315",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Macro"
-   ],
-   "impact": 10,
-   "confidence": 50,
-   "category": "Economic Data",
-   "action": "No specific action required for individual stocks.",
-   "reason": [
-    "Producer Price Index data is a broad macro indicator.",
-    "Slightly lower than previous month but not a major shock."
-   ],
-   "risks": [
-    "Inflation trends can affect interest rates, but this single data point is minor."
-   ],
-   "plain": "A measure of factory prices came in slightly lower than expected.",
-   "why": "This is a general economic number that affects the whole market slightly, but it is not specific to any one company.",
-   "check": "",
-   "original": "INDIA (NOV) OUTPUT PPI YOY ACTUAL: 11.60% VS 12.07% PREVIOUS",
-   "latency": 273.5,
-   "lane": "fast"
   }
  ]
 }
