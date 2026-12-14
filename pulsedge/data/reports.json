@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-14T16:01+05:30",
+ "updated": "2026-12-14T16:32+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged a mixed market where the India-Canada trade deal boosted textile and feed stocks, while a court ruling hit public sector banks. Maruti Suzuki shares fell after a fire at a supplier plant threatened vehicle production. Sun Pharma rose after completing its acquisition of Organon earlier than planned.",
+  "summary": "PulsEdge flagged a mixed session where public sector bank shares fell over 2% after a court ruling raised pension costs, while auto stocks led gains. A new India-Canada trade deal boosted exporter shares, and Sun Pharma rose after completing its acquisition of Organon. Black Box Limited also saw strong buying after announcing a large data center order.",
   "themes": [
-   "Trade deals driving gains in export-focused sectors",
-   "Operational risks affecting auto and bank stocks",
-   "Corporate moves like acquisitions and new contracts boosting specific companies"
+   "A new trade deal with Canada is helping Indian exporters gain market attention.",
+   "Public sector banks faced pressure from a court ruling that could increase their pension liabilities.",
+   "Several companies reported positive news, including new orders and completed acquisitions."
   ],
   "watch": [
-   "How quickly the supplier fire is contained and its impact on Maruti production",
-   "Final calculations of pension liabilities for public sector banks",
-   "Execution timelines for Black Box's new data center order"
+   "Whether the fire at a Maruti Suzuki supplier will disrupt vehicle production.",
+   "How long the force majeure event will affect Petronet LNG's gas supplies.",
+   "If the initial jump in Avanti Feeds shares continues or if investors sell to lock in profits."
   ],
   "date": "2026-12-14",
-  "basis": "c086f3305c92",
-  "updated": "2026-12-14T14:01+05:30",
+  "basis": "ef1236d71215",
+  "updated": "2026-12-14T16:32+05:30",
   "model": "qwen/qwen3.8-27b",
-  "items": 100
+  "items": 170
  },
  "stocks": {
   "CONCORDBIO": {
@@ -107,22 +107,6 @@
    "updated": "2026-12-14T15:31+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "CUPID": {
-   "summary": "Regulator has asked Cupid Ltd. to clarify its Q3 2026 financials. The company also converted 39 lakh warrants into equity shares and is acquiring a business. It received a provisional letter of intent from WBIDC for a land plot.",
-   "why": "These events can affect share value and investor confidence.",
-   "upside": "Potential new land could support future growth.",
-   "downside": "Regulatory inquiry and potential dilution from warrant conversion could weigh on the company.",
-   "watch": [
-    "Regulator’s response to the clarification request",
-    "Outcome of the land LOI with WBIDC",
-    "Details of the acquisition and its impact"
-   ],
-   "about": "Cupid Ltd. operates in the Fast Moving Consumer Goods sector.",
-   "basis": "26135f3c6707",
-   "items": 7,
-   "updated": "2026-12-14T16:01+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "BBOX": {
    "summary": "Black Box Ltd. announced it won a large customer order worth ₹5,000 crore to build a data center. This news caused the company's stock price to jump by 8% on the same day.",
    "why": "Winning a big contract means the company expects to earn more money in the future, which can make its shares more valuable to investors.",
@@ -137,6 +121,22 @@
    "basis": "94e0ccfb3720",
    "items": 4,
    "updated": "2026-12-14T12:17+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "CUPID": {
+   "summary": "Cupid Ltd. received a provisional letter of intent from the West Bengal government for a land plot. At the same time, the stock market regulator asked the company to clarify its recent financial reports. The company also converted a large number of warrants into ordinary shares.",
+   "why": "The land deal could support future growth, but the regulatory query and the increase in total shares may create uncertainty for current investors.",
+   "upside": "The new land plot could be used for facilities that increase future earnings.",
+   "downside": "The regulatory query could lead to a fine, and converting warrants into shares dilutes the ownership of existing investors.",
+   "watch": [
+    "The company's response to the regulator's questions",
+    "Whether the land deal with West Bengal is finalized",
+    "The total number of shares after the warrant conversion"
+   ],
+   "about": "Cupid Ltd. operates in the Fast Moving Consumer Goods sector.",
+   "basis": "da8b7ea5e9f6",
+   "items": 3,
+   "updated": "2026-12-14T16:32+05:30",
    "model": "qwen/qwen3.8-27b"
   },
   "MARUTI": {
@@ -236,20 +236,36 @@
    "model": "qwen/qwen3.8-27b"
   },
   "INDIGO": {
-   "summary": "InterGlobe Aviation’s IT systems have been restored after a global Microsoft outage that caused flight cancellations. The airline is now stabilising services, but system issues could recur.",
-   "why": "Restored operations reduce potential earnings impact and improve operational reliability.",
-   "upside": "If the IT systems remain stable, the airline can resume normal flight operations and avoid further earnings hits.",
-   "downside": "If system issues recur or cancellations continue, earnings could be affected.",
+   "summary": "InterGlobe Aviation Ltd., India's largest airline, recently faced mass flight cancellations after a global Microsoft Azure outage disrupted its operations. The Civil Aviation Ministry has stated that IndiGo's IT systems are now back online and services are stabilising.",
+   "why": "Sudden flight cancellations and tech outages can disrupt business operations and impact earnings, which often causes the share price to move.",
+   "upside": "The negative impact may be temporary since the IT issues have been resolved quickly and systems are back online.",
+   "downside": "There is a risk that similar system issues could recur in the future.",
    "watch": [
-    "Recurrence of IT system outages",
-    "Flight cancellation numbers and recovery",
-    "Updates from Civil Aviation Ministry on operational status"
+    "Further updates on flight operations and normal schedules",
+    "Any official announcements regarding the financial impact of the cancellations",
+    "Statements from the Civil Aviation Ministry on airline system stability"
    ],
-   "about": "InterGlobe Aviation Ltd. operates IndiGo, India's largest airline.",
-   "basis": "c50fcc1aa4ed",
-   "items": 4,
-   "updated": "2026-12-14T13:46+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "InterGlobe Aviation Ltd. operates IndiGo, which is India's largest airline.",
+   "basis": "e7b09112324b",
+   "items": 5,
+   "updated": "2026-12-14T16:32+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "PETRONET": {
+   "summary": "Petronet LNG has announced a force majeure event because its supplier, QatarEnergy, is cutting its annual delivery program for 2027 by one-third. This reduction is due to a blockage in the Strait of Hormuz, which is causing unexpected disruptions to normal business operations.",
+   "why": "This matters because interruptions in gas supplies can temporarily affect the company's earnings and potentially lead to lost volume or financial penalties if the disruption continues.",
+   "upside": "",
+   "downside": "A prolonged disruption in gas supplies could lead to financial penalties and lost volume for the company.",
+   "watch": [
+    "Updates on the Strait of Hormuz blockage",
+    "Further announcements from QatarEnergy regarding gas deliveries",
+    "Company statements on the impact on earnings"
+   ],
+   "about": "Petronet LNG Ltd. is part of India's oil, gas, and consumable fuels sector and is listed among the country's 500 largest companies.",
+   "basis": "ee6c69a5217d",
+   "items": 2,
+   "updated": "2026-12-14T16:32+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "ENDURANCE": {
    "summary": "Endurance Technologies shares jumped about 12% in a day, reaching near record highs on strong buying interest. The rally comes as the auto sector index also rose, but the price move may be short‑term.",
@@ -364,20 +380,19 @@
    "model": "openai/gpt-oss-20b"
   },
   "GESHIP": {
-   "summary": "Great Eastern Shipping has finished its share buyback program, reducing the number of shares available in the market. The buyback was announced and closed on December 11, 2026.",
-   "why": "Shareholders may see a higher earnings per share because fewer shares are circulating.",
-   "upside": "A completed buyback can support the stock price if the amount bought back was significant.",
-   "downside": "Using cash for the buyback reduces the company’s reserves, which could affect future investment or operations.",
+   "summary": "Great Eastern Shipping Co. Ltd. has updated the stock exchange about its share buyback program. The company has now officially closed this open-market share buyback.",
+   "why": "A buyback reduces the total number of shares in the market, which can change how earnings are divided per share. However, using cash for a buyback also reduces the company's financial reserves.",
+   "upside": "Buying back shares can boost earnings per share and reduce the share count.",
+   "downside": "Delays or a small buyback size could limit expected benefits, and closing the program removes the company as a direct buyer from the market.",
    "watch": [
-    "The exact amount of shares bought back and the cash used",
-    "The company’s cash reserves after the buyback",
-    "Any future announcements of new buyback programs"
+    "General updates regarding the buyback process",
+    "Any impact on company cash reserves"
    ],
-   "about": "Great Eastern Shipping Co. Ltd. operates in the shipping sector.",
-   "basis": "a2bbc490192b",
-   "items": 3,
-   "updated": "2026-12-11T17:31+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "Great Eastern Shipping Co. Ltd. is a shipping company that is part of the Nifty 500 index.",
+   "basis": "881a8f48995e",
+   "items": 4,
+   "updated": "2026-12-14T16:32+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "HYUNDAI": {
    "summary": "Hyundai Motor India announced that it will raise vehicle prices starting in January 2027. This move comes as the broader auto sector has seen recent gains in the stock market.",
@@ -458,22 +473,6 @@
    "items": 3,
    "updated": "2026-12-14T12:31+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "SAILIFE": {
-   "summary": "Sai Life Sciences received a tax order from the Deputy Commissioner of GST in Telangana. The order could change the company's tax obligations and affect its profits. The company is part of the Nifty 500 and its sector index moved slightly in recent sessions.",
-   "why": "The tax order may alter the company's tax liabilities, which can impact its profitability and cash flow.",
-   "upside": "",
-   "downside": "If the order is unfavorable, the company may face higher tax costs, reducing profits.",
-   "watch": [
-    "Follow the company's response to the tax order",
-    "Monitor any changes in tax liability announced by the company",
-    "Watch for any impact on the company's earnings reports"
-   ],
-   "about": "",
-   "basis": "cf3035e59056",
-   "items": 3,
-   "updated": "2026-12-11T16:28+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "JMFINANCIL": {
    "summary": "JM Financial Ltd. recently appeared in official stock exchange announcements. The company is also linked to discussions about broader market index changes. Meanwhile, the financial services sector saw modest gains over the last week.",
@@ -809,22 +808,6 @@
    "items": 2,
    "updated": "2026-12-11T20:02+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "WIPRO": {
-   "summary": "Wipro has announced the global expansion of its Designit business. This move unifies marketing, digital experience, AI-powered operations, and product design capabilities.",
-   "why": "This expansion could drive future revenue for the company, though the outcome depends heavily on execution.",
-   "upside": "Expanding Designit globally could help grow future revenue.",
-   "downside": "There is an execution risk associated with the expansion.",
-   "watch": [
-    "Global expansion progress of Designit",
-    "Execution of AI-powered operations",
-    "IT sector index movements"
-   ],
-   "about": "Wipro Ltd. is an Information Technology company and part of the Nifty 500 index.",
-   "basis": "11e908eaa385",
-   "items": 2,
-   "updated": "2026-12-11T17:31+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "IOC": {
    "summary": "PulsEdge flagged that Indian Oil Corporation has partnered with Akasa Air to supply and promote sustainable aviation fuel in India. At the same time, crude oil prices have fallen below $90, which is being monitored for its impact on the energy sector.",
