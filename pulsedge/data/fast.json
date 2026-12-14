@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-14T15:39:07+05:30",
+ "updated": "2026-12-14T15:39:23+05:30",
  "items": [
   {
    "id": "10f1dd5ad4a0e405",
@@ -59,6 +59,42 @@
    "check": "Open the source and read what the company actually said.",
    "original": "RITES LIMITED: CO. SECURES MAJOR ORDER WORTH ₹27.54 CRORES FROM WESTERN RAILWAY FOR THIRD-PARTY INSPECTION OF GOODS; CONTRACT TO BE EXECUTED OVER 3 YEARS",
    "latency": 50.1,
+   "lane": "fast"
+  },
+  {
+   "id": "0fabc52806265231",
+   "time": "2026-12-14T15:34:13+05:30",
+   "headline": "GMR Airports slips 4% on huge volume; down 6% in 3 days",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/gmr-airports-slips-4-on-huge-volume-down-6-in-3-days-126121400721_1.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BSE",
+     "direction": "up"
+    },
+    {
+     "symbol": "GMRAIRPORT",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Till 02:58 PM on Monday, a combined 318 million shares representing 2.98% of GMR Airports' total equity changed hands on the NSE (309.58 million) and BSE (8.47 million).",
+   "latency": 310.4,
    "lane": "fast"
   },
   {
@@ -2760,38 +2796,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "f064347d78952f69",
-   "time": "2026-12-14T13:11:17+05:30",
-   "headline": "JK Tyre & Industries Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/JKTYRE_14122026130826_NOTICEAKB26.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "JKTYRE",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "JK Tyre & Industries Limited has informed the Exchange regarding Notice of Postal Ballot |SUBJECT: Shareholders meeting",
-   "latency": 56.9,
-   "lane": "fast"
   }
  ]
 }
