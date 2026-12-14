@@ -1,7 +1,75 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-14T15:14:22+05:30",
+ "updated": "2026-12-14T15:15:55+05:30",
  "items": [
+  {
+   "id": "27ef9093a17382ab",
+   "time": "2026-12-14T15:14:38+05:30",
+   "headline": "TRF Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/TRFL_14122026151424_NPadvertisemsntspecialwindowcovering.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "TRF Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
+   "latency": 77.4,
+   "lane": "fast"
+  },
+  {
+   "id": "893e2829dbdaecb8",
+   "time": "2026-12-14T15:14:26+05:30",
+   "headline": "PTC India Financial Services Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/IDBITSL_14122026151426_SCC.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "IDBI",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "IDBI Trusteeship Services Limited has informed the exchange for PTC India Financial Services Limited regarding Security Cover Certificate of ISIN INE560K07110 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
+   "latency": 89.4,
+   "lane": "fast",
+   "quotes": {
+    "IDBI": {
+     "px": 75.05,
+     "prev": 75.63,
+     "move": -0.77,
+     "at": "2026-12-14T15:15:55+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "f2ceccb9887cd6d3",
    "time": "2026-12-14T15:13:00+05:30",
@@ -2627,78 +2695,6 @@
    "original": "NSE TO COME OUT WITH BOND INDEX FUTURES IN 7-10 DAYS",
    "latency": 69.1,
    "lane": "fast"
-  },
-  {
-   "id": "53c3e4dd6bb55f80",
-   "time": "2026-12-14T12:46:20+05:30",
-   "headline": "Kanchanjunga Power Company Private Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/ATSL_14122026124620_KanchanjungaPowerCompanyPrivateLimited.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "filing",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "",
-   "why": "",
-   "check": "",
-   "original": "Axis Trustee Services Limited has informed the exchange for Kanchanjunga Power Company Private Limited regarding Security Cover Certificate of ISIN INE117N07089 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "latency": 30.0,
-   "lane": "fast"
-  },
-  {
-   "id": "53bb33f2dcbeb3ff",
-   "time": "2026-12-14T12:42:23+05:30",
-   "headline": "Smartlink Holdings Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_14122026123907_Disclosure.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "RELIANCE",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Energy"
-   ],
-   "impact": 30,
-   "confidence": 45,
-   "category": "news",
-   "action": "Watch for any further details on the acquisition and its impact on earnings.",
-   "reason": [
-    "Acquisition could affect future revenue.",
-    "Details are not yet disclosed."
-   ],
-   "risks": [
-    "Deal may not close.",
-    "Integration challenges."
-   ],
-   "plain": "Smartlink Holdings filed a disclosure about a possible acquisition.",
-   "why": "The filing may signal a future deal that could change the company's growth outlook.",
-   "check": "Look for a press release detailing the acquisition target.",
-   "original": "Arati Kamalaksha Naik has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) Regulations, 2011. |SUBJECT: Disclosure under SEBI Takeover Regulations",
-   "latency": 60.0,
-   "lane": "fast",
-   "quotes": {
-    "RELIANCE": {
-     "px": 1277.8,
-     "prev": 1284.7,
-     "move": -0.54,
-     "at": "2026-12-14T12:43:23+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
