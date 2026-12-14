@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-14T17:01+05:30",
+ "updated": "2026-12-14T17:31+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged a mixed session where public sector bank shares fell over 2% after a court ruling raised pension costs, while auto stocks led gains. A new India-Canada trade deal boosted exporter shares, and Sun Pharma rose after completing its acquisition of Organon. Black Box Limited also saw strong buying after announcing a large data center order.",
+  "summary": "Black Box Limited announced a large customer order, boosting its future sales outlook. A fire at a key supplier’s plant raised concerns for Maruti Suzuki’s production, while a new India‑Canada trade deal helped several exporters, including Avanti Feeds, see a jump in shares. Sun Pharma finished buying Organon earlier than planned, and DCX Systems secured significant new orders, showing growth in tech and manufacturing sectors.",
   "themes": [
-   "A new trade deal with Canada is helping Indian exporters gain market attention.",
-   "Public sector banks faced pressure from a court ruling that could increase their pension liabilities.",
-   "Several companies reported positive news, including new orders and completed acquisitions."
+   "New contracts and deals driving revenue",
+   "Supply chain disruptions affecting production",
+   "Trade agreements boosting exporters"
   ],
   "watch": [
-   "Whether the fire at a Maruti Suzuki supplier will disrupt vehicle production.",
-   "How long the force majeure event will affect Petronet LNG's gas supplies.",
-   "If the initial jump in Avanti Feeds shares continues or if investors sell to lock in profits."
+   "Maruti Suzuki production after supplier fire",
+   "Impact of India‑Canada trade deal on exporters",
+   "Execution of large orders for Black Box, DCX, and KPI Green Energy battery park"
   ],
   "date": "2026-12-14",
-  "basis": "ef1236d71215",
-  "updated": "2026-12-14T16:32+05:30",
-  "model": "qwen/qwen3.8-27b",
-  "items": 170
+  "basis": "98669660d81d",
+  "updated": "2026-12-14T17:31+05:30",
+  "model": "openai/gpt-oss-20b",
+  "items": 202
  },
  "stocks": {
   "CONCORDBIO": {
@@ -124,20 +124,20 @@
    "model": "qwen/qwen3.8-27b"
   },
   "CUPID": {
-   "summary": "Cupid Ltd. received a provisional letter of intent from the West Bengal government for a land plot. At the same time, the stock market regulator asked the company to clarify its recent financial reports. The company also converted a large number of warrants into ordinary shares.",
-   "why": "The land deal could support future growth, but the regulatory query and the increase in total shares may create uncertainty for current investors.",
-   "upside": "The new land plot could be used for facilities that increase future earnings.",
-   "downside": "The regulatory query could lead to a fine, and converting warrants into shares dilutes the ownership of existing investors.",
+   "summary": "Cupid Ltd. (CUPID) is currently under a regulatory inquiry about its quarter ended 30‑Sep‑2026 financial reports. The company also received a provisional letter of intent from West Bengal for a plot of land that could be used for new facilities.",
+   "why": "Regulatory questions can raise concerns about compliance and may lead to fines, while the land deal could improve future earnings for shareholders.",
+   "upside": "If the land deal closes, it could boost future earnings.",
+   "downside": "If the regulator imposes a fine or the land deal fails, it could hurt the company.",
    "watch": [
-    "The company's response to the regulator's questions",
-    "Whether the land deal with West Bengal is finalized",
-    "The total number of shares after the warrant conversion"
+    "Regulator’s response to the inquiry",
+    "Outcome of the land deal with WBIDC",
+    "Any regulatory fines announced"
    ],
-   "about": "Cupid Ltd. operates in the Fast Moving Consumer Goods sector.",
-   "basis": "da8b7ea5e9f6",
-   "items": 3,
-   "updated": "2026-12-14T16:32+05:30",
-   "model": "qwen/qwen3.8-27b"
+   "about": "",
+   "basis": "883f9ba5b682",
+   "items": 2,
+   "updated": "2026-12-14T17:31+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "MARUTI": {
    "summary": "Maruti Suzuki shares fell over 3% after a fire at a key supplier's plant threatened vehicle production. The company warned that this incident could cause manufacturing disruptions at its Haryana auto plants.",
@@ -299,22 +299,6 @@
    "updated": "2026-12-14T13:31+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "PRIVISCL": {
-   "summary": "Privi Speciality Chemicals Ltd. is moving forward with a court-approved merger with another company. The National Company Law Tribunal in Mumbai issued an order regarding this scheme of amalgamation.",
-   "why": "Corporate mergers can change a company's size, debt levels, and future growth potential, which directly affects its shares.",
-   "upside": "The merger could successfully combine operations and change the company's size for the better.",
-   "downside": "There is a risk of regulatory delays holding up the process.",
-   "watch": [
-    "Updates on the merger process",
-    "Any further notices from the NCLT or the exchange",
-    "Potential regulatory delays"
-   ],
-   "about": "Privi Speciality Chemicals Ltd. operates in the chemicals sector and is part of the Nifty 500 index.",
-   "basis": "7f7f74f32266",
-   "items": 1,
-   "updated": "2026-12-11T17:31+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "PATANJALI": {
    "summary": "Patanjali Foods announced a board meeting on Dec 16 to consider a share buyback, and the news has lifted the stock by about 6‑8% in recent trading. The company is part of the Nifty 500 FMCG index, which showed modest movement recently.",
    "why": "A buyback can return cash to shareholders and potentially boost the share price, so the outcome matters for current investors.",
@@ -331,21 +315,37 @@
    "updated": "2026-12-14T14:01+05:30",
    "model": "openai/gpt-oss-120b"
   },
-  "BSE": {
-   "summary": "BSE shares have been volatile, dropping up to 6% during a broad market dip and rising up to 7% on rumours of capital gains tax changes. The financial‑services sector overall is modestly higher, gaining about 1.4% in the last session.",
-   "why": "BSE earns from trading activity, so any shift in investor participation or tax policy can affect its revenue and share price.",
-   "upside": "If the government confirms a cut or removal of capital gains tax, trading volumes could rise and lift BSE’s stock.",
-   "downside": "If the market stays weak or the tax rumours fade, BSE could face further price pressure.",
+  "IOB": {
+   "summary": "Indian Overseas Bank has updated its benchmark lending rates and lowered its one-year loan rate to 9 percent. These adjustments directly influence the interest income the bank earns on loans.",
+   "why": "Changes in lending rates can impact how much profit a bank makes from its loans. This directly affects its overall financial performance.",
+   "upside": "A lower loan rate may encourage more people and businesses to take out loans and increase borrowing activity.",
+   "downside": "If loan demand stalls or if funding costs rise, earnings and profit margins may suffer.",
    "watch": [
-    "Government clarification on capital gains tax policy",
-    "Broad market moves, especially the Sensex trend",
-    "Any regulatory talk about derivative‑volume restrictions"
+    "Whether lower loan rates successfully increase borrowing activity",
+    "Changes in funding costs and profit margins",
+    "Loan growth compared to competitors"
    ],
-   "about": "BSE Ltd. runs one of India’s major stock exchanges, providing a platform for buying and selling securities.",
-   "basis": "19b9b0f59d3d",
+   "about": "Indian Overseas Bank is a public sector bank that provides financial services and is part of India's Nifty 500 index.",
+   "basis": "0212c4d5cc5c",
+   "items": 3,
+   "updated": "2026-12-14T17:31+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "BSE": {
+   "summary": "BSE shares recently saw high volatility amid rumors about capital gains tax changes and broader market swings. While tax buzz initially pushed exchange and brokerage stocks up by up to seven percent, morning trades later saw these same shares drop as much as six percent during a broader market dip.",
+   "why": "For shareholders, these swift price movements show how sensitive market intermediaries are to rumors, tax speculation, and overall stock market sentiment. Shifting trading volumes directly impact financial companies.",
+   "upside": "Positive developments or official changes regarding capital gains taxes could further boost investor participation and trading activity.",
+   "downside": "Speculation may fade quickly if government clarifications deny any impending tax changes or if broader market sentiment turns negative.",
+   "watch": [
+    "Official government announcements regarding capital gains taxes.",
+    "Broader market trends and changes in trading volumes.",
+    "Analyst recommendations and market sentiment shifts."
+   ],
+   "about": "BSE Ltd. operates a stock exchange where shares and other financial securities are bought and sold.",
+   "basis": "f4d2e8dee8c1",
    "items": 9,
-   "updated": "2026-12-14T15:45+05:30",
-   "model": "openai/gpt-oss-120b"
+   "updated": "2026-12-14T17:31+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "ANGELONE": {
    "summary": "Angel One shares were volatile today, rising on speculation that long‑term capital gains tax may be removed, but falling in a broader market dip that saw brokerages drop up to 6%. The company also announced changes to its board of directors.",
@@ -362,21 +362,6 @@
    "items": 5,
    "updated": "2026-12-14T14:30+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "GESHIP": {
-   "summary": "Great Eastern Shipping Co. Ltd. has updated the stock exchange about its share buyback program. The company has now officially closed this open-market share buyback.",
-   "why": "A buyback reduces the total number of shares in the market, which can change how earnings are divided per share. However, using cash for a buyback also reduces the company's financial reserves.",
-   "upside": "Buying back shares can boost earnings per share and reduce the share count.",
-   "downside": "Delays or a small buyback size could limit expected benefits, and closing the program removes the company as a direct buyer from the market.",
-   "watch": [
-    "General updates regarding the buyback process",
-    "Any impact on company cash reserves"
-   ],
-   "about": "Great Eastern Shipping Co. Ltd. is a shipping company that is part of the Nifty 500 index.",
-   "basis": "881a8f48995e",
-   "items": 4,
-   "updated": "2026-12-14T16:32+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "HYUNDAI": {
    "summary": "Hyundai Motor India announced that it will raise vehicle prices starting in January 2027. This move comes as the broader auto sector has seen recent gains in the stock market.",
@@ -554,6 +539,21 @@
    "updated": "2026-12-11T19:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "GESHIP": {
+   "summary": "Great Eastern Shipping Co. Ltd. recently provided a general update to the stock exchange regarding a company buyback. A buyback is when a company buys back its own shares from the market.",
+   "why": "This matters to shareholders because buybacks can reduce the total number of shares, which may boost earnings per share and support the stock.",
+   "upside": "The buyback could boost earnings per share and support the stock.",
+   "downside": "If the buyback is delayed, the expected benefit may not materialise.",
+   "watch": [
+    "Updates on the buyback progress",
+    "Any official exchange filings regarding timelines"
+   ],
+   "about": "Great Eastern Shipping Co. Ltd. is a shipping company operating in the services sector.",
+   "basis": "db24ada705da",
+   "items": 1,
+   "updated": "2026-12-14T17:31+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "DATAPATTNS": {
    "summary": "Data Patterns is focusing on growth opportunities beyond its AMCA business, but successful execution is crucial.",
    "why": "Share performance will depend on how well the company implements these new growth levers.",
@@ -666,22 +666,6 @@
    "updated": "2026-12-11T19:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "JSL": {
-   "summary": "Jindal Stainless announced it will issue new shares to raise capital. This news came as the broader metals sector saw a slight decline in recent trading sessions.",
-   "why": "Issuing new shares increases the total number of shares available, which can reduce the value of each existing share you hold.",
-   "upside": "The company may use the raised funds to strengthen its financial position or expand operations.",
-   "downside": "The new shares could dilute existing holdings and potentially lower the stock price.",
-   "watch": [
-    "The total size of the new share issue",
-    "How the metals sector index performs next",
-    "Any further announcements from the company"
-   ],
-   "about": "Jindal Stainless is a company in the Metals & Mining sector.",
-   "basis": "9a0dd35ea22f",
-   "items": 1,
-   "updated": "2026-12-14T13:31+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
   "MCX": {
    "summary": "MCX saw a sharp drop in trading volume in December, while gold prices fell sharply due to US Fed rate hike concerns. The Financials sector index rose 1.4% in the last session.",
    "why": "Lower trading volumes can reduce MCX’s revenue, so shareholders should watch how volume trends evolve.",
@@ -729,22 +713,6 @@
    "items": 2,
    "updated": "2026-12-14T13:15+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "GAIL": {
-   "summary": "GAIL has announced a potential dividend payout and has issued general updates to the exchange. The dividend could bring extra returns to shareholders.",
-   "why": "Shareholders may receive additional money if the dividend is confirmed, making the stock more attractive.",
-   "upside": "Dividend payout could increase shareholder value.",
-   "downside": "Dividend amount not yet confirmed, so the benefit is uncertain.",
-   "watch": [
-    "Record date for dividend",
-    "Confirmation of dividend amount",
-    "Details of general updates"
-   ],
-   "about": "GAIL is a gas company.",
-   "basis": "7303b5091ee1",
-   "items": 2,
-   "updated": "2026-12-14T17:01+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "MOTHERSON": {
    "summary": "Samvardhana Motherson International Ltd. (MOTHERSON) has announced an acquisition update and a sale of a division in the last days.",
