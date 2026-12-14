@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-14T17:31+05:30",
+ "updated": "2026-12-14T18:01+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -75,22 +75,6 @@
   "items": 202
  },
  "stocks": {
-  "CONCORDBIO": {
-   "summary": "Concord Biotech has finished a Japan PMDA inspection at its Dholka API plant with no adverse findings. The company announced the completion to the exchange, showing the plant meets Japanese quality standards.",
-   "why": "For shareholders, passing a foreign inspection keeps export sales smooth and may open new markets.",
-   "upside": "If the plant continues to meet standards, it could expand exports to Japan and other markets.",
-   "downside": "If the final EIR is delayed or contains observations, it could affect export plans.",
-   "watch": [
-    "date of final EIR issuance",
-    "any observation reports from PMDA",
-    "development of export opportunities"
-   ],
-   "about": "Concord Biotech is a pharmaceutical company that manufactures active pharmaceutical ingredients (APIs).",
-   "basis": "f0945c76c07c",
-   "items": 3,
-   "updated": "2026-12-11T18:01+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "SIGNATURE": {
    "summary": "Signatureglobal is transferring land parcels to a new subsidiary called Prestiva. At the same time, HDFC Capital has agreed to invest up to ₹750 crore in the company.",
    "why": "This large investment from a major financial partner can help fund future projects and may signal that the company's plans are viable.",
@@ -156,19 +140,19 @@
    "model": "qwen/qwen3.8-27b"
   },
   "OIL": {
-   "summary": "Oil India Ltd. (OIL) is currently influenced by global oil price movements. Crude prices have rebounded slightly after geopolitical tensions, but recent US crude futures fell, causing mixed pressure on the company. The sector index moved modestly, up 0.5% in the last session.",
-   "why": "Shareholders should note that OIL's earnings are sensitive to crude price swings, which are currently volatile due to Middle East tensions and US market moves.",
-   "upside": "Higher crude prices from potential disruptions in the Strait of Hormuz could benefit OIL.",
-   "downside": "A decline in crude prices, as seen in US futures, could hurt OIL's profitability.",
+   "summary": "Oil India Ltd. (OIL) is currently influenced by global crude oil price movements and geopolitical tensions in the Middle East. Recent headlines show oil prices fluctuating due to concerns over Houthi attacks and potential Iranian disruptions. These changes can affect OIL’s earnings and share price.",
+   "why": "Shareholders may see OIL’s profitability rise or fall with crude price swings, impacting dividend potential and valuation.",
+   "upside": "Higher crude prices from geopolitical tensions could boost OIL’s earnings.",
+   "downside": "Lower crude prices from easing tensions could reduce OIL’s earnings.",
    "watch": [
-    "Crude oil price movements in the next few days",
-    "US crude futures trend",
-    "Geopolitical developments in the Middle East"
+    "Global crude oil price trend",
+    "Geopolitical developments in the Middle East",
+    "Oil & Gas sector index performance"
    ],
-   "about": "",
-   "basis": "28ca01be2837",
-   "items": 14,
-   "updated": "2026-12-14T17:01+05:30",
+   "about": "Oil India Ltd. is a state‑owned company engaged in exploration and production of oil and gas.",
+   "basis": "bae85a9b0891",
+   "items": 13,
+   "updated": "2026-12-14T18:01+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "VEDL": {
@@ -235,21 +219,37 @@
    "updated": "2026-12-14T13:31+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "INDIGO": {
-   "summary": "InterGlobe Aviation Ltd., India's largest airline, recently faced mass flight cancellations after a global Microsoft Azure outage disrupted its operations. The Civil Aviation Ministry has stated that IndiGo's IT systems are now back online and services are stabilising.",
-   "why": "Sudden flight cancellations and tech outages can disrupt business operations and impact earnings, which often causes the share price to move.",
-   "upside": "The negative impact may be temporary since the IT issues have been resolved quickly and systems are back online.",
-   "downside": "There is a risk that similar system issues could recur in the future.",
+  "PIIND": {
+   "summary": "PI Industries is facing potential revenue and earnings pressure due to weak sales outlook of its key overseas partner, Kumiai, which could impact the company's future performance. The company may also face further downgrades from brokerages.",
+   "why": "Shareholders may see a decline in earnings and stock value if the partner's weak sales affect PI Industries' revenue.",
+   "upside": "",
+   "downside": "Weak sales of the overseas partner could reduce PI Industries' revenue and earnings, and further brokerage downgrades could pressure the stock.",
    "watch": [
-    "Further updates on flight operations and normal schedules",
-    "Any official announcements regarding the financial impact of the cancellations",
-    "Statements from the Civil Aviation Ministry on airline system stability"
+    "Kumiai's updated sales forecast",
+    "PI Industries' earnings report",
+    "Brokerage rating changes"
    ],
-   "about": "InterGlobe Aviation Ltd. operates IndiGo, which is India's largest airline.",
-   "basis": "e7b09112324b",
-   "items": 5,
-   "updated": "2026-12-14T16:32+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "PI Industries operates in the chemicals sector.",
+   "basis": "144296cd7cb3",
+   "items": 1,
+   "updated": "2026-12-14T18:01+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "INDIGO": {
+   "summary": "InterGlobe Aviation shares edged lower after a Microsoft Azure outage caused flight cancellations, but IT systems have since come back online and services are stabilising.",
+   "why": "Shareholders may be concerned because outages and cancellations can affect the airline’s earnings and operational reliability.",
+   "upside": "If the IT systems remain stable and operations resume smoothly, the company could recover.",
+   "downside": "If system issues recur or cancellations continue, earnings could be impacted.",
+   "watch": [
+    "System stability after the outage",
+    "Number of flight cancellations",
+    "Impact on earnings"
+   ],
+   "about": "InterGlobe Aviation Ltd. operates as an airline.",
+   "basis": "31fc649fcea0",
+   "items": 4,
+   "updated": "2026-12-14T18:01+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "PETRONET": {
    "summary": "Petronet LNG has announced a force majeure event because its supplier, QatarEnergy, is cutting its annual delivery program for 2027 by one-third. This reduction is due to a blockage in the Strait of Hormuz, which is causing unexpected disruptions to normal business operations.",
@@ -332,20 +332,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "BSE": {
-   "summary": "BSE shares recently saw high volatility amid rumors about capital gains tax changes and broader market swings. While tax buzz initially pushed exchange and brokerage stocks up by up to seven percent, morning trades later saw these same shares drop as much as six percent during a broader market dip.",
-   "why": "For shareholders, these swift price movements show how sensitive market intermediaries are to rumors, tax speculation, and overall stock market sentiment. Shifting trading volumes directly impact financial companies.",
-   "upside": "Positive developments or official changes regarding capital gains taxes could further boost investor participation and trading activity.",
-   "downside": "Speculation may fade quickly if government clarifications deny any impending tax changes or if broader market sentiment turns negative.",
+   "summary": "BSE shares have swung recently, rising about 7% on speculation that long‑term capital gains tax may be removed, then falling around 6% during a broader market dip.",
+   "why": "Share price moves affect the value of your investment and can influence trading volume and liquidity.",
+   "upside": "Positive tax policy changes could lift BSE shares.",
+   "downside": "Negative market sentiment or a reversal of tax speculation could push shares lower.",
    "watch": [
-    "Official government announcements regarding capital gains taxes.",
-    "Broader market trends and changes in trading volumes.",
-    "Analyst recommendations and market sentiment shifts."
+    "Tax policy announcements regarding LTCG",
+    "Overall market direction and movements of capital‑market firms",
+    "Any corporate announcements from BSE itself"
    ],
-   "about": "BSE Ltd. operates a stock exchange where shares and other financial securities are bought and sold.",
-   "basis": "f4d2e8dee8c1",
-   "items": 9,
-   "updated": "2026-12-14T17:31+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "",
+   "basis": "b7549f51bd43",
+   "items": 8,
+   "updated": "2026-12-14T18:01+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "ANGELONE": {
    "summary": "Angel One shares were volatile today, rising on speculation that long‑term capital gains tax may be removed, but falling in a broader market dip that saw brokerages drop up to 6%. The company also announced changes to its board of directors.",
@@ -378,22 +378,6 @@
    "items": 1,
    "updated": "2026-12-14T12:31+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "BANKINDIA": {
-   "summary": "Bank of India is listed in the Nifty 500 and has recently been mentioned in an analyst’s recommendation list. The financials sector index rose 1.4% in the last session and 0.7% over five sessions.",
-   "why": "The analyst pick and sector gains could influence investor sentiment toward the bank’s shares.",
-   "upside": "The analyst recommendation might attract buyers and lift the share price.",
-   "downside": "Overall market weakness could limit any gains from the recommendation.",
-   "watch": [
-    "Analyst recommendation by Mehul Kothari on 12‑Dec‑2026",
-    "Sector index performance (+1.4% last session, +0.7% over five sessions)",
-    "RBI monetary penalties on other financial firms indicating regulatory scrutiny"
-   ],
-   "about": "Bank of India is a financial services company.",
-   "basis": "4d66b14760c8",
-   "items": 5,
-   "updated": "2026-12-14T17:01+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "RITES": {
    "summary": "RITES Ltd. has announced that it secured a major order worth 27.54 crores from Western Railway for third-party inspection of goods. This contract will be executed over three years.",
@@ -441,22 +425,6 @@
    "basis": "42fbefaa1ca1",
    "items": 3,
    "updated": "2026-12-14T13:31+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
-  "SWIGGY": {
-   "summary": "Swiggy's stock price rose by 21% in the week ending December 11, 2026. It then fell by 4% on December 14 after three days of gains.",
-   "why": "These moves show that the share price is volatile and can change quickly based on market sentiment rather than just company news.",
-   "upside": "The recent sharp rise suggests strong investor interest in the stock.",
-   "downside": "The stock could fall further if market sentiment weakens after the recent dip.",
-   "watch": [
-    "Whether the stock stabilizes after the recent 4% drop",
-    "If the previous week's rally continues or reverses",
-    "General market sentiment affecting consumer service stocks"
-   ],
-   "about": "",
-   "basis": "97ed79584115",
-   "items": 3,
-   "updated": "2026-12-14T12:31+05:30",
    "model": "qwen/qwen3.8-27b"
   },
   "JMFINANCIL": {
@@ -634,6 +602,22 @@
    "updated": "2026-12-14T15:01+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "SWIGGY": {
+   "summary": "Swiggy shares recently fell 4% after rising for three days in a row. This drop comes from profit-taking, where investors cash in their gains, rather than any change in the company's underlying business.",
+   "why": "Price swings like this matter to shareholders because they show how quickly market sentiment and stock prices can shift in the short term.",
+   "upside": "",
+   "downside": "The stock could face further downside if overall market sentiment continues to weaken.",
+   "watch": [
+    "Further stock price movements",
+    "Changes in market sentiment",
+    "Updates on business fundamentals"
+   ],
+   "about": "Swiggy Ltd. is a consumer services company listed among India's 500 largest companies.",
+   "basis": "00e59e94b64c",
+   "items": 1,
+   "updated": "2026-12-14T18:01+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "CROMPTON": {
    "summary": "Crompton Greaves Consumer Electricals announced that it has bagged new business orders. The consumer durables sector index was slightly down yesterday but up 1.3% over the past five sessions.",
    "why": "New contracts can add to future revenue, but any delay in delivering them could affect earnings.",
@@ -664,6 +648,22 @@
    "basis": "fd784209fe8a",
    "items": 1,
    "updated": "2026-12-11T19:30+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "WIPRO": {
+   "summary": "Wipro has announced plans to acquire newly incorporated companies and has set up a new subsidiary in Hungary to grow its AI‑enabled finance, consulting and supply chain services. These moves are part of its expansion strategy. The company is still in the early stages of these initiatives.",
+   "why": "These actions could open new revenue streams for shareholders, but they are early stage and may not affect the company immediately.",
+   "upside": "If the new subsidiary gains clients quickly, it could boost future earnings.",
+   "downside": "If the new entities face delays or fail to attract clients, growth could stall.",
+   "watch": [
+    "Progress on the acquisition of new companies",
+    "Performance of the Hungary subsidiary",
+    "Trend in the IT sector index"
+   ],
+   "about": "Wipro Ltd. is an information technology services company.",
+   "basis": "aad6999e0fe8",
+   "items": 2,
+   "updated": "2026-12-14T18:01+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "MCX": {
@@ -729,6 +729,22 @@
    "items": 2,
    "updated": "2026-12-14T14:30+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "DELHIVERY": {
+   "summary": "Delhivery Ltd. recently entered into a new business agreement and executed a business transfer agreement with its fully owned subsidiary. These moves involve corporate restructuring and new partnerships.",
+   "why": "Such changes matter to shareholders because they can impact how the company operates and influence future delivery volumes, though the financial effects may take time to show.",
+   "upside": "New partnerships could help expand service capabilities and drive future delivery volumes.",
+   "downside": "Internal restructuring rarely brings immediate external revenue growth, and agreement details may take time to reflect in financials.",
+   "watch": [
+    "Updates on the new business agreement",
+    "Progress from the subsidiary restructuring",
+    "Financial impacts in upcoming reports"
+   ],
+   "about": "Delhivery Ltd. is a logistics provider in India's services sector.",
+   "basis": "29d50571c162",
+   "items": 2,
+   "updated": "2026-12-14T18:01+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "BHEL": {
    "summary": "Bharat Heavy Electricals Ltd. (BHEL) has recently appeared on morning stock watchlists alongside other major companies. However, the available news updates do not mention specific company developments for BHEL itself.",
@@ -808,6 +824,22 @@
    "updated": "2026-12-14T12:46+05:30",
    "model": "qwen/qwen3.8-27b"
   },
+  "DABUR": {
+   "summary": "Dabur India Limited has set up a new wholly-owned step-down subsidiary for its operations in the Middle East. This move marks a step by the company to expand its presence in international markets.",
+   "why": "Expanding abroad can help grow the company's customer base and revenue over time, though no financial details have been shared yet to measure the exact impact.",
+   "upside": "International expansion could help grow the company's customer base and revenue over time.",
+   "downside": "There are execution risks involved in operating and expanding within a new foreign market.",
+   "watch": [
+    "Updates on the Middle East subsidiary's operations",
+    "Financial details regarding the new expansion",
+    "Performance of the FMCG sector"
+   ],
+   "about": "Dabur India Ltd. is a Fast Moving Consumer Goods company included in the Nifty 500 index.",
+   "basis": "ee610fdb8a5e",
+   "items": 2,
+   "updated": "2026-12-14T18:01+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "ASIANPAINT": {
    "summary": "Asian Paints was recently mentioned in reports about crude oil prices staying below $90. It was also picked as a stock to watch by an analyst.",
    "why": "This matters because news about oil prices and analyst picks can draw attention from other investors in the market.",
@@ -823,21 +855,21 @@
    "updated": "2026-12-14T15:45+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "EICHERMOT": {
-   "summary": "Eicher Motors shares have risen to 52‑week highs, rallying about 9% over the past month, and an analyst recently listed the stock among top picks.",
-   "why": "Shareholders see price momentum and analyst attention, which can influence the stock’s valuation.",
-   "upside": "Further gains are possible if the broader market remains strong and the analyst’s recommendation spurs buying.",
-   "downside": "If the overall market stays weak, the rally could lose steam.",
+  "BANKINDIA": {
+   "summary": "Bank of India is listed in the Nifty 500 and has recently been mentioned in an analyst’s recommendation list. The financials sector index rose 1.4% in the last session and 0.7% over five sessions.",
+   "why": "The analyst pick and sector gains could influence investor sentiment toward the bank’s shares.",
+   "upside": "The analyst recommendation might attract buyers and lift the share price.",
+   "downside": "Overall market weakness could limit any gains from the recommendation.",
    "watch": [
-    "Broader market direction",
-    "Auto sector index performance",
-    "Any new analyst coverage or target updates"
+    "Analyst recommendation by Mehul Kothari on 12‑Dec‑2026",
+    "Sector index performance (+1.4% last session, +0.7% over five sessions)",
+    "RBI monetary penalties on other financial firms indicating regulatory scrutiny"
    ],
-   "about": "Eicher Motors makes commercial vehicles and motorcycles as part of India’s automobile and auto components sector.",
-   "basis": "58a5ff587be4",
-   "items": 2,
-   "updated": "2026-12-14T12:46+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "Bank of India is a financial services company.",
+   "basis": "4d66b14760c8",
+   "items": 5,
+   "updated": "2026-12-14T17:01+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "IDBI": {
    "summary": "IDBI Bank Ltd. is part of the Nifty 500 index. Recently, the bank's stock was watched for announcements related to other financial and infrastructure entities, while its sector index saw positive movement.",
