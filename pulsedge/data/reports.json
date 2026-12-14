@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-14T16:32+05:30",
+ "updated": "2026-12-14T17:01+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -156,36 +156,36 @@
    "model": "qwen/qwen3.8-27b"
   },
   "OIL": {
-   "summary": "Oil India Ltd. (OIL) is currently affected by global crude oil price swings linked to Middle East tensions and geopolitical events. The company’s earnings and share price can move with changes in oil prices.",
-   "why": "Shareholders may see OIL’s profitability rise or fall as crude prices change, impacting the company’s revenue from oil production.",
-   "upside": "Higher crude prices from tensions or a US blockade could lift OIL’s earnings.",
-   "downside": "Lower crude prices from de‑escalation or demand concerns could hurt OIL’s earnings.",
+   "summary": "Oil India Ltd. (OIL) is currently influenced by global oil price movements. Crude prices have rebounded slightly after geopolitical tensions, but recent US crude futures fell, causing mixed pressure on the company. The sector index moved modestly, up 0.5% in the last session.",
+   "why": "Shareholders should note that OIL's earnings are sensitive to crude price swings, which are currently volatile due to Middle East tensions and US market moves.",
+   "upside": "Higher crude prices from potential disruptions in the Strait of Hormuz could benefit OIL.",
+   "downside": "A decline in crude prices, as seen in US futures, could hurt OIL's profitability.",
    "watch": [
     "Crude oil price movements in the next few days",
-    "Geopolitical developments in the Middle East, especially Houthi attacks and US-Iran tensions",
-    "US naval blockade or other actions that could affect oil shipping routes"
+    "US crude futures trend",
+    "Geopolitical developments in the Middle East"
    ],
-   "about": "Oil India Ltd. is a state‑owned company that explores, produces, and sells oil and gas.",
-   "basis": "15c9e698e448",
-   "items": 15,
-   "updated": "2026-12-14T16:01+05:30",
+   "about": "",
+   "basis": "28ca01be2837",
+   "items": 14,
+   "updated": "2026-12-14T17:01+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "VEDL": {
-   "summary": "Vedanta Aluminium shares rose about 3% after the company announced a major expansion push, putting the stock in focus. At the same time, a Vedanta Group steel subsidiary disclosed a merger of three units to simplify its structure.",
-   "why": "The expansion could increase production capacity and earnings, while the merger may change the way value is distributed among shareholders.",
-   "upside": "If the expansion delivers higher output and profitability, the company's earnings could improve.",
-   "downside": "Delays in regulatory approval of the merger or slower-than-expected benefits from the expansion could weigh on the stock.",
+   "summary": "Vedanta Aluminium shares rose 3% after a major expansion push, while a group company announced a merger of three subsidiaries giving investors 107 shares each. Vedanta Iron and Steel also filed a merger‑related intimation.",
+   "why": "Share price moves and restructuring can affect earnings and the number of shares you hold.",
+   "upside": "The expansion push could lead to higher future earnings.",
+   "downside": "Regulatory delays in the merger or restructuring could postpone benefits.",
    "watch": [
-    "Progress of Vedanta Aluminium's expansion plans",
-    "Regulatory approval and integration of the three merged subsidiaries",
-    "Movement of the Metals sector index"
+    "Price reaction to the expansion push",
+    "Approval status of the subsidiary merger",
+    "Updates from Vedanta Iron and Steel’s intimation"
    ],
-   "about": "Vedanta Ltd. is a metals and mining company involved in aluminium, iron and steel production.",
-   "basis": "b63c08658eee",
-   "items": 13,
-   "updated": "2026-12-14T13:46+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "Vedanta Ltd. operates in the metals and mining sector.",
+   "basis": "f63c4a07534e",
+   "items": 12,
+   "updated": "2026-12-14T17:01+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "VOGL": {
    "summary": "Vedanta Oil and Gas Ltd. has informed the exchange about pending litigation and legal disputes. Notably, the company faced a setback in the Delhi High Court regarding an arbitral award for exploration costs.",
@@ -315,22 +315,6 @@
    "updated": "2026-12-11T17:31+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "BANKINDIA": {
-   "summary": "Bank of India shares were mentioned in an analyst's recommendation list. RBI released data showing higher loan growth that could benefit banks. The financials sector index rose 1.4% in the last session.",
-   "why": "The recommendation could draw investor attention, and loan growth data may affect the bank's earnings.",
-   "upside": "Higher loan growth could boost the bank's earnings.",
-   "downside": "Overall market weakness may limit gains from the recommendation.",
-   "watch": [
-    "Analyst recommendation by Mehul Kothari",
-    "RBI weekly statistical supplement on loan growth",
-    "Financials sector index performance"
-   ],
-   "about": "Bank of India is a bank in the financial services sector.",
-   "basis": "c447d87fafd2",
-   "items": 6,
-   "updated": "2026-12-14T14:46+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "PATANJALI": {
    "summary": "Patanjali Foods announced a board meeting on Dec 16 to consider a share buyback, and the news has lifted the stock by about 6‑8% in recent trading. The company is part of the Nifty 500 FMCG index, which showed modest movement recently.",
    "why": "A buyback can return cash to shareholders and potentially boost the share price, so the outcome matters for current investors.",
@@ -409,6 +393,22 @@
    "items": 1,
    "updated": "2026-12-14T12:31+05:30",
    "model": "qwen/qwen3.8-27b"
+  },
+  "BANKINDIA": {
+   "summary": "Bank of India is listed in the Nifty 500 and has recently been mentioned in an analyst’s recommendation list. The financials sector index rose 1.4% in the last session and 0.7% over five sessions.",
+   "why": "The analyst pick and sector gains could influence investor sentiment toward the bank’s shares.",
+   "upside": "The analyst recommendation might attract buyers and lift the share price.",
+   "downside": "Overall market weakness could limit any gains from the recommendation.",
+   "watch": [
+    "Analyst recommendation by Mehul Kothari on 12‑Dec‑2026",
+    "Sector index performance (+1.4% last session, +0.7% over five sessions)",
+    "RBI monetary penalties on other financial firms indicating regulatory scrutiny"
+   ],
+   "about": "Bank of India is a financial services company.",
+   "basis": "4d66b14760c8",
+   "items": 5,
+   "updated": "2026-12-14T17:01+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "RITES": {
    "summary": "RITES Ltd. has announced that it secured a major order worth 27.54 crores from Western Railway for third-party inspection of goods. This contract will be executed over three years.",
@@ -682,22 +682,6 @@
    "updated": "2026-12-14T13:31+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "GAIL": {
-   "summary": "GAIL has scheduled a board meeting for December 16 to decide on a dividend payout. Recent reports suggest the dividend may be up 16% compared to three months ago, though the final amount is not yet confirmed.",
-   "why": "A dividend is a cash payment made to shareholders, so this decision directly affects the income owners receive from their investment.",
-   "upside": "If the final dividend amount meets or exceeds expectations, it could make the stock more attractive to investors seeking regular income.",
-   "downside": "If the dividend is lower than what the market expects, some investors might sell their shares to lock in profits, which could put pressure on the price.",
-   "watch": [
-    "The outcome of the December 16 board meeting regarding the dividend amount.",
-    "The specific record date for the dividend payment.",
-    "How the stock reacts once the dividend details are officially announced."
-   ],
-   "about": "GAIL operates in the Oil Gas & Consumable Fuels sector.",
-   "basis": "d7262b62dba6",
-   "items": 4,
-   "updated": "2026-12-12T12:19+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
   "MCX": {
    "summary": "MCX saw a sharp drop in trading volume in December, while gold prices fell sharply due to US Fed rate hike concerns. The Financials sector index rose 1.4% in the last session.",
    "why": "Lower trading volumes can reduce MCX’s revenue, so shareholders should watch how volume trends evolve.",
@@ -745,6 +729,22 @@
    "items": 2,
    "updated": "2026-12-14T13:15+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "GAIL": {
+   "summary": "GAIL has announced a potential dividend payout and has issued general updates to the exchange. The dividend could bring extra returns to shareholders.",
+   "why": "Shareholders may receive additional money if the dividend is confirmed, making the stock more attractive.",
+   "upside": "Dividend payout could increase shareholder value.",
+   "downside": "Dividend amount not yet confirmed, so the benefit is uncertain.",
+   "watch": [
+    "Record date for dividend",
+    "Confirmation of dividend amount",
+    "Details of general updates"
+   ],
+   "about": "GAIL is a gas company.",
+   "basis": "7303b5091ee1",
+   "items": 2,
+   "updated": "2026-12-14T17:01+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "MOTHERSON": {
    "summary": "Samvardhana Motherson International Ltd. (MOTHERSON) has announced an acquisition update and a sale of a division in the last days.",
@@ -870,22 +870,6 @@
    "items": 2,
    "updated": "2026-12-14T12:46+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "ESCORTS": {
-   "summary": "PulsEdge flagged that Escorts Kubota Ltd. has disclosed pending litigation. The company is in the Capital Goods sector and part of the Nifty 500.",
-   "why": "PulsEdge flagged that pending lawsuits can lead to financial liabilities or operational disruptions, which matters to shareholders.",
-   "upside": "",
-   "downside": "Potential adverse legal rulings or large tax claims could hurt the company.",
-   "watch": [
-    "Updates on litigation status",
-    "Any financial impact disclosures",
-    "Any changes in legal outcomes"
-   ],
-   "about": "",
-   "basis": "a98aef431692",
-   "items": 2,
-   "updated": "2026-12-11T20:02+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "IDBI": {
    "summary": "IDBI Bank Ltd. is part of the Nifty 500 index. Recently, the bank's stock was watched for announcements related to other financial and infrastructure entities, while its sector index saw positive movement.",
