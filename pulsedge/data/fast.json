@@ -1,7 +1,66 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-14T13:17:15+05:30",
+ "updated": "2026-12-14T13:17:53+05:30",
  "items": [
+  {
+   "id": "c7c47b9440d49eea",
+   "time": "2026-12-14T13:16:50+05:30",
+   "headline": "Penny stock: Vedanta Group company announces merge of 3 subsidiaries; investors to get 107 shares - Do you own?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/penny-stock-vedanta-group-company-announces-merge-of-3-subsidiaries-investors-to-get-107-shares-do-you-own-11797233996713.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "VISL",
+     "direction": "up"
+    },
+    {
+     "symbol": "VEDL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Metals",
+    "Steel"
+   ],
+   "impact": 30,
+   "confidence": 60,
+   "category": "Corporate Action",
+   "action": "Monitor the exchange filings for the final merger scheme and tax implications for shareholders.",
+   "reason": [
+    "Merger of three subsidiaries into Vedanta Iron and Steel is a significant corporate restructuring.",
+    "Share exchange ratio of 107 shares needs verification against current market prices to assess dilution or value transfer."
+   ],
+   "risks": [
+    "Regulatory approval delays could prolong uncertainty.",
+    "Tax treatment of the share swap may affect net value for investors."
+   ],
+   "plain": "A steel company is combining three smaller units into one, and owners will get new shares in return.",
+   "why": "This changes the company's structure and how many shares you own, which can affect the stock's value.",
+   "check": "Read the official merger notice to see the exact share exchange ratio.",
+   "original": "Vedanta Iron and Steel has announced the merger of three subsidiaries ESL Steel Ltd, Sesa Resources Ltd, and Sesa Mining Corporation Ltd.&nbsp;",
+   "latency": 63.2,
+   "lane": "fast",
+   "quotes": {
+    "VISL": {
+     "px": 23.88,
+     "prev": 23.21,
+     "move": 2.89,
+     "at": "2026-12-14T13:17:53+05:30",
+     "delay": 900
+    },
+    "VEDL": {
+     "px": 233.01,
+     "prev": 233.99,
+     "move": -0.42,
+     "at": "2026-12-14T13:17:53+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "93d8df5987a91805",
    "time": "2026-12-14T13:16:17+05:30",
@@ -39,6 +98,54 @@
      "prev": 24130.0,
      "move": -1.37,
      "at": "2026-12-14T13:17:15+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "17dbcabc5d28bfc4",
+   "time": "2026-12-14T13:15:50+05:30",
+   "headline": "Up 104% up in three years! Avanti Feeds shares skyrocket 13% on India-Canada trade deal | Check stock returns",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/up-104-up-in-three-years-avanti-feeds-shares-skyrocket-13-on-india-canada-trade-deal-check-stock-returns-11797230734631.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "AVANTIFEED",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Agri",
+    "Animal Feed"
+   ],
+   "impact": 70,
+   "confidence": 80,
+   "category": "Trade Policy",
+   "action": "Watch if the stock holds its gains after the initial spike to confirm sustained interest.",
+   "reason": [
+    "India-Canada trade deal is a direct positive catalyst for poultry feed exports.",
+    "Stock already moved 13%, indicating strong market reaction to the news."
+   ],
+   "risks": [
+    "Profit-taking could lead to a sharp pullback after the initial jump.",
+    "Deal specifics may not be as favorable as the market expects."
+   ],
+   "plain": "A new trade deal with Canada is helping a chicken feed company sell more products abroad.",
+   "why": "Easier exports mean more potential sales and profit for the company, which is good for shareholders.",
+   "check": "Look at the company's recent export numbers to see if they are growing.",
+   "original": "Avanti Feed stock opened at ₹726.30 apiece today on NSE, as compared to previous close of ₹718.95 on Friday and touched an intraday high of ₹823.70 on December 14.",
+   "latency": 123.2,
+   "lane": "fast",
+   "quotes": {
+    "AVANTIFEED": {
+     "px": 814.0,
+     "prev": 718.95,
+     "move": 13.22,
+     "at": "2026-12-14T13:17:53+05:30",
      "delay": 900
     }
    }
@@ -2227,75 +2334,6 @@
    "check": "",
    "original": "MARVEL DECOR LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
    "latency": 961.5,
-   "lane": "fast"
-  },
-  {
-   "id": "d3fcb93a5ab1e22e",
-   "time": "2026-12-14T11:49:50+05:30",
-   "headline": "Ram Ratna Wires Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/RAMRATNA_14122026114904_SE_Intimation_Newspaper_Adv.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Corporate"
-   ],
-   "impact": 5,
-   "confidence": 95,
-   "category": "Corporate Announcement",
-   "action": "No action required.",
-   "reason": [
-    "Publication of a newspaper notice regarding share transfer is routine.",
-    "No impact on business operations."
-   ],
-   "risks": [
-    "None."
-   ],
-   "plain": "The company published a notice in a newspaper about transferring shares to digital form.",
-   "why": "This is a standard administrative procedure for managing shareholder records.",
-   "check": "",
-   "original": "Ram Ratna Wires Limited has informed the Exchange about Copy of Newspaper Publication in connection with the Special window for Transfer and dematerialisation of physical securities. |SUBJECT: Copy of Newspaper Publication",
-   "latency": 1351.5,
-   "lane": "fast"
-  },
-  {
-   "id": "795402266aa8356a",
-   "time": "2026-12-14T11:48:16+05:30",
-   "headline": "Shyam Metalics and Energy Limited",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "SHYAMMETL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Corporate"
-   ],
-   "impact": 5,
-   "confidence": 90,
-   "category": "Regulatory",
-   "action": "No action required.",
-   "reason": [
-    "Routine exchange clarification request under standard listing rules.",
-    "No specific financial data or violation mentioned."
-   ],
-   "risks": [
-    "None."
-   ],
-   "plain": "The stock exchange asked the company for more details about its recent financial report.",
-   "why": "This is a standard administrative check and does not mean the company did anything wrong.",
-   "check": "",
-   "original": "The Exchange has sought clarification from Shyam Metalics And Energy Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The respon",
-   "latency": 1445.5,
    "lane": "fast"
   }
  ]
