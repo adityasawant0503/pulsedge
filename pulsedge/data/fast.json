@@ -1,7 +1,43 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-14T20:33:50+05:30",
+ "updated": "2026-12-14T20:35:00+05:30",
  "items": [
+  {
+   "id": "2a3c014ba9e2763f",
+   "time": "2026-12-14T20:32:27+05:30",
+   "headline": "State Bank Of India",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/SBIN1_14122026203207_BSE_NSE_INE062A08306_14122026_dsc.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BANKINDIA",
+     "direction": "up"
+    },
+    {
+     "symbol": "SBIN",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
+   "latency": 154.0,
+   "lane": "fast"
+  },
   {
    "id": "505b7c93cb31371d",
    "time": "2026-12-14T20:24:14+05:30",
@@ -2282,33 +2318,6 @@
    "check": "",
    "original": "Tasty Bite Eatables Limited has informed the Exchange about General Updates under regulation 30 ( LODR) |SUBJECT: General Updates",
    "latency": 57.6,
-   "lane": "fast"
-  },
-  {
-   "id": "1b44d2fd093bcc0b",
-   "time": "2026-12-14T18:21:22+05:30",
-   "headline": "Dishman Carbogen Amcis Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_15473_WebXMLFile_20261214_182121589.xml",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "management_change",
-   "action": "",
-   "reason": [
-    "Routine management or auditor change announcement."
-   ],
-   "risks": [],
-   "plain": "The company announced a change in its directors or key management personnel.",
-   "why": "Leadership shuffles are common and usually require time to show any real business effect.",
-   "check": "",
-   "original": "DISHMAN CARBOGEN AMCIS LIMITED has informed the Exchange about Change in Directors/KMP/SMP/Auditor/RTA |SUBJECT: Change in Directors/KMP/SMP/Auditor/RTA",
-   "latency": 84.6,
    "lane": "fast"
   }
  ]
