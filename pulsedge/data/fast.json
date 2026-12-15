@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-15T16:03:39+05:30",
+ "updated": "2026-12-15T16:04:09+05:30",
  "items": [
+  {
+   "id": "6bfb1ce512f40859",
+   "time": "2026-12-15T16:03:23+05:30",
+   "headline": "US OIL FUTURES PRICES FALL 1% TO $76.73 A BARREL ON OVERSUPPLY CONCERNS",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/11487",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "OIL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "US OIL FUTURES PRICES FALL 1% TO $76.73 A BARREL ON OVERSUPPLY CONCERNS",
+   "latency": 46.8,
+   "lane": "fast"
+  },
   {
    "id": "32c18f450be3d511",
    "time": "2026-12-15T16:01:53+05:30",
@@ -2344,33 +2376,6 @@
    "why": "Standard administrative update with no individual stock impact.",
    "check": "",
    "original": "Axis Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Axis Mutual Fund - Axis Silver ETF as on December 14, 2026 is Rs. 148.0456. |SUBJECT: Declaration of NAV",
-   "latency": 132.1,
-   "lane": "fast"
-  },
-  {
-   "id": "fa7c9f96c1887ee6",
-   "time": "2026-12-15T14:17:00+05:30",
-   "headline": "Axis BSE SENSEX ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "NAV Update",
-   "action": "",
-   "reason": [
-    "Routine NAV disclosure for an ETF."
-   ],
-   "risks": [],
-   "plain": "An exchange-traded fund published its daily net asset value.",
-   "why": "Standard administrative update with no individual stock impact.",
-   "check": "",
-   "original": "Axis Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Axis Mutual Fund - AXIS S&P BSE SENSEX ETF as on December 14, 2026 is Rs. 87.9407. |SUBJECT: Declaration of NAV",
    "latency": 132.1,
    "lane": "fast"
   }
