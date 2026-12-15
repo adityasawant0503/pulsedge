@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-15T09:24:04+05:30",
+ "updated": "2026-12-15T09:24:33+05:30",
  "items": [
   {
    "id": "8004e5e27904f0da",
@@ -791,6 +791,43 @@
    "lane": "fast"
   },
   {
+   "id": "038570fb53ad5073",
+   "time": "2026-12-15T09:09:29+05:30",
+   "headline": "Tata Communications among 4 stocks showing RSI trending up",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-communications-among-4-stocks-showing-rsi-trending-up/slideshow/136745686.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "TATACOMM",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Telecom"
+   ],
+   "impact": 10,
+   "confidence": 20,
+   "category": "technical_scan",
+   "action": "Ignore automated technical scans; wait for fundamental news or volume confirmation.",
+   "reason": [
+    "RSI trending up is a lagging technical indicator, not a fundamental catalyst.",
+    "No new company-specific information provided."
+   ],
+   "risks": [
+    "Technical signals can fail in low-volume sessions."
+   ],
+   "plain": "A computer program flagged this stock because its price momentum score improved slightly.",
+   "why": "This is just a math signal, not news about the company's business, so it is safe to skip.",
+   "check": "",
+   "original": "Four Nifty500 stocks featured in StockEdge's RSI Trending Up scan on December 15, indicating improving price momentum as their RSI values crossed above 50 from below.",
+   "latency": 904.6,
+   "lane": "fast"
+  },
+  {
    "id": "434b0c305d2d736e",
    "time": "2026-12-15T09:06:37+05:30",
    "headline": "Motilal Oswal Sector of the Week: Capital Markets; top pick Nuvama Wealth",
@@ -1060,6 +1097,35 @@
    "why": "This is just a general update on how the market is doing, not news about a specific company.",
    "check": "",
    "original": "Sensex Today | Stock Market LIVE Updates Tuesday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 rose 0.37 per cent and 0.58 per cent, respectively",
+   "lane": "fast"
+  },
+  {
+   "id": "89e9f2eb0aa1f0ed",
+   "time": "2026-12-15T07:02:23+05:30",
+   "headline": "Stock Market Live Updates: Sensex rises over 200 points in pre-open, Nifty above 26,000",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-lt-mm-share-price-15-december-2026/liveblog/136744055.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "Market"
+   ],
+   "impact": 5,
+   "confidence": 10,
+   "category": "market_colour",
+   "action": "No specific action; broad market moves do not dictate individual stock trades.",
+   "reason": [
+    "General market pre-open movement with no specific catalyst or company named.",
+    "Routine market colour update."
+   ],
+   "risks": [],
+   "plain": "The overall stock market index went up a little bit before the trading day started.",
+   "why": "This is general market news that does not tell you anything specific about any single company.",
+   "check": "",
+   "original": "Stock Market Live Updates: Sensex rises over 200 points in pre-open, Nifty above 26,000",
    "lane": "fast"
   },
   {
@@ -2080,54 +2146,6 @@
    "why": "",
    "check": "",
    "original": "SBIVALETF : SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Mutual Fund - SBI Nifty200 Value 30 ETF SBI Nifty200 Value 30 ETF as on December 14, 2026 is Rs. 14.6664. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "17fc68af722bfc2f",
-   "time": "2026-12-15T07:00:00+05:30",
-   "headline": "SBI Mutual Fund - SBI SILVER ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "news",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "",
-   "why": "",
-   "check": "",
-   "original": "SBISILVER : SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Mutual Fund - SBI SILVER ETF as on December 14, 2026 is Rs. 145.8471. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "0774f28b4a4c9769",
-   "time": "2026-12-15T07:00:00+05:30",
-   "headline": "SBI Nifty Midcap150 Momentum 50 ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "news",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "",
-   "why": "",
-   "check": "",
-   "original": "SBIMIDMOM : SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Nifty Midcap150 Momentum 50 ETF as on December 14, 2026 is Rs. 64.3913. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
