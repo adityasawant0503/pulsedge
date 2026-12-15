@@ -1,7 +1,37 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-15T11:05:28+05:30",
+ "updated": "2026-12-15T11:05:58+05:30",
  "items": [
+  {
+   "id": "37ff1e3099566671",
+   "time": "2026-12-15T11:04:32+05:30",
+   "headline": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Metals"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: China and metals",
+   "action": "Check how these sectors open",
+   "reason": [
+    "China and metals news usually moves Indian Metals",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about China and metals abroad often moves Indian Metals shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "The countries have a trade \"truce\" that had been extended through Jan. 10, though that date is fast approaching.",
+   "latency": 86.7,
+   "lane": "fast"
+  },
   {
    "id": "9caf85bc35c5c3b0",
    "time": "2026-12-15T10:59:46+05:30",
@@ -2383,38 +2413,6 @@
    "check": "Look at the performance of recent new stock listings to see the trend.",
    "original": "More than three-fourths of Indian companies that raised at least $100 million through IPOs this year have posted double-digit gains, compared with a 1 per cent decline in the Nifty 50",
    "latency": 286.7,
-   "lane": "fast"
-  },
-  {
-   "id": "483d530c4e3ad035",
-   "time": "2026-12-15T10:04:02+05:30",
-   "headline": "Mehta Hitech shares make firm start, list at 12.5% premium over IPO price",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/mehta-hitech-shares-make-firm-start-list-at-12-5-premium-over-ipo-price-126121500241_1.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [],
-   "sectors": [
-    "IPO"
-   ],
-   "impact": 10,
-   "confidence": 50,
-   "category": "IPO Listing",
-   "action": "No specific stock to trade; observe general market sentiment.",
-   "reason": [
-    "Mehta Hitech is not in the candidate list.",
-    "IPO listing news is specific to that new stock."
-   ],
-   "risks": [
-    "New stocks can be volatile."
-   ],
-   "plain": "A new company called Mehta Hitech started trading at a price higher than what people paid to buy its shares.",
-   "why": "This is good for the new company's owners, but it does not affect other existing stocks you might hold.",
-   "check": "Check the price of the new stock to see if it stays high.",
-   "original": "The ₹153.24-crore IPO was subscribed 82.93 times overall. Investors bid for 37,43,02,200 shares against 45,13,200 shares on offer.",
-   "latency": 402.7,
    "lane": "fast"
   }
  ]
