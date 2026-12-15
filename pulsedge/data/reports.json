@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-15T15:16+05:30",
+ "updated": "2026-12-15T15:31+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -90,6 +90,22 @@
    "items": 2,
    "updated": "2026-12-15T15:16+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "UNIONBANK": {
+   "summary": "A tax tribunal upheld a ₹30,990 cr deduction on bad‑debt write‑offs for Union Bank of India, saving it from a large tax payment and boosting its earnings outlook. The decision could be challenged by tax authorities.",
+   "why": "The tax relief directly improves the bank’s profitability, which matters to shareholders.",
+   "upside": "If the tribunal ruling stands, the bank retains the tax benefit and its earnings stay stronger.",
+   "downside": "An appeal by the tax authority could overturn the relief and create a large tax liability.",
+   "watch": [
+    "Any appeal or court action on the tax deduction",
+    "Upcoming earnings or financial results",
+    "Movement of the Financials sector index"
+   ],
+   "about": "Union Bank of India is a commercial bank offering retail and corporate banking services in India.",
+   "basis": "a8e3cc6b63c4",
+   "items": 1,
+   "updated": "2026-12-15T15:31+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "LTTS": {
    "summary": "L&T Technology Services Ltd. has secured a $50 million cybersecurity engagement from a global industrial client. It also reported bagging new orders/contracts. These developments suggest increased work for the company.",
@@ -363,22 +379,6 @@
    "updated": "2026-12-15T11:45+05:30",
    "model": "openai/gpt-oss-120b"
   },
-  "ENDURANCE": {
-   "summary": "Endurance Technologies shares surged 12% to near record highs while the company asked the exchange to verify a rumor. The price jump shows strong buying interest but could be short‑term.",
-   "why": "Shareholders should watch for how the rumor verification and price momentum affect the stock’s value.",
-   "upside": "",
-   "downside": "Momentum could fade quickly, and price may reverse if the rally lacks volume.",
-   "watch": [
-    "Outcome of the rumor verification request",
-    "Volume and trend of the recent price rally",
-    "Any new fundamental announcements"
-   ],
-   "about": "",
-   "basis": "330597df1911",
-   "items": 3,
-   "updated": "2026-12-14T20:00+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "ULTRACEMCO": {
    "summary": "UltraTech Cement Ltd. has announced a ₹13,779 crore capital expenditure to add 30 million tonnes per annum (MTPA) of capacity, aiming for a total global capacity of 272.9 MTPA by FY31. The company has informed the Exchange about this capacity addition.",
    "why": "Shareholders should note that expanding capacity can drive future earnings, but the benefit depends on timely execution.",
@@ -443,6 +443,22 @@
    "updated": "2026-12-14T20:30+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "ENDURANCE": {
+   "summary": "Endurance Technologies Ltd. has recently asked the exchange to verify a rumor about the company, while its shares surged 12% to near record highs on strong buying interest. The price jump shows high demand but may be short‑term without new fundamentals. The company is listed in the Nifty 500 and operates in the Automobile and Auto Components sector.",
+   "why": "Shareholders should note that the rumor and the sharp price move can affect the stock’s value and may lead to market overreaction or momentum fading.",
+   "upside": "If the rumor is cleared as false, it could support the stock price and reduce uncertainty.",
+   "downside": "The price rally could reverse if momentum fades or if the rumor turns out to be true.",
+   "watch": [
+    "Result of the rumor verification by the exchange",
+    "Short‑term sustainability of the 12% price jump",
+    "Sector index trend (Auto) over the last session and five sessions"
+   ],
+   "about": "",
+   "basis": "53f2186c07a1",
+   "items": 2,
+   "updated": "2026-12-15T15:31+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "PETRONET": {
    "summary": "Petronet LNG has announced a force majeure event because its supplier, QatarEnergy, is cutting its annual delivery program for 2027 by one-third. This reduction is due to a blockage in the Strait of Hormuz, which is causing unexpected disruptions to normal business operations.",
    "why": "This matters because interruptions in gas supplies can temporarily affect the company's earnings and potentially lead to lost volume or financial penalties if the disruption continues.",
@@ -474,22 +490,6 @@
    "items": 1,
    "updated": "2026-12-15T10:00+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "BBOX": {
-   "summary": "Black Box Ltd. won a ₹5,000‑crore data‑centre contract, sending its shares up about 8%. The order could boost revenue but carries execution risk.",
-   "why": "The contract adds a large revenue stream, which could increase the company’s value for shareholders.",
-   "upside": "If the data‑centre project is delivered on time and within budget, earnings could rise sharply.",
-   "downside": "Delays or cost overruns in executing the order could hurt profitability.",
-   "watch": [
-    "Progress on the ₹5,000‑crore data‑centre order",
-    "Further contract wins or losses",
-    "Movement of the IT sector index"
-   ],
-   "about": "Black Box Ltd. is an Indian IT firm that builds and operates data‑centre infrastructure.",
-   "basis": "03d8979206ac",
-   "items": 1,
-   "updated": "2026-12-15T14:31+05:30",
-   "model": "openai/gpt-oss-120b"
   },
   "IOB": {
    "summary": "Indian Overseas Bank has updated its benchmark lending rates and lowered its one-year loan rate to 9 percent. These adjustments directly influence the interest income the bank earns on loans.",
@@ -556,19 +556,15 @@
    "model": "gemini-flash-lite-latest"
   },
   "SOLARINDS": {
-   "summary": "Solar Industries India Ltd. is a chemicals company listed on NSE and part of the Nifty 500. No recent company‑specific news has been flagged by PulsEdge. It remains a regular component of the index.",
-   "why": "This matters to shareholders because it indicates no new developments that could affect the company's performance.",
+   "summary": "Solar Industries India Ltd. is a chemicals company listed in the Nifty 500.",
+   "why": "Its performance contributes to the overall index.",
    "upside": "",
    "downside": "",
-   "watch": [
-    "Future company announcements",
-    "Sector news",
-    "Index changes"
-   ],
-   "about": "It is a chemicals company.",
-   "basis": "43f72498bcda",
-   "items": 7,
-   "updated": "2026-12-15T12:16+05:30",
+   "watch": [],
+   "about": "Solar Industries India Ltd. is a chemicals company.",
+   "basis": "c33f3f74a28f",
+   "items": 8,
+   "updated": "2026-12-15T15:31+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "JMFINANCIL": {
@@ -633,6 +629,22 @@
    "items": 3,
    "updated": "2026-12-15T15:16+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "WAAREEENER": {
+   "summary": "Waaree Energies Ltd. has commissioned a 170 MW solar power unit at Neemuch Solar Park, Madhya Pradesh.",
+   "why": "The new plant expands its energy production capacity, potentially increasing revenue for shareholders.",
+   "upside": "The additional solar capacity could boost the company's energy sales.",
+   "downside": "Execution delays or lower-than-expected output could affect performance.",
+   "watch": [
+    "Commissioning progress of Unit 3",
+    "Actual output versus projected",
+    "Any reported delays or operational issues"
+   ],
+   "about": "",
+   "basis": "828ddabeb681",
+   "items": 2,
+   "updated": "2026-12-15T15:31+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "ACMESOLAR": {
    "summary": "Acme Solar Holdings announced the commissioning of a battery-energy-storage system project. The company also flagged a possible delay or start for another project, citing potential regulatory approval issues.",
@@ -713,6 +725,21 @@
    "items": 3,
    "updated": "2026-12-14T13:46+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "SUPREMEIND": {
+   "summary": "Supreme Industries Ltd. is a listed company in the capital goods sector and part of the Nifty 500 index. Recent updates from the NSE mention Supreme Holdings & Hospitality (India) Limited.",
+   "why": "This news involves company announcements that can sometimes affect market activity and share prices.",
+   "upside": "",
+   "downside": "",
+   "watch": [
+    "Further NSE announcements",
+    "Company business updates"
+   ],
+   "about": "",
+   "basis": "661c69e7a4cd",
+   "items": 1,
+   "updated": "2026-12-15T15:31+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "SJVN": {
    "summary": "SJVN Ltd. shares jumped 12 percent in a single day on heavy trading volumes. This marked the company's biggest single-day rally in months.",
@@ -1062,21 +1089,21 @@
    "updated": "2026-12-14T15:31+05:30",
    "model": "gemini-flash-latest"
   },
-  "ELGIEQUIP": {
-   "summary": "Elgi Equipments announced a change in its financial leadership and other senior management roles. The company also held a board meeting to make new decisions.",
-   "why": "Changes in key leaders can alter how the company is run and how it handles money, which may affect its future stability and direction.",
-   "upside": "New leaders might bring fresh strategies that improve how the company is managed.",
-   "downside": "Switching out key executives could cause disruption in how the company operates day-to-day.",
+  "GODREJIND": {
+   "summary": "Godrej Industries has confirmed it will repay the principal and interest on its debt. This large cash outflow will reduce the company's cash reserves.",
+   "why": "Paying off debt affects the company's cash reserves and overall liquidity, which is important for anyone who owns its shares to keep an eye on.",
+   "upside": "",
+   "downside": "The large cash outflow required for the debt repayment could negatively affect the company's liquidity.",
    "watch": [
-    "The specific decisions made during the December 14 board meeting",
-    "How the new Chief Financial Officer handles the company's finances",
-    "Any further announcements about other management changes"
+    "Confirmation of the debt repayment",
+    "Changes in company liquidity",
+    "Updates on cash reserves"
    ],
-   "about": "",
-   "basis": "71f1d429d122",
-   "items": 3,
-   "updated": "2026-12-14T12:46+05:30",
-   "model": "qwen/qwen3.8-27b"
+   "about": "Godrej Industries Ltd. is a diversified company operating in India.",
+   "basis": "f7b53bedf197",
+   "items": 2,
+   "updated": "2026-12-15T15:31+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "ALKEM": {
    "summary": "Alkem Laboratories Limited announced that its wholly-owned subsidiary, Alkem Wellness Limited, has launched a new line of medicines for animals called Alkem Vet. This move expands the company into India's animal healthcare market across livestock, poultry, and companion animals.",
