@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-15T11:31:32+05:30",
+ "updated": "2026-12-15T11:32:03+05:30",
  "items": [
   {
    "id": "14505e10b9a1f5a5",
@@ -1388,6 +1388,47 @@
    "lane": "fast"
   },
   {
+   "id": "cf20f04affe97519",
+   "time": "2026-12-15T10:43:29+05:30",
+   "headline": "ICICI Bank Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_15122026104313_Lettertoexchange.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "ICICIBANK",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "ICICI Bank Limited has informed the Exchange regarding Allotment of 174181 Shares. |SUBJECT: ESOP/ESOS/ESPS",
+   "latency": 2915.0,
+   "lane": "fast",
+   "quotes": {
+    "ICICIBANK": {
+     "px": 1663.5,
+     "prev": 1678.4,
+     "move": -0.89,
+     "at": "2026-12-15T11:32:03+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
    "id": "6536a2b6a229bc1d",
    "time": "2026-12-15T10:42:41+05:30",
    "headline": "Abakkus Flexi Cap Fund portfolio changes: Tata Motors, Dixon Technologies, Groww added; Urban Company exited in November",
@@ -2540,31 +2581,6 @@
    "why": "",
    "check": "",
    "original": "MOOILGAS : Motilal Oswal Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Motilal Oswal Mutual Fund - Motilal Oswal Nifty Oil & Gas ETF as on December 14, 2026 is Rs. 11.23. |SUBJECT: Declaration of NAV",
-   "latency": 178.9,
-   "lane": "fast"
-  },
-  {
-   "id": "c50aa3a5824f6612",
-   "time": "2026-12-15T10:16:00+05:30",
-   "headline": "Motilal Oswal Mutual Fund - Motilal Oswal Nifty Metal ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "ignore",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "",
-   "why": "",
-   "check": "",
-   "original": "MOMETAL : Motilal Oswal Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Motilal Oswal Mutual Fund - Motilal Oswal Nifty Metal ETF as on December 14, 2026 is Rs. 11.69. |SUBJECT: Declaration of NAV",
    "latency": 178.9,
    "lane": "fast"
   }
