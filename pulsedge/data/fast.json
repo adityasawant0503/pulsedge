@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-15T11:09:58+05:30",
+ "updated": "2026-12-15T11:10:28+05:30",
  "items": [
   {
    "id": "669e52f7201d18e6",
@@ -199,6 +199,47 @@
      "prev": 1678.4,
      "move": -1.25,
      "at": "2026-12-15T10:57:10+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "4be81b341dfc7cbc",
+   "time": "2026-12-15T10:55:58+05:30",
+   "headline": "KRBL, LT Foods, TCPL, FMCG-linked stocks gain up to 5% on India-US BTA",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/krbl-lt-foods-tcpl-agri-linked-stocks-gain-up-to-5-on-india-us-bta-126121500311_1.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "LTFOODS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Key agricultural products that are expected to benefit from improved market access include basmati rice, spices, tea, coffee, oilseeds and certain fruits, along with processed food products.",
+   "latency": 870.1,
+   "lane": "fast",
+   "quotes": {
+    "LTFOODS": {
+     "px": 424.0,
+     "prev": 414.6,
+     "move": 2.27,
+     "at": "2026-12-15T11:10:28+05:30",
      "delay": 900
     }
    }
@@ -2358,54 +2399,6 @@
    "original": "Scheduled Banks’ Statement of Position in India as on November 30, 2026",
    "latency": 351.4,
    "lane": "fast"
-  },
-  {
-   "id": "2e2e67fbf4e17bab",
-   "time": "2026-12-15T10:08:16+05:30",
-   "headline": "Smallcap stock: Capri Global Capital QIP opens as NBFC to raise ₹4,000 crore; check floor price, discount",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-capri-global-capital-qip-opens-as-nbfc-to-raise-rs-4-000-crore-check-floor-price-discount-11797308854629.html",
-   "section": "news",
-   "call": "sell",
-   "horizon": "swing",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "CGCL",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Financial Services"
-   ],
-   "impact": 70,
-   "confidence": 80,
-   "category": "news",
-   "action": "Watch for price reaction after the QIP allocation closes",
-   "reason": [
-    "Large equity raise may dilute existing shareholders",
-    "Funds intended for loan book expansion carry execution risk"
-   ],
-   "risks": [
-    "If the QIP is oversubscribed dilution could be limited",
-    "Market may view the raise as a sign of funding need"
-   ],
-   "plain": "Capri Global Capital announced a ₹4,000 crore QIP at ₹225.59 per share.",
-   "why": "New shares could dilute existing holdings, affecting share value.",
-   "check": "Check the subscription level and price movement after the QIP opens",
-   "original": "Capri Global Capital QIP: Capri Global is a leading NBFC focused on secured retail and MSME lending. It has fixed the QIP price at ₹225.59 per equity share.&nbsp;",
-   "latency": 178.4,
-   "lane": "fast",
-   "checked": "confirmed by a second AI check",
-   "quotes": {
-    "CGCL": {
-     "px": 246.76,
-     "prev": 251.19,
-     "move": -1.76,
-     "at": "2026-12-15T10:11:15+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
