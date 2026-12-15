@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-15T16:00+05:30",
+ "updated": "2026-12-15T16:30+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "Union Bank received a large tax deduction that improves its finances. IL&FS Transportation missed a payment, raising concerns about its solvency. Several companies secured new contracts or launches, such as Centum Electronics supplying radars, L&T Tech Services winning a cybersecurity deal, and Wockhardt introducing a new antibiotic. Sector indices saw realty, healthcare and pharma rise, while PSU banks and IT fell.",
+  "summary": "Union Bank of India received a major tax relief after a tribunal upheld a large tax deduction on bad debts. Meanwhile, companies like L&T Technology Services and Centum Electronics secured significant new business deals and contracts. On the other hand, GAIL shares fell following valuation concerns, and Bajaj Auto warned of a possible slowdown in domestic two-wheeler demand. Overall, the market saw mixed movements with strong gains in realty and healthcare, while PSU banks and IT faced pressure.",
   "themes": [
-   "Local defense sourcing boosts companies",
-   "Financial health shifts: tax wins and defaults",
-   "New contracts and product launches drive growth"
+   "Tax rulings and corporate earnings updates",
+   "New business contracts and domestic manufacturing",
+   "Sector divergence between realty, healthcare, and banking"
   ],
   "watch": [
-   "Outcome of Union Bank’s tax appeal",
-   "Status of IL&FS Transportation’s default and potential bankruptcy",
-   "Vodafone Idea’s fundraising progress and execution"
+   "Potential appeals by tax authorities regarding tribunal orders",
+   "Fundraising plans and execution milestones for various firms",
+   "Domestic demand trends in the auto and tech sectors"
   ],
   "date": "2026-12-15",
-  "basis": "c622f67b6a17",
-  "updated": "2026-12-15T15:16+05:30",
-  "model": "openai/gpt-oss-20b",
-  "items": 147
+  "basis": "27f809b35f99",
+  "updated": "2026-12-15T16:30+05:30",
+  "model": "gemini-flash-lite-latest",
+  "items": 197
  },
  "stocks": {
   "BANKINDIA": {
@@ -171,6 +171,22 @@
    "updated": "2026-12-14T19:00+05:30",
    "model": "qwen/qwen3.8-27b"
   },
+  "ZEEL": {
+   "summary": "Zee Entertainment Enterprises Ltd. (ZEEL) has announced a tender‑offer buyback of its shares and has completed a partial buyback. It also acquired a 51% stake in Whitefox Z Experiences Limited for ₹27 crore, expanding into live entertainment.",
+   "why": "Shareholders may see a higher value per share from the buyback and potential new revenue from the Whitefox acquisition.",
+   "upside": "The acquisition could open new income streams in the live entertainment sector.",
+   "downside": "Integration challenges and short‑term cash‑flow impact could affect the company.",
+   "watch": [
+    "Progress and subscription levels of the ongoing buyback",
+    "Integration progress and financial performance of Whitefox Z Experiences",
+    "Market reaction to the combined buyback and acquisition announcements"
+   ],
+   "about": "Zee Entertainment Enterprises Ltd. operates in the media entertainment and publication sector.",
+   "basis": "665fe0c09afa",
+   "items": 6,
+   "updated": "2026-12-15T16:30+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "LTM": {
    "summary": "LTM Limited announced a strategic partnership with Raymond James to help accelerate its technology transformation. The collaboration focuses on areas like AI adoption, application development, cloud services, and quality assurance.",
    "why": "This partnership could bring new business opportunities and support the company's growth prospects for shareholders.",
@@ -267,38 +283,6 @@
    "updated": "2026-12-15T11:45+05:30",
    "model": "openai/gpt-oss-120b"
   },
-  "AVANTIFEED": {
-   "summary": "Avanti Feeds shares jumped 13% after news of an India-Canada trade deal. This deal may help the company sell more chicken feed abroad.",
-   "why": "If the company sells more products overseas, it could earn more money, which is good for people who own its shares.",
-   "upside": "Easier exports could lead to higher sales and profits for the company.",
-   "downside": "The stock price might drop quickly if investors sell to lock in their recent gains.",
-   "watch": [
-    "Whether the company actually increases its exports to Canada",
-    "If the share price stabilizes after the recent jump",
-    "General trends in the Fast Moving Consumer Goods sector"
-   ],
-   "about": "Avanti Feeds is a company in the Fast Moving Consumer Goods sector that makes chicken feed.",
-   "basis": "854416e3fbd8",
-   "items": 1,
-   "updated": "2026-12-14T13:31+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
-  "VEDL": {
-   "summary": "Vedanta Ltd's shares have been volatile, with Vedanta Aluminium jumping about 3% after a major expansion push, while the broader Vedanta stock has fallen, prompting comparisons with Vedanta Iron and Steel. The group also announced a merger of three steel subsidiaries, giving investors 107 new shares per old share.",
-   "why": "Shareholders should watch the expansion and restructuring because they can change future earnings and the number of shares they own.",
-   "upside": "If the expansion and merger deliver cost savings and higher production, earnings could improve and the share price may rise.",
-   "downside": "Delays in regulatory approval or the time it takes for restructuring to show results could weigh on earnings and the stock.",
-   "watch": [
-    "Vedanta Aluminium's performance after the expansion",
-    "Progress and regulatory clearance of the three‑subsidiary merger",
-    "Price movement of Vedanta versus Vedanta Iron and Steel"
-   ],
-   "about": "Vedanta Ltd is an Indian metals and mining company.",
-   "basis": "2ce18bd96a5d",
-   "items": 6,
-   "updated": "2026-12-15T14:01+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
   "IDEA": {
    "summary": "Vodafone Idea snapped a five‑day losing streak and jumped about 5% as it announced plans to raise significant funds for a massive three‑year capital‑expenditure program. The stock move reflects investor focus on the upcoming fundraising effort.",
    "why": "Shareholders care because successful fundraising is needed to upgrade the network and stay competitive with other telecom rivals.",
@@ -348,20 +332,20 @@
    "model": "openai/gpt-oss-20b"
   },
   "COALINDIA": {
-   "summary": "Coal India has secured a ₹115.04 cr logistics contract, placed a large battery‑storage order, and is dealing with a mine ventilation incident, while a pending US‑India trade deal could affect coal demand.",
-   "why": "These events could influence the company's short‑term earnings and long‑term growth prospects for shareholders.",
-   "upside": "If the battery‑storage project proceeds and the US‑India trade agreement materialises, demand for Coal India’s coal could improve.",
-   "downside": "The Chinakuri No. 3 mine incident could disrupt production and raise safety or regulatory concerns.",
+   "summary": "Coal India recently awarded a large contract for coal handling equipment and saw a partner secure a major order for a battery storage project. Meanwhile, international developments indicate India may buy American coal in the future, though that deal is not yet signed.",
+   "why": "These updates show how the company is managing its operations and adapting to broader energy trends, which matters for its business direction.",
+   "upside": "Investing in modern energy solutions like battery storage could support the company's long-term strategy.",
+   "downside": "Plans to import foreign coal could create competition for domestic suppliers.",
    "watch": [
-    "Progress on the Pace Digitek battery storage order",
-    "Resolution of the Chinakuri No. 3 mine ventilation and rescue",
-    "Finalisation of the US‑India trade agreement involving coal"
+    "Progress on the battery storage project",
+    "Updates on the US-India energy trade agreement",
+    "Execution of new equipment and handling contracts"
    ],
-   "about": "Coal India Ltd is a state‑owned company that mines and sells coal in India.",
-   "basis": "240b04f8cc6b",
-   "items": 4,
-   "updated": "2026-12-15T15:45+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "Coal India is one of India's largest listed companies operating in the coal and energy sector.",
+   "basis": "be0ee65fda91",
+   "items": 3,
+   "updated": "2026-12-15T16:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "WOCKPHARMA": {
    "summary": "Wockhardt launched Zaynich, the first new class of antibiotic in India in four decades, with a Phase 2 study showing a 95.6% cure rate for multidrug‑resistant infections and approval for complicated urinary‑tract infections. The healthcare sector index rose 1.4% in the last session.",
@@ -426,22 +410,6 @@
    "items": 2,
    "updated": "2026-12-14T20:30+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "ENDURANCE": {
-   "summary": "Endurance Technologies Ltd. has recently asked the exchange to verify a rumor about the company, while its shares surged 12% to near record highs on strong buying interest. The price jump shows high demand but may be short‑term without new fundamentals. The company is listed in the Nifty 500 and operates in the Automobile and Auto Components sector.",
-   "why": "Shareholders should note that the rumor and the sharp price move can affect the stock’s value and may lead to market overreaction or momentum fading.",
-   "upside": "If the rumor is cleared as false, it could support the stock price and reduce uncertainty.",
-   "downside": "The price rally could reverse if momentum fades or if the rumor turns out to be true.",
-   "watch": [
-    "Result of the rumor verification by the exchange",
-    "Short‑term sustainability of the 12% price jump",
-    "Sector index trend (Auto) over the last session and five sessions"
-   ],
-   "about": "",
-   "basis": "53f2186c07a1",
-   "items": 2,
-   "updated": "2026-12-15T15:31+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "PETRONET": {
    "summary": "Petronet LNG has announced a force majeure event because its supplier, QatarEnergy, is cutting its annual delivery program for 2027 by one-third. This reduction is due to a blockage in the Strait of Hormuz, which is causing unexpected disruptions to normal business operations.",
@@ -508,19 +476,19 @@
    "model": "qwen/qwen3.8-27b"
   },
   "OIL": {
-   "summary": "Oil India Ltd. shares are facing pressure as global oil prices drop to a four-month low due to an oversupply of oil. At the same time, the broader oil and gas sector has seen recent declines in the stock market.",
-   "why": "This matters to shareholders because lower oil prices can hurt companies that sell oil, and overall market sentiment for the sector is currently weak.",
-   "upside": "Geopolitical risks or sudden supply changes could cause oil prices to spike again, potentially reversing the recent price drop.",
-   "downside": "Further declines in oil prices could hurt the company's earnings and add to selling pressure on oil and gas stocks.",
+   "summary": "Oil India Ltd. is seeing its sector face selling pressure in a choppy stock market. Global oil prices have dropped to a four-month low because there is too much oil supply, even though Saudi Arabia cut output and geopolitical risks remain.",
+   "why": "PulsEdge notes that lower oil prices can hurt companies that sell oil. At the same time, broader market volatility and falling oil and gas stocks mean investors are watching company earnings closely.",
+   "upside": "Geopolitical events or risks in the Strait of Hormuz could cause sudden price spikes and reverse the oil price drop.",
+   "downside": "A further decline in oil prices due to the current supply surplus could continue to hurt sector earnings and pressure the stock.",
    "watch": [
-    "Changes in global oil supply and demand",
-    "Geopolitical risks that could impact oil prices",
-    "Overall movement of oil and gas sector stocks"
+    "Global oil price movements and supply surplus updates",
+    "Geopolitical risks and news from the Middle East",
+    "Broader market sentiment for oil and gas stocks"
    ],
-   "about": "Oil India Ltd. operates in the oil, gas, and consumable fuels sector as part of India's largest listed companies.",
-   "basis": "ee6e7fda6c4e",
-   "items": 12,
-   "updated": "2026-12-15T14:16+05:30",
+   "about": "Oil India Ltd. is part of the oil, gas, and consumable fuels sector and is included in the Nifty 500 index.",
+   "basis": "194426ada412",
+   "items": 14,
+   "updated": "2026-12-15T16:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "BSE": {
@@ -565,22 +533,6 @@
    "items": 6,
    "updated": "2026-12-15T13:15+05:30",
    "model": "gemini-flash-lite-latest"
-  },
-  "ZEEL": {
-   "summary": "Zee Entertainment has completed a share buyback and announced the acquisition of a 51% stake in Whitefox Z Experiences Ltd for about ₹27 crore, expanding into live entertainment. The company also disclosed an additional acquisition, signalling a push to grow its business.",
-   "why": "These moves could affect the value of existing shares and the company’s future earnings potential.",
-   "upside": "The new live‑entertainment assets could boost revenue and audience engagement.",
-   "downside": "Integration challenges and the cash outlay for the acquisition could strain short‑term cash flow.",
-   "watch": [
-    "Progress on integrating Whitefox Z Experiences",
-    "Impact of the share buyback on share price",
-    "Details of the other announced acquisition"
-   ],
-   "about": "Zee Entertainment Enterprises Ltd. is an Indian media and entertainment company that creates and distributes television content.",
-   "basis": "20b9d0892b9f",
-   "items": 5,
-   "updated": "2026-12-15T16:00+05:30",
-   "model": "openai/gpt-oss-120b"
   },
   "MCX": {
    "summary": "Multi Commodity Exchange of India Ltd. saw a major 80% rally in 2026, alongside a new positive coverage from a brokerage firm. At the same time, the company experienced a sharp drop in trading volume in December and plans to launch Natural Gas Lite futures on December 21.",
@@ -678,6 +630,37 @@
    "updated": "2026-12-14T19:23+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "VEDL": {
+   "summary": "PulsEdge noted recent news focusing on Vedanta Ltd. and related stocks like Vedanta Aluminium following a growth push and expansion plans. Meanwhile, the broader Metals sector saw a small gain in the last session but dropped over the past five sessions.",
+   "why": "This news matters to shareholders because company expansions and sector shifts can influence how the stock performs. Investors are weighing recent price falls against new growth efforts.",
+   "upside": "An expansion push and growth efforts could help drive positive momentum for the company.",
+   "downside": "Recent price falls and a broader drop in the Metals sector over five sessions show things could also go the other way.",
+   "watch": [
+    "Updates on Vedanta Aluminium and its expansion push",
+    "Performance of the Metals sector index",
+    "Analyst views on Vedanta and related stocks"
+   ],
+   "about": "Vedanta Ltd. is a metals and mining company included in India's Nifty 500 index.",
+   "basis": "e09acd38b7a4",
+   "items": 4,
+   "updated": "2026-12-15T16:30+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "TATASTEEL": {
+   "summary": "Tata Steel has received court approval for a scheme of amalgamation to merge with another company. Meanwhile, the broader metals sector index gained 0.3 percent in the last session but dropped 2.5 percent over five sessions.",
+   "why": "Major company mergers can change the structure and value of the business, which is important for people who own its shares to follow.",
+   "upside": "",
+   "downside": "The market could react negatively if the share exchange ratio is seen as undervaluing the acquired entity.",
+   "watch": [
+    "Details of the share exchange ratio for the merger",
+    "Overall movement of the metals sector"
+   ],
+   "about": "Tata Steel Ltd. is a metals and mining company that is one of India's 50 largest listed companies.",
+   "basis": "b3b87a879a4e",
+   "items": 3,
+   "updated": "2026-12-15T16:30+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "TVSMOTOR": {
    "summary": "TVS Motor recently announced a ₹500 crore investment in Times Cricket LLP to acquire a 44.64% stake in the Royal Challengers Bengaluru IPL franchise, which lifted its shares by about 3%. The move marks a diversification into sports ownership outside the core automotive business. The company’s share price is currently higher than the broader auto sector, which slipped slightly in the last session but gained over five sessions.",
    "why": "For shareholders, the investment signals a shift in capital allocation that could affect cash flows and the company’s long‑term strategy.",
@@ -725,6 +708,37 @@
    "items": 3,
    "updated": "2026-12-14T13:46+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "SAIL": {
+   "summary": "Steel Authority of India Ltd. (SAIL) is being watched for a possible entry into the MSCI India Index. Its sector index saw a small gain in the last session but dropped over the past five sessions.",
+   "why": "Index changes can affect how many investors buy or sell the company's shares. At the same time, the broader metals sector has experienced recent ups and downs.",
+   "upside": "An upgrade into the MSCI India Index could bring more attention and investment to the company.",
+   "downside": "The broader metals sector has been falling over the last five sessions, showing recent weakness.",
+   "watch": [
+    "Updates on the MSCI India Index rebalancing",
+    "Performance of the Metals sector index"
+   ],
+   "about": "Steel Authority of India Ltd. is a metals and mining company included in India's Nifty 500 index.",
+   "basis": "2a66c7d5ca4f",
+   "items": 2,
+   "updated": "2026-12-15T16:30+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "JINDALSTEL": {
+   "summary": "PulsEdge noted that Jindal Steel was recently highlighted by a brokerage as a top stock pick from the metal sector. Meanwhile, the broader metal sector index saw a slight gain in the last session but dropped over the five-day period.",
+   "why": "This news matters because being named as a top pick by major financial analysts can draw attention from investors and influence market interest.",
+   "upside": "Analysts have pointed to potential gains for the company's shares, though outcomes remain uncertain.",
+   "downside": "The broader metal sector has faced downward pressure over the last five sessions, which could impact the company's market momentum.",
+   "watch": [
+    "Brokerage reports and analyst recommendations on the metal sector",
+    "Performance trends in the Nifty 500 index",
+    "Overall movement of the metals sector index"
+   ],
+   "about": "Jindal Steel Ltd. is a metals and mining company included in the Nifty 500 index.",
+   "basis": "fd526d2c0ed9",
+   "items": 1,
+   "updated": "2026-12-15T16:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "SUPREMEIND": {
    "summary": "Supreme Industries Ltd. is a listed company in the capital goods sector and part of the Nifty 500 index. Recent updates from the NSE mention Supreme Holdings & Hospitality (India) Limited.",
@@ -868,22 +882,6 @@
    "updated": "2026-12-14T15:01+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "SAIL": {
-   "summary": "Steel Authority of India Ltd. (SAIL) is being watched for a possible inclusion in the MSCI India Index. This potential change is part of a broader rebalancing event that may also affect other large Indian companies.",
-   "why": "If SAIL is added to the MSCI India Index, it could attract more investment from international funds that track this specific list of stocks.",
-   "upside": "Inclusion in the MSCI India Index could lead to increased demand for the shares from global investors.",
-   "downside": "The sector index for Metals has fallen by 2.5% over the last five sessions, which shows recent weakness in the broader industry.",
-   "watch": [
-    "The final decision on MSCI India Index membership changes",
-    "Performance of the Metals sector index",
-    "Other companies entering or exiting the MSCI Index"
-   ],
-   "about": "Steel Authority of India Ltd. operates in the Metals & Mining sector.",
-   "basis": "1d1d22cc3b89",
-   "items": 1,
-   "updated": "2026-12-15T10:00+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
   "UNOMINDA": {
    "summary": "UNO Minda Ltd. is a listed automobile component company in the Nifty 500. It was highlighted recently because of a potential MSCI India Index rebalancing that could affect its share price. The auto sector index has seen modest gains, up 1.6% in the last session and 2.7% over five sessions.",
    "why": "Shareholders may see changes if the company is added to or removed from the MSCI index, which can influence trading volume and investor interest.",
@@ -963,22 +961,6 @@
    "updated": "2026-12-15T15:16+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "TATASTEEL": {
-   "summary": "Tata Steel has received court approval to merge with another company. The exact details of how shares will be swapped are not yet known.",
-   "why": "This is a major corporate change that can affect the value of your investment.",
-   "upside": "",
-   "downside": "The market might react negatively if the share swap ratio is seen as unfair.",
-   "watch": [
-    "Details of the share swap ratio",
-    "Company announcements about the merger progress",
-    "Overall movement of the metals sector"
-   ],
-   "about": "Tata Steel Ltd. is a metals and mining company that is one of India's 50 largest listed companies.",
-   "basis": "c4f0d6a96b02",
-   "items": 2,
-   "updated": "2026-12-15T13:30+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "ETERNAL": {
    "summary": "Eternal Ltd. has recently been named as one of the Nifty 50 stocks that have stayed ahead across one, three, and six months. Additionally, the Government of Singapore revealed large investment stakes in the company.",
    "why": "This matters because large global investors buying into a company often brings stability and validates its long-term business potential.",
@@ -1009,22 +991,6 @@
    "basis": "ccdd6246d658",
    "items": 2,
    "updated": "2026-12-15T11:01+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
-  "DMART": {
-   "summary": "Avenue Supermarts Ltd. (DMART) has been hit by a regulatory action from FSSAI after a laboratory test found unsafe pesticide levels in its pre‑packed rice flour product. The action could trigger a product recall and may affect the brand’s reputation. The company is listed in the Nifty 500 index.",
-   "why": "Shareholders should be aware that the regulatory scrutiny could impact consumer confidence and potentially reduce sales for the affected product line.",
-   "upside": "",
-   "downside": "Risk of brand trust erosion if the issue is not resolved quickly.",
-   "watch": [
-    "Details of the FSSAI regulatory action",
-    "Company’s recall and remediation plan",
-    "Impact on sales and brand trust"
-   ],
-   "about": "",
-   "basis": "91bb2973fb3e",
-   "items": 2,
-   "updated": "2026-12-14T19:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "UBL": {
@@ -1135,22 +1101,6 @@
    "basis": "9025c98b732f",
    "items": 2,
    "updated": "2026-12-15T12:00+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "VISL": {
-   "summary": "Vedanta Iron and Steel Ltd. (VISL) is merging three smaller units into one, and investors will receive new shares in return. This structural change is drawing attention alongside its parent company, Vedanta, following recent share price drops.",
-   "why": "This matters to shareholders because combining subsidiaries changes the company's structure and the number of shares they own, which can affect the stock's value.",
-   "upside": "",
-   "downside": "Regulatory approval delays could prolong uncertainty around the merger.",
-   "watch": [
-    "Updates on the merger of the three subsidiaries",
-    "Regulatory approvals for the company structure change",
-    "Overall movement in the Metals sector"
-   ],
-   "about": "Vedanta Iron and Steel Ltd. operates in the Metals & Mining sector as part of India's large-cap Nifty 500 index.",
-   "basis": "02d09848659a",
-   "items": 2,
-   "updated": "2026-12-15T11:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "ICICIBANK": {
