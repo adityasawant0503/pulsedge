@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-15T10:00+05:30",
+ "updated": "2026-12-15T10:15+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -75,6 +75,22 @@
   "items": 19
  },
  "stocks": {
+  "CGCL": {
+   "summary": "Capri Global Capital Ltd. has opened a Qualified Institutional Placement (QIP) to raise ₹4,000 crore at a floor price of ₹225.59 per share. The move could dilute existing shareholders if the placement is fully subscribed. The company’s share sale is part of its capital raising strategy.",
+   "why": "Existing shareholders may see their ownership percentage reduced due to the new shares issued in the QIP.",
+   "upside": "If the QIP is oversubscribed, dilution could be limited.",
+   "downside": "Poor demand in the QIP could lead to negative sentiment and potential dilution.",
+   "watch": [
+    "QIP subscription levels",
+    "Final pricing after floor price",
+    "Market reaction to QIP announcement"
+   ],
+   "about": "Capri Global Capital Ltd. is a financial services company listed on NSE.",
+   "basis": "b626eddce7b5",
+   "items": 5,
+   "updated": "2026-12-15T10:15+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "GABRIEL": {
    "summary": "A fire at Gabriel India's Sanand plant in Gujarat has temporarily suspended operations at its powder coating unit. Management states that no major financial impact is expected, but production is currently halted.",
    "why": "This matters to shareholders because a factory stoppage can slow down the company's ability to deliver parts to customers, which might affect short-term earnings.",
@@ -264,22 +280,6 @@
    "items": 1,
    "updated": "2026-12-14T18:01+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "CGCL": {
-   "summary": "Capri Global Capital Ltd. has opened a share sale to raise funds through a Qualified Institutional Placement (QIP) at a set floor price. The company's committee approved this plan to issue new shares to institutional investors, which may include a discount of up to 5%.",
-   "why": "Raising money can help the company grow, but it also creates more shares. This means existing owners end up with a smaller share of the company.",
-   "upside": "Raising funds can help the company grow its business further.",
-   "downside": "Poor demand in the share sale could lead to negative sentiment, and new shares will dilute existing owners.",
-   "watch": [
-    "The final outcome and success of the QIP share sale",
-    "Any impact on share value from the increased total number of shares",
-    "How the company uses the newly raised funds"
-   ],
-   "about": "",
-   "basis": "3cd952e7139d",
-   "items": 4,
-   "updated": "2026-12-14T19:00+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "INDIGO": {
    "summary": "InterGlobe Aviation shares edged lower after a Microsoft Azure outage caused flight cancellations, but IT systems have since come back online and services are stabilising.",
@@ -602,19 +602,20 @@
    "model": "qwen/qwen3.8-27b"
   },
   "JMFINANCIL": {
-   "summary": "JM Financial Ltd. recently submitted a disclosure regarding a substantial acquisition of its shares by an affiliated entity. The company is part of the Nifty 500 index, representing large Indian firms.",
-   "why": "Significant share purchases can influence company control and its future direction, which matters for people who own its shares.",
-   "upside": "",
-   "downside": "The acquisition faces potential regulatory scrutiny.",
+   "summary": "PulsEdge flagged that the Delhi High Court cancelled the FIR against JM Financial chairman Nimesh Kampani and his brother, removing a legal cloud. The company also disclosed a substantial acquisition of its own shares to the exchange.",
+   "why": "The court decision eases concerns about leadership stability, while the share buyback could affect control and future outlook for shareholders.",
+   "upside": "The removal of the FIR may improve investor confidence and support the share price.",
+   "downside": "Regulatory scrutiny of the share acquisition and any other pending legal matters could pose risks.",
    "watch": [
-    "Further updates on the share acquisition",
-    "Regulatory responses or filings"
+    "Any further court rulings on related legal cases involving the chairman or the company",
+    "Details of the share acquisition such as the size, funding and purpose",
+    "Regulatory review or approval of the share purchase and its impact on shareholding patterns"
    ],
-   "about": "JM Financial Ltd. operates in the financial services sector.",
-   "basis": "e4a1dd329895",
-   "items": 3,
-   "updated": "2026-12-14T20:00+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "JM Financial Ltd provides financial services, including investment banking, broking and advisory, to corporate and retail clients.",
+   "basis": "7ea6ff3fa5aa",
+   "items": 4,
+   "updated": "2026-12-15T10:15+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "MCX": {
    "summary": "MCX is set to launch Natural Gas Lite futures on December 21, expanding its energy products. The exchange saw a sharp drop in trading volume in December, and gold prices fell sharply due to US Fed rate hike concerns, affecting commodity trading activity.",
