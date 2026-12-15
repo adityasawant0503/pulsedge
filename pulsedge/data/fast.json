@@ -1,7 +1,81 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-15T10:42:54+05:30",
+ "updated": "2026-12-15T10:43:23+05:30",
  "items": [
+  {
+   "id": "6536a2b6a229bc1d",
+   "time": "2026-12-15T10:42:41+05:30",
+   "headline": "Abakkus Flexi Cap Fund portfolio changes: Tata Motors, Dixon Technologies, Groww added; Urban Company exited in November",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/abakkus-flexi-cap-fund-portfolio-changes-tata-motors-dixon-technologies-groww-added-urban-company-exited-in-november-11797308921267.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "GROWW",
+     "direction": "up"
+    },
+    {
+     "symbol": "DIXON",
+     "direction": "up"
+    },
+    {
+     "symbol": "TMCV",
+     "direction": "up"
+    },
+    {
+     "symbol": "URBANCO",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Sunil Singhania-backed Abakkus Flexi Cap Fund increased holdings in Tata Motors, Dixon Technologies and Groww in November 2026. The fund also added several stocks, reduced exposure to select companies and completely exited Urban Company.",
+   "latency": 42.6,
+   "lane": "fast",
+   "quotes": {
+    "GROWW": {
+     "px": 233.6,
+     "prev": 233.9,
+     "move": -0.13,
+     "at": "2026-12-15T10:43:23+05:30",
+     "delay": 900
+    },
+    "DIXON": {
+     "px": 12616.0,
+     "prev": 12570.0,
+     "move": 0.37,
+     "at": "2026-12-15T10:43:23+05:30",
+     "delay": 900
+    },
+    "TMCV": {
+     "px": 411.15,
+     "prev": 413.0,
+     "move": -0.45,
+     "at": "2026-12-15T10:43:23+05:30",
+     "delay": 900
+    },
+    "URBANCO": {
+     "px": 192.41,
+     "prev": 193.96,
+     "move": -0.8,
+     "at": "2026-12-15T10:43:23+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "9a74d9805f044461",
    "time": "2026-12-15T10:41:40+05:30",
@@ -2288,35 +2362,6 @@
    "why": "This is a standard daily update that does not change the value of any specific company's stock.",
    "check": "",
    "original": "MAHKTECH : Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Mirae Asset Mutual Fund - Mirae Asset Hang Seng TECH ETF as on December 14, 2026 is Rs. 14.3813. |SUBJECT: Declaration of NAV",
-   "latency": 138.3,
-   "lane": "fast"
-  },
-  {
-   "id": "68c6b8af53560b3b",
-   "time": "2026-12-15T09:46:00+05:30",
-   "headline": "Mirae Asset Mutual Fund - Mirae Asset Nifty Smallcap 250 ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "ETF"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Routine Filing",
-   "action": "No action required.",
-   "reason": [
-    "Routine NAV announcement for an ETF."
-   ],
-   "risks": [],
-   "plain": "A fund manager published the daily value of their investment fund.",
-   "why": "This is a standard daily update that does not change the value of any specific company's stock.",
-   "check": "",
-   "original": "SMALL250 : Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Mirae Asset Mutual Fund - Mirae Asset Nifty Smallcap 250 ETF as on December 14, 2026 is Rs. 18.1411. |SUBJECT: Declaration of NAV",
    "latency": 138.3,
    "lane": "fast"
   }
