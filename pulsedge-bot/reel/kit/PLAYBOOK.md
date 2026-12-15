@@ -17,10 +17,13 @@ Two channels, two voices, one production system. Claude drafts and renders on a 
 **How we work (Aditya, 15 Dec):** ask before making. Each run pitches 2–3 ideas (hook, format, verified numbers, post day) and builds only what Aditya picks: script plus 2–3 key frames for sign-off first, then the final render. Every piece must be informative and creative, not a generic explainer.
 
 **Instagram: 2–3 feed posts a week**
+- Look (Aditya, 15 Dec): professional. Flat dark background, one accent colour, green/red/amber only on numbers, report-style tables, bars that start at zero, a source line on every slide. Reference: `carousel/fd-vs-kitchen.html`.
 - Style (Aditya, 5 Dec): tell each post as a story. Open with a mystery or a moment ("Someone spent ₹5,200 crore a day…"), reveal, explain in plain words, end on a cliffhanger. The hook matters most.
 - Mon or Tue: carousel, "PulsEdge Explained". The week's market story, or the week ahead.
 - Wed or Thu: reel. A data reel (money moves, a big index move, then vs now) or a product use-case reel.
 - Weekend: share the week's posts to Stories and file them in highlights. "Explained" holds market posts; "How to" holds product videos.
+
+**LinkedIn: paused (Aditya, 15 Dec).** Instagram only for now. Don't pitch or draft LinkedIn pieces until Aditya says to start. The plan below applies once it restarts.
 
 **LinkedIn: 1 post a week, alternating**
 - Week A: a "Decoded" research note. A 5-slide PDF carousel with a thesis, 3–5 exhibits, signposts and "My read".

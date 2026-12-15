@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Your FD vs your kitchen</title>
+<!-- Eight 1080x1350 Instagram carousel slides, PulsEdge (no personal name). Professional style: flat background, one accent, data colours only on numbers, bars from zero. Illustration, not a forecast. Figures as of 15 Dec 2026. Smallest text 20px. -->
+<style>
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:PlexMono;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:PlexMono;src:url(fonts/ibm-plex-mono-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Rupee;src:local("Inter Bold"),local("Inter-Bold"),local("Inter");unicode-range:U+20B9}
+@page{size:1080px 1350px;margin:0}
+:root{--bg:#0b0b10;--panel:#14131b;--ink:#f4f3f8;--mute:#b6b3c4;--dim:#8b8899;--line:rgba(255,255,255,.12);--line2:rgba(255,255,255,.26);--acc:#a58bff;--green:#3fd39a;--red:#f45b66;--amber:#f0b84f}
+html,body{margin:0;background:var(--bg)}
+*{box-sizing:border-box}
+.s{width:1080px;height:1350px;padding:64px 80px 54px;background:var(--bg);color:var(--ink);font-family:Rupee,Plex,sans-serif;display:flex;flex-direction:column;position:relative;overflow:hidden;break-after:page;-webkit-font-smoothing:antialiased}
+.s::before{content:"";position:absolute;left:0;top:0;width:1080px;height:6px;background:var(--acc)}
+.s>*{position:relative;z-index:1}
+.s>.bgl{position:absolute;inset:0;z-index:0}
+.top{display:flex;justify-content:space-between;align-items:center;font:600 22px/1 PlexMono,monospace;letter-spacing:.16em}
+.top .b{display:flex;align-items:center;gap:14px}
+.top .b i{width:12px;height:12px;border-radius:50%;background:var(--acc)}
+.top .b span{color:var(--mute);letter-spacing:.12em}
+.top .pg{color:var(--dim);letter-spacing:.08em}
+.kick{margin-top:58px;display:flex;align-items:center;gap:16px;font:600 22px/1 PlexMono,monospace;letter-spacing:.16em;color:var(--acc)}
+.kick::before{content:"";width:40px;height:2px;background:var(--acc)}
+.h{margin:22px 0 0;font-weight:700;font-size:64px;line-height:1.08;letter-spacing:-.022em}
+.sub{margin:18px 0 0;font-size:30px;line-height:1.42;color:var(--mute);font-weight:500}
+.mid{flex:1 1 auto;display:flex;flex-direction:column;justify-content:center;padding:24px 0 16px}
+.mono{font-family:Rupee,PlexMono,monospace;font-variant-numeric:tabular-nums}
+.lbl{font:600 20px/1.25 PlexMono,monospace;letter-spacing:.14em;color:var(--dim)}
+.big{font-weight:700;letter-spacing:-.03em;line-height:.95;font-variant-numeric:tabular-nums}
+.g{color:var(--green)}.r{color:var(--red)}.a{color:var(--amber)}.p{color:var(--acc)}
+.tbl{border-top:1px solid var(--line2)}
+.tr{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.tr .k{font-size:28px;font-weight:500;color:var(--mute)}
+.tr .k small{display:block;font-size:22px;color:var(--dim);margin-top:6px}
+.tr .v{font:600 30px/1 Rupee,PlexMono,monospace;font-variant-numeric:tabular-nums;text-align:right}
+.tr.tot{border-top:2px solid var(--line2);border-bottom:none;padding-top:26px}
+.tr.tot .k{color:var(--ink);font-weight:700}
+.tr.tot .v{font-size:40px}
+.note{border-left:3px solid var(--acc);padding:4px 0 4px 24px;font-size:26px;line-height:1.42;color:var(--mute);font-weight:500}
+.note b{color:var(--ink);font-weight:600}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.src{font-size:20px;line-height:1.42;color:var(--dim);margin:14px 0 18px}
+.foot{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-size:20px;color:var(--dim)}
+.foot b{color:var(--ink);font-weight:600}
+/* cover */
+.pair{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+.pair>div{padding:34px 0 32px}
+.pair>div+div{padding-left:44px;border-left:1px solid var(--line2)}
+.pair .cap{margin-top:16px;font-size:24px;color:var(--mute);font-weight:500}
+/* bars */
+.brow{margin-top:30px}
+.brow:first-child{margin-top:0}
+.blab{display:flex;justify-content:space-between;align-items:baseline;font-size:28px;font-weight:600}
+.blab small{font-size:22px;color:var(--dim);font-weight:500;margin-left:10px}
+.blab .mono{font-size:30px;font-weight:600}
+.bar{height:56px;border-radius:6px;margin-top:12px}
+.axis{display:flex;justify-content:space-between;margin-top:14px;border-top:1px solid var(--line2);padding-top:10px}
+/* real-return table */
+.rt{display:grid;grid-template-columns:1fr 230px 190px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
+.rt .e{font-size:30px;font-weight:600}
+.rt .e small{font-size:22px;color:var(--dim);font-weight:500;margin-left:8px}
+.rt .mono{font-size:32px;font-weight:600}
+/* questions */
+.qn{display:grid;grid-template-columns:72px 1fr;gap:26px;padding:30px 0;border-bottom:1px solid var(--line)}
+.qn:first-child{border-top:1px solid var(--line2)}
+.qn .n{font:600 40px/1 PlexMono,monospace;color:var(--acc)}
+.qn .t{font-size:34px;font-weight:700;line-height:1.2}
+.qn .d{margin-top:10px;font-size:26px;line-height:1.42;color:var(--mute);font-weight:500}
+.tk{display:grid;grid-template-columns:28px 1fr;gap:18px;font-size:30px;line-height:1.38;font-weight:500;padding:16px 0}
+.tk i{width:10px;height:10px;margin-top:16px;background:var(--acc);border-radius:2px}
+</style>
+</head>
+<body>
+
+<!-- 1 · COVER -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(55% 35% at 92% 4%,#6c43f026,transparent 70%)"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· YOUR MONEY</span></div><div class="pg">01 / 08</div></div>
+  <div class="kick">A ₹1 LAKH WORKED EXAMPLE</div>
+  <h1 class="h" style="font-size:100px;line-height:1.0;letter-spacing:-.03em;margin-top:26px">Your FD vs<br>your kitchen.</h1>
+  <div class="mid">
+    <div class="pair">
+      <div><div class="lbl">SBI 1-YEAR FD RATE</div><div class="big g" style="font-size:128px;margin-top:18px">6.50%</div><div class="cap">What your savings earn</div></div>
+      <div><div class="lbl">FOOD INFLATION, NOV</div><div class="big r" style="font-size:128px;margin-top:18px">9.04%</div><div class="cap">How fast food prices rose</div></div>
+    </div>
+    <div style="margin-top:44px;font-size:48px;font-weight:700;line-height:1.14;letter-spacing:-.015em">So is your money growing, or quietly shrinking?</div>
+    <p class="sub" style="margin-top:16px">We ran the numbers before and after tax. Tax changes the answer.</p>
+    <div class="lbl" style="margin-top:34px;color:var(--ink);letter-spacing:.16em">SWIPE FOR THE MATH →</div>
+  </div>
+  <p class="src">SBI 1-year FD rate effective 15 Dec 2026. Food inflation (CFPI), year on year, Nov 2026, MoSPI (provisional). Rates differ by bank.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 2 · THE SETUP -->
+<section class="s">
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· YOUR MONEY</span></div><div class="pg">02 / 08</div></div>
+  <div class="kick">THE SETUP</div>
+  <h2 class="h">₹1 lakh goes into an FD for a year. Prices keep moving.</h2>
+  <div class="mid">
+    <div class="lbl" style="margin-bottom:14px">OUR ASSUMPTIONS</div>
+    <div class="tbl">
+      <div class="tr"><div class="k">Amount deposited</div><div class="v">₹1,00,000</div></div>
+      <div class="tr"><div class="k">FD rate<small>SBI, 1 year</small></div><div class="v g">6.50%</div></div>
+      <div class="tr"><div class="k">Tax on the interest<small>30% slab + 4% cess</small></div><div class="v">31.2%</div></div>
+      <div class="tr"><div class="k">Food prices rise by<small>November's pace, held for a year</small></div><div class="v r">9.04%</div></div>
+      <div class="tr"><div class="k">All prices rise by<small>November CPI, held for a year</small></div><div class="v a">6.17%</div></div>
+    </div>
+    <div class="note" style="margin-top:36px"><b>An illustration, not a forecast.</b> Prices can rise faster or slower from here. We hold November's pace steady to show how the math works.</div>
+  </div>
+  <p class="src">FD interest is taxed at your income-tax slab rate. Surcharge ignored for simplicity.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 3 · SIDE 1: THE FD -->
+<section class="s">
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· YOUR MONEY</span></div><div class="pg">03 / 08</div></div>
+  <div class="kick">SIDE 1 · YOUR FD</div>
+  <h2 class="h">₹6,500 of interest. Tax takes ₹2,028 of it.</h2>
+  <div class="mid">
+    <div class="lbl" style="margin-bottom:14px">YOUR FD STATEMENT, ONE YEAR LATER</div>
+    <div class="tbl">
+      <div class="tr"><div class="k">Deposit</div><div class="v">₹1,00,000</div></div>
+      <div class="tr"><div class="k">Interest at 6.50%</div><div class="v g">+₹6,500</div></div>
+      <div class="tr"><div class="k">Tax at 31.2%</div><div class="v r">−₹2,028</div></div>
+      <div class="tr tot"><div class="k">In hand after a year</div><div class="v">₹1,04,472</div></div>
+    </div>
+    <div class="panel" style="margin-top:34px;display:grid;grid-template-columns:1fr 1fr">
+      <div style="padding:26px 30px"><div class="lbl">RATE ON PAPER</div><div class="big" style="font-size:64px;margin-top:12px">6.50%</div></div>
+      <div style="padding:26px 30px;border-left:1px solid var(--line)"><div class="lbl">RATE YOU KEEP</div><div class="big a" style="font-size:64px;margin-top:12px">4.47%</div></div>
+    </div>
+    <div class="note" style="margin-top:30px">In a lower slab you keep more. At the 20% slab (+ cess), you'd have <b>₹1,05,148</b>.</div>
+  </div>
+  <p class="src">Simple interest shown for clarity. Quarterly compounding adds about ₹160 before tax; the conclusion doesn't change.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 4 · SIDE 2: THE KITCHEN -->
+<section class="s">
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· YOUR MONEY</span></div><div class="pg">04 / 08</div></div>
+  <div class="kick">SIDE 2 · YOUR KITCHEN</div>
+  <h2 class="h">The same groceries would cost ₹1,09,040.</h2>
+  <div class="mid">
+    <div class="panel" style="padding:30px 34px;display:flex;align-items:baseline;justify-content:space-between">
+      <div><div class="lbl">₹1,00,000 OF FOOD, A YEAR LATER</div><div class="big" style="font-size:88px;margin-top:14px">₹1,09,040</div></div>
+      <div class="mono r" style="font-size:40px;font-weight:600">+₹9,040</div>
+    </div>
+    <div class="lbl" style="margin:40px 0 14px">WHAT'S BEHIND THE 9.04%</div>
+    <div class="tbl">
+      <div class="tr"><div class="k">Onions</div><div class="v r">about +118%</div></div>
+      <div class="tr"><div class="k">Tomatoes</div><div class="v g">cheaper than last year</div></div>
+      <div class="tr"><div class="k">All food<small>up from 8.94% in October</small></div><div class="v r">+9.04%</div></div>
+      <div class="tr"><div class="k">All prices (CPI)</div><div class="v a">+6.17%</div></div>
+    </div>
+    <div class="note" style="margin-top:30px">If food is a big part of what your household spends, the food number is closer to the inflation you actually feel.</div>
+  </div>
+  <p class="src">Year on year, Nov 2026, MoSPI (provisional). Onion estimate: Zee Business and Crisil.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 5 · THE GAP -->
+<section class="s">
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· YOUR MONEY</span></div><div class="pg">05 / 08</div></div>
+  <div class="kick">THE GAP</div>
+  <h2 class="h">After tax, your FD falls ₹4,568 short.</h2>
+  <div class="mid">
+    <div class="lbl" style="margin-bottom:26px">HOW MUCH EACH SIDE GREW IN A YEAR</div>
+    <!-- bars from zero: ₹9,040 = 900px -->
+    <div>
+      <div class="brow"><div class="blab"><div>Grocery bill</div><span class="mono r">+₹9,040</span></div><div class="bar" style="width:900px;background:var(--red)"></div></div>
+      <div class="brow"><div class="blab"><div>Your FD<small>before tax</small></div><span class="mono g">+₹6,500</span></div><div class="bar" style="width:647px;background:var(--green)"></div></div>
+      <div class="brow"><div class="blab"><div>Your FD<small>after 30% slab tax</small></div><span class="mono a">+₹4,472</span></div><div class="bar" style="width:445px;background:var(--amber)"></div></div>
+      <div class="axis"><span class="lbl">₹0</span><span class="lbl">₹9,040</span></div>
+    </div>
+    <div class="panel" style="margin-top:40px;padding:28px 32px;display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;border-color:rgba(244,91,102,.45)">
+      <div class="big r" style="font-size:76px">−₹4,568</div>
+      <div style="font-size:26px;line-height:1.38;font-weight:500;color:var(--mute)"><b style="color:var(--ink);font-weight:600">Short of the same groceries, after tax.</b> Before tax, the shortfall is ₹2,540.</div>
+    </div>
+  </div>
+  <p class="src">₹1,00,000 at 6.50% for 1 year; 30% slab + 4% cess on interest; food prices rising 9.04%. Bars start at zero.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 6 · THE REAL RETURN -->
+<section class="s">
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· YOUR MONEY</span></div><div class="pg">06 / 08</div></div>
+  <div class="kick">THE REAL RETURN</div>
+  <h2 class="h">Before tax, the FD keeps pace. After tax, it falls behind.</h2>
+  <div class="mid">
+    <div class="panel" style="padding:24px 30px"><div class="lbl p">THE FORMULA</div><div style="margin-top:10px;font-size:38px;font-weight:700">Real return ≈ what you earn − inflation</div></div>
+    <div style="margin-top:30px;border-top:1px solid var(--line2)">
+      <div class="rt" style="padding:16px 0"><div class="lbl">YOUR FD EARNS</div><div class="lbl">VS ALL PRICES<br>(6.17%)</div><div class="lbl">VS FOOD<br>(9.04%)</div></div>
+      <div class="rt"><div class="e">6.50%<small>no tax</small></div><div class="mono g">+0.3%</div><div class="mono r">−2.5%</div></div>
+      <div class="rt"><div class="e">4.47%<small>after 30% slab</small></div><div class="mono r">−1.7%</div><div class="mono r">−4.6%</div></div>
+    </div>
+    <div class="lbl" style="margin:40px 0 14px">TO BREAK EVEN AFTER 30% TAX, AN FD WOULD NEED</div>
+    <div class="tbl">
+      <div class="tr"><div class="k">To match all prices (6.17%)</div><div class="v a">≈ 9.0%</div></div>
+      <div class="tr"><div class="k">To match food prices (9.04%)</div><div class="v r">≈ 13.1%</div></div>
+    </div>
+  </div>
+  <p class="src">Simple difference, for illustration. Break-even = inflation ÷ (1 − 0.312). CPI and food: Nov 2026, MoSPI; FD: SBI 1 year.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 7 · THREE QUESTIONS -->
+<section class="s">
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· YOUR MONEY</span></div><div class="pg">07 / 08</div></div>
+  <div class="kick">BEFORE YOUR NEXT RENEWAL</div>
+  <h2 class="h">Three questions to ask about any savings option.</h2>
+  <div class="mid">
+    <div>
+      <div class="qn"><div class="n">01</div><div><div class="t">What does it pay after my tax?</div><div class="d">Rate × (1 − your slab). At the 30% slab, 6.50% becomes 4.47%.</div></div></div>
+      <div class="qn"><div class="n">02</div><div><div class="t">Does that beat the inflation I actually face?</div><div class="d">Compare it with all prices (6.17%), and with food (9.04%) if food is a big part of your spending.</div></div></div>
+      <div class="qn"><div class="n">03</div><div><div class="t">When can I get my money, and at what cost?</div><div class="d">Check the lock-in period and any penalty for withdrawing early.</div></div></div>
+    </div>
+    <div class="note" style="margin-top:36px">These are questions, not recommendations. The right choice depends on your goals, your timeline and how much risk you can take.</div>
+  </div>
+  <p class="src">Rates, tax and penalties differ by bank, product and depositor category.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 8 · THE SHORT VERSION -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(55% 35% at 92% 4%,#6c43f026,transparent 70%)"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· YOUR MONEY</span></div><div class="pg">08 / 08</div></div>
+  <div class="kick">THE SHORT VERSION</div>
+  <h2 class="h">A 6.50% FD doesn't make you 6.50% richer.</h2>
+  <div class="mid">
+    <div style="border-top:1px solid var(--line2);padding-top:12px">
+      <div class="tk"><i></i><div>Before tax, it roughly keeps pace with overall prices <span class="mono g">(+0.3%)</span>.</div></div>
+      <div class="tk"><i></i><div>After 30% tax, it trails overall prices by <span class="mono r">1.7%</span> and food by <span class="mono r">4.6%</span>.</div></div>
+      <div class="tk"><i></i><div>On ₹1 lakh, that's <span class="mono r">₹4,568</span> short of the same groceries in a year.</div></div>
+    </div>
+    <div class="panel" style="margin-top:36px;padding:28px 32px">
+      <div style="font-size:34px;font-weight:700">Save this for your next FD renewal.</div>
+      <div style="margin-top:10px;font-size:26px;color:var(--mute);font-weight:500">Follow <b style="color:var(--ink)">@pulsedge.in</b> for money and markets, explained in plain numbers.</div>
+    </div>
+    <p style="margin:30px 0 0;font-size:22px;line-height:1.45;color:var(--dim)">Educational illustration only, not investment advice. PulsEdge is not a SEBI-registered investment adviser. Figures as of 15 Dec 2026: SBI 1-year FD rate; CPI and food inflation for Nov 2026, MoSPI (provisional). Assumes November's inflation pace holds for a year. Rates differ by bank, tenure and depositor category.</p>
+  </div>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+</body>
+</html>
