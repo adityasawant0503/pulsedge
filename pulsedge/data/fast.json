@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-15T18:03:11+05:30",
+ "updated": "2026-12-15T18:03:41+05:30",
  "items": [
   {
    "id": "15a477dbebf62580",
@@ -219,6 +219,36 @@
    "lane": "fast"
   },
   {
+   "id": "ec40047f80a36454",
+   "time": "2026-12-15T17:54:43+05:30",
+   "headline": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "IT"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: AI and chips",
+   "action": "Check how these sectors open",
+   "reason": [
+    "AI and chips news usually moves Indian IT",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about AI and chips abroad often moves Indian IT shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "Why everything in the stock market eventually ends up in a boring place... and inevitably so will AI.",
+   "latency": 538.0,
+   "lane": "fast"
+  },
+  {
    "id": "57465fadd684e681",
    "time": "2026-12-15T17:53:57+05:30",
    "headline": "Motisons Jewellers Limited",
@@ -270,6 +300,38 @@
    "check": "",
    "original": "Apex Frozen Foods, Coastal Corporation share price: Shrimp stocks rallied up to 11 per cent after the India-US trade deal announcement raised hopes of improved market access and tariff relief for Indian exporters&nbsp;",
    "latency": 163.5,
+   "lane": "fast"
+  },
+  {
+   "id": "b1813cf7973c809e",
+   "time": "2026-12-15T17:52:14+05:30",
+   "headline": "HEG Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/NOTICE_OF_SHAREHOLDERS_MEETINGS_29462_WebXMLFile_20261215_175213282.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "GRAPHITE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "HEG LIMITED (FORMERLY KNOWN AS HEG GRAPHITE LIMITED) has informed the Exchange about Notice of Shareholders Meeting for Postal Ballot |SUBJECT: Notice Of Shareholders Meetings-XBRL",
+   "latency": 687.0,
    "lane": "fast"
   },
   {
@@ -365,6 +427,33 @@
    "check": "Open the source and read what the company actually said.",
    "original": "WIPRO: CO VOLUNTARILY DEREGISTERS NETHERLANDS STEP-DOWN SUBSIDIARY WIPRO CRM SERVICES B.V. TO RATIONALISE GROUP STRUCTURE",
    "latency": 28.7,
+   "lane": "fast"
+  },
+  {
+   "id": "0a7315c6145b870e",
+   "time": "2026-12-15T17:49:08+05:30",
+   "headline": "Arvind Fashions Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/ARVINDFASN_15122026174545_GrantIntimation.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "No listed-stock impact",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "No listed company is clearly affected.",
+   "check": "",
+   "original": "Arvind Fashions Limited has informed the Exchange regarding Grant of Options. |SUBJECT: ESOP/ESOS/ESPS",
+   "latency": 873.0,
    "lane": "fast"
   },
   {
@@ -679,6 +768,38 @@
    "check": "",
    "original": "Arihant Superstructures Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
    "latency": 68.2,
+   "lane": "fast"
+  },
+  {
+   "id": "13ff15281511a9c7",
+   "time": "2026-12-15T17:37:50+05:30",
+   "headline": "TVS Motor Company Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_1900_WebXMLFile_20261215_173749194.xml",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "TVSMOTOR",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "TVS Motor Company Limited has informed the Exchange regarding Acquisition (including agreement to acquire) |SUBJECT: Acquisition (including agreement to acquire)-XBRL",
+   "latency": 1551.0,
    "lane": "fast"
   },
   {
@@ -1191,6 +1312,38 @@
    "lane": "fast"
   },
   {
+   "id": "1293525dc42afae7",
+   "time": "2026-12-15T17:11:38+05:30",
+   "headline": "BIRLASOFT LIMITED",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/NOTICE_OF_SHAREHOLDERS_MEETINGS_1826_WebXMLFile_20261215_171137976.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BSOFT",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Birlasoft Limited has informed the Exchange about Notice of Shareholders Meeting for Postal Ballot |SUBJECT: Notice Of Shareholders Meetings-XBRL",
+   "latency": 3123.0,
+   "lane": "fast"
+  },
+  {
    "id": "19fff02b163918cd",
    "time": "2026-12-15T17:11:13+05:30",
    "headline": "Affle 3i Limited",
@@ -1474,6 +1627,37 @@
    "check": "",
    "original": "Fusion CX Limited has informed the Exchange regarding 'Disclosure under Regulation 7(2)(b) read with Regulation 6(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015 ( SEBI PIT Regulations )'. |SUBJECT: Updates",
    "latency": 47.8,
+   "lane": "fast"
+  },
+  {
+   "id": "8fc6bc4da25c0fde",
+   "time": "2026-12-15T17:00:13+05:30",
+   "headline": "Power Finance Corporation Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/PFC1_15122026170003_COMPLIANCE_LETTER.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "PFC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
    "lane": "fast"
   },
   {
@@ -2148,173 +2332,6 @@
    "check": "",
    "original": "H.G. INFRA ENGINEERING: CO TO INITIATE ARBITRATION AGAINST RAJASTHAN STATE HIGHWAYS AUTHORITY OVER SH-63 HIGHWAY PROJECT; NO MATERIAL FINANCIAL IMPACT ANTICIPATED AT PRESENT",
    "latency": 32.5,
-   "lane": "fast"
-  },
-  {
-   "id": "4e0606f356a9a38d",
-   "time": "2026-12-15T16:29:22+05:30",
-   "headline": "STEAMHOUSE INDIA: CO TO HOLD IN-PERSON ONE-ON-ONE INVESTOR MEETING WITH HDFC MUTUAL FUND IN SURAT ON DECEMBER 22, 2026, FROM 8:45 AM IST",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/11491",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "STEAMHOUSE INDIA: CO TO HOLD IN-PERSON ONE-ON-ONE INVESTOR MEETING WITH HDFC MUTUAL FUND IN SURAT ON DECEMBER 22, 2026, FROM 8:45 AM IST",
-   "latency": 48.5,
-   "lane": "fast"
-  },
-  {
-   "id": "9cb64ae44b4cb43d",
-   "time": "2026-12-15T16:29:07+05:30",
-   "headline": "CREDITACCESS GRAMEEN: CO REPORTS AUM AT ₹30,917 CRORE AS OF NOVEMBER 2026, UP 18.5% YOY; SEES EVENTUAL CREDIT LOSS OF 1.0-1.2% OF TOTAL AUM FROM MAHARASHTRA DROUGHT-RELATED STRESS",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/11490",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "CREDITACC",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "CREDITACCESS GRAMEEN: CO REPORTS AUM AT ₹30,917 CRORE AS OF NOVEMBER 2026, UP 18.5% YOY; SEES EVENTUAL CREDIT LOSS OF 1.0-1.2% OF TOTAL AUM FROM MAHARASHTRA DROUGHT-RELATED STRESS",
-   "latency": 63.5,
-   "lane": "fast"
-  },
-  {
-   "id": "7170c0128f0eb686",
-   "time": "2026-12-15T16:29:00+05:30",
-   "headline": "H.G. Infra Engineering Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/HGINFRA_15122026162808_FinalIntimation.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "H.G. Infra Engineering Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company |SUBJECT: Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-   "latency": 70.5,
-   "lane": "fast"
-  },
-  {
-   "id": "2512301f30bdaed0",
-   "time": "2026-12-15T16:27:03+05:30",
-   "headline": "Rupee ticks up as inflows, US trade deal solidify appreciation tilt",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ticks-up-as-inflows-us-trade-deal-solidify-appreciation-tilt/articleshow/136755626.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Trade uncertainty eased and foreign investors bought equities, lifting the rupee 0.2% to 91.99 per dollar Tuesday. India and the United States finalized a pact targeting $500 billion in trade by 2030. Expected Europe and partner deals may boost exports and diversify imports. EU signing was due Wedne",
-   "latency": 1087.2,
-   "lane": "fast"
-  },
-  {
-   "id": "2485ff0ea6767948",
-   "time": "2026-12-15T16:26:56+05:30",
-   "headline": "BLACKBUCK LIMITED",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/ZINKA2015_15122026162530_Disclosure_under_SEBI__SAST__Regulation_2011_BB.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "BLACKBUCK LIMITED has informed the Exchange regarding 'Disclosure under Regulation 31(1) and 31(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'. |SUBJECT: Updates",
-   "latency": 75.0,
-   "lane": "fast"
-  },
-  {
-   "id": "5557af15847ac799",
-   "time": "2026-12-15T16:25:20+05:30",
-   "headline": "Sacheerome Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/SACHEEROME_15122026162506_Intimation_inventor_meet.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Sacheerome Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "latency": 81.0,
    "lane": "fast"
   }
  ]
