@@ -130,7 +130,15 @@ def sync():
 
 
 def telegram(items, dry):
-    """Act cards and market-moving news among the new items go to the channel now (pulse_bot.post_fast)."""
+    """Act cards and market-moving news among the new items go to the channel now (pulse_bot.post_fast).
+    An Act item on a stock a client holds also goes to that client's own chat (portfolio_digest; no-op without the database)."""
+    try:
+        import portfolio_digest
+        n = portfolio_digest.instant([i for i in items if isinstance(i, dict)], dry=dry) if not dry else 0
+        if n:
+            log(f"  {n} My stocks alert(s) sent")
+    except Exception as e:  # noqa: BLE001
+        log(f"  My stocks alerts skipped ({type(e).__name__}: {str(e)[:100]})")
     try:
         import pulse_bot
     except ImportError as e:                         # Pillow missing: the 15-minute run still posts them
@@ -318,6 +326,7 @@ def main():
         return
 
     end, checks, added, more, next_live = time.time() + a.minutes * 60, 0, 0, False, 0.0
+    link_off, next_link = None, 0.0
     while True:
         t = now()
         if not trading_day(t):
@@ -347,6 +356,13 @@ def main():
         if a.live and time.time() >= next_live and t.strftime("%H:%M") < "16:00":   # live market data only while NSE trades
             live_tick(a.publish and not a.dry_run, a.dry_run)
             next_live = time.time() + live_every(now()) - 5
+        if time.time() >= next_link and not a.dry_run:   # clients pressing Start in Telegram (My stocks): connect them
+            try:
+                import portfolio_digest
+                link_off = portfolio_digest.link_once(link_off)
+            except Exception as e:  # noqa: BLE001
+                log(f"  link poll failed ({type(e).__name__})")
+            next_link = time.time() + 25
         checks += 1
         if checks % 30 == 0:
             log(f"{checks} checks, {added} new posts so far")

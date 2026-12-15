@@ -285,6 +285,18 @@ jobs:
         TELEGRAM_CHAT_ID: ${{ vars.TELEGRAM_CHAT_ID }}
       run: python pulse_bot.py wrap
       working-directory: pulsedge-bot
+    - name: My stocks digest
+      # once a trading day after the close (15:45-21:30 IST): each connected client gets the news on their own stocks.
+      # Does nothing until SUPABASE_URL and SUPABASE_SERVICE_KEY are set as repository secrets.
+      continue-on-error: true
+      env:
+        TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+        SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+      run: |
+        python portfolio_digest.py link
+        python portfolio_digest.py digest
+      working-directory: pulsedge-bot
     - name: Post new Act signals
       env:
         TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
