@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-15T17:58:09+05:30",
+ "updated": "2026-12-15T17:58:39+05:30",
  "items": [
   {
    "id": "40178c50de2f247e",
@@ -690,6 +690,36 @@
    "check": "See if the stock holds above its recent support level.",
    "original": "The Sensex fell 142.64 points to 84,459.91 and the Nifty 50 dropped 30.90 points to 25,900.60 on Tuesday, pressured by inflation and weak global markets. An ICICI Securities analyst recommended Sun Pharma, Eicher Motors and HDFC Life, while noting a short-term Nifty range of 25,700–26,000.",
    "latency": 62.8,
+   "lane": "fast"
+  },
+  {
+   "id": "ca8e43d4ab842113",
+   "time": "2026-12-15T17:30:01+05:30",
+   "headline": "Apple starts shipping first U.S.-made Mac minis from Houston",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "IT"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: US tech",
+   "action": "Check how these sectors open",
+   "reason": [
+    "US tech news usually moves Indian IT",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about US tech abroad often moves Indian IT shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "Apple is starting to ship Mac minis from its Houston factory, after brining some production of the computers to the U.S. early this year.",
+   "latency": 1718.9,
    "lane": "fast"
   },
   {
@@ -2291,38 +2321,6 @@
    "check": "",
    "original": "Newspaper Publications regarding the Special Window from 5th February, 2026to 4th February, 2027 for transfer and dematerialization (demat) of phvsical securities |SUBJECT: General Updates",
    "latency": 77.3,
-   "lane": "fast"
-  },
-  {
-   "id": "e5396b6c327384e5",
-   "time": "2026-12-15T16:16:00+05:30",
-   "headline": "Dixon Technologies (India) Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/DIXON_15122026161447_InvestorMeetOutcome15122026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "DIXON",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "latency": 39.8,
    "lane": "fast"
   }
  ]
