@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-15T13:15+05:30",
+ "updated": "2026-12-15T13:30+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -57,24 +57,40 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged a default by IL&FS Transportation Networks, raising concerns of bankruptcy. Capri Global Capital launched a ₹4,000 crore QIP that could dilute existing shares. GAIL fell about 7% after a neutral rating downgrade, while reports of a 17% tariff under a new India‑US trade deal lifted sentiment for exporters such as Trident. The broader market slipped, with the Sensex down about 100 points and the Nifty near 25,900.",
+  "summary": "Today the market was shaped by a mix of corporate and trade news. IL&FS Transportation Networks missed a payment, raising worries about its financial health. L&T Technology Services secured a $50 million cybersecurity contract, while Capri Global Capital launched a ₹4,000 crore QIP that could dilute existing shares. Trade talks between India and the US, including a 17% tariff and a $500 billion purchase agreement, added a backdrop of potential export benefits.",
   "themes": [
-   "Corporate distress and large financing moves dominated headlines",
-   "Trade developments sparked mixed reactions in stocks",
-   "Sector performance diverged, with realty and healthcare up while PSU banks and IT fell"
+   "Financial distress signals",
+   "New contracts and product launches",
+   "Trade agreements shaping export outlook"
   ],
   "watch": [
-   "Watch IL&FS legal and bankruptcy proceedings for impact on lenders",
-   "Monitor GAIL’s recovery chances as crude prices change",
-   "Track confirmation of the India‑US trade deal and its effect on exporters like Trident"
+   "IL&FS default risk and potential bankruptcy",
+   "Impact of the India‑US trade deal on export‑heavy stocks",
+   "Execution risk for L&T Technology Services' $50m cybersecurity contract"
   ],
   "date": "2026-12-15",
-  "basis": "a607468eb697",
-  "updated": "2026-12-15T12:45+05:30",
-  "model": "openai/gpt-oss-120b",
-  "items": 94
+  "basis": "d3e897552e0a",
+  "updated": "2026-12-15T13:30+05:30",
+  "model": "openai/gpt-oss-20b",
+  "items": 107
  },
  "stocks": {
+  "LTTS": {
+   "summary": "L&T Technology Services Ltd. has secured a $50 million cybersecurity contract with a leading global industrial technology enterprise. The deal could boost future income but execution delays might affect margins.",
+   "why": "The contract adds a significant new revenue source and shows client trust, which could improve earnings for shareholders.",
+   "upside": "The new contract could increase future income and strengthen the company's market position.",
+   "downside": "Execution delays could hurt margins.",
+   "watch": [
+    "Execution timeline of the cybersecurity contract",
+    "Impact of the contract on margins",
+    "IT sector index performance"
+   ],
+   "about": "L&T Technology Services Ltd. provides IT services.",
+   "basis": "9e0248579be0",
+   "items": 1,
+   "updated": "2026-12-15T13:30+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "CGCL": {
    "summary": "Capri Global Capital Ltd. has opened a Qualified Institutional Placement (QIP) to raise ₹4,000 crore at a floor price of ₹225.59 per share. The move could dilute existing shareholders if the placement is fully subscribed. The company’s share sale is part of its capital raising strategy.",
    "why": "Existing shareholders may see their ownership percentage reduced due to the new shares issued in the QIP.",
@@ -345,6 +361,22 @@
    "updated": "2026-12-14T18:01+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "PNB": {
+   "summary": "Punjab National Bank shares recently fell as part of a broader drop in state-run bank stocks. This decline followed a Supreme Court ruling related to employee pension benefits.",
+   "why": "This matters because higher pension obligations could increase costs and potentially lower quarterly profits for the bank.",
+   "upside": "A legal challenge could potentially reverse the impact of the ruling.",
+   "downside": "Final liability calculations could lead to a one-off hit to the bank's earnings.",
+   "watch": [
+    "Final calculations of pension liabilities",
+    "Updates on potential legal challenges to the ruling",
+    "Overall movement of state-run bank stocks"
+   ],
+   "about": "Punjab National Bank is a financial services company and one of India's largest listed corporations.",
+   "basis": "a8d41e4d5e10",
+   "items": 3,
+   "updated": "2026-12-15T13:30+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "WOCKPHARMA": {
    "summary": "Wockhardt launched Zaynich, the first new class of antibiotic in India in four decades, with a Phase 2 study showing a 95.6% cure rate for multidrug‑resistant infections and approval for complicated urinary‑tract infections. The healthcare sector index rose 1.4% in the last session.",
    "why": "The new drug could add to the company’s revenue stream, but its impact depends on how quickly the market adopts it and how it is priced.",
@@ -456,22 +488,6 @@
    "items": 2,
    "updated": "2026-12-14T16:32+05:30",
    "model": "gemini-flash-lite-latest"
-  },
-  "PNB": {
-   "summary": "Punjab National Bank shares fell by 4% as part of a broader drop in public sector bank stocks. This happened after a Supreme Court ruling that may increase the cost of employee pensions for these banks.",
-   "why": "Higher pension costs could reduce the bank's profits in upcoming quarters, which directly affects the value of its shares.",
-   "upside": "A legal challenge could reverse the impact of the ruling, potentially removing the cost pressure.",
-   "downside": "The final calculation of pension liabilities could result in a one-time hit to earnings.",
-   "watch": [
-    "The final calculation of the pension liability amount.",
-    "Any legal challenges filed against the Supreme Court ruling.",
-    "The next quarterly earnings report to see the actual impact on profits."
-   ],
-   "about": "Punjab National Bank is a financial services company listed on the NSE.",
-   "basis": "0bd86f0a5d04",
-   "items": 2,
-   "updated": "2026-12-14T13:31+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "TRIDENT": {
    "summary": "Trident Ltd. shares rose by 8% following media reports of a new trade deal between India and the US. This deal is not yet officially confirmed, but it suggests potential benefits for the company's exports.",
@@ -649,20 +665,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "HDFCBANK": {
-   "summary": "HDFC Bank was highlighted as one of the ten most attractive stocks in a Motilal Oswal study and has also announced a change in its management team.",
-   "why": "Shareholders should watch the new leadership as it could influence the bank’s performance, and the attractive‑stock label may affect market sentiment.",
-   "upside": "Positive investor attention from being named an attractive stock could support the share price.",
-   "downside": "Uncertainty around the direction of the new management could create volatility.",
+   "summary": "HDFC Bank recently announced a change in its management team. At the same time, experts from brokerages like Bajaj Broking and Motilal Oswal have highlighted the stock as an attractive pick.",
+   "why": "New leaders can change how a company is run, which might affect its future performance. Knowing that experts view the bank as attractive helps you understand current market attention.",
+   "upside": "Positive attention from market experts could bring more interest to the stock.",
+   "downside": "A change in management brings some uncertainty about the future leadership direction of the bank.",
    "watch": [
-    "Details of the new management appointments",
-    "Future performance of the Financials sector",
-    "Any follow‑up analyst coverage or ratings"
+    "How the new management team settles into their roles",
+    "Any further updates or announcements from the bank",
+    "General movements in the financial sector index"
    ],
-   "about": "HDFC Bank is a leading Indian bank that provides retail and corporate banking services.",
-   "basis": "36ffef75373c",
-   "items": 2,
-   "updated": "2026-12-15T12:30+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "HDFC Bank Ltd. is a major financial services provider and one of India's 50 largest listed companies.",
+   "basis": "49fa89ae66dc",
+   "items": 3,
+   "updated": "2026-12-15T13:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "ACMESOLAR": {
    "summary": "Acme Solar Holdings announced the commissioning of a battery-energy-storage system project. The company also flagged a possible delay or start for another project, citing potential regulatory approval issues.",
@@ -934,6 +950,22 @@
    "items": 3,
    "updated": "2026-12-15T12:30+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "TATASTEEL": {
+   "summary": "Tata Steel has received court approval to merge with another company. The exact details of how shares will be swapped are not yet known.",
+   "why": "This is a major corporate change that can affect the value of your investment.",
+   "upside": "",
+   "downside": "The market might react negatively if the share swap ratio is seen as unfair.",
+   "watch": [
+    "Details of the share swap ratio",
+    "Company announcements about the merger progress",
+    "Overall movement of the metals sector"
+   ],
+   "about": "Tata Steel Ltd. is a metals and mining company that is one of India's 50 largest listed companies.",
+   "basis": "c4f0d6a96b02",
+   "items": 2,
+   "updated": "2026-12-15T13:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "ETERNAL": {
    "summary": "Eternal Ltd. has recently been named as one of the Nifty 50 stocks that have stayed ahead across one, three, and six months. Additionally, the Government of Singapore revealed large investment stakes in the company.",
