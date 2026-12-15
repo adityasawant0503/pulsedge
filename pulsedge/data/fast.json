@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-15T10:01:15+05:30",
+ "updated": "2026-12-15T10:01:42+05:30",
  "items": [
   {
    "id": "b447a90d7f944f2d",
@@ -169,6 +169,38 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "7f0f88acad2f88b2",
+   "time": "2026-12-15T09:46:23+05:30",
+   "headline": "iValue to TAC Infosec: 7 cybersecurity stocks to track in 2027 as AI threats fuel up to 58% rally",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/ivalue-to-tac-infosec-7-cybersecurity-stocks-to-track-in-2027-as-ai-threats-fuel-up-to-58-rally/slideshow/136746288.cms",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "Cybersecurity"
+   ],
+   "impact": 0,
+   "confidence": 0,
+   "category": "sector_roundup",
+   "action": "No specific listed stock is named; monitor sector leaders for individual catalysts.",
+   "reason": [
+    "Headline is a general sector outlook, not company-specific news.",
+    "No candidate symbols provided or identified."
+   ],
+   "risks": [
+    "General market sentiment may not translate to individual stock performance."
+   ],
+   "plain": "A report lists seven cybersecurity companies to watch as AI threats grow.",
+   "why": "It is a general list, not news about one specific company, so it does not directly move any single stock.",
+   "check": "Look for specific earnings or contract news from major cybersecurity firms.",
+   "original": "Cybersecurity stocks rallied in December as investors reacted to AI-driven attacks and demand for quantum-resistant encryption. India’s cybersecurity services industry is forecast to reach $26.65 billion in FY27, strengthening investor interest. Quick Heal surged nearly 58% in a week, while eMudhra ",
+   "latency": 919.7,
+   "lane": "fast"
   },
   {
    "id": "4755e38a64be30f6",
@@ -2279,6 +2311,53 @@
    "lane": "fast"
   },
   {
+   "id": "78ab1ee43b369b2c",
+   "time": "2026-12-15T09:14:51+05:30",
+   "headline": "Rupee rises 0.18% to 92.01 per dollar, hits two-week high as US-India trade deal lifts sentiment",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-climbs-to-two-week-high-on-us-india-trade-deal-boost/articleshow/136745695.cms",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "OIL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Oil & Gas",
+    "Currency"
+   ],
+   "impact": 30,
+   "confidence": 60,
+   "category": "currency_move",
+   "action": "Monitor if the rupee strength sustains, which typically benefits import-heavy sectors.",
+   "reason": [
+    "Rupee appreciation lowers import costs for companies like OIL.",
+    "Trade deal optimism improves overall market sentiment."
+   ],
+   "risks": [
+    "Currency moves can reverse quickly if global sentiment shifts."
+   ],
+   "plain": "The Indian currency got stronger against the dollar due to a new trade deal.",
+   "why": "A stronger rupee makes it cheaper for companies to buy things from abroad, which can help their profits.",
+   "check": "Check if the rupee stays strong over the next few days.",
+   "original": "The Indian rupee climbed to a two-week high against the US dollar, gaining 17 paise to 92.01, as optimism over the India-US trade deal lifted sentiment. Foreign portfolio inflows and lower crude oil prices have also supported the currency. Experts see a positive bias, though RBI intervention could c",
+   "latency": 2811.7,
+   "lane": "fast",
+   "quotes": {
+    "OIL": {
+     "px": 420.75,
+     "prev": 426.0,
+     "move": -1.23,
+     "at": "2026-12-15T10:01:42+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
    "id": "b3906f8a161365e4",
    "time": "2026-12-15T09:14:51+05:30",
    "headline": "Rupee climbs to two-week high on US-India trade deal boost",
@@ -2311,90 +2390,6 @@
    "original": "The rupee climbed 0.2% in early Tuesday trading to 91.97, its strongest level since December 1, after India and the United States signed a trade agreement. US President Donald Trump and Prime Minister Narendra Modi sealed the deal at Florida’s G20 summit, following two years of negotiations. DBS sai",
    "latency": 1101.9,
    "lane": "fast"
-  },
-  {
-   "id": "038570fb53ad5073",
-   "time": "2026-12-15T09:09:29+05:30",
-   "headline": "Tata Communications among 4 stocks showing RSI trending up",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-communications-among-4-stocks-showing-rsi-trending-up/slideshow/136745686.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "TATACOMM",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Telecom"
-   ],
-   "impact": 10,
-   "confidence": 20,
-   "category": "technical_scan",
-   "action": "Ignore automated technical scans; wait for fundamental news or volume confirmation.",
-   "reason": [
-    "RSI trending up is a lagging technical indicator, not a fundamental catalyst.",
-    "No new company-specific information provided."
-   ],
-   "risks": [
-    "Technical signals can fail in low-volume sessions."
-   ],
-   "plain": "A computer program flagged this stock because its price momentum score improved slightly.",
-   "why": "This is just a math signal, not news about the company's business, so it is safe to skip.",
-   "check": "",
-   "original": "Four Nifty500 stocks featured in StockEdge's RSI Trending Up scan on December 15, indicating improving price momentum as their RSI values crossed above 50 from below.",
-   "latency": 904.6,
-   "lane": "fast"
-  },
-  {
-   "id": "434b0c305d2d736e",
-   "time": "2026-12-15T09:06:37+05:30",
-   "headline": "Motilal Oswal Sector of the Week: Capital Markets; top pick Nuvama Wealth",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/motilal-oswal-sector-of-the-week-capital-markets-top-pick-nuvama-wealth-126121500185_1.html",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "NUVAMA",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Capital Markets"
-   ],
-   "impact": 40,
-   "confidence": 60,
-   "category": "Brokerage Research",
-   "action": "Monitor if Nuvama Wealth holds support on increased retail volume, as broker calls often precede institutional interest.",
-   "reason": [
-    "Motilal Oswal names Capital Markets as sector of the week.",
-    "Nuvama Wealth is the specific top pick, suggesting potential relative strength."
-   ],
-   "risks": [
-    "Brokerage recommendations are not guarantees of performance.",
-    "Sector rotation may not materialize if broader market sentiment weakens."
-   ],
-   "plain": "A research firm says the stock market services industry is looking strong and picked one company as a favorite.",
-   "why": "It suggests investors might look more closely at this company, which could help its share price.",
-   "check": "See if other major research firms also have positive views on this company.",
-   "original": "Capital Markets: Improving retail participation and record commodity volumes support industry growth, says Motilal Oswal Wealth Management Research Desk.",
-   "latency": 1047.1,
-   "lane": "fast",
-   "quotes": {
-    "NUVAMA": {
-     "px": 1785.2,
-     "prev": 1760.1,
-     "move": 1.43,
-     "at": "2026-12-15T09:24:04+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
