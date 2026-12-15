@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-15T18:31+05:30",
+ "updated": "2026-12-15T19:00+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -76,20 +76,20 @@
  },
  "stocks": {
   "BANKINDIA": {
-   "summary": "No recent company‑specific news for Bank of India has been flagged by PulsEdge.",
-   "why": "Shareholders have no new information that would change their view of the company’s performance.",
-   "upside": "",
-   "downside": "",
+   "summary": "PulsEdge flagged that a tax tribunal upheld a ₹30,990 crore tax deduction for Union Bank of India, which improves its financial position. The Financials sector index moved slightly down in the last session but up over the past five days.",
+   "why": "This ruling saves Union Bank of India a large amount of money, which directly boosts its earnings and financial health. Shareholders may see this as a sign of stronger future profits.",
+   "upside": "The tax tribunal ruling significantly reduces the bank's tax liability, improving its bottom line.",
+   "downside": "The tax authority may appeal the tribunal order in a higher court, which could reverse the financial benefit.",
    "watch": [
-    "Look for any new announcements from Bank of India",
-    "Monitor the Financials sector index trend",
-    "Watch for RBI regulatory updates that could affect banks"
+    "Any appeal filed by the tax authority against the tribunal order.",
+    "Future earnings reports to see the impact of the tax saving.",
+    "Overall movement of the Financials sector index."
    ],
-   "about": "Bank of India is a financial services company.",
-   "basis": "590b8e2724e8",
-   "items": 2,
-   "updated": "2026-12-15T15:16+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "",
+   "basis": "ded7852d508f",
+   "items": 3,
+   "updated": "2026-12-15T19:00+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "UNIONBANK": {
    "summary": "A tax tribunal upheld a ₹30,990 cr deduction on bad‑debt write‑offs for Union Bank of India, saving it from a large tax payment and boosting its earnings outlook. The decision could be challenged by tax authorities.",
@@ -202,22 +202,6 @@
    "items": 2,
    "updated": "2026-12-15T18:31+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "POONAWALLA": {
-   "summary": "Poonawalla Fincorp shares rose about 3% to a 52‑week high even though the broader market was weak. A large block trade on Dec 14 saw co‑founder Mayank Poddar sell roughly ₹252 crore of shares while several institutions bought around ₹223 crore at the same price.",
-   "why": "Big investor moves can affect share sentiment and may signal confidence or concern for existing shareholders.",
-   "upside": "Institutional buying could indicate confidence in the company’s prospects.",
-   "downside": "The founder’s sizable sell‑off might suggest reduced confidence or a need for cash.",
-   "watch": [
-    "Future block or insider transactions",
-    "Share price trend after the 52‑week high",
-    "Financials sector index performance"
-   ],
-   "about": "Poonawalla Fincorp Ltd. is a financial services company.",
-   "basis": "7d281e92818b",
-   "items": 6,
-   "updated": "2026-12-15T11:30+05:30",
-   "model": "openai/gpt-oss-120b"
   },
   "DELHIVERY": {
    "summary": "Delhivery announced a new business agreement and completed a business transfer with its wholly‑owned subsidiary, while a major investor, Nexus Ventures III, sold about ₹254 crore of shares in a bulk deal. The company is undergoing internal restructuring and attracting new partnerships.",
@@ -475,20 +459,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "OIL": {
-   "summary": "Oil India Ltd. (OIL) is a listed oil and gas PSU in the Nifty 500. Recent market news highlights falling oil prices due to supply surplus and geopolitical concerns.",
-   "why": "Shareholders may be affected because oil price changes can influence the company's earnings and dividend potential.",
-   "upside": "",
-   "downside": "Lower oil prices could reduce the company's revenue and profitability.",
+   "summary": "Oil India Ltd. shares are under pressure as the broader Oil & Gas sector has fallen 2.8% over the last five days. This drop follows a decline in global oil prices, which fell to $76.73 a barrel due to concerns about too much oil being available.",
+   "why": "Since the company sells oil, lower global prices can reduce its revenue and profits, which may affect the value of its shares.",
+   "upside": "Geopolitical risks, such as recent attacks on oil infrastructure, could potentially push oil prices back up.",
+   "downside": "If the global supply of oil remains high, prices may stay low, continuing to pressure the company's earnings.",
    "watch": [
-    "Oil price movements in global markets",
-    "Sector index performance (Oil & Gas)",
-    "Geopolitical developments affecting oil supply"
+    "Global oil price movements",
+    "Geopolitical events affecting supply",
+    "Sector index performance"
    ],
-   "about": "",
-   "basis": "d2c882182e5b",
-   "items": 16,
-   "updated": "2026-12-15T18:31+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "Oil India Ltd. is a company in the Oil Gas & Consumable Fuels sector that is part of the Nifty 500 index.",
+   "basis": "ec4c3f697bde",
+   "items": 17,
+   "updated": "2026-12-15T19:00+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "SOLARINDS": {
    "summary": "PulsEdge noted recent news about solar capacity expansions and green energy projects by various firms. However, the provided facts do not contain direct company-specific updates for Solar Industries India Ltd. itself.",
@@ -539,20 +523,20 @@
    "model": "openai/gpt-oss-20b"
   },
   "JMFINANCIL": {
-   "summary": "PulsEdge flagged that the Delhi High Court cancelled a criminal case against JM Financial's chairman and his brother. The company also disclosed a substantial acquisition of its own shares.",
-   "why": "This matters because leadership legal updates and large share purchases can influence company control and stability.",
-   "upside": "Resolving leadership legal worries removes a key concern for the company.",
-   "downside": "Regulatory scrutiny remains a risk for the disclosed share acquisition.",
+   "summary": "JM Financial recently disclosed a substantial acquisition of its own shares, which can influence company control. Additionally, a court cancelled a criminal case against the company's chairman and his brother, removing a legal worry for the leadership.",
+   "why": "The share acquisition may signal confidence in the company's future, while the legal clearance reduces uncertainty around its top management.",
+   "upside": "The removal of the legal case against the chairman could improve investor sentiment and reduce risk concerns.",
+   "downside": "The substantial share acquisition is subject to regulatory scrutiny, which could lead to delays or complications.",
    "watch": [
-    "Further updates on the share acquisition",
-    "Any new regulatory filings or notices",
-    "Broader sector movements in financial services"
+    "Updates on the regulatory approval for the share acquisition",
+    "Any new legal developments involving the company's leadership",
+    "Performance of the Financials sector index"
    ],
-   "about": "JM Financial Ltd. is a financial services company included in the Nifty 500 index.",
-   "basis": "6e3a955f1802",
-   "items": 5,
-   "updated": "2026-12-15T18:00+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "JM Financial is a financial services company listed in India's Nifty 500 index.",
+   "basis": "369233f75109",
+   "items": 4,
+   "updated": "2026-12-15T19:00+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "HDFCBANK": {
    "summary": "HDFC Bank recently announced a change in its management team. At the same time, experts from brokerages like Bajaj Broking and Motilal Oswal have highlighted the stock as an attractive pick.",
@@ -635,35 +619,52 @@
    "model": "openai/gpt-oss-20b"
   },
   "BSE": {
-   "summary": "PulsEdge noted that BSE was recently featured in analyst stock picks and faced news regarding a SpiceJet share trading suspension appeal dismissal. Additionally, market updates mentioned a false report about a Central Depository Services executive applying for a BSE position and the launch of a new bank exchange-traded fund.",
-   "why": "This news matters to shareholders because analyst recommendations and trading suspensions involving listed companies can influence short-term market attention and trading activity around the exchange.",
-   "upside": "Analyst recommendations and new exchange-traded funds could help spark short-term buying interest from investors.",
-   "downside": "Broker opinions and recommendations can fail if broader market sentiment turns negative.",
+   "summary": "BSE shares have surged about 53% over the past year even as the broader market index slipped, and the stock is drawing attention after recent regulatory and media events.",
+   "why": "Shareholders see the strong price gain and the potential for further moves, but also need to watch for any market or regulatory volatility.",
+   "upside": "If the rally momentum continues, the stock could keep rising in 2027.",
+   "downside": "Negative sentiment from regulatory actions or false reports could trigger a pull‑back.",
    "watch": [
-    "Whether analyst recommendations continue to draw attention to the stock",
-    "Updates regarding trading suspensions and listed companies on the exchange",
-    "Broader movement in the financial services sector index"
+    "Continuation of the BSE rally into 2027",
+    "Any new regulatory developments such as the SpiceJet appeal suspension",
+    "Performance of the Financials sector index"
    ],
-   "about": "BSE Ltd. is one of India's 50 largest listed companies operating in the financial services sector.",
-   "basis": "b6c4225ab310",
-   "items": 6,
-   "updated": "2026-12-15T18:00+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "BSE Ltd. operates India’s oldest stock exchange, providing trading, clearing and market data services.",
+   "basis": "bf9a6a0ba349",
+   "items": 7,
+   "updated": "2026-12-15T19:00+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "INFY": {
+   "summary": "Infosys announced the schedule for its Q3 FY2027 earnings and was recently recognized as a leader in infrastructure outsourcing. The stock is down 28% year‑to‑date and the IT sector index has slipped modestly.",
+   "why": "Investors watch earnings dates for potential price moves, and the leadership accolade could affect the company’s market perception and client wins.",
+   "upside": "If the infrastructure outsourcing recognition helps win new contracts, earnings could improve.",
+   "downside": "The accolade may not translate into immediate revenue, and the broader IT sector weakness could weigh on the stock.",
+   "watch": [
+    "Q3 FY2027 earnings release date and results",
+    "Further updates on infrastructure outsourcing business",
+    "IT sector index performance"
+   ],
+   "about": "Infosys provides IT services, including consulting, technology, and outsourcing solutions.",
+   "basis": "92cc4ae46b76",
+   "items": 3,
+   "updated": "2026-12-15T19:00+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "IIFL": {
-   "summary": "IIFL Finance recently shared updates regarding its asset and liability positions through its subsidiary, IIFL Samasta Finance. These statements help people look closely at how the company manages its money.",
-   "why": "Reviewing these financial positions matters because it helps share owners understand the company's overall financial health.",
-   "upside": "",
-   "downside": "High liabilities could put pressure on the company's earnings.",
+   "summary": "IIFL Finance disclosed its latest credit rating and its subsidiary IIFL Samasta Finance released an asset‑liability statement. The broader financial sector index was slightly down yesterday but up over the past five sessions.",
+   "why": "A rating change can influence the company’s borrowing costs and investor sentiment, while the balance‑sheet details show how liabilities might pressure earnings.",
+   "upside": "An upgrade in the credit rating could lower borrowing costs and boost sentiment.",
+   "downside": "A downgrade in the credit rating or high liabilities could hurt sentiment and pressure earnings.",
    "watch": [
-    "Updates on asset and liability management",
-    "Overall financial health reports"
+    "Credit rating outcome and any change",
+    "IIFL Samasta Finance asset‑liability position",
+    "Financial sector index movement"
    ],
-   "about": "IIFL Finance Ltd. is a financial services company included in India's Nifty 500 index.",
-   "basis": "ee42e97cc0b2",
-   "items": 2,
-   "updated": "2026-12-15T15:45+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "IIFL Finance offers loan and other financial services in India.",
+   "basis": "02571aaddb7f",
+   "items": 3,
+   "updated": "2026-12-15T19:00+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "TVSMOTOR": {
    "summary": "TVS Motor Company is investing 500 crore rupees to get a 44.64 percent stake in Times Cricket LLP. This investment supports the acquisition of the Royal Challengers Bengaluru cricket franchise.",
@@ -713,6 +714,22 @@
    "updated": "2026-12-15T16:34+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "ONGC": {
+   "summary": "ONGC secured a ₹208 crore letter of award from Deep Industries for a 3‑year gas compression, dehydration and dew point depression contract, and is being highlighted as a dividend‑paying PSU.",
+   "why": "The contract could add to ONGC’s earnings and support its dividend payouts, which matters to shareholders who rely on regular income.",
+   "upside": "The new contract may boost revenue and earnings.",
+   "downside": "The oil & gas sector’s recent decline could weigh on the company’s performance.",
+   "watch": [
+    "Performance of the Deep Industries contract",
+    "Upcoming dividend announcements",
+    "Sector index trend"
+   ],
+   "about": "Oil & Natural Gas Corporation Ltd. is a major Indian oil and gas company.",
+   "basis": "299fd136ca54",
+   "items": 2,
+   "updated": "2026-12-15T19:00+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "BEL": {
    "summary": "Bharat Electronics Ltd. is heading toward its eighth straight yearly gain following a major rally over the past seven years. At the same time, experts are divided, with some seeing further room to grow while others rate the stock among their least attractive options.",
    "why": "Mixed views from market experts mean shareholders face uncertainty about whether the stock's long rally will continue or lose momentum.",
@@ -727,6 +744,21 @@
    "basis": "c98da2f1fe97",
    "items": 2,
    "updated": "2026-12-15T18:31+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "ACE": {
+   "summary": "Action Construction Equipment Ltd. is a capital goods company listed in India. Recent news mentions various investor holdings and share sales, but does not provide details on the company's current business operations.",
+   "why": "For someone who owns shares, keeping track of major investor movements helps show how big market players are viewing different companies.",
+   "upside": "",
+   "downside": "",
+   "watch": [
+    "Updates on major investor buying or selling",
+    "Company business announcements"
+   ],
+   "about": "Action Construction Equipment Ltd. operates in the capital goods sector.",
+   "basis": "ec6b8ce0449f",
+   "items": 2,
+   "updated": "2026-12-15T19:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "JINDALSTEL": {
@@ -887,21 +919,6 @@
    "items": 3,
    "updated": "2026-12-15T12:30+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "INFY": {
-   "summary": "PulsEdge noted that Infosys was named a leader in infrastructure outsourcing by an independent research firm. At the same time, experts have named the company as a short-term stock pick.",
-   "why": "This matters because industry recognition and expert attention can influence how market participants view the company.",
-   "upside": "Being recognized as a leader could help the company improve its market perception and win new clients.",
-   "downside": "This recognition might not translate into immediate revenue for the business.",
-   "watch": [
-    "Whether the new recognition helps secure new clients",
-    "Movement in the broader Information Technology sector index"
-   ],
-   "about": "Infosys Ltd. is an information technology company and one of India's 50 largest listed companies.",
-   "basis": "f4b54d8e0e6e",
-   "items": 2,
-   "updated": "2026-12-15T15:16+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "ETERNAL": {
    "summary": "Eternal Ltd. has recently been named as one of the Nifty 50 stocks that have stayed ahead across one, three, and six months. Additionally, the Government of Singapore revealed large investment stakes in the company.",
@@ -1140,6 +1157,22 @@
    "items": 2,
    "updated": "2026-12-15T12:00+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "POONAWALLA": {
+   "summary": "Poonawalla Fincorp shares rose about 3% to a 52‑week high even though the broader market was weak. A large block trade on Dec 14 saw co‑founder Mayank Poddar sell roughly ₹252 crore of shares while several institutions bought around ₹223 crore at the same price.",
+   "why": "Big investor moves can affect share sentiment and may signal confidence or concern for existing shareholders.",
+   "upside": "Institutional buying could indicate confidence in the company’s prospects.",
+   "downside": "The founder’s sizable sell‑off might suggest reduced confidence or a need for cash.",
+   "watch": [
+    "Future block or insider transactions",
+    "Share price trend after the 52‑week high",
+    "Financials sector index performance"
+   ],
+   "about": "Poonawalla Fincorp Ltd. is a financial services company.",
+   "basis": "7d281e92818b",
+   "items": 6,
+   "updated": "2026-12-15T11:30+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "URBANCO": {
    "summary": "Urban Company was removed from the Abakkus Flexi Cap Fund portfolio in November, and it was mentioned alongside GMR Power and Urban Infra Limited in a recent watch note.",
