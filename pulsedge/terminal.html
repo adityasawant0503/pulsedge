@@ -293,7 +293,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .msince{margin:12px 0;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--panel2);display:grid;gap:7px}
 .msince>b{font:700 14px/1.3 var(--sans)}
 .msince .sub{font-size:12.5px}
-.mrow{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:baseline;font:400 13.5px/1.45 var(--sans)}
+.nrow{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:10px;align-items:start;font:400 13.5px/1.45 var(--sans)}
+.nrow .call{justify-self:start;margin-top:1px}
 .mwhen{font:600 12px/1.4 var(--sans);color:var(--mute);min-width:4.5em}
 .mwhen.soon{color:var(--amber-l)}
 .inpf{font:600 11.5px/1.4 var(--sans);color:var(--pur-l);background:var(--pur-soft);border:1px solid var(--pur-edge);border-radius:999px;padding:1px 9px;white-space:nowrap}
@@ -1181,7 +1182,7 @@ document.getElementById("fb").onclick=function(){if(window.PulseAccess)PulseAcce
         var hrs=(Date.now()-lastVisit)/36e5,agoT=hrs<1?"under an hour ago":hrs<24?Math.round(hrs)+" hours ago":Math.round(hrs/24)+" day"+(Math.round(hrs/24)===1?"":"s")+" ago",acts=fresh.filter(isAct).length;
         sl.appendChild(el("b",null,"Since your last visit ("+agoT+")"));
         sl.appendChild(el("span","sub",fresh.length?plural(fresh.length,"item")+" on your stocks"+(acts?", "+acts+" Act":""):"Nothing new on your stocks"));
-        fresh.slice(0,5).forEach(function(x){var r=el("div","mrow");r.append(el("span","call "+(isAct(x)?"act":x.call),isAct(x)?"ACT":"WATCH"),el("span","mt",(x.tickers[0]?x.tickers[0].symbol+": ":"")+cleanHead(x.headline)));sl.appendChild(r)});
+        fresh.slice(0,5).forEach(function(x){var r=el("div","nrow");r.append(el("span","call "+(isAct(x)?"act":x.call),isAct(x)?"ACT":"WATCH"),el("span","mt",(x.tickers[0]?x.tickers[0].symbol+": ":"")+cleanHead(x.headline)));sl.appendChild(r)});
       }
       box.append(sl);
       // 3. results, board meetings and ex-dates coming up on these stocks (data/events.json)
@@ -1190,7 +1191,7 @@ document.getElementById("fb").onclick=function(){if(window.PulseAccess)PulseAcce
       var soon=evData.filter(function(e){return e.s&&syms[e.s]&&e.d>=td&&e.d<=lim}).sort(function(a,b){return a.d<b.d?-1:a.d>b.d?1:0}).slice(0,8);
       if(soon.length){
         var cu=el("div","msince");cu.appendChild(el("b",null,"Coming up on your stocks"));
-        soon.forEach(function(e){var r=el("div","mrow"),dd=e.d===td?"Today":e.d===new Date(Date.now()+19800000+864e5).toISOString().slice(0,10)?"Tomorrow":shortDay(e.d);r.append(el("span","mwhen"+(dd==="Today"||dd==="Tomorrow"?" soon":""),dd),el("span","mt",e.s+": "+e.t));cu.appendChild(r)});
+        soon.forEach(function(e){var r=el("div","nrow"),dd=e.d===td?"Today":e.d===new Date(Date.now()+19800000+864e5).toISOString().slice(0,10)?"Tomorrow":shortDay(e.d);r.append(el("span","mwhen"+(dd==="Today"||dd==="Tomorrow"?" soon":""),dd),el("span","mt",e.s+": "+e.t));cu.appendChild(r)});
         var ic=el("a","sub","Add these dates to my calendar \u2192");ic.href="calendar.html?v=mine";cu.appendChild(ic);box.append(cu);
       }
       var ul=el("ul","hl");
@@ -1214,7 +1215,7 @@ document.getElementById("fb").onclick=function(){if(window.PulseAccess)PulseAcce
       box.append(wrap);if(keep)keep.focus();
       return;
     }
-    var ta=document.createElement("textarea"),row=el("div","mrow");
+    var ta=document.createElement("textarea"),row=el("div","nrow");
     ta.value=mineText[mineMode];ta.spellcheck=false;
     ta.setAttribute("aria-label",mineMode==="type"?"Stocks to add":"Holding summary to add");
     ta.placeholder=mineMode==="type"?"TCS 40\nHDFCBANK 120\nSun Pharma 35":"Paste the holdings table from your broker app, or the text of its CSV file";
