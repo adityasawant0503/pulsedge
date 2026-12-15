@@ -1,7 +1,66 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-15T19:03:44+05:30",
+ "updated": "2026-12-15T19:04:14+05:30",
  "items": [
+  {
+   "id": "2e67dfd11a624b5b",
+   "time": "2026-12-15T19:03:26+05:30",
+   "headline": "Saatvik Green Energy Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/SAATVIK_15122026190257_Intimationstxsigned.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Saatvik Green Energy Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
+   "latency": 48.5,
+   "lane": "fast"
+  },
+  {
+   "id": "e784f74e2cbd95b8",
+   "time": "2026-12-15T19:02:48+05:30",
+   "headline": "Indiamart Intermesh Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/INDIAMART_15122026190158_InvestorMeetDisclosure_15122026.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "INDIAMART",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Please find enclosed outcome of Analyst/Institutional investor meet/call. |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+   "latency": 86.5,
+   "lane": "fast"
+  },
   {
    "id": "55bc4d1a032319fb",
    "time": "2026-12-15T19:02:25+05:30",
@@ -2247,62 +2306,6 @@
    "check": "",
    "original": "Richa Info Systems Limited has informed the Exchange about Board Meeting to be held on 19-Dec-2026 to consider Other business. |SUBJECT: Board Meeting Intimation",
    "latency": 81.2,
-   "lane": "fast"
-  },
-  {
-   "id": "0bae703c5a803812",
-   "time": "2026-12-15T17:43:43+05:30",
-   "headline": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
-   "source": "CNBC World Markets",
-   "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-   "section": "global",
-   "call": "ignore",
-   "horizon": "positional",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Pharma"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Global Corporate",
-   "action": "",
-   "reason": [
-    "Global company news with no direct listed Indian stock impact."
-   ],
-   "risks": [],
-   "plain": "A major global pharmaceutical company issued a softer long-term financial outlook due to expiring drug patents.",
-   "why": "This affects global competitors and the parent firm, but does not directly change the business of local Indian companies.",
-   "check": "",
-   "original": "The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.",
-   "latency": 152.7,
-   "lane": "fast"
-  },
-  {
-   "id": "c557343cef0ce345",
-   "time": "2026-12-15T17:43:04+05:30",
-   "headline": "Bright Outdoor Media Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_29011_WebXMLFile_20261215_174302559.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 90,
-   "category": "corporate",
-   "action": "",
-   "reason": [
-    "Routine analyst meet intimation with no new price-sensitive information."
-   ],
-   "risks": [],
-   "plain": "The company scheduled a routine meeting with financial analysts and institutional investors.",
-   "why": "These meetings typically discuss previously shared general business updates rather than new financial results.",
-   "check": "",
-   "original": "BRIGHT OUTDOOR MEDIA LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
-   "latency": 45.7,
    "lane": "fast"
   }
  ]
