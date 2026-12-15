@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-15T10:34:11+05:30",
+ "updated": "2026-12-15T10:34:25+05:30",
  "items": [
+  {
+   "id": "89d1e25cacb09165",
+   "time": "2026-12-15T10:32:18+05:30",
+   "headline": "Indian benchmark bond yield drops to 3-week low on easing oil, Treasury yields",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/indian-benchmark-bond-yield-drops-to-3-week-low-on-easing-oil-treasury-yields/articleshow/136746786.cms",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "OIL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Indian bonds advanced on Tuesday, pushing the benchmark yield to its lowest level since late November. The rupee also gained after Donald Trump signed a trade agreement, although its tariff terms were not disclosed. The deal may bolster confidence, investment and currency stability. Investors tracke",
+   "latency": 127.0,
+   "lane": "fast",
+   "quotes": {
+    "OIL": {
+     "px": 420.4,
+     "prev": 426.0,
+     "move": -1.31,
+     "at": "2026-12-15T10:34:25+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "078d9d48bb593f26",
    "time": "2026-12-15T10:26:41+05:30",
@@ -2213,35 +2254,6 @@
    "why": "This is a standard daily update that does not change the value of any specific company's stock.",
    "check": "",
    "original": "SMALLCAP : Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Mirae Asset MF-Mirae Asset Nifty Smallcap 250 Momentum Quality 100 ETF as on December 14, 2026 is Rs. 48.8281. |SUBJECT: Declaration of NAV",
-   "latency": 138.3,
-   "lane": "fast"
-  },
-  {
-   "id": "22857f3cac6233a1",
-   "time": "2026-12-15T09:46:00+05:30",
-   "headline": "Mirae Asset Mutual Fund - Mirae Asset Nifty Financial Services ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "ETF"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Routine Filing",
-   "action": "No action required.",
-   "reason": [
-    "Routine NAV announcement for an ETF."
-   ],
-   "risks": [],
-   "plain": "A fund manager published the daily value of their investment fund.",
-   "why": "This is a standard daily update that does not change the value of any specific company's stock.",
-   "check": "",
-   "original": "BFSI : Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Mirae Asset Mutual Fund - Mirae Asset Nifty Financial Services ETF as on December 14, 2026 is Rs. 30.1676. |SUBJECT: Declaration of NAV",
    "latency": 138.3,
    "lane": "fast"
   }
