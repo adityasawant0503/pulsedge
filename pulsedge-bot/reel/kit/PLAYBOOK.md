@@ -17,6 +17,12 @@ Two channels, two voices, one production system. Claude drafts and renders on a 
 **How we work (Aditya, 15 Dec):** ask before making. Each run pitches 2–3 ideas (hook, format, verified numbers, post day) and builds only what Aditya picks: script plus 2–3 key frames for sign-off first, then the final render. Every piece must be informative and creative, not a generic explainer.
 
 **Instagram: 2–3 feed posts a week**
+- **Short and simple (Aditya, 15 Dec, overrides older notes):** made for a layman scrolling Instagram.
+  - Carousels are 3–6 slides at most, told as a story: hook, setup, twist, reveal, one takeaway.
+  - One idea and one big number per slide, about 25 words at most. Big visual on every slide (a large icon or emoji, or a simple bar). Plain words: no jargon such as "CFPI", "real return" or "slab" unless it's explained in five words.
+  - Sources and the disclaimer go in one small line on the last slide plus the caption. The footer stays on every slide.
+  - Reels: 20–30 s, the same 5-beat story, big on-screen captions, one number per scene, a voice that sounds human.
+  - Reference: `carousel/fd-vs-kitchen-story.html`. The 8-slide `fd-vs-kitchen.html` is the "too much data" example.
 - Look (Aditya, 15 Dec): professional. Flat dark background, one accent colour, green/red/amber only on numbers, report-style tables, bars that start at zero, a source line on every slide. Reference: `carousel/fd-vs-kitchen.html`.
 - Style (Aditya, 5 Dec): tell each post as a story. Open with a mystery or a moment ("Someone spent ₹5,200 crore a day…"), reveal, explain in plain words, end on a cliffhanger. The hook matters most.
 - Mon or Tue: carousel, "PulsEdge Explained". The week's market story, or the week ahead.

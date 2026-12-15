@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Your FD vs your kitchen: story</title>
+<!-- Story mode for laymen: 5 slides, one idea and one number per slide, big emoji illustrations, plain words. Key frames 1, 3, 5 for sign-off. Smallest text 20px. Figures as of 15 Dec 2026. -->
+<style>
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:PlexMono;src:url(fonts/ibm-plex-mono-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Rupee;src:local("Inter Bold"),local("Inter-Bold"),local("Inter");unicode-range:U+20B9}
+@page{size:1080px 1350px;margin:0}
+:root{--bg:#0b0a12;--ink:#f7f6fb;--mute:#c2bfd0;--dim:#8f8c9e;--line:rgba(255,255,255,.12);--acc:#a58bff;--green:#3fe0a0;--red:#ff5a66;--amber:#ffc24d}
+html,body{margin:0;background:var(--bg)}
+*{box-sizing:border-box}
+.s{width:1080px;height:1350px;padding:64px 80px 54px;background:var(--bg);color:var(--ink);font-family:Rupee,Plex,sans-serif;display:flex;flex-direction:column;position:relative;overflow:hidden;break-after:page;-webkit-font-smoothing:antialiased}
+.s>*{position:relative;z-index:1}
+.s>.bgl{position:absolute;inset:0;z-index:0}
+.top{display:flex;justify-content:space-between;align-items:center;font:600 22px/1 PlexMono,monospace;letter-spacing:.16em}
+.top .b{display:flex;align-items:center;gap:14px}
+.top .b i{width:12px;height:12px;border-radius:50%;background:var(--acc)}
+.top .b span{color:var(--mute);letter-spacing:.12em}
+.dots{display:flex;gap:10px}
+.dots u{width:34px;height:6px;border-radius:3px;background:rgba(255,255,255,.18)}
+.dots u.on{background:var(--ink)}
+.mid{flex:1 1 auto;display:flex;flex-direction:column;justify-content:center}
+.emo{font-family:"Noto Color Emoji",sans-serif;line-height:1}
+.orb{width:240px;height:240px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:130px}
+.h{margin:0;font-weight:700;font-size:84px;line-height:1.04;letter-spacing:-.03em}
+.sub{margin:24px 0 0;font-size:38px;line-height:1.32;color:var(--mute);font-weight:500}
+.num{font-weight:700;letter-spacing:-.04em;line-height:.95;font-variant-numeric:tabular-nums}
+.g{color:var(--green)}.r{color:var(--red)}.a{color:var(--amber)}
+.pill{align-self:flex-start;display:inline-flex;align-items:center;gap:14px;font:600 26px/1 PlexMono,monospace;letter-spacing:.1em;padding:20px 30px;border-radius:999px;background:var(--ink);color:var(--bg)}
+.src{font-size:20px;line-height:1.42;color:var(--dim);margin:14px 0 18px}
+.foot{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-size:20px;color:var(--dim)}
+.foot b{color:var(--ink);font-weight:600}
+.race{display:grid;grid-template-columns:110px 1fr;align-items:center;gap:22px}
+.race+.race{margin-top:30px}
+.race .lab{display:flex;justify-content:space-between;align-items:baseline;font-size:32px;font-weight:700;margin-bottom:12px}
+.race .bar{height:70px;border-radius:12px}
+</style>
+</head>
+<body>
+
+<!-- 1 · HOOK -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(40% 28% at 26% 36%,#3fe0a030,transparent 70%),radial-gradient(40% 28% at 74% 36%,#ff5a6638,transparent 70%)"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· MONEY STORIES</span></div><div class="dots"><u class="on"></u><u></u><u></u><u></u><u></u></div></div>
+  <div class="mid">
+    <div style="display:flex;align-items:center;justify-content:center;gap:40px">
+      <div class="orb" style="background:rgba(63,224,160,.12);border:3px solid rgba(63,224,160,.6);font:700 150px/1 Rupee,Plex,sans-serif;color:var(--green)">₹</div>
+      <div style="font:600 40px/1 PlexMono,monospace;color:var(--dim)">VS</div>
+      <div class="orb emo" style="background:rgba(255,90,102,.12);border:3px solid rgba(255,90,102,.65)">🛒</div>
+    </div>
+    <h1 class="h" style="margin-top:70px;font-size:92px">Your FD is growing.<br><span class="r">So why is it<br>buying less?</span></h1>
+    <p class="sub">A 30-second story about ₹1 lakh.</p>
+    <div class="pill" style="margin-top:44px">SWIPE <span style="font-size:30px">→</span></div>
+  </div>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 3 · THE TAX BITE -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(50% 30% at 50% 30%,#ffc24d2e,transparent 70%)"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· MONEY STORIES</span></div><div class="dots"><u class="on"></u><u class="on"></u><u class="on"></u><u></u><u></u></div></div>
+  <div class="mid" style="align-items:center;text-align:center">
+    <div class="orb emo" style="background:rgba(255,194,77,.12);border:3px solid rgba(255,194,77,.6)">✂️</div>
+    <h2 class="h" style="margin-top:56px">Then tax takes a bite.</h2>
+    <div class="num r" style="font-size:190px;margin-top:40px">−₹2,028</div>
+    <p class="sub" style="max-width:860px">Your ₹6,500 of interest shrinks to <b style="color:var(--ink)">₹4,472</b> in hand.</p>
+  </div>
+  <p class="src" style="text-align:center">At the 30% tax slab (+ 4% cess). In a lower slab, you keep more.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 5 · THE REVEAL -->
+<section class="s">
+  <div class="bgl" style="background:radial-gradient(50% 30% at 80% 18%,#ff5a6630,transparent 70%)"></div>
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· MONEY STORIES</span></div><div class="dots"><u class="on"></u><u class="on"></u><u class="on"></u><u class="on"></u><u class="on"></u></div></div>
+  <div class="mid">
+    <h2 class="h" style="font-size:76px">Your money grew.<br>Your groceries grew <span class="r">faster.</span></h2>
+    <div style="margin-top:60px">
+      <div class="race"><div style="width:96px;height:96px;border-radius:50%;background:rgba(63,224,160,.14);border:2px solid rgba(63,224,160,.6);display:flex;align-items:center;justify-content:center;font:700 58px/1 Rupee,Plex,sans-serif;color:var(--green)">₹</div><div><div class="lab"><span>Your FD, after tax</span><span class="g">+₹4,472</span></div><div class="bar" style="width:366px;background:var(--green)"></div></div></div>
+      <div class="race"><div class="emo" style="font-size:90px">🛒</div><div><div class="lab"><span>Your groceries</span><span class="r">+₹9,040</span></div><div class="bar" style="width:740px;background:var(--red)"></div></div></div>
+    </div>
+    <div style="margin-top:56px;font-size:60px;font-weight:700;letter-spacing:-.02em">You're <span class="r">₹4,568</span> behind.</div>
+    <p class="sub" style="font-size:34px">Next time, don't just ask the FD rate. Ask what's left <b style="color:var(--ink)">after tax and rising prices.</b></p>
+  </div>
+  <p class="src">Example, not a forecast: ₹1 lakh at 6.5% (SBI, 1 year), 30% slab + cess, food prices +9.04% a year (Nov 2026, MoSPI). Save this for your next FD renewal.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+</body>
+</html>
