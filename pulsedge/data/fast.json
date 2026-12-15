@@ -1,7 +1,93 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-15T09:33:12+05:30",
+ "updated": "2026-12-15T09:38:44+05:30",
  "items": [
+  {
+   "id": "3d6454df5f1c1a75",
+   "time": "2026-12-15T09:26:58+05:30",
+   "headline": "MFs offload ₹7,543 cr of HDFC, buy Mahanadi Coalfields, Reliance Industries",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/mutual-fund/mutual-funds-sell-hdfc-bank-buy-mahanadi-coalfields-reliance-industries-november-126121500199_1.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BHARTIARTL",
+     "direction": "down"
+    },
+    {
+     "symbol": "ICICIBANK",
+     "direction": "down"
+    },
+    {
+     "symbol": "RELIANCE",
+     "direction": "up"
+    },
+    {
+     "symbol": "TCS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Banking",
+    "Telecom",
+    "IT",
+    "Conglomerate"
+   ],
+   "impact": 10,
+   "confidence": 40,
+   "category": "Fund Flows",
+   "action": "Monitor if institutional selling pressure persists in the next few sessions.",
+   "reason": [
+    "Mutual fund flows are lagging indicators and often reflect past price moves.",
+    "The news is a summary of recent activity, not a new fundamental catalyst."
+   ],
+   "risks": [
+    "Sustained outflows could indicate a shift in sentiment, but this is a single data point."
+   ],
+   "plain": "Investment funds sold shares in some big companies and bought others recently.",
+   "why": "This is a record of past trades, not a new reason for the price to change today.",
+   "check": "Look at the stock's recent price trend to see if it matches the fund activity.",
+   "original": "Domestic funds also sold ICICI Bank, Bharti Airtel and SBI, while Reliance Industries and TCS were among their biggest purchases amid a sharp market rally",
+   "latency": 706.8,
+   "lane": "fast"
+  },
+  {
+   "id": "ecaa8baa764c82d6",
+   "time": "2026-12-15T09:26:30+05:30",
+   "headline": "Rupee opens 19 paise stronger against greenback after India-US trade deal",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/rupee-hits-9-month-high-opens-at-92-dollar-after-india-us-trade-deal-126121500205_1.html",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "positional",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "Macro",
+    "Exporters",
+    "Importers"
+   ],
+   "impact": 40,
+   "confidence": 60,
+   "category": "Trade Policy",
+   "action": "Watch for specific sectoral benefits mentioned in the deal details.",
+   "reason": [
+    "A stronger rupee and trade deal can boost corporate earnings and market sentiment.",
+    "The $500 billion target suggests long-term growth potential for trade-linked sectors."
+   ],
+   "risks": [
+    "Implementation details are still vague, and global trade tensions could persist."
+   ],
+   "plain": "India and the US signed a deal to trade more, which helped the rupee gain value.",
+   "why": "Better trade relations can help companies that sell goods abroad or buy raw materials.",
+   "check": "Read the official summary of the deal to see which industries are mentioned.",
+   "original": "The gains came after India and the US signed an interim trade agreement, under which both countries aim to double bilateral trade to $500 billion by 2030.",
+   "latency": 734.8,
+   "lane": "fast"
+  },
   {
    "id": "8004e5e27904f0da",
    "time": "2026-12-15T09:19:15+05:30",
@@ -1175,6 +1261,42 @@
    "lane": "fast"
   },
   {
+   "id": "03107944c1a16ffc",
+   "time": "2026-12-15T07:45:08+05:30",
+   "headline": "Stock Market LIVE: Sensex off highs, Nifty below 26,000; Nifty Oil & Gas down 1%",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "OIL",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Oil & Gas"
+   ],
+   "impact": 5,
+   "confidence": 50,
+   "category": "Market Live",
+   "action": "No specific action required for this live update.",
+   "reason": [
+    "This is a live market status update, not new news.",
+    "The 1% drop in the sector index is routine market noise."
+   ],
+   "risks": [
+    "None specific to this headline."
+   ],
+   "plain": "The stock market is moving slightly lower today, with oil stocks down a bit.",
+   "why": "This is just a snapshot of current prices, not a new event causing the move.",
+   "check": "",
+   "original": "Sensex Today | Stock Market LIVE Updates Tuesday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 rose 0.37 per cent and 0.58 per cent, respectively",
+   "lane": "fast"
+  },
+  {
    "id": "f0897f35cf3606aa",
    "time": "2026-12-15T07:02:23+05:30",
    "headline": "Stock Market Live Updates: Sensex gains over 150 pts, Nifty above 25,950; UltraTech Cement, HCL Tech rise up to 3%",
@@ -2114,78 +2236,6 @@
    "why": "",
    "check": "",
    "original": "Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Aditya Birla Sun Life Mutual Fund - ABSL FTP Sr TQ 1879 days-RP-IDCW as on December 14, 2026 is Rs. 13.4271. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "af229108c229314a",
-   "time": "2026-12-15T07:00:00+05:30",
-   "headline": "Aditya Birla Sun Life Mutual Fund - ABSL FTP Sr TQ 1879 days-RP-G",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "news",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "",
-   "why": "",
-   "check": "",
-   "original": "Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Aditya Birla Sun Life Mutual Fund - ABSL FTP Sr TQ 1879 days-RP-G as on December 14, 2026 is Rs. 13.4274. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "37bd860d482677e2",
-   "time": "2026-12-15T07:00:00+05:30",
-   "headline": "SBI Mutual Fund - SBI NIFTY 1D Rate Liquid ETF - Growth",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "news",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "",
-   "why": "",
-   "check": "",
-   "original": "SBILIQETF : SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Mutual Fund - SBI NIFTY 1D Rate Liquid ETF - Growth as on December 14, 2026 is Rs. 1069.5778. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "ca635102110de006",
-   "time": "2026-12-15T07:00:00+05:30",
-   "headline": "SBI Mutual Fund - SBI BSE PSU Bank ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "news",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "",
-   "why": "",
-   "check": "",
-   "original": "SBIPSUBNK : SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Mutual Fund - SBI BSE PSU Bank ETF as on December 14, 2026 is Rs. 55.8755. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
