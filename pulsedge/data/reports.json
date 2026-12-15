@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-15T11:45+05:30",
+ "updated": "2026-12-15T12:00+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "The market opened with optimism around a new India‑US trade agreement, but some stocks moved sharply. GAIL shares fell 7% after a rating change, while Trident rose 8% on trade‑deal reports. Capri Global Capital launched a ₹4,000 crore QIP that could dilute shares if fully subscribed. LTM Limited announced a partnership with Raymond James that may bring new business, and Bajaj Auto warned of slower domestic demand.",
+  "summary": "PulsEdge flagged a mix of corporate actions and trade news on 15 Dec 2026. Capri Global Capital opened a ₹4,000 crore QIP that could dilute shares if oversubscribed. GAIL shares fell 7 % after JPMorgan lowered its rating, while Trident rose 8 % on reports of a new India‑US trade deal. The day also saw a new antibiotic launch by Wockhardt, a digital platform deal for Kellton Tech, and a slowdown warning from Bajaj Auto.",
   "themes": [
-   "Trade deal impact on markets",
-   "Share dilution from QIP",
-   "Business partnerships and demand outlook"
+   "Corporate actions that could change share value",
+   "Trade deal news affecting market mood",
+   "Sector mix – realty up, PSU banks down"
   ],
   "watch": [
-   "GAIL stock recovery as crude prices change",
-   "Progress of the India‑US trade agreement and tariff implementation",
-   "Subscription levels of Capri Global Capital QIP"
+   "Watch if GAIL recovers when crude prices improve",
+   "Watch how LTM’s partnership with Raymond James is implemented",
+   "Watch for official confirmation of the India‑US trade deal and its impact on trade‑related stocks"
   ],
   "date": "2026-12-15",
-  "basis": "83aee46fa7f8",
-  "updated": "2026-12-15T11:15+05:30",
+  "basis": "a3c0c37dedfc",
+  "updated": "2026-12-15T12:00+05:30",
   "model": "openai/gpt-oss-20b",
-  "items": 56
+  "items": 78
  },
  "stocks": {
   "CGCL": {
@@ -538,20 +538,32 @@
    "model": "openai/gpt-oss-20b"
   },
   "BSE": {
-   "summary": "BSE Ltd. shares recently saw sharp price swings alongside other capital market firms due to rumors about tax changes and broader market dips. Analysts have also highlighted the company as a top stock to watch, while new exchange-traded funds linked to its indexes continue to launch.",
-   "why": "PulsEdge noted that regulatory buzz and shifting trading volumes can directly impact the revenue and short-term share price of financial exchanges like BSE.",
-   "upside": "Talk of tax changes and new fund launches could bring more trading activity and interest to the exchange.",
-   "downside": "Broader market drops or speculation fading about tax changes could lead to extended selling pressure.",
+   "summary": "BSE Ltd. is one of India’s 50 largest listed companies in the financial services sector. Recent news includes a clarification that a false report about its CEO applying for a BSE position was inaccurate, and a broker has listed BSE shares as a top buy for the day.",
+   "why": "Shareholders should note the clarification removes uncertainty about the company’s leadership, and the broker recommendation could influence trading activity.",
+   "upside": "Broker recommendations may attract buying interest in BSE shares.",
+   "downside": "",
    "watch": [
-    "Government clarifications on capital gains tax rumors",
-    "Broader market sentiment and overall trading volumes",
-    "Analyst recommendations and ongoing stock price volatility"
+    "Clarification of the false CEO report",
+    "Broker recommendation of BSE shares as a top buy",
+    "Sector index (Financials) up 0.2% last session and 0.6% over five sessions"
    ],
-   "about": "BSE Ltd. operates a stock exchange where shares and other financial instruments are bought and sold.",
-   "basis": "281ea664f09c",
-   "items": 8,
-   "updated": "2026-12-15T11:30+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "BSE Ltd. is a financial services company listed in the Nifty 50.",
+   "basis": "e3f5627c605f",
+   "items": 9,
+   "updated": "2026-12-15T12:00+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "SOLARINDS": {
+   "summary": "No recent headlines or events flagged for Solar Industries India Ltd. The company remains listed in the Nifty 500. No new developments have been reported.",
+   "why": "Shareholders may want to know if there are any changes that could affect the company.",
+   "upside": "",
+   "downside": "",
+   "watch": [],
+   "about": "Solar Industries India Ltd. is a chemicals company listed on the NSE.",
+   "basis": "ace84106c781",
+   "items": 6,
+   "updated": "2026-12-15T12:00+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "ANGELONE": {
    "summary": "Angel One shares have seen mixed movement recently, dropping up to 6% in one session before rising on rumors of tax changes. The company also announced a change in its board of directors or senior management.",
@@ -568,22 +580,6 @@
    "items": 6,
    "updated": "2026-12-15T10:45+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "SOLARINDS": {
-   "summary": "PulsEdge noted recent news about other companies in the energy and infrastructure sectors, such as Ceigall India, Anondita Medicare, and Acme Solar Holdings. These updates cover new solar capacity, green manufacturing installations, and battery energy storage systems.",
-   "why": "For someone following Solar Industries India Ltd., broader sector activity in solar and green energy projects can influence general market sentiment and demand trends in related fields.",
-   "upside": "Expanding solar and green energy projects could boost demand for related equipment and sector growth.",
-   "downside": "Project delays, implementation costs, or regulatory hurdles could negatively affect sector sentiment and earnings.",
-   "watch": [
-    "Updates on solar capacity expansions",
-    "Progress on green manufacturing initiatives",
-    "Project timelines and potential delays"
-   ],
-   "about": "Solar Industries India Ltd. is a chemicals company included in the Nifty 500 index of India's largest listed companies.",
-   "basis": "6f1554b8ced0",
-   "items": 5,
-   "updated": "2026-12-15T11:01+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "ACMESOLAR": {
    "summary": "Acme Solar Holdings announced the commissioning of a battery-energy-storage system project. The company also flagged a possible delay or start for another project, citing potential regulatory approval issues.",
@@ -952,22 +948,6 @@
    "updated": "2026-12-14T14:46+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "NTPC": {
-   "summary": "NTPC’s subsidiary, NTPC Green Energy, has begun commercial operation of a 6.3 MW wind farm at Vanki, increasing the group’s total installed capacity to 91,674 MW. The company remains a Nifty 50 constituent and its sector index has slipped slightly in recent sessions.",
-   "why": "Shareholders may see a modest boost to the company’s renewable portfolio, which could influence future earnings, though the addition is small relative to overall capacity.",
-   "upside": "The new wind farm adds renewable capacity, potentially supporting future revenue streams.",
-   "downside": "The market may already have priced in the expansion, limiting any immediate benefit.",
-   "watch": [
-    "Commercial operation of the 6.3 MW Vanki wind farm",
-    "Sector index movement in the Energy sector",
-    "Any further capacity additions by NTPC Green Energy"
-   ],
-   "about": "NTPC Ltd. is a major Indian power company.",
-   "basis": "d1688b7d19c1",
-   "items": 2,
-   "updated": "2026-12-14T14:01+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "BIOCON": {
    "summary": "Biocon is eyeing growth in the US after a new biosimilar red‑tape elimination act and plans to launch more products there. Its Biologics arm already reports over $1.1 billion in global sales, with North America contributing about a third of revenue.",
    "why": "US regulatory relief and product launches could boost Biocon’s revenue and margins, which matters to shareholders. The company’s strong overseas sales also add diversification but bring currency risk.",
@@ -1030,6 +1010,22 @@
    "updated": "2026-12-14T12:46+05:30",
    "model": "qwen/qwen3.8-27b"
   },
+  "ALKEM": {
+   "summary": "Alkem Laboratories Limited announced that its wholly-owned subsidiary, Alkem Wellness Limited, has launched a new line of medicines for animals called Alkem Vet. This move expands the company into India's animal healthcare market across livestock, poultry, and companion animals.",
+   "why": "Entering a new market can help the company grow its sales and reduce its reliance on just one area.",
+   "upside": "Expansion into animal healthcare could help the company grow its sales.",
+   "downside": "The veterinary market may offer lower profit margins compared to human pharmaceuticals.",
+   "watch": [
+    "Growth of the Alkem Vet product line",
+    "Performance in livestock, poultry, and companion animal markets",
+    "Impact of lower profit margins on overall earnings"
+   ],
+   "about": "Alkem Laboratories Ltd. is a healthcare company included in the Nifty 500 index of India's largest listed companies.",
+   "basis": "9025c98b732f",
+   "items": 2,
+   "updated": "2026-12-15T12:00+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "VISL": {
    "summary": "Vedanta Iron and Steel Ltd. (VISL) is merging three smaller units into one, and investors will receive new shares in return. This structural change is drawing attention alongside its parent company, Vedanta, following recent share price drops.",
    "why": "This matters to shareholders because combining subsidiaries changes the company's structure and the number of shares they own, which can affect the stock's value.",
@@ -1078,6 +1074,22 @@
    "updated": "2026-12-14T18:01+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "TCS": {
+   "summary": "Tata Consultancy Services Ltd. recently opened its tenth Gemini Experience Center globally and its first in Europe, located in London. This new artificial intelligence innovation centre was launched in collaboration with Google Cloud to help clients accelerate their agentic AI transformation.",
+   "why": "This matters because expanding AI-focused centres helps the company stay competitive for high-value technology deals and capture corporate spending on next-generation software. However, the financial contribution from this expansion may take multiple quarters to materialise and expansion costs could offset immediate…",
+   "upside": "Collaborating with cloud providers and investing in overseas AI hubs helps the company win new digital transformation contracts over time and strengthen client relationships.",
+   "downside": "The incremental near-term financial contribution from the new centre is modest, and revenue translation occurs over a multi-quarter timeframe.",
+   "watch": [
+    "How the new London Gemini Experience Center impacts future client contracts.",
+    "Overall trends in corporate spending on artificial intelligence.",
+    "The performance of the Nifty 50 index and the IT sector."
+   ],
+   "about": "Tata Consultancy Services Ltd. is an information technology services company and one of India's 50 largest listed companies.",
+   "basis": "e0d1b433f3fe",
+   "items": 5,
+   "updated": "2026-12-15T12:00+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "IDBI": {
    "summary": "PulsEdge noted recent announcements regarding other companies on the stock exchange. Meanwhile, the financial sector index saw small gains over the past few sessions.",
    "why": "General sector movements and exchange filings help investors understand the broader market environment affecting financial stocks.",
@@ -1108,6 +1120,21 @@
    "updated": "2026-12-14T15:45+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "CDSL": {
+   "summary": "Central Depository Services (India) Ltd. recently clarified that a recent report about its Managing Director and CEO, Nehal Vora, applying for a position at BSE was false. The company confirmed with Shri Vora that the report was inaccurate.",
+   "why": "False reports about top management changes can cause sudden confusion or shifts in the stock market, so official clarifications help set the record straight for shareholders.",
+   "upside": "Quickly clearing up false rumors helps maintain transparency and trust in the company's leadership.",
+   "downside": "Unfounded rumors about management can still cause unnecessary worry for investors.",
+   "watch": [
+    "Any further official updates from the company",
+    "General movements in the financial services sector"
+   ],
+   "about": "",
+   "basis": "f1e760f4bdef",
+   "items": 2,
+   "updated": "2026-12-15T12:00+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "URBANCO": {
    "summary": "Urban Company was removed from the Abakkus Flexi Cap Fund portfolio in November, and it was mentioned alongside GMR Power and Urban Infra Limited in a recent watch note.",
    "why": "The fund exit could affect share demand and signals investor sentiment, which matters to current shareholders.",
@@ -1123,22 +1150,6 @@
    "items": 2,
    "updated": "2026-12-15T10:45+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "TCS": {
-   "summary": "TCS opened its 10th Gemini Experience Center in London, marking its first such facility in Europe. This new hub, built in partnership with Google Cloud, is designed to help clients adopt advanced AI solutions.",
-   "why": "For shareholders, this move shows TCS is actively positioning itself to win future contracts in the growing AI market. It signals a long-term strategy to stay competitive in global technology services.",
-   "upside": "The new center could help TCS secure high-value digital transformation deals with European clients over time.",
-   "downside": "The immediate financial impact is likely small, and the costs of expanding may offset any short-term gains.",
-   "watch": [
-    "How quickly the London center converts into new client contracts",
-    "The overall performance of the IT sector index",
-    "Future announcements about similar global expansions"
-   ],
-   "about": "TCS is a major information technology company and one of India's 50 largest listed firms.",
-   "basis": "056b7d9b3625",
-   "items": 4,
-   "updated": "2026-12-14T12:46+05:30",
-   "model": "qwen/qwen3.8-27b"
   }
  }
 }
