@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FD story: infographic style samples</title>
+<!-- Style samples: hand-built vector infographics (no emoji, no glows). The pictures carry the data: bag fill = FD's after-tax gain as a share of the grocery rise (4,472 / 9,040 = 49.5%); coin wedge = tax share of interest (31.2%). Slides: 1 light, 3 light, 1 dark. Smallest text 20px. -->
+<style>
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:PlexMono;src:url(fonts/ibm-plex-mono-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Rupee;src:local("Inter Bold"),local("Inter-Bold"),local("Inter");unicode-range:U+20B9}
+@page{size:1080px 1350px;margin:0}
+html,body{margin:0;background:#888}
+*{box-sizing:border-box}
+.s{--bg:#f4efe6;--ink:#16182d;--mute:#585b70;--dim:#7d7f91;--line:rgba(22,24,45,.16);--acc:#5b3fd6;--green:#1c9467;--red:#e0503a;--amber:#e3a12f;--chip:#16182d;--chipt:#f4efe6;
+  width:1080px;height:1350px;padding:64px 80px 54px;background:var(--bg);color:var(--ink);font-family:Rupee,Plex,sans-serif;display:flex;flex-direction:column;position:relative;overflow:hidden;break-after:page;-webkit-font-smoothing:antialiased}
+.s.dark{--bg:#0d0c15;--ink:#f6f3ec;--mute:#bdbacb;--dim:#8f8c9e;--line:rgba(255,255,255,.14);--acc:#a58bff;--green:#2fc98c;--red:#ff6a55;--chip:#f6f3ec;--chipt:#0d0c15}
+.top{display:flex;justify-content:space-between;align-items:center;font:600 22px/1 PlexMono,monospace;letter-spacing:.16em}
+.top .b{display:flex;align-items:center;gap:14px}
+.top .b i{width:12px;height:12px;border-radius:50%;background:var(--acc)}
+.top .b span{color:var(--mute);letter-spacing:.12em}
+.dots{display:flex;gap:10px}
+.dots u{width:34px;height:6px;border-radius:3px;background:var(--line)}
+.dots u.on{background:var(--ink)}
+.h{margin:48px 0 0;font-weight:700;font-size:80px;line-height:1.04;letter-spacing:-.03em}
+.sub{margin:18px 0 0;font-size:34px;line-height:1.32;color:var(--mute);font-weight:500}
+.art{flex:1 1 auto;display:flex;align-items:center;justify-content:center}
+.pill{align-self:flex-start;display:inline-flex;align-items:center;gap:14px;font:600 24px/1 PlexMono,monospace;letter-spacing:.1em;padding:18px 28px;border-radius:999px;background:var(--chip);color:var(--chipt)}
+.src{font-size:20px;line-height:1.42;color:var(--dim);margin:14px 0 18px}
+.foot{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-size:20px;color:var(--dim)}
+.foot b{color:var(--ink);font-weight:600}
+.r{color:var(--red)}.g{color:var(--green)}
+svg text{font-family:Rupee,Plex,sans-serif}
+</style>
+</head>
+<body>
+
+<!-- reusable bag (hook) -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <clipPath id="bagclip"><path d="M150 200 L530 200 L508 690 Q506 712 484 712 L196 712 Q174 712 172 690 Z"/></clipPath>
+    <pattern id="hatch" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="18" height="18" fill="#e9c79c"/><rect width="5" height="18" fill="#dcb07c"/></pattern>
+  </defs>
+</svg>
+
+<!-- 1 · HOOK (light) -->
+<section class="s">
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· MONEY STORIES</span></div><div class="dots"><u class="on"></u><u></u><u></u><u></u><u></u></div></div>
+  <h1 class="h">Your FD is growing.<br><span class="r">So why is it buying less?</span></h1>
+  <div class="art">
+    <svg width="760" height="760" viewBox="0 0 700 760">
+      <!-- shadow -->
+      <ellipse cx="340" cy="728" rx="230" ry="18" fill="rgba(22,24,45,.10)"/>
+      <!-- handles -->
+      <path d="M262 210 C262 92, 418 92, 418 210" fill="none" stroke="#8b5a2b" stroke-width="20" stroke-linecap="round"/>
+      <!-- body -->
+      <path d="M150 200 L530 200 L508 690 Q506 712 484 712 L196 712 Q174 712 172 690 Z" fill="url(#hatch)"/>
+      <!-- FD's share of the rise: 49.5% of the inside height (236 -> 712 = 476px; 49.5% = 236px; level y = 476) -->
+      <g clip-path="url(#bagclip)">
+        <path d="M140 476 C220 462, 280 490, 360 476 S 480 462, 540 476 L540 720 L140 720 Z" fill="#1c9467"/>
+        <path d="M470 200 L530 200 L508 690 Q506 712 484 712 L452 712 Z" fill="rgba(0,0,0,.10)"/>
+      </g>
+      <!-- folded rim -->
+      <path d="M150 200 L530 200 L528 236 L152 236 Z" fill="#c98f55"/>
+      <!-- full-rise line -->
+      <text x="340" y="420" text-anchor="middle" font-size="150" font-weight="700" fill="#e0503a">?</text>
+      <text x="340" y="590" text-anchor="middle" font-size="30" font-weight="700" fill="#fff" letter-spacing="1">WHAT YOUR FD</text>
+      <text x="340" y="628" text-anchor="middle" font-size="30" font-weight="700" fill="#fff" letter-spacing="1">EARNED</text>
+      <!-- price tag on a string -->
+      <path d="M418 150 C470 150, 520 170, 548 214" fill="none" stroke="#16182d" stroke-width="3"/>
+      <g transform="translate(548 214) rotate(14)">
+        <path d="M0 0 L40 -26 H186 Q198 -26 198 -14 V58 Q198 70 186 70 H40 Z" fill="#16182d"/>
+        <circle cx="30" cy="22" r="7" fill="#f4efe6"/>
+        <text x="118" y="14" text-anchor="middle" font-size="22" font-weight="600" fill="#f4efe6" letter-spacing="1">FOOD BILL</text>
+        <text x="118" y="52" text-anchor="middle" font-size="34" font-weight="700" fill="#ff8a76">+₹9,040</text>
+      </g>
+    </svg>
+  </div>
+  <div class="pill">SWIPE FOR THE ₹1 LAKH STORY →</div>
+  <div class="foot" style="margin-top:30px"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 3 · TAX BITE (light) -->
+<section class="s">
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· MONEY STORIES</span></div><div class="dots"><u class="on"></u><u class="on"></u><u class="on"></u><u></u><u></u></div></div>
+  <h2 class="h">Then tax takes<br>a bite.</h2>
+  <p class="sub">Your ₹6,500 of interest, sliced.</p>
+  <div class="art">
+    <!-- coin = ₹6,500 interest. Wedge = 31.2% (112.32°), from 12 o'clock clockwise. r=230, centre (300,300). -->
+    <svg width="880" height="680" viewBox="0 0 880 680">
+      <g transform="translate(40 50)">
+        <ellipse cx="300" cy="566" rx="220" ry="16" fill="rgba(22,24,45,.10)"/>
+        <defs>
+          <clipPath id="keep"><path d="M300 300 L512.8 387.4 A230 230 0 1 1 300 70 Z"/></clipPath>
+          <clipPath id="bite"><path d="M300 300 L300 70 A230 230 0 0 1 512.8 387.4 Z"/></clipPath>
+        </defs>
+        <!-- kept piece -->
+        <g clip-path="url(#keep)">
+          <circle cx="300" cy="300" r="230" fill="#e3a12f"/>
+          <circle cx="300" cy="300" r="192" fill="none" stroke="#f3c766" stroke-width="6"/>
+          <circle cx="300" cy="300" r="230" fill="none" stroke="#c4831a" stroke-width="14"/>
+        </g>
+        <text x="286" y="420" text-anchor="middle" font-size="80" font-weight="700" fill="#16182d">₹4,472</text>
+        <text x="286" y="464" text-anchor="middle" font-size="30" font-weight="600" fill="#16182d">you keep</text>
+        <!-- bitten-off wedge, pulled out -->
+        <g transform="translate(40 -26)">
+          <g clip-path="url(#bite)">
+            <circle cx="300" cy="300" r="230" fill="#e0503a"/>
+            <circle cx="300" cy="300" r="192" fill="none" stroke="#f08a78" stroke-width="6"/>
+            <circle cx="300" cy="300" r="230" fill="none" stroke="#b83a27" stroke-width="14"/>
+          </g>
+        </g>
+        <!-- wedge label -->
+        <line x1="520" y1="150" x2="600" y2="110" stroke="#16182d" stroke-width="3"/>
+        <text x="610" y="96" font-size="30" font-weight="700" fill="#e0503a" letter-spacing="1">TAX</text>
+        <text x="610" y="146" font-size="56" font-weight="700" fill="#e0503a">−₹2,028</text>
+        <text x="610" y="186" font-size="26" font-weight="500" fill="#585b70">31.2% of it</text>
+      </g>
+    </svg>
+  </div>
+  <p class="src">At the 30% tax slab + 4% cess. In a lower slab, the bite is smaller.</p>
+  <div class="foot"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+<!-- 1 · HOOK (dark, for comparison) -->
+<section class="s dark">
+  <div class="top"><div class="b"><i></i>PULSEDGE <span>· MONEY STORIES</span></div><div class="dots"><u class="on"></u><u></u><u></u><u></u><u></u></div></div>
+  <h1 class="h">Your FD is growing.<br><span class="r">So why is it buying less?</span></h1>
+  <div class="art">
+    <svg width="760" height="760" viewBox="0 0 700 760">
+      <ellipse cx="340" cy="728" rx="230" ry="18" fill="rgba(0,0,0,.45)"/>
+      <path d="M262 210 C262 92, 418 92, 418 210" fill="none" stroke="#b07a42" stroke-width="20" stroke-linecap="round"/>
+      <path d="M150 200 L530 200 L508 690 Q506 712 484 712 L196 712 Q174 712 172 690 Z" fill="url(#hatch)"/>
+      <g clip-path="url(#bagclip)">
+        <path d="M140 476 C220 462, 280 490, 360 476 S 480 462, 540 476 L540 720 L140 720 Z" fill="#1c9467"/>
+        <path d="M470 200 L530 200 L508 690 Q506 712 484 712 L452 712 Z" fill="rgba(0,0,0,.10)"/>
+      </g>
+      <path d="M150 200 L530 200 L528 236 L152 236 Z" fill="#c98f55"/>
+      <text x="340" y="420" text-anchor="middle" font-size="150" font-weight="700" fill="#e0503a">?</text>
+      <text x="340" y="590" text-anchor="middle" font-size="30" font-weight="700" fill="#fff" letter-spacing="1">WHAT YOUR FD</text>
+      <text x="340" y="628" text-anchor="middle" font-size="30" font-weight="700" fill="#fff" letter-spacing="1">EARNED</text>
+      <path d="M418 150 C470 150, 520 170, 548 214" fill="none" stroke="#f6f3ec" stroke-width="3"/>
+      <g transform="translate(548 214) rotate(14)">
+        <path d="M0 0 L40 -26 H186 Q198 -26 198 -14 V58 Q198 70 186 70 H40 Z" fill="#f6f3ec"/>
+        <circle cx="30" cy="22" r="7" fill="#0d0c15"/>
+        <text x="118" y="14" text-anchor="middle" font-size="22" font-weight="600" fill="#16182d" letter-spacing="1">FOOD BILL</text>
+        <text x="118" y="52" text-anchor="middle" font-size="34" font-weight="700" fill="#e0503a">+₹9,040</text>
+      </g>
+    </svg>
+  </div>
+  <div class="pill">SWIPE FOR THE ₹1 LAKH STORY →</div>
+  <div class="foot" style="margin-top:30px"><span><b>PulsEdge</b> · Educational, not investment advice</span><span>@pulsedge.in</span></div>
+</section>
+
+</body>
+</html>

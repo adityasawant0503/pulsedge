@@ -23,6 +23,13 @@ Two channels, two voices, one production system. Claude drafts and renders on a 
   - Sources and the disclaimer go in one small line on the last slide plus the caption. The footer stays on every slide.
   - Reels: 20–30 s, the same 5-beat story, big on-screen captions, one number per scene, a voice that sounds human.
   - Reference: `carousel/fd-vs-kitchen-story.html`. The 8-slide `fd-vs-kitchen.html` is the "too much data" example.
+- **Imagery (Aditya, 15 Dec):** no emoji, no neon glows, no AI-generated pictures. Use flat vector infographics where the picture carries the number, e.g. a bag filled to the exact share or a coin with the exact slice cut out. Sample: `carousel/fd-story-infographic-sample.html` (light cream and dark versions; Aditya picks).
+- **Reels safe zones (Aditya's reference video, 15 Dec):** on a 1080×1920 reel, keep all text and key visuals out of these areas:
+  - the top 220px (Reels header)
+  - the bottom 440px (username, caption, audio)
+  - the right 150px (like/comment/share buttons)
+
+  Captions go in the middle of the frame. Sources and the disclaimer go in the post caption or above y=1480, never in the bottom band. (The 14 Dec onion reel broke this: its source line sat under the caption overlay and its stat boxes ran under the buttons.)
 - Look (Aditya, 15 Dec): professional. Flat dark background, one accent colour, green/red/amber only on numbers, report-style tables, bars that start at zero, a source line on every slide. Reference: `carousel/fd-vs-kitchen.html`.
 - Style (Aditya, 5 Dec): tell each post as a story. Open with a mystery or a moment ("Someone spent ₹5,200 crore a day…"), reveal, explain in plain words, end on a cliffhanger. The hook matters most.
 - Mon or Tue: carousel, "PulsEdge Explained". The week's market story, or the week ahead.
