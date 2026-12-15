@@ -113,3 +113,8 @@ the sample data and a sign-up card. The logic is in `assets/member.js`.
 - Weekends and the holidays in `calendar.json` don't count. A trial ends when trading opens on the day
   after its last session. Update `calendar.json` every December from NSE's holiday circular.
 - This is a front-end gate for the beta: the data files themselves are public. Real logins come later.
+
+## cloud.json (optional): My stocks on Telegram
+`{"url":"https://<project>.supabase.co","key":"<anon public key>","bot":"pulsedge_alerts_bot"}`. The anon key is public by design:
+the database only lets the browser call `pe_save`, `pe_status` and `pe_delete` with the client's own random key (see `pulsedge-bot/supabase/schema.sql`).
+Without this file the My stocks Telegram card is not shown. The bot side needs repository secrets `SUPABASE_URL` and `SUPABASE_SERVICE_KEY`.

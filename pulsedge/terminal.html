@@ -293,6 +293,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .msince{margin:12px 0;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--panel2);display:grid;gap:7px}
 .msince>b{font:700 14px/1.3 var(--sans)}
 .msince .sub{font-size:12.5px}
+.mcloud .mbtn{justify-self:start;text-decoration:none;display:inline-block}
+.mcons{display:flex;gap:8px;font-size:12.5px;line-height:1.45;align-items:flex-start;color:var(--ink2,inherit)}
+.mcons input{margin-top:3px}
 .nrow{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:10px;align-items:start;font:400 13.5px/1.45 var(--sans)}
 .nrow .call{justify-self:start;margin-top:1px}
 .mwhen{font:600 12px/1.4 var(--sans);color:var(--mute);min-width:4.5em}
@@ -1114,7 +1117,7 @@ document.getElementById("fb").onclick=function(){if(window.PulseAccess)PulseAcce
 
   // ---------- My stocks: the holdings, and ways to add them (typed, a holding summary or a broker's CSV) ----------
   function symbolOf(tok){var t=String(tok||"").trim().toUpperCase().replace(/\.(NS|BO)$|-(EQ|BE)$/,"");return uni.some(function(u){return u.symbol===t})?t:null}
-  function saveHold(list){hold=list;store("pe_hold",JSON.stringify(list))}
+  function saveHold(list){hold=list;store("pe_hold",JSON.stringify(list));cloudSync()}
   function removeHold(sym){saveHold(hold.filter(function(h){return h.s!==sym}));render();renderPM()}
   function addHolds(r){
     var list=hold.slice(),added=[],had=[],upd=[];
@@ -1165,6 +1168,52 @@ document.getElementById("fb").onclick=function(){if(window.PulseAccess)PulseAcce
       onAdd:function(items){addHolds({items:items,bad:[]})}});
     return picker;
   }
+  // ---------- My stocks on Telegram: the client's list is kept in a private hosted database under a random key made in this browser ----------
+  // data/cloud.json = {"url":"https://xxxx.supabase.co","key":"<public anon key>","bot":"pulsedge_alerts_bot"}. No file, no feature.
+  // The browser can only call three functions (pe_save, pe_status, pe_delete) with its own key; the table itself is closed to it.
+  var cloud=null,cloudTok=store("pe_cloud")||"",cloudSt=null,cloudTimer=null,cloudPoll=0,cloudBusy="";
+  function cloudKey(){var a=new Uint8Array(24);crypto.getRandomValues(a);return Array.prototype.map.call(a,function(b){return("0"+b.toString(16)).slice(-2)}).join("")}
+  function cloudCall(fn,body){return fetch(cloud.url+"/rest/v1/rpc/"+fn,{method:"POST",headers:{apikey:cloud.key,Authorization:"Bearer "+cloud.key,"Content-Type":"application/json"},body:JSON.stringify(body)}).then(function(r){if(!r.ok)throw new Error(fn+" "+r.status);return r.json()})}
+  function cloudSync(){
+    if(!cloud||!cloudTok)return;
+    clearTimeout(cloudSync.t);
+    cloudSync.t=setTimeout(function(){cloudCall("pe_save",{p_token:cloudTok,p_holdings:hold.map(function(h){return{s:h.s,q:h.q||null}})}).catch(function(){})},800);
+  }
+  function cloudCheck(){
+    if(!cloud||!cloudTok)return Promise.resolve();
+    return cloudCall("pe_status",{p_token:cloudTok}).then(function(j){cloudSt=j;if(j&&j.linked)clearInterval(cloudTimer);if(tab==="mine")renderMine()}).catch(function(){})
+  }
+  function cloudWatch(){clearInterval(cloudTimer);cloudPoll=0;cloudTimer=setInterval(function(){if(++cloudPoll>40||cloudSt&&cloudSt.linked){clearInterval(cloudTimer);return}if(tab==="mine"&&!document.hidden)cloudCheck()},8000)}
+  function cloudCard(){
+    var c=el("div","msince mcloud");
+    c.appendChild(el("b",null,"News on your stocks, in your Telegram"));
+    if(!cloudTok){
+      c.appendChild(el("span","sub","Get a short summary on your own stocks after each market close, and a message at once when PulsEdge flags an Act item on one of them. Nothing is sent about stocks you do not hold."));
+      var lab=el("label","mcons"),cb=document.createElement("input");cb.type="checkbox";
+      lab.append(cb,el("span",null,"I agree that PulsEdge stores my stock list and my Telegram chat ID to send me these messages. I can stop and delete it at any time. Educational information only, not investment advice."));
+      var go=el("button","mbtn","Turn on Telegram updates");go.type="button";go.disabled=true;
+      cb.onchange=function(){go.disabled=!cb.checked};
+      go.onclick=function(){
+        if(!cb.checked||!hold.length){if(!hold.length)c.appendChild(el("p","mmsg err","Add at least one stock first."));return}
+        go.disabled=true;cloudTok=cloudKey();
+        cloudCall("pe_save",{p_token:cloudTok,p_holdings:hold.map(function(h){return{s:h.s,q:h.q||null}})}).then(function(){store("pe_cloud",cloudTok);cloudSt={linked:false};cloudWatch();renderMine()}).catch(function(){cloudTok="";go.disabled=false;c.appendChild(el("p","mmsg err","Couldn't save just now. Try again in a minute."))});
+      };
+      c.append(lab,go);
+    }else if(cloudSt&&cloudSt.linked){
+      c.appendChild(el("span","sub","Connected to Telegram. You will get a summary after each close"+(cloudSt.digest===false?" (paused: send /start to the bot to resume)":"")+" and an alert when one of your stocks gets an Act item."));
+    }else{
+      c.appendChild(el("span","sub","Last step: open Telegram and press Start. It connects within a minute or two on market days (07:00 to 21:30 IST)."));
+      var a=el("a","mbtn","Open Telegram to connect");a.href="https://t.me/"+(cloud.bot||"pulsedge_alerts_bot")+"?start="+cloudTok;a.target="_blank";a.rel="noopener";c.appendChild(a);
+    }
+    if(cloudTok){
+      var off=el("button","hx","Stop and delete my data");off.type="button";
+      off.onclick=function(){if(!confirm("This deletes your stock list and Telegram link from PulsEdge. Your stocks stay in this browser."))return;
+        cloudCall("pe_delete",{p_token:cloudTok}).then(function(){store("pe_cloud","");cloudTok="";cloudSt=null;clearInterval(cloudTimer);renderMine()}).catch(function(){c.appendChild(el("p","mmsg err","Couldn't delete just now. Try again, or send /delete to the Telegram bot."))})};
+      c.appendChild(off);
+    }
+    return c;
+  }
+  getJson("data/cloud.json").then(function(j){if(j&&j.url&&j.key){cloud=j;if(cloudTok){cloudCheck().then(function(){if(!cloudSt||!cloudSt.linked)cloudWatch()});cloudSync()}if(tab==="mine")renderMine()}}).catch(function(){});
   function renderMine(){
     var box=document.getElementById("mine");if(!box)return;
     if(tab!=="mine"){box.hidden=true;return}
@@ -1204,6 +1253,7 @@ document.getElementById("fb").onclick=function(){if(window.PulseAccess)PulseAcce
         ul.append(li);
       });
       box.append(ul);
+      if(cloud)box.append(cloudCard());
     }else box.append(el("p","mnote","Add the stocks you hold below. Their news shows here first, with the reason for each call."));
     var modes=el("div","mtabs");
     [["type","Search and add"],["sum","Holding summary or CSV"]].forEach(function(m){var b=el("button",null,m[1]);b.type="button";b.setAttribute("aria-pressed",String(mineMode===m[0]));b.onclick=function(){mineMode=m[0];render()};modes.append(b)});
@@ -1335,7 +1385,7 @@ document.getElementById("fb").onclick=function(){if(window.PulseAccess)PulseAcce
       var top=items.slice().sort(rank)[0],on=mine(st.symbol),add=el("button","btn2"+(on?" on":""),on?"✓ In My stocks":"+ Add to My stocks");
       add.type="button";add.onclick=function(){
         if(mine(st.symbol))hold=hold.filter(function(h){return h.s!==st.symbol});else hold.push({s:st.symbol,q:null});
-        store("pe_hold",JSON.stringify(hold));render();renderPM();
+        saveHold(hold);render();renderPM();
       };
       bh.append(el("h2",null,nm),el("span","sym",st.symbol));if(st.sector)bh.appendChild(el("span","sub",st.sector));bh.append(add,x);
       if(!items.length)say.textContent="PulsEdge has read nothing about "+nm+" in the last few days. If you hold it, that usually means there is nothing to react to right now.";
@@ -1581,7 +1631,7 @@ document.getElementById("fb").onclick=function(){if(window.PulseAccess)PulseAcce
     if(top){chSay([head,"PulsEdge flagged "+plural(items.length,"item")+" about "+nm+" recently. The most important: "+(top.plain||cleanHead(top.headline)),
       (top.why||top.reason[0])?chPart("Why it matters",top.why||top.reason[0]):null,stockChips(st)]);return}
     chSay([head,"PulsEdge hasn't flagged any news about "+nm+" in the last few days. That usually means there's nothing to react to right now.",
-      chChips([[mine(st.symbol)?"It's in My stocks":"Add to My stocks",function(){if(!mine(st.symbol)){hold.push({s:st.symbol,q:null});store("pe_hold",JSON.stringify(hold));render();renderPM()}chSay([nm+" is in My stocks. Its news will show in the My stocks tab."])}]])]);
+      chChips([[mine(st.symbol)?"It's in My stocks":"Add to My stocks",function(){if(!mine(st.symbol)){hold.push({s:st.symbol,q:null});saveHold(hold);render();renderPM()}chSay([nm+" is in My stocks. Its news will show in the My stocks tab."])}]])]);
   }
   function todayAnswer(){
     var ld=latestDay(),all=sigs.filter(function(i){return i.t&&dayOf(i.t)===ld}),top=all.filter(function(x){return x.call!=="ignore"}).sort(rank),td=reports&&reports.today;
