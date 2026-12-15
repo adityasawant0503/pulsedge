@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-15T15:00+05:30",
+ "updated": "2026-12-15T15:16+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -57,24 +57,40 @@
   ]
  },
  "today": {
-  "summary": "On Tuesday, the market was shaped by a mix of corporate news and policy developments. IL&FS Transportation Networks missed a payment, raising concerns about its financial health, while L&T Technology Services secured a $50 million cybersecurity contract that could boost earnings. Capri Global Capital launched a ₹4,000 crore QIP, and Vodafone Idea announced a large fundraising plan to support a three‑year network upgrade. The India‑US trade deal, which introduced a 17% tariff on Indian exports, sparked a rally in Trident and added a new layer of uncertainty for exporters.",
+  "summary": "Union Bank received a large tax deduction that improves its finances. IL&FS Transportation missed a payment, raising concerns about its solvency. Several companies secured new contracts or launches, such as Centum Electronics supplying radars, L&T Tech Services winning a cybersecurity deal, and Wockhardt introducing a new antibiotic. Sector indices saw realty, healthcare and pharma rise, while PSU banks and IT fell.",
   "themes": [
-   "Financial distress and defaults",
-   "New contracts and growth opportunities",
-   "Trade policy impact"
+   "Local defense sourcing boosts companies",
+   "Financial health shifts: tax wins and defaults",
+   "New contracts and product launches drive growth"
   ],
   "watch": [
-   "IL&FS default risk and potential legal action",
-   "Confirmation of the India‑US trade deal and its impact on exporters",
-   "GAIL’s share recovery if crude prices improve"
+   "Outcome of Union Bank’s tax appeal",
+   "Status of IL&FS Transportation’s default and potential bankruptcy",
+   "Vodafone Idea’s fundraising progress and execution"
   ],
   "date": "2026-12-15",
-  "basis": "3b8672452536",
-  "updated": "2026-12-15T14:16+05:30",
+  "basis": "c622f67b6a17",
+  "updated": "2026-12-15T15:16+05:30",
   "model": "openai/gpt-oss-20b",
-  "items": 130
+  "items": 147
  },
  "stocks": {
+  "BANKINDIA": {
+   "summary": "No recent company‑specific news for Bank of India has been flagged by PulsEdge.",
+   "why": "Shareholders have no new information that would change their view of the company’s performance.",
+   "upside": "",
+   "downside": "",
+   "watch": [
+    "Look for any new announcements from Bank of India",
+    "Monitor the Financials sector index trend",
+    "Watch for RBI regulatory updates that could affect banks"
+   ],
+   "about": "Bank of India is a financial services company.",
+   "basis": "590b8e2724e8",
+   "items": 2,
+   "updated": "2026-12-15T15:16+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "LTTS": {
    "summary": "L&T Technology Services Ltd. has secured a $50 million cybersecurity engagement from a global industrial client. It also reported bagging new orders/contracts. These developments suggest increased work for the company.",
    "why": "These contracts can boost the company's earnings and strengthen its position in cybersecurity, which matters to shareholders.",
@@ -154,22 +170,6 @@
    "items": 3,
    "updated": "2026-12-15T11:01+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "MARUTI": {
-   "summary": "Maruti Suzuki shares fell over 3% recently. A fire at a key supplier's plant raised concerns about vehicle production.",
-   "why": "Production problems can lead to fewer sales, which matters for people who own the company's shares.",
-   "upside": "The fire may be contained quickly, which would limit the impact on production.",
-   "downside": "A major production disruption could reduce sales and hurt the company.",
-   "watch": [
-    "Updates on the supplier's plant fire",
-    "Vehicle production numbers",
-    "Overall auto sector movement"
-   ],
-   "about": "Maruti Suzuki India Ltd. is an automotive company in India.",
-   "basis": "ca56416bd4c0",
-   "items": 1,
-   "updated": "2026-12-15T14:16+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "POONAWALLA": {
    "summary": "Poonawalla Fincorp shares rose about 3% to a 52‑week high even though the broader market was weak. A large block trade on Dec 14 saw co‑founder Mayank Poddar sell roughly ₹252 crore of shares while several institutions bought around ₹223 crore at the same price.",
@@ -347,22 +347,6 @@
    "updated": "2026-12-15T14:16+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "PNB": {
-   "summary": "Punjab National Bank shares recently fell as part of a broader drop in state-run bank stocks. This decline followed a Supreme Court ruling related to employee pension benefits.",
-   "why": "This matters because higher pension obligations could increase costs and potentially lower quarterly profits for the bank.",
-   "upside": "A legal challenge could potentially reverse the impact of the ruling.",
-   "downside": "Final liability calculations could lead to a one-off hit to the bank's earnings.",
-   "watch": [
-    "Final calculations of pension liabilities",
-    "Updates on potential legal challenges to the ruling",
-    "Overall movement of state-run bank stocks"
-   ],
-   "about": "Punjab National Bank is a financial services company and one of India's largest listed corporations.",
-   "basis": "a8d41e4d5e10",
-   "items": 3,
-   "updated": "2026-12-15T13:30+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "WOCKPHARMA": {
    "summary": "Wockhardt launched Zaynich, the first new class of antibiotic in India in four decades, with a Phase 2 study showing a 95.6% cure rate for multidrug‑resistant infections and approval for complicated urinary‑tract infections. The healthcare sector index rose 1.4% in the last session.",
    "why": "The new drug could add to the company’s revenue stream, but its impact depends on how quickly the market adopts it and how it is priced.",
@@ -426,6 +410,22 @@
    "items": 3,
    "updated": "2026-12-14T21:30+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "PNB": {
+   "summary": "PNB shares fell 4% after a court ruling that may increase pension liabilities. The bank was also named in a short‑term stock pick list.",
+   "why": "The ruling could affect PNB's quarterly profits and overall earnings.",
+   "upside": "",
+   "downside": "The court ruling could lead to higher pension liabilities, potentially hurting earnings.",
+   "watch": [
+    "Final pension liability figures",
+    "PNB's share price trend",
+    "Nifty PSU Bank index performance"
+   ],
+   "about": "Punjab National Bank is a public sector bank in India.",
+   "basis": "92e0de873d3b",
+   "items": 2,
+   "updated": "2026-12-15T15:16+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "LT": {
    "summary": "Larsen & Toubro has announced a partnership with NVIDIA to build AI data centres and has also disclosed a new credit rating update.",
@@ -507,21 +507,6 @@
    "updated": "2026-12-14T17:31+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "PATANJALI": {
-   "summary": "Patanjali Foods announced a board meeting for December 16 to consider a share buyback. This news helped the stock rally by 6% to 8%.",
-   "why": "A share buyback means a company buys back its own shares from the market, which can change the stock value. However, the plan is not approved yet, so the final effect remains uncertain.",
-   "upside": "The upcoming board meeting could lead to the approval of the share buyback plan.",
-   "downside": "The buyback plan might be delayed or not approved by the board.",
-   "watch": [
-    "The board meeting on December 16",
-    "Decisions made regarding the share buyback"
-   ],
-   "about": "Patanjali Foods Ltd. is a fast-moving consumer goods company.",
-   "basis": "c0cd22a3e995",
-   "items": 3,
-   "updated": "2026-12-15T14:16+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "CMPDI": {
    "summary": "CMPDI shares rose by 8% on December 15, 2026. This happened while the broader market fell, with the Sensex dropping 100 points.",
    "why": "The stock moved in the opposite direction of the general market, which suggests specific news about the company may be driving the price.",
@@ -537,22 +522,6 @@
    "items": 1,
    "updated": "2026-12-15T12:16+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "BANKINDIA": {
-   "summary": "No recent company‑specific news for Bank of India.",
-   "why": "Without new information, shareholders have no immediate change to consider.",
-   "upside": "",
-   "downside": "",
-   "watch": [
-    "Sector index (Financials) up 0.2% last session, 0.6% over five sessions",
-    "Any future announcements from Bank of India",
-    "Overall market movement in the Nifty 500"
-   ],
-   "about": "",
-   "basis": "ccfc6bb7d9b2",
-   "items": 1,
-   "updated": "2026-12-15T08:15+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "OIL": {
    "summary": "Oil India Ltd. shares are facing pressure as global oil prices drop to a four-month low due to an oversupply of oil. At the same time, the broader oil and gas sector has seen recent declines in the stock market.",
@@ -633,22 +602,6 @@
    "updated": "2026-12-15T13:15+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "ANGELONE": {
-   "summary": "Angel One saw its stock rally alongside other capital market companies recently. The stock movement was partly driven by rumors about the removal of LTCG (long-term capital gains) tax. The company also announced changes to its leadership team.",
-   "why": "Tax rumors and leadership changes can directly affect trading activity and the company's future business direction. These events help investors understand what is driving recent shifts in the stock.",
-   "upside": "Speculation around tax changes and strong December quarter chart rallies could continue to support positive momentum.",
-   "downside": "The positive momentum might fade if the government denies any upcoming tax changes, or if leadership shifts cause short-term uncertainty.",
-   "watch": [
-    "Official government announcements regarding LTCG taxes",
-    "Further updates on management and board changes",
-    "Overall trends in trading volumes and market participation"
-   ],
-   "about": "Angel One is a financial services company that operates as a stock broker.",
-   "basis": "32651a0fb116",
-   "items": 4,
-   "updated": "2026-12-15T14:01+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "HDFCBANK": {
    "summary": "HDFC Bank recently announced a change in its management team. At the same time, experts from brokerages like Bajaj Broking and Motilal Oswal have highlighted the stock as an attractive pick.",
    "why": "New leaders can change how a company is run, which might affect its future performance. Knowing that experts view the bank as attractive helps you understand current market attention.",
@@ -663,6 +616,22 @@
    "basis": "49fa89ae66dc",
    "items": 3,
    "updated": "2026-12-15T13:30+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "ANGELONE": {
+   "summary": "Angel One's stock recently rallied amid rumors of capital gains tax removal. The financial services firm also announced changes to its senior management team.",
+   "why": "Tax rumors and leadership changes can shift investor interest and influence the company's future business strategy.",
+   "upside": "Share prices could benefit further if rumors about the tax changes turn out to be true.",
+   "downside": "Speculation might fade if the government denies any upcoming tax changes, or leadership shifts could cause short-term volatility.",
+   "watch": [
+    "Government clarifications on capital gains taxes",
+    "Further updates regarding management changes",
+    "Company performance and trading volumes"
+   ],
+   "about": "Angel One is a brokerage firm that provides financial services in India.",
+   "basis": "05f4cc00bd70",
+   "items": 3,
+   "updated": "2026-12-15T15:16+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "ACMESOLAR": {
@@ -744,22 +713,6 @@
    "items": 3,
    "updated": "2026-12-14T13:46+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "SWIGGY": {
-   "summary": "Swiggy's share price recently jumped 22% over five sessions, followed by a 4% dip after three days of gains. These rapid price movements have drawn considerable analyst commentary and market interest.",
-   "why": "Such sharp price swings matter to shareholders because rapid gains often bring a higher risk of a pullback as investors lock in profits.",
-   "upside": "Further positive sentiment could allow the recent stock rally to continue.",
-   "downside": "Profit booking and weaker sentiment could lead to further short-term downside for the share price.",
-   "watch": [
-    "Signs of profit booking after the recent run-up",
-    "Changes in overall market sentiment",
-    "Analyst commentary and stock price volatility"
-   ],
-   "about": "Swiggy Ltd. is a consumer services company included in the Nifty 500 index of India's largest listed firms.",
-   "basis": "ef6c3eb47d00",
-   "items": 2,
-   "updated": "2026-12-15T13:46+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "SJVN": {
    "summary": "SJVN Ltd. shares jumped 12 percent in a single day on heavy trading volumes. This marked the company's biggest single-day rally in months.",
@@ -935,6 +888,21 @@
    "items": 3,
    "updated": "2026-12-15T12:30+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "INFY": {
+   "summary": "PulsEdge noted that Infosys was named a leader in infrastructure outsourcing by an independent research firm. At the same time, experts have named the company as a short-term stock pick.",
+   "why": "This matters because industry recognition and expert attention can influence how market participants view the company.",
+   "upside": "Being recognized as a leader could help the company improve its market perception and win new clients.",
+   "downside": "This recognition might not translate into immediate revenue for the business.",
+   "watch": [
+    "Whether the new recognition helps secure new clients",
+    "Movement in the broader Information Technology sector index"
+   ],
+   "about": "Infosys Ltd. is an information technology company and one of India's 50 largest listed companies.",
+   "basis": "f4b54d8e0e6e",
+   "items": 2,
+   "updated": "2026-12-15T15:16+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "TATASTEEL": {
    "summary": "Tata Steel has received court approval to merge with another company. The exact details of how shares will be swapped are not yet known.",
@@ -1282,6 +1250,21 @@
    "items": 2,
    "updated": "2026-12-15T14:45+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "PATANJALI": {
+   "summary": "Patanjali Foods announced a board meeting for December 16 to consider a share buyback. This news helped the stock rally by 6% to 8%.",
+   "why": "A share buyback means a company buys back its own shares from the market, which can change the stock value. However, the plan is not approved yet, so the final effect remains uncertain.",
+   "upside": "The upcoming board meeting could lead to the approval of the share buyback plan.",
+   "downside": "The buyback plan might be delayed or not approved by the board.",
+   "watch": [
+    "The board meeting on December 16",
+    "Decisions made regarding the share buyback"
+   ],
+   "about": "Patanjali Foods Ltd. is a fast-moving consumer goods company.",
+   "basis": "c0cd22a3e995",
+   "items": 3,
+   "updated": "2026-12-15T14:16+05:30",
+   "model": "gemini-flash-lite-latest"
   }
  }
 }

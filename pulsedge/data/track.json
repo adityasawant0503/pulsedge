@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T15:00:27+05:30",
+ "updated": "2026-12-15T15:19:41+05:30",
  "summary": {
-  "calls": 4445,
-  "scored_calls": 2556,
+  "calls": 4451,
+  "scored_calls": 2562,
   "d1": {
    "scored": 2350,
    "hits": 1114,
@@ -25,7 +25,141 @@
  },
  "method": "Entry is the first NSE close after the news reached readers (15 minutes after it came out); 1D and 5D are the closes 1 and 5 sessions later. Only AI calls with an up/down direction count towards the hit rate.",
  "source": "NSE end-of-day bhavcopy",
+ "cohorts": [
+  {
+   "id": "redbox-act",
+   "name": "RedBox Act verdicts",
+   "rule": "An Act (buy or sell) verdict on a stock whose news came from RedBox Global India.",
+   "registered": "2026-12-15T14:00:00+05:30",
+   "calls": 3,
+   "d1": {
+    "scored": 0,
+    "hits": 0,
+    "hit_rate": null,
+    "avg_return": null
+   },
+   "d5": {
+    "scored": 0,
+    "hits": 0,
+    "hit_rate": null,
+    "avg_return": null
+   },
+   "min_scored": 50,
+   "shown": false
+  },
+  {
+   "id": "sell-act",
+   "name": "Sell-side Act verdicts",
+   "rule": "An Act verdict that says the stock will fall (a sell), from any source.",
+   "registered": "2026-12-15T14:00:00+05:30",
+   "calls": 0,
+   "d1": {
+    "scored": 0,
+    "hits": 0,
+    "hit_rate": null,
+    "avg_return": null
+   },
+   "d5": {
+    "scored": 0,
+    "hits": 0,
+    "hit_rate": null,
+    "avg_return": null
+   },
+   "min_scored": 50,
+   "shown": false
+  }
+ ],
  "calls": [
+  {
+   "id": "11ff264031deab3c",
+   "symbol": "TATACAP",
+   "time": "2026-12-15T15:10:25+05:30",
+   "call": "watch",
+   "dir": "up",
+   "scored": true,
+   "source": "NSE Announcements",
+   "headline": "Tata Capital Limited: Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/TCL_15122026150915_TCL_NSE_CP_Redemption_Letter_INE976I14RY3_15_12_2026.pdf",
+   "alert_px": 338.0,
+   "alert_move": 0.09,
+   "alert_at": "2026-12-15T15:16:49+05:30",
+   "alert_delay": 900
+  },
+  {
+   "id": "5d2690fd4d452c17",
+   "symbol": "IIFL",
+   "time": "2026-12-15T15:05:38+05:30",
+   "call": "watch",
+   "dir": "up",
+   "scored": true,
+   "source": "NSE Announcements",
+   "headline": "IIFL Samasta Finance Limited: Asset/Liability management Statement |SUBJECT: Asset/Liability management Statement",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/IIFLSamasta_15122026150507_SE_Intimation_ALM_Nov_2026.pdf",
+   "alert_px": 524.15,
+   "alert_move": -1.54,
+   "alert_at": "2026-12-15T15:16:49+05:30",
+   "alert_delay": 900
+  },
+  {
+   "id": "538c4ff922d2a396",
+   "symbol": "UNIONBANK",
+   "time": "2026-12-15T15:01:17+05:30",
+   "call": "buy",
+   "dir": "up",
+   "scored": true,
+   "source": "RedBox Global India",
+   "headline": "RELIEF FOR UNION BANK OF INDIA AS ITAT UPHOLDS ₹30,990 CR TAX DEDUCTION ON BAD DEBTS WRITTEN OFF UNDER SECTION 36(1)(VII).",
+   "url": "https://t.me/Indiaredboxglobal/11470",
+   "alert_px": 202.72,
+   "alert_move": 0.08,
+   "alert_at": "2026-12-15T15:02:03+05:30",
+   "alert_delay": 900
+  },
+  {
+   "id": "538c4ff922d2a396",
+   "symbol": "BANKINDIA",
+   "time": "2026-12-15T15:01:17+05:30",
+   "call": "buy",
+   "dir": "up",
+   "scored": true,
+   "source": "RedBox Global India",
+   "headline": "RELIEF FOR UNION BANK OF INDIA AS ITAT UPHOLDS ₹30,990 CR TAX DEDUCTION ON BAD DEBTS WRITTEN OFF UNDER SECTION 36(1)(VII).",
+   "url": "https://t.me/Indiaredboxglobal/11470",
+   "alert_px": 174.5,
+   "alert_move": 0.8,
+   "alert_at": "2026-12-15T15:02:03+05:30",
+   "alert_delay": 900
+  },
+  {
+   "id": "3de4877536ffdbff",
+   "symbol": "INFY",
+   "time": "2026-12-15T15:00:28+05:30",
+   "call": "watch",
+   "dir": "up",
+   "scored": true,
+   "source": "NSE Announcements",
+   "headline": "Infosys Limited: Infosys Limited has informed the Exchange regarding 'Infosys Recognized as a Leader in Infrastructure Outsourcing Services by Independent Resea",
+   "url": "https://nsearchives.nseindia.in/corporate/Infosys_15122026150007_PR_15122026.pdf",
+   "alert_px": 1169.9,
+   "alert_move": -1.62,
+   "alert_at": "2026-12-15T15:16:49+05:30",
+   "alert_delay": 900
+  },
+  {
+   "id": "e31b6bd9c63f66b6",
+   "symbol": "GODREJIND",
+   "time": "2026-12-15T14:58:35+05:30",
+   "call": "watch",
+   "dir": "up",
+   "scored": true,
+   "source": "NSE Announcements",
+   "headline": "Godrej Industries Limited: Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/Anupama_15122026145800_66CPRedemption_15122026_sd.pdf",
+   "alert_px": 1086.0,
+   "alert_move": 3.29,
+   "alert_at": "2026-12-15T15:16:49+05:30",
+   "alert_delay": 900
+  },
   {
    "id": "a56168b6fc198490",
    "symbol": "GODREJIND",
