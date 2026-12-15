@@ -14,6 +14,8 @@ Two channels, two voices, one production system. Claude drafts and renders on a 
 
 ## Weekly rhythm
 
+**How we work (Aditya, 15 Dec):** ask before making. Each run pitches 2–3 ideas (hook, format, verified numbers, post day) and builds only what Aditya picks: script plus 2–3 key frames for sign-off first, then the final render. Every piece must be informative and creative, not a generic explainer.
+
 **Instagram: 2–3 feed posts a week**
 - Style (Aditya, 5 Dec): tell each post as a story. Open with a mystery or a moment ("Someone spent ₹5,200 crore a day…"), reveal, explain in plain words, end on a cliffhanger. The hook matters most.
 - Mon or Tue: carousel, "PulsEdge Explained". The week's market story, or the week ahead.
