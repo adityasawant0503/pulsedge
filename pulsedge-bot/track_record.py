@@ -277,6 +277,35 @@ def summarise(calls):
     }
 
 
+# ---------------------------------------------------------------- pre-registered cohorts
+# Two groups of Act verdicts that looked stronger in the first weeks of data. They are only a claim once they hold up on
+# calls nobody has seen yet, so the rules are written down here, once, with the time they were registered; only verdicts
+# made after that time count, and the page shows a rate only after MIN_SCORED scored next-day results. Do not edit a rule
+# after registering it: add a new cohort with a new start time instead.
+COHORTS_REGISTERED = "2026-12-15T14:00:00+05:30"
+MIN_SCORED = 50
+COHORTS = [
+    {"id": "redbox-act", "name": "RedBox Act verdicts",
+     "rule": "An Act (buy or sell) verdict on a stock whose news came from RedBox Global India.",
+     "match": lambda c: c["call"] in ("buy", "sell") and "redbox" in str(c.get("source", "")).lower()},
+    {"id": "sell-act", "name": "Sell-side Act verdicts",
+     "rule": "An Act verdict that says the stock will fall (a sell), from any source.",
+     "match": lambda c: c["call"] == "sell"},
+]
+
+
+def cohort_book(calls):
+    out = []
+    for co in COHORTS:
+        rows = [c for c in calls if c["time"] >= COHORTS_REGISTERED and co["match"](c)]
+        s = summarise(rows)
+        n1 = s["d1"]["scored"]
+        out.append({"id": co["id"], "name": co["name"], "rule": co["rule"], "registered": COHORTS_REGISTERED,
+                    "calls": len(rows), "d1": s["d1"], "d5": s["d5"], "min_scored": MIN_SCORED,
+                    "shown": n1 >= MIN_SCORED})
+    return out
+
+
 # ---------------------------------------------------------------- paper trading
 # Rules written down before any of these trades happened (20 Nov 2026), from a test on 9-19 Nov that found nothing
 # proven. Only trades entered from PAPER_START count. Same honest entry as the track record, 0.3% round-trip costs.
@@ -371,6 +400,7 @@ def main():
                   "5D are the closes 1 and 5 sessions later. Only AI calls with an up/down direction count towards the "
                   "hit rate.",
         "source": "NSE end-of-day bhavcopy",
+        "cohorts": cohort_book(track["calls"]),
         "calls": track["calls"],
     }
     paper = paper_book(track["calls"], closes)
