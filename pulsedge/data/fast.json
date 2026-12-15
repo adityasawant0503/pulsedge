@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-15T19:16:26+05:30",
+ "updated": "2026-12-15T19:16:57+05:30",
  "items": [
   {
    "id": "5c5e8307454252d5",
@@ -167,6 +167,35 @@
    "check": "Open the source and read what the company actually said.",
    "original": "Saatvik Green Energy Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
    "latency": 48.5,
+   "lane": "fast"
+  },
+  {
+   "id": "f79e58c4c3e38e83",
+   "time": "2026-12-15T19:03:05+05:30",
+   "headline": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+   "section": "global",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Pharma"
+   ],
+   "impact": 0,
+   "confidence": 90,
+   "category": "Earnings",
+   "action": "",
+   "reason": [
+    "Global company news with no direct Indian listed stock impact."
+   ],
+   "risks": [],
+   "plain": "Pfizer warned investors about lower future revenues due to expiring drug patents.",
+   "why": "This is global pharmaceutical news and does not directly affect Indian stock prices.",
+   "check": "",
+   "original": "The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.",
+   "latency": 832.1,
    "lane": "fast"
   },
   {
@@ -2253,42 +2282,6 @@
    "check": "",
    "original": "NOVUS LOYALTY: CO SECURES 24-MONTH UAE MERCHANT OFFERS PARTNERSHIP WITH CRAYON DATA FOR ABU DHABI ISLAMIC BANK, TARGETS AED 173,000 REVENUE IN 2027",
    "latency": 66.2,
-   "lane": "fast"
-  },
-  {
-   "id": "95ca23ceeec6d452",
-   "time": "2026-12-15T17:50:58+05:30",
-   "headline": "CRAFTSMAN AUTOMATION: CO TERMINATES SHARE SUBSCRIPTION & SHAREHOLDERS AGREEMENT AND PPA BY MUTUAL CONSENT; PROPOSED EQUITY INVESTMENT IN EG SOLAR ENERGIX CALLED OFF",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/11499",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "CRAFTSMAN",
-     "direction": "up"
-    },
-    {
-     "symbol": "SOLARINDS",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "CRAFTSMAN AUTOMATION: CO TERMINATES SHARE SUBSCRIPTION & SHAREHOLDERS AGREEMENT AND PPA BY MUTUAL CONSENT; PROPOSED EQUITY INVESTMENT IN EG SOLAR ENERGIX CALLED OFF",
-   "latency": 43.2,
    "lane": "fast"
   }
  ]
