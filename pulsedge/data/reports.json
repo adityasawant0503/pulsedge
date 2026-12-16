@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-16T06:30+05:30",
+ "updated": "2026-12-16T08:15+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "HFCL announced a split into two listed companies, which will change how its shares are valued. Crude oil prices fell to a four‑month low, affecting companies in the oil sector. The pharma and healthcare indices gained, while the oil & gas sector fell. Foreign funds held a steady 26% long position in index futures.",
+  "summary": "PulsEdge flagged a split of HFCL into two listed companies, which may change how investors value the business. Oil prices fell to a four‑month low, putting pressure on oil‑related stocks. The Pharma and Healthcare sectors gained, while Oil & Gas and Media fell. Foreign funds kept a steady 26% long position in index futures.",
   "themes": [
-   "Corporate restructuring – HFCL demerger",
-   "Oil price decline impacting energy sector",
-   "Sectoral gains in pharma and healthcare"
+   "Company restructuring: HFCL demerger",
+   "Oil price impact on energy stocks",
+   "Sector performance: Pharma up, Oil & Gas down"
   ],
   "watch": [
    "HFCL share conversion and valuation changes",
-   "Oil price movements and potential rebound",
-   "Energy sector performance in the next session"
+   "Oil price movements and their effect on Oil India",
+   "Sector index trends, especially Oil & Gas and Pharma"
   ],
   "date": "2026-12-16",
-  "basis": "77d69f407447",
-  "updated": "2026-12-16T06:30+05:30",
+  "basis": "e8d705a380ee",
+  "updated": "2026-12-16T08:15+05:30",
   "model": "openai/gpt-oss-20b",
-  "items": 5
+  "items": 13
  },
  "stocks": {
   "BANKINDIA": {
@@ -140,36 +140,36 @@
    "model": "openai/gpt-oss-120b"
   },
   "CGCL": {
-   "summary": "Capri Global Capital has opened a Qualified Institutional Placement, a way for companies to raise money by issuing new shares to large investors, targeting ₹4,000 crore at a floor price of ₹225.59 per share. This move increases the total number of shares, which can help the company grow but also changes ownership structures.",
-   "why": "PulsEdge flagged that issuing new shares can dilute existing holdings, meaning current owners end up with a smaller relative share of the company, though strong demand could limit this impact.",
-   "upside": "If the share sale is oversubscribed with high demand, the dilution of existing shares could be limited.",
-   "downside": "Poor demand in the share sale could lead to negative market sentiment.",
+   "summary": "Capri Global Capital Ltd. has opened a Qualified Institutional Placement (QIP) to raise ₹4,000 crore at a floor price of ₹225.59 per share. The move may dilute existing shareholders. The company is seeking capital to support its growth.",
+   "why": "Existing shareholders may see their ownership percentage reduced and share value affected by the new issuance.",
+   "upside": "If the QIP is oversubscribed, dilution could be limited.",
+   "downside": "Poor demand in the QIP could lead to negative sentiment and potential dilution.",
    "watch": [
-    "The final subscription numbers and success of the share sale",
-    "Any updates on potential discounts offered to institutional investors",
-    "General movement in the financial services sector"
+    "QIP floor price and discount to institutional investors",
+    "Demand for the QIP shares",
+    "Impact on share dilution"
    ],
-   "about": "",
-   "basis": "d5052b164dd1",
-   "items": 6,
-   "updated": "2026-12-15T20:00+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "Capri Global Capital Ltd. is a financial services company listed on the NSE.",
+   "basis": "25704aa84dda",
+   "items": 4,
+   "updated": "2026-12-16T08:15+05:30",
+   "model": "openai/gpt-oss-20b"
   },
-  "GABRIEL": {
-   "summary": "A fire at Gabriel India's Sanand plant in Gujarat has temporarily suspended operations at its powder coating unit. Management states that no major financial impact is expected, but production is currently halted.",
-   "why": "This matters to shareholders because a factory stoppage can slow down the company's ability to deliver parts to customers, which might affect short-term earnings.",
-   "upside": "The company expects the incident to have no material financial impact, suggesting the disruption may be brief and limited to one unit.",
-   "downside": "If the suspension lasts longer than expected, it could delay supply timelines and hurt the company's output.",
+  "MARUTI": {
+   "summary": "Maruti Suzuki has announced a price increase of up to ₹30,000 for some car models starting January 2027 due to rising input costs. The company has informed the stock exchange of this advance intimation. The move is being monitored by investors as it could affect earnings and demand.",
+   "why": "Shareholders should note that higher prices could improve the company’s earnings, but they could also dampen sales.",
+   "upside": "Higher selling prices could lift earnings.",
+   "downside": "Higher prices may reduce demand.",
    "watch": [
-    "Updates on when the Sanand plant resumes full operations",
-    "Any official statements regarding the final financial cost of the fire",
-    "Impact on delivery schedules for automotive customers"
+    "Price increase effective Jan 2027",
+    "Market reaction to the price hike",
+    "Demand trends for affected models"
    ],
-   "about": "Gabriel India is an automobile and auto components company listed in the Nifty 500 index.",
-   "basis": "83ab4ca0af7c",
-   "items": 2,
-   "updated": "2026-12-14T19:00+05:30",
-   "model": "qwen/qwen3.8-27b"
+   "about": "Maruti Suzuki India Ltd. is a major automobile manufacturer in India.",
+   "basis": "1b9bada1c624",
+   "items": 3,
+   "updated": "2026-12-16T08:15+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "LTM": {
    "summary": "LTM Limited announced a strategic partnership with Raymond James to help accelerate its technology transformation. The collaboration focuses on areas like AI adoption, application development, cloud services, and quality assurance.",
@@ -186,22 +186,6 @@
    "items": 3,
    "updated": "2026-12-15T11:01+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "MARUTI": {
-   "summary": "Maruti Suzuki announced it will raise prices of some car models by up to ₹30,000 starting January 2027 due to higher input costs.",
-   "why": "Shareholders should note that higher prices could increase earnings but might also lower sales.",
-   "upside": "Higher prices could lift earnings.",
-   "downside": "Higher prices may reduce demand.",
-   "watch": [
-    "Price hike effective Jan 2027",
-    "Impact on sales demand",
-    "Sector index +0.8% last session, +1.8% over five sessions"
-   ],
-   "about": "It manufactures cars and auto components.",
-   "basis": "9002c326b798",
-   "items": 2,
-   "updated": "2026-12-15T18:31+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "BHEL": {
    "summary": "Bharat Heavy Electricals Ltd. awarded a major order worth over one hundred crore rupees to a technology services firm. This deal involves supplying, installing, and supporting IT equipment across India over a five-year period.",
@@ -380,20 +364,20 @@
    "model": "openai/gpt-oss-120b"
   },
   "NYKAA": {
-   "summary": "FSN E‑Commerce Ventures (Nykaa) announced several acquisitions, including a 55% stake in DPKA Universal Consumer Ventures (82 East) and a majority stake in another brand. The board approved the 82 East deal, signalling intent to expand its product portfolio.",
-   "why": "These moves could change the company’s growth outlook and affect earnings for shareholders.",
-   "upside": "If the acquisitions are completed and integrated well, they could boost sales and market reach.",
-   "downside": "If the deals fail to close or integration proves difficult, they could strain resources and hurt performance.",
+   "summary": "FSN E-Commerce Ventures Ltd. (NYKAA) has announced the acquisition of a 55% stake in DPKA Universal Consumer Ventures Private Limited (\"82 East\") and is expanding its House of Nykaa portfolio with a majority stake in another brand.",
+   "why": "The acquisition could broaden the company’s product range and sales channels, potentially impacting its growth prospects and earnings.",
+   "upside": "The new stake could drive higher sales and market reach.",
+   "downside": "The deal may not close or could have less favorable terms, affecting the company’s financials.",
    "watch": [
-    "Completion of the 55% stake purchase in 82 East",
-    "Progress on integrating the newly acquired brand",
-    "Details on the financial terms and impact of the acquisitions"
+    "Status of the 55% stake acquisition closing",
+    "Progress of integrating 82 East into operations",
+    "Impact on the company’s financial statements"
    ],
-   "about": "Nykaa operates an online marketplace for beauty, cosmetics and fashion products.",
-   "basis": "1109821968fd",
-   "items": 5,
-   "updated": "2026-12-16T01:02+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "FSN E-Commerce Ventures is an online shopping company.",
+   "basis": "5c284514b8f9",
+   "items": 6,
+   "updated": "2026-12-16T08:15+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "CMPDI": {
    "summary": "Central Mine Planning & Design Institute Ltd. saw a sudden jump in trading volume and an 8 percent rise in its share price while the broader market fell. The stock market regulator asked the company to share the latest relevant information with investors.",
@@ -458,6 +442,22 @@
    "updated": "2026-12-15T16:34+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "HDFCBANK": {
+   "summary": "PulsEdge flagged that HDFC Bank recently announced a change in its management team, bringing in new leaders. The bank has also been featured in various market watchlists and studies by experts.",
+   "why": "This matters to shareholders because new leaders can change how the company is run and affect its future performance. Such updates often draw extra attention from the stock market.",
+   "upside": "Studies by financial firms have highlighted the bank as an attractive stock to watch.",
+   "downside": "There is some uncertainty about the future direction under the new leadership.",
+   "watch": [
+    "Updates on the new management team",
+    "Overall movement in the Financials sector index",
+    "Expert picks and market watchlists"
+   ],
+   "about": "HDFC Bank Ltd. is a major financial services company and one of India's 50 largest listed companies.",
+   "basis": "1153ab63d2dc",
+   "items": 4,
+   "updated": "2026-12-16T08:15+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "WIPRO": {
    "summary": "Wipro is reorganizing its business structure by deregistering a Dutch subsidiary and announcing the sale of a business unit. The company also released research showing that its clients are moving from testing AI tools to using them for real business changes.",
    "why": "Selling a part of the business can change the company's income and future focus, while the AI research suggests its technology is becoming more useful to customers.",
@@ -505,22 +505,6 @@
    "items": 3,
    "updated": "2026-12-16T01:02+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "HDFCBANK": {
-   "summary": "HDFC Bank recently announced a change in its management team. At the same time, experts from brokerages like Bajaj Broking and Motilal Oswal have highlighted the stock as an attractive pick.",
-   "why": "New leaders can change how a company is run, which might affect its future performance. Knowing that experts view the bank as attractive helps you understand current market attention.",
-   "upside": "Positive attention from market experts could bring more interest to the stock.",
-   "downside": "A change in management brings some uncertainty about the future leadership direction of the bank.",
-   "watch": [
-    "How the new management team settles into their roles",
-    "Any further updates or announcements from the bank",
-    "General movements in the financial sector index"
-   ],
-   "about": "HDFC Bank Ltd. is a major financial services provider and one of India's 50 largest listed companies.",
-   "basis": "49fa89ae66dc",
-   "items": 3,
-   "updated": "2026-12-15T13:30+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "MCX": {
    "summary": "Multi Commodity Exchange of India Ltd. is launching Natural Gas Lite futures to expand its energy offerings. The stock has seen a massive rally in 2026, and a major brokerage firm has started covering it with a positive recommendation.",
@@ -571,36 +555,51 @@
    "model": "openai/gpt-oss-20b"
   },
   "BSE": {
-   "summary": "PulsEdge flagged that BSE shares rallied 53% in a year while the Sensex slipped. News also touched on a tribunal dismissing an appeal against BSE's suspension of a company's share trading.",
-   "why": "This matters to shareholders because recent price rallies and regulatory actions involving listed companies highlight the exchange's active role in the market.",
-   "upside": "PulsEdge noted that the company's shares experienced a strong rally of 53% over the past year.",
-   "downside": "The broader financial sector index saw a slight decline in the last session.",
+   "summary": "PulsEdge flagged recent news about BSE Ltd., including new exchange-traded funds linked to the company and a court ruling supporting BSE's suspension of a company's share trading. Reports also noted that BSE shares rallied over the past year even as the broader Sensex slipped.",
+   "why": "This matters because recent events show active market interest in the company, new financial products being launched around its indexes, and regulatory actions involving its platform.",
+   "upside": "BSE shares have shown strong performance with a 53% rally over the past year.",
+   "downside": "",
    "watch": [
-    "Any further appeals or rulings regarding trading suspensions.",
-    "Movement in the financial sector index.",
-    "New product launches like ETFs tracking BSE indices."
+    "New exchange-traded funds linked to BSE indexes",
+    "Further developments regarding trading suspensions on the exchange",
+    "Broader movements in the financial sector"
    ],
    "about": "BSE Ltd. is one of India's 50 largest listed companies operating in the financial services sector.",
-   "basis": "96f33b168f71",
-   "items": 7,
-   "updated": "2026-12-15T21:31+05:30",
+   "basis": "1a208646c759",
+   "items": 8,
+   "updated": "2026-12-16T08:15+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "GROWW": {
-   "summary": "Billionbrains Garage Ventures Ltd. announced it is acquiring another business. The move aims to expand its operations but involves spending and potential dilution.",
-   "why": "Shareholders need to watch the acquisition as it could affect the company’s earnings and share value.",
-   "upside": "If the acquisition delivers synergies, it could enhance growth and profitability.",
-   "downside": "If the deal is overpriced or dilutive, it could pressure earnings and the share price.",
+   "summary": "Billionbrains Garage Ventures Ltd, known as Groww, has informed the stock exchange about a new business acquisition. The company's shares are also in focus following recent additions to investment fund portfolios.",
+   "why": "Corporate acquisitions can help a business grow, but they also cost money and carry risks if the deal is overpriced. Such events often draw attention from investors and can move share prices.",
+   "upside": "Buying another business could help the company grow further.",
+   "downside": "The new acquisition could turn out to be overpriced or dilutive.",
    "watch": [
-    "Details of the acquisition target and price",
-    "Potential impact on earnings and dilution",
-    "Financials sector performance trends"
+    "Details about the company's new acquisition",
+    "Further updates on fund portfolio changes involving the stock",
+    "General movements in the financial services sector"
    ],
-   "about": "Billionbrains Garage Ventures operates a stock trading platform.",
-   "basis": "c0a36c4b529d",
-   "items": 3,
-   "updated": "2026-12-15T20:30+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "Billionbrains Garage Ventures Ltd operates a stock trading platform.",
+   "basis": "55b861340d68",
+   "items": 4,
+   "updated": "2026-12-16T08:15+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "RELIANCE": {
+   "summary": "Reliance Industries recently appeared in an NSE announcement regarding Reliance Infrastructure Limited. Meanwhile, the Oil and Gas sector index fell by 1.3 percent in the last session and 2.8 percent over five sessions.",
+   "why": "Broader sector declines can affect sentiment around major industry players like Reliance Industries. NSE announcements can also bring new developments that impact the market.",
+   "upside": "",
+   "downside": "The sector index has seen recent declines over the last session and five sessions.",
+   "watch": [
+    "Future NSE announcements",
+    "Movements in the Oil and Gas sector index"
+   ],
+   "about": "Reliance Industries Ltd. is one of India's 50 largest listed companies operating in the oil, gas, and consumable fuels sector.",
+   "basis": "66d4b764defa",
+   "items": 1,
+   "updated": "2026-12-16T01:02+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "INFY": {
    "summary": "Infosys announced the schedule for its Q3 FY2027 earnings and was recently recognized as a leader in infrastructure outsourcing. The stock is down 28% year‑to‑date and the IT sector index has slipped modestly.",
@@ -791,21 +790,6 @@
    "items": 1,
    "updated": "2026-12-15T19:21+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "RELIANCE": {
-   "summary": "Reliance Industries recently appeared in an NSE announcement regarding Reliance Infrastructure Limited. Meanwhile, the Oil and Gas sector index fell by 1.3 percent in the last session and 2.8 percent over five sessions.",
-   "why": "Broader sector declines can affect sentiment around major industry players like Reliance Industries. NSE announcements can also bring new developments that impact the market.",
-   "upside": "",
-   "downside": "The sector index has seen recent declines over the last session and five sessions.",
-   "watch": [
-    "Future NSE announcements",
-    "Movements in the Oil and Gas sector index"
-   ],
-   "about": "Reliance Industries Ltd. is one of India's 50 largest listed companies operating in the oil, gas, and consumable fuels sector.",
-   "basis": "66d4b764defa",
-   "items": 1,
-   "updated": "2026-12-16T01:02+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "JSWSTEEL": {
    "summary": "JSW Steel has been highlighted by Kotak as a top metal sector stock for potential returns. The metals index has dipped slightly in the last session and over the past five days.",
