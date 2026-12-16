@@ -1,7 +1,52 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-16T13:13:43+05:30",
+ "updated": "2026-12-16T13:15:15+05:30",
  "items": [
+  {
+   "id": "86442a2d7821809b",
+   "time": "2026-12-16T13:14:03+05:30",
+   "headline": "City Union Bank Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/CUB_16122026131311_CARE_Rating.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "CUB",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 50,
+   "confidence": 70,
+   "category": "Corporate Action",
+   "action": "Watch for stock price reaction following the credit rating revision.",
+   "reason": [
+    "Credit rating revisions can impact borrowing costs and investor sentiment."
+   ],
+   "risks": [
+    "Rating upgrades are sometimes already priced in."
+   ],
+   "plain": "City Union Bank received an update on its credit rating from a rating agency.",
+   "why": "Better credit ratings can lower loan costs for banks and boost investor confidence.",
+   "check": "Look at the official filing to see if the rating was upgraded or downgraded.",
+   "original": "City Union Bank Limited has informed the Exchange about Credit Rating- Revision |SUBJECT: Credit Rating- Revision",
+   "latency": 73.0,
+   "lane": "fast",
+   "quotes": {
+    "CUB": {
+     "px": 197.69,
+     "prev": 202.12,
+     "move": -2.19,
+     "at": "2026-12-16T13:15:15+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "eb291298cba6a1e7",
    "time": "2026-12-16T13:13:07+05:30",
@@ -67,6 +112,33 @@
    "check": "",
    "original": "FSN E COMMERCE: CO AIMS TO SCALE 82 E TO AROUND RS 3B IN SALES",
    "latency": 69.2,
+   "lane": "fast"
+  },
+  {
+   "id": "ba66dae349b074cf",
+   "time": "2026-12-16T13:11:58+05:30",
+   "headline": "25,000% returns in 5 years! Multibagger stock sets board meeting date to declare bonus shares, 50% dividend; details",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/multibagger-stock-shukra-medtech-sets-board-meeting-date-to-declare-bonus-shares-50-dividend-11797404223341.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Corporate Action",
+   "action": "",
+   "reason": [
+    "No specific company name provided in the candidate list."
+   ],
+   "risks": [],
+   "plain": "An unnamed company announced a board meeting to discuss bonus shares and dividends.",
+   "why": "Bonus shares and dividends are common corporate actions, but past returns do not guarantee future gains.",
+   "check": "",
+   "original": "The multibagger stock opened at ₹108.14 apiece on NSE today, as compared to previous close of ₹107.85 on Tuesday and touched an intraday high of ₹108.90 on December 16.",
+   "latency": 198.0,
    "lane": "fast"
   },
   {
@@ -2570,81 +2642,6 @@
    "original": "Embassy Developments shares opened at ₹51.49 apiece on NSE today, as compared to previous close of ₹50.46 on Tuesday and touched an intraday high of ₹53.35 on December 16.",
    "latency": 426.2,
    "lane": "fast"
-  },
-  {
-   "id": "cc627ba07353ec76",
-   "time": "2026-12-16T11:01:31+05:30",
-   "headline": "After 19% fall in a year, small-cap realty stock rises 4% despite fall in Sensex, Nifty 50 | Check stock returns",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/after-19-fall-in-a-year-small-cap-realty-stock-embassy-developments-rises-4-despite-fall-in-sensex-nifty-50-11797396466049.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Realty"
-   ],
-   "impact": 10,
-   "confidence": 90,
-   "category": "Price Action",
-   "action": "",
-   "reason": [
-    "Routine report on past share price movement.",
-    "No new fundamental business catalyst provided."
-   ],
-   "risks": [],
-   "plain": "A small-cap realty stock rose slightly despite a falling broader market, following a large drop over the past year.",
-   "why": "Past price movements and routine share price reports do not offer new information for making investment decisions.",
-   "check": "",
-   "original": "Embassy Developments shares opened at ₹51.49 apiece on NSE today, as compared to previous close of ₹50.46 on Tuesday and touched an intraday high of ₹53.35 on December 16.",
-   "latency": 185.3,
-   "lane": "fast"
-  },
-  {
-   "id": "7e4dbedd246e7a4e",
-   "time": "2026-12-16T11:01:17+05:30",
-   "headline": "One Mobikwik Systems Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/MOBIKWIK_16122026110043_Press_Release_16122026.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "HDBFS",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Financial Services"
-   ],
-   "impact": 40,
-   "confidence": 60,
-   "category": "Partnership",
-   "action": "Watch for customer adoption metrics resulting from this new partnership.",
-   "reason": [
-    "Partnership with MobiKwik could expand customer reach for financial services.",
-    "Impact depends on the scale and financial contribution of the collaboration."
-   ],
-   "risks": [
-    "Execution delays or lower than expected user adoption."
-   ],
-   "plain": "The company has teamed up with a digital wallet platform to offer financial services.",
-   "why": "New partnerships can help bring in more customers and grow the business over time, though results take time to show.",
-   "check": "Look for updates on how many users start using this new service.",
-   "original": "One Mobikwik Systems Limited has informed the Exchange regarding a press release dated December 16, 2026, titled \"MobiKwik Partners with HDB Financial Services to Expand Access to Formal Credit Across Bharat\". |SUBJECT: Press Release",
-   "lane": "fast",
-   "quotes": {
-    "HDBFS": {
-     "px": 519.55,
-     "prev": 528.15,
-     "move": -1.63,
-     "at": "2026-12-16T12:32:10+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
