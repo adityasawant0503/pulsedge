@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-16T16:32:48+05:30",
+ "updated": "2026-12-16T16:33:18+05:30",
  "items": [
   {
    "id": "2e2ae83fa2d6d146",
@@ -54,6 +54,54 @@
    "check": "",
    "original": "Nahar Capital and Financial Services Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
    "latency": 35.7,
+   "lane": "fast"
+  },
+  {
+   "id": "59e1d4eaca191d30",
+   "time": "2026-12-16T16:29:46+05:30",
+   "headline": "HDFC Bank, SBI emerge as top mutual fund value gainers in November; Bajaj Auto, ONGC lag | Check full list",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/hdfc-bank-sbi-emerge-as-top-mutual-fund-value-gainers-in-november-bajaj-auto-ongc-lag-check-full-list-11797415544442.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "APLAPOLLO",
+     "direction": "up"
+    },
+    {
+     "symbol": "BAJAJ-AUTO",
+     "direction": "up"
+    },
+    {
+     "symbol": "HDFCBANK",
+     "direction": "up"
+    },
+    {
+     "symbol": "ICICIBANK",
+     "direction": "up"
+    },
+    {
+     "symbol": "ONGC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Banking stocks led mutual funds’ portfolio value gains in November 2026, with HDFC Bank, ICICI Bank and SBI among the biggest contributors. APL Apollo Tubes and Bajaj Auto were among the steepest decliners. Industry AUM rose 6.6% to ₹88.9 lakh crore, while net equity inflows fell to a 42-month low",
+   "latency": 212.9,
    "lane": "fast"
   },
   {
@@ -2373,35 +2421,6 @@
    "check": "",
    "original": "Tatva Chintan Pharma Chem Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
    "latency": 30.0,
-   "lane": "fast"
-  },
-  {
-   "id": "f97ce34d61859bde",
-   "time": "2026-12-16T14:41:25+05:30",
-   "headline": "Kanpur Plastipack Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/KANPRPLA_16122026144047_Intimation_Credit_Rating16-12-2026with_Rationale.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 30,
-   "confidence": 70,
-   "category": "Credit Rating",
-   "action": "Watch for the specific rating grade and any debt cost implications.",
-   "reason": [
-    "Credit rating updates can influence borrowing costs and investor sentiment."
-   ],
-   "risks": [
-    "A downgrade could negatively impact financing terms."
-   ],
-   "plain": "A company updated the stock exchange regarding its latest credit rating status.",
-   "why": "Credit ratings show how safely a company can borrow money, which affects its overall financial health.",
-   "check": "Look for the detailed credit report to see if the rating improved or worsened.",
-   "original": "Kanpur Plastipack Limited has informed the Exchange about Credit Rating |SUBJECT: Credit Rating",
-   "latency": 50.7,
    "lane": "fast"
   }
  ]
