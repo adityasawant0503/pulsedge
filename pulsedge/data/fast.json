@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-16T20:03:12+05:30",
+ "updated": "2026-12-16T20:03:44+05:30",
  "items": [
   {
    "id": "98cae7275cc0c6c3",
@@ -665,6 +665,37 @@
    "check": "",
    "original": "U.S.RETAIL SALES (MOM) ACTUAL: 0.0% VS 0.2% PREVIOUS;EST 0.0%",
    "latency": 27.5,
+   "lane": "fast"
+  },
+  {
+   "id": "dbc1e65de0bf6f4c",
+   "time": "2026-12-16T18:58:43+05:30",
+   "headline": "Motilal Oswal Financial Services Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/MOTILALOFS_16122026185657_ESOP_Allotment_16122026_signed.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "MOTILALOFS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Motilal Oswal Financial Services Limited has informed the Exchange regarding allotment of 562535 securities pursuant to ESOP/ESPS at its meeting held on December 16, 2026 |SUBJECT: Allotment of Securities",
    "lane": "fast"
   },
   {
@@ -2319,33 +2350,6 @@
    "why": "A routine notice that companies must file. It rarely affects the share price.",
    "check": "",
    "original": "SENSEXADD : DSP Asset Managers Private Limited has informed the Exchange that the Net Asset Value (per unit) of DSP Mutual Fund - DSP S&P BSE Sensex ETF as on December 15, 2026 is Rs. 87.2554. |SUBJECT: Declaration of NAV",
-   "latency": 1884.4,
-   "lane": "fast"
-  },
-  {
-   "id": "0003f553e962ec35",
-   "time": "2026-12-16T18:04:00+05:30",
-   "headline": "DSP Mutual Fund - DSP Nifty Healthcare ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "HEALTHADD : DSP Asset Managers Private Limited has informed the Exchange that the Net Asset Value (per unit) of DSP Mutual Fund - DSP Nifty Healthcare ETF as on December 15, 2026 is Rs. 19.0328. |SUBJECT: Declaration of NAV",
    "latency": 1884.4,
    "lane": "fast"
   }
