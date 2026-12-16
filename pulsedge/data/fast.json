@@ -1,7 +1,70 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-16T15:20:49+05:30",
+ "updated": "2026-12-16T15:21:18+05:30",
  "items": [
+  {
+   "id": "96db655c0923bfa6",
+   "time": "2026-12-16T15:19:38+05:30",
+   "headline": "Auto stocks: Buy, hold or sell? Kotak revises targets for TVS Motor, Hero MotoCorp and Bajaj Auto; what lies ahead now?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/auto-stocks-buy-hold-or-sell-kotak-revises-targets-for-tvs-motor-hero-motocorp-and-bajaj-auto-what-lies-ahead-now-11797409212085.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BAJAJ-AUTO",
+     "direction": "up"
+    },
+    {
+     "symbol": "HEROMOTOCO",
+     "direction": "up"
+    },
+    {
+     "symbol": "TVSMOTOR",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Kotak raised its FY27 two-wheeler growth forecast to 14%, but expects growth to moderate to 5–7% thereafter. Premium motorcycles and electric scooters should outperform. It upgraded earnings estimates for major automakers but downgraded TVS Motor to Reduce.",
+   "latency": 100.7,
+   "lane": "fast",
+   "quotes": {
+    "BAJAJ-AUTO": {
+     "px": 10492.0,
+     "prev": 10763.0,
+     "move": -2.52,
+     "at": "2026-12-16T15:21:18+05:30",
+     "delay": 900
+    },
+    "HEROMOTOCO": {
+     "px": 5264.5,
+     "prev": 5352.0,
+     "move": -1.63,
+     "at": "2026-12-16T15:21:18+05:30",
+     "delay": 900
+    },
+    "TVSMOTOR": {
+     "px": 4321.7,
+     "prev": 4475.2,
+     "move": -3.43,
+     "at": "2026-12-16T15:21:18+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "e38c0969de86c245",
    "time": "2026-12-16T15:17:25+05:30",
@@ -2619,35 +2682,6 @@
    "check": "Compare the company's actual earnings growth with the broker's expectations.",
    "original": "Premier Energies shares rose over 1% on Wednesday but remain sharply lower over six months. Nuvama retained its Buy rating and ₹1,050 target, citing the company’s potential in battery storage, strong cash flows and balance sheet.",
    "latency": 57.0,
-   "lane": "fast"
-  },
-  {
-   "id": "0ef7725c23a48e76",
-   "time": "2026-12-16T12:26:43+05:30",
-   "headline": "Mangal Credit and Fincorp Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/MCFL_16122026122631_Intimation_under_Regulation_30.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financials"
-   ],
-   "impact": 10,
-   "confidence": 90,
-   "category": "Corporate Action",
-   "action": "",
-   "reason": [
-    "Routine private placement of non-convertible debentures."
-   ],
-   "risks": [],
-   "plain": "A finance company raised funds by issuing debt securities to private investors.",
-   "why": "This is a normal way for lenders to raise capital and rarely moves the share price significantly.",
-   "check": "",
-   "original": "Allotment 5,000 Non- Convertible Debentures on Private Placement Basis. |SUBJECT: General Updates",
-   "latency": 88.5,
    "lane": "fast"
   }
  ]
