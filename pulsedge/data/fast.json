@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-16T15:41:18+05:30",
+ "updated": "2026-12-16T15:41:48+05:30",
  "items": [
   {
    "id": "0eb2fecf022f52af",
@@ -27,6 +27,36 @@
    "check": "Open the source and read what the company actually said.",
    "original": "Modis Navnirman Limited has informed the Exchange regarding a press release dated December 16, 2026, titled \"MODI'S NAVNIRMAN ADDS ₹350 CRORE DAHISAR EAST REDEVELOPMENT PROJECT, TAKING FY26 DEVELOPMENT ACQUISITIONS BEYOND ₹1,000 CRORE\". |SUBJECT: Press Release",
    "latency": 79.3,
+   "lane": "fast"
+  },
+  {
+   "id": "2cbe2d13c08bfd87",
+   "time": "2026-12-16T15:38:15+05:30",
+   "headline": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "IT"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: AI and chips",
+   "action": "Check how these sectors open",
+   "reason": [
+    "AI and chips news usually moves Indian IT",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about AI and chips abroad often moves Indian IT shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "The G20’s Doral Declaration prioritizes growth and energy security, uses Trump’s term for AI and omits climate change and the war in Ukraine.",
+   "latency": 213.6,
    "lane": "fast"
   },
   {
@@ -2608,33 +2638,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "44e03673ec269c6d",
-   "time": "2026-12-16T12:45:09+05:30",
-   "headline": "SSWL: CO PROMOTER ACQUIRED 81017 SHARES VIA OPEN MARKET ON DECEMBER 15",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/11602",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "SSWL: CO PROMOTER ACQUIRED 81017 SHARES VIA OPEN MARKET ON DECEMBER 15",
-   "latency": 60.0,
-   "lane": "fast"
   }
  ]
 }
