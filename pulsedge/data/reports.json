@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-16T10:15+05:30",
+ "updated": "2026-12-16T10:30+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -140,20 +140,20 @@
    "model": "openai/gpt-oss-120b"
   },
   "CGCL": {
-   "summary": "Capri Global Capital is raising funds by selling new shares to institutional investors. The company recently increased the size of this share sale to approximately $380 million.",
-   "why": "Issuing new shares means existing owners will have a smaller percentage of the company, which can lower the value of their current holdings.",
-   "upside": "The raised capital may help the business expand or strengthen its financial position.",
-   "downside": "The increased supply of new shares could put short-term pressure on the stock price.",
+   "summary": "Capri Global Capital Ltd. (CGCL) has increased its planned share sale to institutional investors, raising more capital. The company also opened a Qualified Institutional Placement (QIP) to raise ₹4,000 crore at ₹225.59 per share. These moves could affect the share price in the short term.",
+   "why": "Existing shareholders may see their ownership diluted, but the new capital could support the company's growth plans.",
+   "upside": "If the QIP is oversubscribed, the company could raise the intended capital without significant dilution.",
+   "downside": "Issuing new shares may put short‑term pressure on the stock price and dilute existing holdings.",
    "watch": [
-    "Final subscription levels for the share sale",
-    "Any updates on how the raised funds will be used",
-    "Stock price reaction after the sale closes"
+    "QIP floor price and discount",
+    "Share price reaction after QIP",
+    "Sector index movement"
    ],
-   "about": "Capri Global Capital operates in the Financial Services sector.",
-   "basis": "a8c8ed94eeb0",
-   "items": 4,
-   "updated": "2026-12-16T09:45+05:30",
-   "model": "qwen/qwen3.8-27b"
+   "about": "Capri Global Capital Ltd. is a financial services company listed on the NSE.",
+   "basis": "77cf6c8a3c2c",
+   "items": 3,
+   "updated": "2026-12-16T10:30+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "CREDITACC": {
    "summary": "CreditAccess Grameen reported a sharp rise in early loan defaults in Maharashtra, with the delinquency rate climbing to 10.5% in November. At the same time, its assets under management grew 18.5% year‑on‑year to about ₹30,917 crore, and it expects a modest credit loss of 1.0‑1.2% of total assets due to drought‑related stress. The company also released its interim business update for December.",
@@ -202,22 +202,6 @@
    "items": 3,
    "updated": "2026-12-15T11:01+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "BHEL": {
-   "summary": "Bharat Heavy Electricals Ltd. awarded a major order worth over one hundred crore rupees to a technology services firm. This deal involves supplying, installing, and supporting IT equipment across India over a five-year period.",
-   "why": "For shareholders, large multi-year orders like this are important because they can provide steady revenue and help build confidence in the company's growth.",
-   "upside": "The multi-year execution period could help secure steady revenue visibility for the company.",
-   "downside": "Any delays in executing the order could stall expected revenue recognition.",
-   "watch": [
-    "Progress on the IT equipment rollout",
-    "Execution timelines over the five-year period",
-    "Revenue impact from the recent order"
-   ],
-   "about": "Bharat Heavy Electricals Ltd. is a major government engineering company in India's capital goods sector.",
-   "basis": "1d72f109775a",
-   "items": 1,
-   "updated": "2026-12-15T14:16+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "GAIL": {
    "summary": "GAIL shares dropped about 7% after JPMorgan cut its rating to neutral, citing earnings pressure. The broader oil‑and‑gas sector also slipped, down 0.4% in the last session.",
@@ -362,6 +346,38 @@
    "items": 3,
    "updated": "2026-12-14T21:30+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "VEDL": {
+   "summary": "Vedanta Aluminium shares rose about 4% after the company announced plans to boost billet capacity. Meanwhile, the broader metals sector fell 0.3% in the last session and 3.0% over five sessions.",
+   "why": "Capacity changes and sector trends can impact the overall value and performance of the companies you hold.",
+   "upside": "Higher production capacity may help improve the company's earnings.",
+   "downside": "High spending on new projects could put a strain on the company's cash.",
+   "watch": [
+    "Execution of the planned capacity increase",
+    "Market demand for aluminium",
+    "Broader metals sector performance"
+   ],
+   "about": "Vedanta Ltd. is a metals and mining company in India's Nifty 500 index.",
+   "basis": "9b87db058bdd",
+   "items": 2,
+   "updated": "2026-12-16T10:30+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "VAML": {
+   "summary": "Vedanta Aluminium Metal's shares rose about 4% after the company announced plans to increase its billet capacity. This pushed its three-day gains to 8%, making it a valuable demerged stock in the Vedanta Group.",
+   "why": "This matters because higher production capacity can change the company's earnings, but spending a lot of money on expansion also brings risks.",
+   "upside": "Higher capacity may improve earnings for the company.",
+   "downside": "High capital spending may strain the company's cash.",
+   "watch": [
+    "Execution of the capacity expansion plans",
+    "Market demand for aluminium",
+    "Cash flow and spending levels"
+   ],
+   "about": "Vedanta Aluminium Metal Ltd. operates in the metals and mining sector.",
+   "basis": "386eeefbbb80",
+   "items": 1,
+   "updated": "2026-12-16T10:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "TRIDENT": {
    "summary": "Trident Ltd. shares rose by 8% following media reports of a new trade deal between India and the US. This deal is not yet officially confirmed, but it suggests potential benefits for the company's exports.",
@@ -586,6 +602,22 @@
    "updated": "2026-12-16T08:15+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "RELIANCE": {
+   "summary": "PulsEdge flagged that Jefferies has lowered its stake in Reliance Industries as part of a portfolio change. At the same time, the company's sector index for oil and gas fell over the last few sessions.",
+   "why": "This matters because a major broker reducing its stake can show lower confidence in the company. Also, falling sector indexes can affect the overall market mood around these shares.",
+   "upside": "",
+   "downside": "Broker sentiment may not always turn into actual market action.",
+   "watch": [
+    "Changes in broker portfolio weightings",
+    "Updates on mutual fund interval funds",
+    "Movements in the oil and gas sector index"
+   ],
+   "about": "Reliance Industries Ltd. operates in the oil, gas, and consumable fuels sector and is one of India's 50 largest listed companies.",
+   "basis": "9c27b00eb886",
+   "items": 5,
+   "updated": "2026-12-16T10:30+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "GROWW": {
    "summary": "Billionbrains Garage Ventures Ltd, known as Groww, has informed the stock exchange about a new business acquisition. The company's shares are also in focus following recent additions to investment fund portfolios.",
    "why": "Corporate acquisitions can help a business grow, but they also cost money and carry risks if the deal is overpriced. Such events often draw attention from investors and can move share prices.",
@@ -600,22 +632,6 @@
    "basis": "55b861340d68",
    "items": 4,
    "updated": "2026-12-16T08:15+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "RELIANCE": {
-   "summary": "PulsEdge noted recent announcements regarding Reliance Mutual Fund interval funds and Reliance Infrastructure. Meanwhile, the Oil and Gas sector index fell by 1.3 percent in the last session and 2.8 percent over five sessions.",
-   "why": "These updates and sector drops show how the broader industry and related fund activities are moving, which can impact market sentiment for the company.",
-   "upside": "",
-   "downside": "",
-   "watch": [
-    "Further updates from Reliance Mutual Fund",
-    "News regarding Reliance Infrastructure",
-    "Performance of the Oil and Gas sector index"
-   ],
-   "about": "Reliance Industries Ltd. is one of India's 50 largest listed companies operating in the oil, gas, and consumable fuels sector.",
-   "basis": "3987c30a33c6",
-   "items": 4,
-   "updated": "2026-12-16T08:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "INFY": {
