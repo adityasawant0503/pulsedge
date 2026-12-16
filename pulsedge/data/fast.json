@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-16T10:27:36+05:30",
+ "updated": "2026-12-16T10:29:07+05:30",
  "items": [
   {
    "id": "3c55aeff6b4cb7d9",
@@ -252,6 +252,73 @@
    "original": "VERITAS FINANCE: CO LISTS AT 325 RUPEES VS ISSUE PRICE SET OF 351 PER SHARE ON NSE",
    "latency": 48.5,
    "lane": "fast"
+  },
+  {
+   "id": "295e8de069ca8fd9",
+   "time": "2026-12-16T10:04:30+05:30",
+   "headline": "​Jefferies trims weight in Reliance, exits 5 stocks and adds 3 in latest model portfolio rejig. See full list of changes",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/slideshow/136777897.cms",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "RELIANCE",
+     "direction": "down"
+    },
+    {
+     "symbol": "LGEINDIA",
+     "direction": "up"
+    },
+    {
+     "symbol": "EMMVEE",
+     "direction": "down"
+    }
+   ],
+   "sectors": [],
+   "impact": 40,
+   "confidence": 60,
+   "category": "stock",
+   "action": "Watch for price moves as the broker reduces Reliance exposure and adds LG Electronics.",
+   "reason": [
+    "Jefferies cut its Reliance weight, indicating a less bullish outlook.",
+    "Added LG Electronics, suggesting potential upside."
+   ],
+   "risks": [
+    "Broker sentiment may not translate into market action.",
+    "Broader market factors could dominate price movement."
+   ],
+   "plain": "Jefferies lowered its stake in Reliance, dropped five stocks and added LG Electronics to its India portfolio.",
+   "why": "The change signals Jefferies' reduced confidence in Reliance and a new bet on LG Electronics, which could affect their share moves.",
+   "check": "Monitor Reliance’s price and LG Electronics’ trading volume after market open.",
+   "original": "Jefferies reshaped its India model portfolio by trimming technology exposure and favoring large banks. The brokerage exited five stocks and added LG Electronics, Mahindra and Mahindra, and Emmvee. It cited retail concerns, currency risks, falling commodity prices, and funding costs behind several ex",
+   "latency": 1477.5,
+   "lane": "fast",
+   "quotes": {
+    "RELIANCE": {
+     "px": 1258.5,
+     "prev": 1271.0,
+     "move": -0.98,
+     "at": "2026-12-16T10:29:07+05:30",
+     "delay": 900
+    },
+    "LGEINDIA": {
+     "px": 1752.5,
+     "prev": 1764.3,
+     "move": -0.67,
+     "at": "2026-12-16T10:29:07+05:30",
+     "delay": 900
+    },
+    "EMMVEE": {
+     "px": 246.05,
+     "prev": 242.9,
+     "move": 1.3,
+     "at": "2026-12-16T10:29:07+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "c83f598e1d0b31e3",
@@ -2345,32 +2412,6 @@
    "why": "No listed company is clearly affected.",
    "check": "",
    "original": "Invesco Asset Management (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Invesco India Nifty Exchange Traded Fund as on December 15, 2026 is Rs. 297.5591. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "3c7f40415eb3cdca",
-   "time": "2026-12-16T07:00:00+05:30",
-   "headline": "Invesco India Gold Exchange Traded Fund",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "IVZINGOLD : Invesco Asset Management (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Invesco India Gold Exchange Traded Fund as on December 15, 2026 is Rs. 108.8947. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
