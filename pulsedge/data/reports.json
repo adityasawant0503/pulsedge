@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-16T14:30+05:30",
+ "updated": "2026-12-16T14:45+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -491,6 +491,38 @@
    "updated": "2026-12-16T12:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "INOXINDIA": {
+   "summary": "INOX India signed a long-term industrial gas supply contract with SAIL for the Bhilai steel plant. The company also announced a revision to its credit rating.",
+   "why": "The new contract may provide steady future business, while the credit rating change affects how much the company pays to borrow money.",
+   "upside": "The long-term supply agreement could secure reliable, ongoing revenue for the company.",
+   "downside": "A credit rating downgrade could increase the company's interest expenses, and delays at the steel plant might defer expected revenue.",
+   "watch": [
+    "The specific direction of the credit rating revision",
+    "The start date of gas supply operations at the Bhilai plant",
+    "Any updates on the company's borrowing costs"
+   ],
+   "about": "",
+   "basis": "d8f75001d5e6",
+   "items": 2,
+   "updated": "2026-12-16T14:45+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "SAIL": {
+   "summary": "SAIL has signed a long-term industrial gas supply contract with Inox Air Products for its Bhilai steel plant. The Metals sector index has recently declined, dropping 3.0% over the last five sessions.",
+   "why": "A long-term supply agreement helps ensure SAIL has a reliable source of essential inputs for its operations. This stability can support consistent production levels for the company.",
+   "upside": "Securing a long-term gas supply may help stabilize production costs and ensure the Bhilai plant runs smoothly.",
+   "downside": "Delays in plant operations could postpone the expected benefits from the new contract.",
+   "watch": [
+    "Updates on the implementation of the Inox Air Products gas supply contract.",
+    "Performance of the broader Metals sector index.",
+    "Any announcements regarding operational delays at the Bhilai plant."
+   ],
+   "about": "SAIL is a company in the Metals & Mining sector that operates steel plants, including the Bhilai steel plant.",
+   "basis": "21ad3303dbc4",
+   "items": 2,
+   "updated": "2026-12-16T14:45+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "JSWSTEEL": {
    "summary": "JSW Steel shares rose about 2% as investors hoped for better profit margins. The company is highlighted as a top pick in the metal sector by Kotak. The metals index is down 0.3% in the last session and 3.0% over five sessions.",
    "why": "Share price movements reflect investor sentiment about the company’s earnings potential, which matters to shareholders who want to gauge how the market views its profitability.",
@@ -826,6 +858,22 @@
    "updated": "2026-12-16T14:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "URBANCO": {
+   "summary": "PulsEdge flagged that Urban Enviro Waste Management Limited, a separate company, won new commercial contracts. This news is distinct from Urban Company Ltd. (URBANCO), which is a consumer services firm in the Nifty 500 index.",
+   "why": "This matters because investors may confuse the two companies due to similar names, but the contract win does not directly impact Urban Company's business or share price.",
+   "upside": "",
+   "downside": "",
+   "watch": [
+    "Check the ticker symbol to ensure you are looking at URBANCO, not Urban Enviro Waste Management.",
+    "Monitor Urban Company's own official announcements for any actual business updates.",
+    "Review the Nifty 500 index performance to see broader market trends affecting large listed companies."
+   ],
+   "about": "Urban Company Ltd. is a consumer services company listed in India's Nifty 500 index.",
+   "basis": "a77fd0538dbd",
+   "items": 2,
+   "updated": "2026-12-16T14:45+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "ONGC": {
    "summary": "ONGC secured a ₹208 crore letter of award from Deep Industries for a 3‑year gas compression, dehydration and dew point depression contract, and is being highlighted as a dividend‑paying PSU.",
    "why": "The contract could add to ONGC’s earnings and support its dividend payouts, which matters to shareholders who rely on regular income.",
@@ -874,6 +922,22 @@
    "updated": "2026-12-16T12:45+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "M&M": {
+   "summary": "Mahindra & Mahindra (M&M) was recently highlighted by Jefferies in a watchlist of stocks to watch, and its auto sector index rose modestly in recent sessions. The company is among India’s top 50 listed firms.",
+   "why": "Being added to a Jefferies watchlist can draw investor attention, while sector strength may support the stock’s performance.",
+   "upside": "Positive sentiment from the Jefferies inclusion could boost demand for the shares.",
+   "downside": "If the broader market or auto sector turns negative, the stock could face pressure.",
+   "watch": [
+    "Future Jefferies recommendations on M&M",
+    "Auto sector index movements",
+    "Overall market sentiment"
+   ],
+   "about": "Mahindra & Mahindra Ltd. is an Indian manufacturer of automobiles and auto components.",
+   "basis": "36fcd185551f",
+   "items": 1,
+   "updated": "2026-12-16T14:45+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "GLAXO": {
    "summary": "PulsEdge flagged GlaxoSmithKline Pharmaceuticals Ltd. after a recent NSE announcement. The healthcare sector index rose 1.0% in the last session and 2.1% over five sessions.",
    "why": "Sector strength can influence the stock’s movement, so shareholders may feel the impact.",
@@ -902,22 +966,6 @@
    ],
    "about": "SBI Life Insurance Company Ltd. offers life insurance products to customers.",
    "basis": "600e55828270",
-   "items": 1,
-   "updated": "2026-12-15T19:21+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
-  "SAIL": {
-   "summary": "Steel Authority of India Ltd. (SAIL) was highlighted in a Kotak watch list for the metal sector. The metals index has slipped 0.3% in the last session and 3.0% over five sessions.",
-   "why": "The company’s share price can be affected by sector trends and analyst attention, so investors may want to note how SAIL is positioned relative to its peers.",
-   "upside": "",
-   "downside": "",
-   "watch": [
-    "Kotak’s inclusion of SAIL in its top stocks list",
-    "Recent decline in the metals sector index",
-    "Any future analyst coverage or sector news"
-   ],
-   "about": "",
-   "basis": "fd526d2c0ed9",
    "items": 1,
    "updated": "2026-12-15T19:21+05:30",
    "model": "openai/gpt-oss-20b"
@@ -971,19 +1019,20 @@
    "model": "openai/gpt-oss-20b"
   },
   "PFOCUS": {
-   "summary": "Prime Focus Ltd. recently informed the exchange about a new acquisition and a separate asset sale. These corporate actions mean the company is actively buying and selling parts of its business.",
-   "why": "Such moves can change the company's financial health and direction, which directly impacts people who own its shares.",
-   "upside": "Buying new businesses can help the company grow.",
-   "downside": "A high acquisition cost could hurt profit margins.",
+   "summary": "Prime Focus Ltd. has recently filed exchange notices about both acquiring a new business and selling a business unit. The announcements came on Dec 15 and Dec 16, indicating active portfolio changes.",
+   "why": "These moves can affect cash flow, debt levels and future revenue, which matters to current shareholders.",
+   "upside": "If the acquisition adds growth and the sale reduces debt, the company’s financial position could improve.",
+   "downside": "High acquisition costs or loss of revenue from the divested unit could hurt margins.",
    "watch": [
-    "Details about what is being sold and for how much",
-    "Details on the cost and fit of the acquired business"
+    "Details of the assets being sold",
+    "Terms and integration plan of the acquisition",
+    "Impact on the company’s debt and revenue"
    ],
-   "about": "Prime Focus Ltd. operates in the media, entertainment, and publication sector and is part of the Nifty 500 index.",
-   "basis": "ed4f5e49c851",
-   "items": 2,
-   "updated": "2026-12-15T19:21+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "Prime Focus Ltd. operates in the media, entertainment and publication sector.",
+   "basis": "a82408f3fe6f",
+   "items": 3,
+   "updated": "2026-12-16T14:45+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "MOTILALOFS": {
    "summary": "Motilal Oswal Financial Services Ltd. has experienced recent changes in its leadership team. A senior leader and full-time director has resigned, while a new senior leader has been appointed to the board.",
