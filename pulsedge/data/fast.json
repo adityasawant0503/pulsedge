@@ -1,7 +1,76 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-16T11:42:35+05:30",
+ "updated": "2026-12-16T11:47:10+05:30",
  "items": [
+  {
+   "id": "2f39ac91ac8e73d3",
+   "time": "2026-12-16T11:44:56+05:30",
+   "headline": "Why are steel stocks gaining in a weak market? Jindal Steel, JSW Steel, Tata Steel rise up to 2% - Should you buy?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/why-are-steel-stocks-gaining-in-a-weak-market-jindal-steel-jsw-steel-tata-steel-rise-up-to-2-should-you-buy-11797401270985.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "JSWSTEEL",
+     "direction": "up"
+    },
+    {
+     "symbol": "JINDALSTEL",
+     "direction": "up"
+    },
+    {
+     "symbol": "TATASTEEL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Metals"
+   ],
+   "impact": 50,
+   "confidence": 60,
+   "category": "Sector Trend",
+   "action": "Watch for sustained volume growth before taking positions.",
+   "reason": [
+    "Expectations of improved margins and earnings in Q3.",
+    "Steel stocks gaining despite a weak broader market."
+   ],
+   "risks": [
+    "Analyst expectations might not translate to actual earnings.",
+    "Broader market weakness could pull sector down."
+   ],
+   "plain": "Major steel companies are seeing their share prices rise due to hopes of better profit margins.",
+   "why": "It shows investors are optimistic about the future earnings of steel makers despite overall market weakness.",
+   "check": "Look at upcoming quarterly profit reports to see if margins actually improve.",
+   "original": "Steel stocks are rising amid expectations of improved earnings in Q3 and the coming quarters. Analysts said that the Street is expecting better margins following the recent price hikes. Analysts have recommended buying shares of Tata Steel, Jindal Steel and JSW Steel.&nbsp;",
+   "latency": 134.8,
+   "lane": "fast",
+   "quotes": {
+    "JSWSTEEL": {
+     "px": 1321.1,
+     "prev": 1302.5,
+     "move": 1.43,
+     "at": "2026-12-16T11:47:10+05:30",
+     "delay": 900
+    },
+    "JINDALSTEL": {
+     "px": 1108.1,
+     "prev": 1089.7,
+     "move": 1.69,
+     "at": "2026-12-16T11:47:10+05:30",
+     "delay": 900
+    },
+    "TATASTEEL": {
+     "px": 161.78,
+     "prev": 160.0,
+     "move": 1.11,
+     "at": "2026-12-16T11:47:10+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "5f76551c824c1663",
    "time": "2026-12-16T11:41:45+05:30",
@@ -2549,33 +2618,6 @@
    "check": "",
    "original": "​VWAP represents a stock’s average traded price during the day, weighted by volume. A close below VWAP indicates that the stock ended the session below its volume-weighted average price.",
    "latency": 618.5,
-   "lane": "fast"
-  },
-  {
-   "id": "01e1c68801496e4e",
-   "time": "2026-12-16T09:21:39+05:30",
-   "headline": "Jubilant FoodWorks among 6 stocks showing RSI trending up",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/jubilant-foodworks-among-6-stocks-showing-rsi-trending-up/slideshow/136777102.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [],
-   "sectors": [],
-   "impact": 20,
-   "confidence": 70,
-   "category": "technical",
-   "action": "",
-   "reason": [
-    "Momentum indicator scan highlighting stocks with rising RSI."
-   ],
-   "risks": [],
-   "plain": "A technical screening tool identified stocks showing strengthening price momentum.",
-   "why": "Technical scans highlight past movement rather than fundamental changes in the business.",
-   "check": "",
-   "original": "Six Nifty500 stocks featured in StockEdge's RSI Trending Up scan on December 16, signalling strengthening price momentum after their RSI crossed above 50.",
-   "latency": 1017.5,
    "lane": "fast"
   }
  ]
