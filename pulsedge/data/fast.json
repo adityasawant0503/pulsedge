@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-16T10:32:09+05:30",
+ "updated": "2026-12-16T10:33:40+05:30",
  "items": [
   {
    "id": "b7db49b8ec002516",
@@ -115,6 +115,53 @@
    "original": "INDIA (DEC) HSBC INDIA PMI SERVICES ACTUAL: 57.6 VS 56 PREVIOUS",
    "latency": 55.6,
    "lane": "fast"
+  },
+  {
+   "id": "f9473172add1fbb8",
+   "time": "2026-12-16T10:29:59+05:30",
+   "headline": "Merger News: ITC Infotech acquires 1.67 cr shares of Happiest Minds; separate listing planned - Know ratio; stock impact",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/merger-news-itc-infotech-acquires-1-67-cr-shares-of-happiest-minds-separate-listing-planned-know-ratio-stock-impact-11797396700271.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "ITC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "IT"
+   ],
+   "impact": 60,
+   "confidence": 70,
+   "category": "Mergers & Acquisitions",
+   "action": "Watch for official exchange disclosures regarding swap ratios and integration plans.",
+   "reason": [
+    "ITC Infotech is acquiring a significant stake in Happiest Minds with plans for a merger.",
+    "Corporate restructuring can create short-term volatility for the acquiring company."
+   ],
+   "risks": [
+    "Unfavorable swap ratios could impact shareholder value.",
+    "Integration challenges between the two IT entities."
+   ],
+   "plain": "An IT company linked to a tobacco major is acquiring a large stake in Happiest Minds to merge them together.",
+   "why": "Mergers change the size, debts, and earnings of the companies you own, which directly affects your investment value.",
+   "check": "Read the official company statement to understand the share exchange ratio and financial details.",
+   "original": "ITC Infotech Happiest Minds merger details, acquisition: Happiest Minds will be merged with ITC Infotech and will cease to exist as a separate entity. The shares of the merged entity will list separately. The share ratio has already been fixed.",
+   "latency": 221.7,
+   "lane": "fast",
+   "quotes": {
+    "ITC": {
+     "px": 299.5,
+     "prev": 299.1,
+     "move": 0.13,
+     "at": "2026-12-16T10:33:40+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "64dddde7c3d57c9a",
@@ -2393,32 +2440,6 @@
    "why": "A routine notice that companies must file. It rarely affects the share price.",
    "check": "",
    "original": "SILVER001 : quant Money Managers Limited has informed the Exchange that the Net Asset Value (per unit) of quant Mutual Fund - quant Silver ETF as on December 15, 2026 is Rs. 15.0215. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "f6b487937c24afc6",
-   "time": "2026-12-16T07:00:00+05:30",
-   "headline": "AlphaGrep Mutual Fund - Eminence Hybrid Long-Short Fund Regular Growth",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "EHLRG : AlphaGrep Investment Management Private Limited has informed the Exchange that the Net Asset Value (per unit) of AlphaGrep Mutual Fund - Eminence Hybrid Long-Short Fund Regular Growth as on December 15, 2026 is Rs. 10.0186. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
