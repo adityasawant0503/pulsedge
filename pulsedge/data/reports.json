@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-17T01:00+05:30",
+ "updated": "2026-12-17T03:27+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged a sharp fall in global gold and silver prices, which could pressure Indian metal stocks. Sector moves showed FMCG and metals edging higher while PSU banks, IT and oil & gas fell, with banks leading the losses. Foreign fund futures positions slipped to 24% long, down from 26% the day before.",
+  "summary": "Three major Indian energy firms signed a deal to work on an oil project in Venezuela, which could add future business. Global gold and silver prices fell sharply, which may pressure Indian metal companies. Sector indices showed mixed results, with FMCG up slightly and PSU banks down sharply. Foreign funds were slightly less long than the previous day.",
   "themes": [
-   "Global metal price decline may affect Indian metal stocks",
-   "Mixed sector performance with banks and IT under pressure",
-   "Foreign funds reduced their long futures exposure"
+   "International oil deals could boost earnings",
+   "Falling gold and silver prices may hurt metal stocks",
+   "Sector performance varied with some gains and losses"
   ],
   "watch": [
-   "Trend in global gold and silver prices",
-   "Bank sector earnings and policy developments",
-   "Future positioning of foreign funds in Indian markets"
+   "Monitor the Venezuelan oil project progress",
+   "Watch global metal prices for further decline",
+   "Keep an eye on foreign fund positions"
   ],
   "date": "2026-12-17",
-  "basis": "691d627b41ea",
-  "updated": "2026-12-17T01:00+05:30",
-  "model": "openai/gpt-oss-120b",
-  "items": 1
+  "basis": "d1d967747f89",
+  "updated": "2026-12-17T03:27+05:30",
+  "model": "openai/gpt-oss-20b",
+  "items": 2
  },
  "stocks": {
   "JIOFIN": {
@@ -697,19 +697,35 @@
    "model": "gemini-flash-lite-latest"
   },
   "OIL": {
-   "summary": "Oil India’s shares are under pressure as global oil prices have slipped to four‑month lows, pulling the Oil & Gas sector down about 1.6% in the last session. The broader market is also reacting to higher bond yields and a weaker rupee.",
-   "why": "Lower crude prices can cut the company’s revenue, which matters to shareholders.",
-   "upside": "A rebound in crude prices or supply cuts that lift oil prices could improve earnings.",
-   "downside": "Sustained low oil prices or further declines could keep revenue under pressure.",
+   "summary": "Oil India Ltd. is feeling pressure as global oil prices have slipped to four‑month lows, with Brent at $83.17 and US crude at $76.08 per barrel. The broader oil‑and‑gas sector also fell, down 1.6% in the last session and 4.1% over five sessions.",
+   "why": "Lower crude prices can reduce the company’s revenue and earnings, which matters directly to shareholders.",
+   "upside": "A rebound in crude oil prices could lift Oil India’s earnings and support the share price.",
+   "downside": "If oil prices stay low or fall further, the company’s earnings could be squeezed further.",
    "watch": [
-    "Brent crude price movements",
-    "US crude price trends",
-    "Geopolitical developments affecting Hormuz shipping routes"
+    "Daily Brent and US crude price movements",
+    "Performance of the Oil & Gas sector index",
+    "Any new contracts or projects that Oil India secures, especially in overseas ventures"
    ],
-   "about": "Oil India Ltd. explores and produces oil and gas in India.",
-   "basis": "445f073ed412",
-   "items": 9,
-   "updated": "2026-12-17T01:00+05:30",
+   "about": "Oil India Ltd. is an Indian company engaged in oil and gas exploration, production and related services.",
+   "basis": "da196053ee1a",
+   "items": 10,
+   "updated": "2026-12-17T03:27+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "RELIANCE": {
+   "summary": "Reliance signed an agreement with Venezuelan authorities to develop an oil project in the Orinoco Belt. Jefferies recently trimmed its stake in Reliance, indicating reduced confidence. The Oil & Gas sector index has been falling.",
+   "why": "The new oil project could add future revenue, while the broker’s reduced stake may signal short‑term sentiment pressure.",
+   "upside": "Successful development of the Venezuelan oil project could bring new income streams.",
+   "downside": "Geopolitical risks in Venezuela and the recent downgrade by Jefferies could weigh on the share.",
+   "watch": [
+    "Progress and approvals for the Orinoco Belt oil project",
+    "Any further changes in broker coverage or weightings",
+    "Movement of the Oil & Gas sector index"
+   ],
+   "about": "Reliance Industries Ltd. is a large Indian conglomerate with major operations in oil, gas and consumable fuels.",
+   "basis": "c4ae70058ea5",
+   "items": 7,
+   "updated": "2026-12-17T03:27+05:30",
    "model": "openai/gpt-oss-120b"
   },
   "BANKINDIA": {
@@ -727,22 +743,6 @@
    "items": 6,
    "updated": "2026-12-16T19:13+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "RELIANCE": {
-   "summary": "PulsEdge noted that brokerage firm Jefferies trimmed its weight in Reliance Industries in its latest portfolio rejig. Meanwhile, the company's sector index for Oil & Gas fell over the last few sessions.",
-   "why": "This matters because changes in weight by major firms can shift market attention, and broader sector drops can impact overall sentiment.",
-   "upside": "",
-   "downside": "Broker sentiment changes could create downward pressure on the stock.",
-   "watch": [
-    "Further updates from major brokerages",
-    "Movements in the Oil & Gas sector index",
-    "Official exchange disclosures from the company"
-   ],
-   "about": "",
-   "basis": "bd8773a952cc",
-   "items": 6,
-   "updated": "2026-12-16T21:30+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "BAJAJ-AUTO": {
    "summary": "Bajaj Auto recently informed the stock exchange about orders or actions initiated by authorities. These regulatory or tax orders can sometimes cause mild short-term negative sentiment.",
@@ -823,6 +823,22 @@
    "updated": "2026-12-16T14:30+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "ONGC": {
+   "summary": "ONGC recently signed a deal with two other energy firms to work on an oil project in Venezuela. The company also awarded a three-year contract worth 208 crore rupees to a partner for gas processing services.",
+   "why": "These moves could add new sources of income for the company, but they also involve working in a politically sensitive region.",
+   "upside": "The new Venezuela project and the gas service contract may generate future revenue for the company.",
+   "downside": "Operating in Venezuela carries geopolitical risks that could disrupt the project or affect the company's operations.",
+   "watch": [
+    "Updates on the status of the Venezuela oil project",
+    "Performance of the Oil & Gas sector index",
+    "Details of the new gas compression contract with Deep Industries"
+   ],
+   "about": "ONGC is a major player in the oil and gas sector in India.",
+   "basis": "b5a530ebdebb",
+   "items": 3,
+   "updated": "2026-12-17T03:27+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "LGEINDIA": {
    "summary": "LG Electronics India Ltd. (LGEINDIA) is a consumer durables company listed in the Nifty 500. Jefferies recently added it to its portfolio after trimming other holdings. The sector moved +0.5% in the last session.",
    "why": "Broker changes can influence investor sentiment and trading volume for shareholders.",
@@ -855,6 +871,22 @@
    "updated": "2026-12-16T11:31+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "DIVISLAB": {
+   "summary": "PulsEdge flagged that Divi's Laboratories shares have doubled in value since the start of 2026. The company is part of the Nifty 500 index, which tracks India's 500 largest listed firms.",
+   "why": "This matters because it shows the stock has delivered strong returns over the past year, which may influence how investors view its performance.",
+   "upside": "The healthcare sector index has risen 1.5% over the last five sessions, suggesting some recent momentum in the industry.",
+   "downside": "The healthcare sector index fell 0.4% in the most recent session, indicating short-term volatility.",
+   "watch": [
+    "Future performance of the healthcare sector index",
+    "Company-specific news or earnings updates",
+    "Changes in the Nifty 500 index composition"
+   ],
+   "about": "Divi's Laboratories is a healthcare company listed on the NSE.",
+   "basis": "408c7c226801",
+   "items": 2,
+   "updated": "2026-12-17T03:27+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "INDIACEM": {
    "summary": "PulsEdge noted recent announcements regarding other cement companies, including a meeting for unsecured creditors concerning a merger scheme for Andhra Cements Limited. These updates highlight ongoing corporate restructuring activity in the sector.",
    "why": "Corporate restructuring and mergers in the construction materials sector can impact market dynamics and sentiment for related companies.",
@@ -871,36 +903,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "CRAFTSMAN": {
-   "summary": "Craftsman Automation has shared disclosures regarding share acquisitions with the stock exchange. The company also called off a planned equity investment and terminated its agreements with EG Solar Energix by mutual consent.",
-   "why": "These updates involve changes in shareholding and the cancellation of a proposed investment, which are important events for anyone tracking the company's business plans.",
-   "upside": "",
-   "downside": "",
+   "summary": "Craftsman Automation Ltd. has filed disclosures about a substantial acquisition under Regulation 10(6). The filings were submitted to the stock exchange on Dec 16.",
+   "why": "Shareholders need to know because a big purchase can change the company’s size and earnings.",
+   "upside": "If the acquisition is completed without issues, it could boost the company’s growth.",
+   "downside": "The deal could face regulatory delays or integration challenges that hurt performance.",
    "watch": [
-    "Further updates on share acquisitions",
-    "Any new announcements regarding business investments",
-    "Movements in the auto sector index"
+    "Details of the acquisition and any further disclosures",
+    "Regulatory approval status for the deal",
+    "Movement of the auto sector index"
    ],
-   "about": "Craftsman Automation operates in the automobile and auto components sector.",
-   "basis": "17b78afd7fb4",
-   "items": 3,
-   "updated": "2026-12-16T18:01+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "ONGC": {
-   "summary": "ONGC recently awarded a three-year contract worth ₹208 crore to Deep Industries for gas services. Meanwhile, the broader oil and gas sector index has seen its value drop in recent sessions.",
-   "why": "This matters because new contracts shape the company's business activities, while falling sector trends can influence overall market sentiment.",
-   "upside": "ONGC is noted as a strong dividend-paying company that continues to raise its payouts.",
-   "downside": "The wider oil and gas sector index has dropped over recent sessions, reflecting broader market weakness.",
-   "watch": [
-    "Updates on new contracts and business deals",
-    "Changes in dividend announcements",
-    "Movements in the oil and gas sector index"
-   ],
-   "about": "ONGC is an oil and gas company that ranks among India's 50 largest listed firms.",
-   "basis": "8a6a7ece71bf",
-   "items": 3,
-   "updated": "2026-12-16T19:13+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "Craftsman Automation Ltd. makes components for the automobile industry.",
+   "basis": "096783018cbe",
+   "items": 2,
+   "updated": "2026-12-17T03:27+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "DALBHARAT": {
    "summary": "Dalmia Bharat Sugar and Industries Limited has submitted a share acquisition disclosure to the stock exchange. This filing was recently recorded through official exchange announcements.",
@@ -934,20 +950,20 @@
    "model": "openai/gpt-oss-20b"
   },
   "KARURVYSYA": {
-   "summary": "Karur Vysya Bank secured a 125 million dollar foreign borrowing commitment from the International Finance Corporation and Commerzbank, with the first 50 million dollar tranche already disbursed. The bank plans to use these funds to finance the agricultural and MSME sectors. Meanwhile, sector-wide worries about gold loans have also been in focus.",
-   "why": "This matters because new international funding gives the bank more capital to lend and grow its business, though it also brings exposure to foreign currency fluctuations.",
-   "upside": "Backing from international lenders provides cheaper capital to support and expand lending to farmers and small businesses.",
-   "downside": "The bank faces potential currency risks if the foreign loans are not properly hedged, alongside broader worries affecting bank stocks.",
+   "summary": "Karur Vysya Bank secured a USD 125 million overseas foreign currency borrowing commitment, with the first USD 50 million tranche already disbursed by the International Finance Corporation. The funds are earmarked for lending to the agricultural and MSME sectors.",
+   "why": "The new capital can boost the bank's loan book and potentially increase earnings, but it also introduces foreign‑exchange risk if not hedged.",
+   "upside": "If the agricultural and MSME loans perform well, the bank could see higher interest income and profit growth.",
+   "downside": "Unhedged currency fluctuations could erode the benefit of the cheap foreign funding.",
    "watch": [
-    "Disbursement of the remaining tranches of the foreign loan",
-    "Updates on agricultural and MSME lending growth",
-    "Developments regarding gold loan sector worries"
+    "Rate at which the USD 125 million is deployed to new loans",
+    "Bank's strategy for hedging foreign‑currency exposure",
+    "Credit quality and repayment trends of the agriculture and MSME loan portfolio"
    ],
-   "about": "Karur Vysya Bank Ltd. is a financial services company included in the Nifty 500 index.",
-   "basis": "682e707f5de4",
-   "items": 3,
-   "updated": "2026-12-16T19:13+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "Karur Vysya Bank Ltd. is a commercial bank that provides a range of banking and financial services in India.",
+   "basis": "5b2de7626dfe",
+   "items": 2,
+   "updated": "2026-12-17T03:27+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "URBANCO": {
    "summary": "PulsEdge flagged that Urban Enviro Waste Management Limited, a separate company, won new commercial contracts. This news is distinct from Urban Company Ltd. (URBANCO), which is a consumer services firm in the Nifty 500 index.",
@@ -980,6 +996,22 @@
    "items": 2,
    "updated": "2026-12-16T17:30+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "HONASA": {
+   "summary": "PulsEdge flagged a block deal where investors Peak XV and Sequoia may sell about 10% of Honasa Consumer Ltd. shares. The FMCG sector index was up 0.3% in the last session but down 1.1% over the past five sessions.",
+   "why": "A sizable sell‑off by major shareholders could affect the stock’s price, and sector trends often influence investor sentiment.",
+   "upside": "If the block deal attracts new buyers, it could offset selling pressure and support the share price.",
+   "downside": "The 10% stake sale could create downward pressure on the stock.",
+   "watch": [
+    "Final confirmation of the block deal details",
+    "Identity of any new investors stepping in",
+    "FMCG sector performance in the coming sessions"
+   ],
+   "about": "Honasa Consumer Ltd. is a Fast Moving Consumer Goods (FMCG) company.",
+   "basis": "71d8d6bb7095",
+   "items": 1,
+   "updated": "2026-12-17T03:27+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "ZENTEC": {
    "summary": "Zen Technologies shares are drawing attention after a massive 700% rally over five years. Elara Capital believes the stock has room to grow further, despite its strong past gains.",
@@ -1028,20 +1060,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "TVSMOTOR": {
-   "summary": "PulsEdge flagged recent news about TVS Motor, including a broker revising its outlook and an official announcement from the stock exchange. The broader auto sector has seen mixed results recently, dropping slightly in the last session but rising over the past week.",
-   "why": "These updates can influence how investors view the company's future performance and may cause the share price to move.",
-   "upside": "The auto sector showed a small gain over the last five sessions, which could support the stock.",
-   "downside": "The auto sector fell in the most recent trading session, which might weigh on the stock.",
+   "summary": "PulsEdge flagged TVS Motor after Kotak revised its price targets for the company. The auto sector index fell 1.3% in the last session but rose 1.0% over the past five sessions.",
+   "why": "Target revisions can shift investor sentiment and affect the stock’s movement.",
+   "upside": "If Kotak’s revisions are higher than before, they could boost confidence in the share.",
+   "downside": "If the revisions are lower, they could put pressure on the share price.",
    "watch": [
-    "The specific details of the broker's revised outlook for TVS Motor.",
-    "The content of the official announcement filed with the NSE.",
-    "How the broader auto sector performs in the coming days."
+    "Direction of Kotak’s target revision for TVS Motor",
+    "Further movements in the auto sector index",
+    "Any upcoming earnings or corporate announcements from TVS Motor"
    ],
-   "about": "TVS Motor Company is an automobile and auto components company listed in India's Nifty 500 index.",
-   "basis": "80ce03935fef",
-   "items": 2,
-   "updated": "2026-12-16T17:00+05:30",
-   "model": "qwen/qwen3.8-27b"
+   "about": "TVS Motor Company manufactures motor vehicles, primarily two‑ and three‑wheelers.",
+   "basis": "49ee442e0601",
+   "items": 1,
+   "updated": "2026-12-17T03:27+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "HINDZINC": {
    "summary": "Brokerage firm Jefferies has completely exited its investment in Hindustan Zinc. At the same time, the broader metals sector has seen its index drop by 0.3 percent in the last session and 3.0 percent over five sessions.",
@@ -1121,21 +1153,6 @@
    "basis": "6cfe54b0751b",
    "items": 1,
    "updated": "2026-12-16T19:13+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "BEL": {
-   "summary": "Bharat Electronics Ltd. (BEL) is on track for its eighth straight yearly gain. This follows a large 1,264% rally over the past seven years.",
-   "why": "This matters to shareholders because steady yearly gains highlight strong past performance for this major government-backed company, known as a PSU. It is also one of India's 50 largest listed companies in the Nifty 50 index.",
-   "upside": "Some analysts expect the positive run for the stock to continue.",
-   "downside": "",
-   "watch": [
-    "Whether the stock achieves its eighth straight annual gain",
-    "General updates from the capital goods sector"
-   ],
-   "about": "Bharat Electronics Ltd. is a capital goods company and one of India's 50 largest listed firms.",
-   "basis": "eaf8d2f7509c",
-   "items": 1,
-   "updated": "2026-12-16T15:31+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "MOTILALOFS": {
