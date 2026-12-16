@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-16T18:35:54+05:30",
+ "updated": "2026-12-16T18:36:28+05:30",
  "items": [
   {
    "id": "5dea0c3df9fba113",
@@ -226,6 +226,38 @@
    "check": "",
    "original": "Pokarna Limited has informed the Exchange regarding 'Update on dividend from wholly owned subsidiary'. |SUBJECT: Updates",
    "latency": 91.0,
+   "lane": "fast"
+  },
+  {
+   "id": "0bfd184fac9cd5c5",
+   "time": "2026-12-16T18:25:19+05:30",
+   "headline": "Indian bonds fall, hit by higher oil prices, US yields",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-fall-hit-by-higher-oil-prices-us-yields/articleshow/136791620.cms",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "OIL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Indian government bond yields edged higher on Wednesday, ending a three-session rally as crude oil prices and US Treasury yields rebounded. The benchmark 2036 yield rose two basis points, while the newly issued 2036 bond yield ticked up. Brent gained after US inventory data, and the ten-year Treasur",
+   "latency": 669.0,
    "lane": "fast"
   },
   {
@@ -2274,33 +2306,6 @@
    "check": "",
    "original": "Lloyds Enterprises Limited has informed the Exchange about Addendum to Notice of Meeting of the Equity Shareholders |SUBJECT: General Updates",
    "latency": 55.1,
-   "lane": "fast"
-  },
-  {
-   "id": "6c92e571e422ee9c",
-   "time": "2026-12-16T17:19:48+05:30",
-   "headline": "Satin Creditcare Network Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/SATIN_16122026171706_SATIN_Allotment_Intimation.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Allotment of 9,300 Non-convertible Debentures on private placement basis |SUBJECT: Allotment of Securities",
-   "latency": 121.1,
    "lane": "fast"
   }
  ]
