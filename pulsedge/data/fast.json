@@ -1,7 +1,49 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-16T10:52:05+05:30",
+ "updated": "2026-12-16T10:56:39+05:30",
  "items": [
+  {
+   "id": "046055ea3ea670ca",
+   "time": "2026-12-16T10:53:01+05:30",
+   "headline": "Stock market crash: Nifty 50 dips 125 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/stock-market-crash-nifty-50-dips-125-points-sensex-below-84-000-ril-hcl-tech-infosys-canara-bank-among-major-drags-11797396804840.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "CANBK",
+     "direction": "down"
+    },
+    {
+     "symbol": "INFY",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Financials",
+    "IT"
+   ],
+   "impact": 30,
+   "confidence": 70,
+   "category": "Market Update",
+   "action": "",
+   "reason": [
+    "Broader market decline led by heavyweights like RIL, HCL Tech, and Infosys.",
+    "Routine market fluctuation without specific company-level triggers."
+   ],
+   "risks": [
+    "Broader selling pressure might extend across indices."
+   ],
+   "plain": "The stock market fell slightly today as major companies saw their share prices dip.",
+   "why": "General market dips are common and usually require no action unless you plan to sell soon.",
+   "check": "",
+   "original": "Stock market crash: Among the key benchmark indices, the BSE Sensex and the Nifty 50 are down by 0.50%, whereas the Bank Nifty index is down by near 1%",
+   "latency": 218.1,
+   "lane": "fast"
+  },
   {
    "id": "8cfb496669741143",
    "time": "2026-12-16T10:51:26+05:30",
@@ -2420,32 +2462,6 @@
    "why": "Live market blogs track minute-by-minute moves and offer little value for long-term investors making decisions.",
    "check": "",
    "original": "Stock Market Live Updates | Opening Bell: Sensex falls over 200 pts, Nifty below 25,900; Axis Bank, HCL Tech slip 1% each",
-   "lane": "fast"
-  },
-  {
-   "id": "eb6dfe4913a8f422",
-   "time": "2026-12-16T07:03:07+05:30",
-   "headline": "Stock Market Live Updates: GIFT Nifty signals a negative start; Asian shares trade lower",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-maruti-share-price-16-december-2026/liveblog/136775058.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Stock Market Live Updates: GIFT Nifty signals a negative start; Asian shares trade lower",
    "lane": "fast"
   }
  ]
