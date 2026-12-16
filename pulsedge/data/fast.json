@@ -1,7 +1,35 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-16T13:10:13+05:30",
+ "updated": "2026-12-16T13:11:13+05:30",
  "items": [
+  {
+   "id": "ea4a2be2981f5218",
+   "time": "2026-12-16T13:10:24+05:30",
+   "headline": "Indian Toners & Developers Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_29266_WebXMLFile_20261216_131024044.xml",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Regulatory Filing",
+   "action": "",
+   "reason": [
+    "Routine trading window closure intimation.",
+    "No material price-sensitive information."
+   ],
+   "risks": [],
+   "plain": "The company announced a temporary halt on trading for its insiders.",
+   "why": "This is a standard administrative rule to prevent insider trading before financial results and affects no everyday decisions.",
+   "check": "",
+   "original": "Indian Toners & Developers Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+   "latency": 49.0,
+   "lane": "fast"
+  },
   {
    "id": "ff36dbf32f0feebe",
    "time": "2026-12-16T13:09:10+05:30",
@@ -2622,48 +2650,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "046055ea3ea670ca",
-   "time": "2026-12-16T10:53:01+05:30",
-   "headline": "Stock market crash: Nifty 50 dips 125 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/stock-market-crash-nifty-50-dips-125-points-sensex-below-84-000-ril-hcl-tech-infosys-canara-bank-among-major-drags-11797396804840.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "CANBK",
-     "direction": "down"
-    },
-    {
-     "symbol": "INFY",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Financials",
-    "IT"
-   ],
-   "impact": 30,
-   "confidence": 70,
-   "category": "Market Update",
-   "action": "",
-   "reason": [
-    "Broader market decline led by heavyweights like RIL, HCL Tech, and Infosys.",
-    "Routine market fluctuation without specific company-level triggers."
-   ],
-   "risks": [
-    "Broader selling pressure might extend across indices."
-   ],
-   "plain": "The stock market fell slightly today as major companies saw their share prices dip.",
-   "why": "General market dips are common and usually require no action unless you plan to sell soon.",
-   "check": "",
-   "original": "Stock market crash: Among the key benchmark indices, the BSE Sensex and the Nifty 50 are down by 0.50%, whereas the Bank Nifty index is down by near 1%",
-   "latency": 218.1,
-   "lane": "fast"
   }
  ]
 }
