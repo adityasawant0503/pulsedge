@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-16T14:41:19+05:30",
+ "updated": "2026-12-16T14:41:47+05:30",
  "items": [
   {
    "id": "0779670fcb027279",
@@ -34,6 +34,38 @@
    "check": "",
    "original": "Central Bank of India has informed the Exchange about Analyst/Investor Meet held on 16th December 2026. |SUBJECT: General Updates",
    "latency": 54.3,
+   "lane": "fast"
+  },
+  {
+   "id": "98379a5c9cb1b7cc",
+   "time": "2026-12-16T14:37:25+05:30",
+   "headline": "Mrs Bectors Foods shares: Up 20% in 6 months! FMCG stock jumps despite tepid trends on Dalal Street; should you buy?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/mrs-bectors-foods-shares-up-20-in-6-months-fmcg-stock-jumps-despite-tepid-trends-on-dalal-street-should-you-buy-11797407868490.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "FMCG"
+   ],
+   "impact": 10,
+   "confidence": 90,
+   "category": "market_colour",
+   "action": "",
+   "reason": [
+    "Broker or media round-up on past price movements.",
+    "No new fundamental catalyst provided."
+   ],
+   "risks": [
+    "Chasing past returns without fresh catalysts can lead to losses."
+   ],
+   "plain": "A food company's shares gained value over six months despite a weak overall stock market.",
+   "why": "Stories about past price gains do not change the underlying business value or guarantee future returns.",
+   "check": "",
+   "original": "Despite heavy beating in Nifty 50, Sensex and Bank Nifty index, Shares of Mrs. Bectors Food Specialities Ltd witnessed buying interest during the Wednesday session",
+   "latency": 262.0,
    "lane": "fast"
   },
   {
@@ -2701,47 +2733,6 @@
      "prev": 160.0,
      "move": 1.11,
      "at": "2026-12-16T11:47:10+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "5f76551c824c1663",
-   "time": "2026-12-16T11:41:45+05:30",
-   "headline": "Samvardhana Motherson International Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/MOTHERSON_16122026114132_Reappointment_ID.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "MOTHERSON",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Samvardhana Motherson International Limited has informed the Exchange about reappointment of Independent Directors |SUBJECT: Change in Management",
-   "latency": 50.3,
-   "lane": "fast",
-   "quotes": {
-    "MOTHERSON": {
-     "px": 167.58,
-     "prev": 169.0,
-     "move": -0.84,
-     "at": "2026-12-16T11:42:35+05:30",
      "delay": 900
     }
    }
