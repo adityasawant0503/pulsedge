@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-16T08:30+05:30",
+ "updated": "2026-12-16T09:30+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged a split of HFCL into two listed companies, which may change how investors value the business. Oil prices fell to a four‑month low, putting pressure on oil‑related stocks. The Pharma and Healthcare sectors gained, while Oil & Gas and Media fell. Foreign funds kept a steady 26% long position in index futures.",
+  "summary": "Oil prices fell to a four-month low, which weighed on energy stocks and pushed the Oil & Gas sector down. CreditAccess Grameen reported a sharp rise in early loan defaults in Maharashtra, signaling potential repayment stress. HFCL announced a demerger, splitting into two separate listed companies that will change how shareholders hold their stakes.",
   "themes": [
-   "Company restructuring: HFCL demerger",
-   "Oil price impact on energy stocks",
-   "Sector performance: Pharma up, Oil & Gas down"
+   "Falling crude oil prices pressured energy sector performance.",
+   "Rising loan defaults highlighted credit risks in the financial sector.",
+   "Corporate restructuring, like HFCL's split, is changing how companies are valued."
   ],
   "watch": [
-   "HFCL share conversion and valuation changes",
-   "Oil price movements and their effect on Oil India",
-   "Sector index trends, especially Oil & Gas and Pharma"
+   "How CreditAccess Grameen manages its rising default rates in Maharashtra.",
+   "The initial market reaction to the two new companies created by HFCL's demerger.",
+   "Whether oil prices stay low or rebound due to geopolitical events."
   ],
   "date": "2026-12-16",
-  "basis": "e8d705a380ee",
-  "updated": "2026-12-16T08:15+05:30",
-  "model": "openai/gpt-oss-20b",
-  "items": 13
+  "basis": "fc4d196d55cd",
+  "updated": "2026-12-16T09:30+05:30",
+  "model": "qwen/qwen3.8-27b",
+  "items": 15
  },
  "stocks": {
   "BANKINDIA": {
@@ -140,20 +140,36 @@
    "model": "openai/gpt-oss-120b"
   },
   "CGCL": {
-   "summary": "Capri Global Capital Ltd. has opened a Qualified Institutional Placement (QIP) to raise ₹4,000 crore at a floor price of ₹225.59 per share. The move may dilute existing shareholders. The company is seeking capital to support its growth.",
-   "why": "Existing shareholders may see their ownership percentage reduced and share value affected by the new issuance.",
-   "upside": "If the QIP is oversubscribed, dilution could be limited.",
-   "downside": "Poor demand in the QIP could lead to negative sentiment and potential dilution.",
+   "summary": "Capri Global Capital has opened a Qualified Institutional Placement (QIP) to raise ₹4,000 crore. The company is selling new shares at a floor price of ₹225.59 per share to institutional investors.",
+   "why": "Issuing new shares increases the total number of shares in the company, which can reduce the value of each existing share. This process is known as dilution.",
+   "upside": "If the share sale is oversubscribed, the dilution effect on existing shareholders could be limited.",
+   "downside": "Poor demand for the new shares could lead to negative sentiment among investors.",
    "watch": [
-    "QIP floor price and discount to institutional investors",
-    "Demand for the QIP shares",
-    "Impact on share dilution"
+    "The final subscription level of the QIP",
+    "Whether the 5% discount for eligible investors is fully utilized",
+    "The closing price relative to the ₹225.59 floor price"
    ],
-   "about": "Capri Global Capital Ltd. is a financial services company listed on the NSE.",
-   "basis": "25704aa84dda",
-   "items": 4,
-   "updated": "2026-12-16T08:15+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "Capri Global Capital is a financial services company listed in the Nifty 500 index.",
+   "basis": "e92f4e48bd3c",
+   "items": 3,
+   "updated": "2026-12-16T09:30+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "CREDITACC": {
+   "summary": "CreditAccess Grameen reported a sharp rise in early loan defaults in Maharashtra, with the delinquency rate climbing to 10.5% in November. At the same time, its assets under management grew 18.5% year‑on‑year to about ₹30,917 crore, and it expects a modest credit loss of 1.0‑1.2% of total assets due to drought‑related stress. The company also released its interim business update for December.",
+   "why": "Higher defaults could pressure earnings and increase risk for shareholders, while strong AUM growth shows the business is expanding. The estimated credit loss signals how much stress the lender expects from the drought‑hit region.",
+   "upside": "If management tightens credit standards or improves collections, the impact of rising defaults could be limited.",
+   "downside": "The jump in early borrower delinquencies may hurt earnings and raise overall credit risk.",
+   "watch": [
+    "Trend in early borrower delinquencies in Maharashtra",
+    "Actual credit loss versus the 1.0‑1.2% estimate",
+    "Results from the upcoming quarterly earnings release"
+   ],
+   "about": "CreditAccess Grameen is a financial services company that provides micro‑finance loans to borrowers, primarily in rural and semi‑urban areas.",
+   "basis": "abdce7dd1ee1",
+   "items": 3,
+   "updated": "2026-12-16T09:30+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "MARUTI": {
    "summary": "Maruti Suzuki has announced a price increase of up to ₹30,000 for some car models starting January 2027 due to rising input costs. The company has informed the stock exchange of this advance intimation. The move is being monitored by investors as it could affect earnings and demand.",
@@ -538,22 +554,6 @@
    "updated": "2026-12-14T20:06+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "APOLLOHOSP": {
-   "summary": "Apollo Hospitals Enterprise Ltd. has announced new agreements with undisclosed terms. The company is one of India’s 50 largest listed firms in the healthcare sector.",
-   "why": "Shareholders should note that new deals can influence the company’s growth trajectory, but the lack of immediate details means the impact is uncertain.",
-   "upside": "If the agreements are favorable, they could support future expansion.",
-   "downside": "Without disclosed terms, the agreements may not deliver immediate financial benefits.",
-   "watch": [
-    "Details of the new agreements and their financial terms",
-    "Any subsequent disclosures on how the agreements affect revenue or costs",
-    "Movement of the Healthcare sector index, which rose 1.4% in the last session"
-   ],
-   "about": "Apollo Hospitals Enterprise Ltd. operates hospitals and provides healthcare services.",
-   "basis": "f4b89a0b8374",
-   "items": 2,
-   "updated": "2026-12-14T19:23+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "BSE": {
    "summary": "PulsEdge flagged recent news about BSE Ltd., including new exchange-traded funds linked to the company and a court ruling supporting BSE's suspension of a company's share trading. Reports also noted that BSE shares rallied over the past year even as the broader Sensex slipped.",
    "why": "This matters because recent events show active market interest in the company, new financial products being launched around its indexes, and regulatory actions involving its platform.",
@@ -931,22 +931,6 @@
    ],
    "about": "Prime Focus Ltd. operates in the media, entertainment, and publication sector and is part of the Nifty 500 index.",
    "basis": "ed4f5e49c851",
-   "items": 2,
-   "updated": "2026-12-15T19:21+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "CREDITACC": {
-   "summary": "CreditAccess Grameen reported that its total loans, known as assets under management, reached ₹30,917 crore as of November 2026. This marks an 18.5% increase compared to the same time last year. However, the lender also expects to face credit losses, which are unpaid loans that cannot be recovered, of 1.0% to 1.2% due to drought-related stress in Maharashtra.",
-   "why": "These interim business updates help shareholders gauge how fast the lender is growing its loan book ahead of official quarterly earnings. At the same time, expected loan losses highlight potential financial risks from regional weather events.",
-   "upside": "Loan growth remains strong with an 18.5% year-on-year increase in assets under management.",
-   "downside": "Drought conditions in Maharashtra could lead to credit losses ranging between 1.0% and 1.2% of total assets.",
-   "watch": [
-    "Final quarterly earnings figures to confirm interim business numbers",
-    "Updates on loan recovery and stress levels in Maharashtra",
-    "Overall loan growth momentum in coming months"
-   ],
-   "about": "CreditAccess Grameen Ltd. is a financial services lender that provides microloans.",
-   "basis": "2b8250c56463",
    "items": 2,
    "updated": "2026-12-15T19:21+05:30",
    "model": "gemini-flash-lite-latest"
