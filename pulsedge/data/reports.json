@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-16T03:34+05:30",
+ "updated": "2026-12-16T06:30+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "Oil prices fell to a four-month low, with Brent crude dropping 19% to $83.17 per barrel. This decline likely hurt the Oil & Gas sector, which was the weakest performer in the last session. Meanwhile, Pharma and Healthcare stocks led the market with gains of 1.2% and 1.0% respectively. Foreign investors kept their long positions steady at 26%.",
+  "summary": "HFCL announced a split into two listed companies, which will change how its shares are valued. Crude oil prices fell to a four‑month low, affecting companies in the oil sector. The pharma and healthcare indices gained, while the oil & gas sector fell. Foreign funds held a steady 26% long position in index futures.",
   "themes": [
-   "Falling global oil prices pressured energy stocks",
-   "Defensive sectors like Pharma and Healthcare outperformed",
-   "Foreign fund positions remained unchanged"
+   "Corporate restructuring – HFCL demerger",
+   "Oil price decline impacting energy sector",
+   "Sectoral gains in pharma and healthcare"
   ],
   "watch": [
-   "Potential rebound in crude oil prices from supply cuts",
-   "Impact of lower oil revenue on Oil India's share performance",
-   "Global demand shocks that could reverse oil price trends"
+   "HFCL share conversion and valuation changes",
+   "Oil price movements and potential rebound",
+   "Energy sector performance in the next session"
   ],
   "date": "2026-12-16",
-  "basis": "7272c7e1b5b8",
-  "updated": "2026-12-16T03:34+05:30",
-  "model": "qwen/qwen3.8-27b",
-  "items": 3
+  "basis": "77d69f407447",
+  "updated": "2026-12-16T06:30+05:30",
+  "model": "openai/gpt-oss-20b",
+  "items": 5
  },
  "stocks": {
   "BANKINDIA": {
@@ -267,6 +267,22 @@
    "updated": "2026-12-15T10:00+05:30",
    "model": "qwen/qwen3.8-27b"
   },
+  "HFCL": {
+   "summary": "HFCL is undergoing a demerger, splitting into two separate listed companies. A large share purchase by the CO Promoter Group and a SEBI disclosure of a substantial acquisition have also been reported.",
+   "why": "Shareholders will receive shares in two new entities, which may change how the company is valued. The recent large purchase could signal confidence or a potential takeover, affecting the stock.",
+   "upside": "If the market corrects the initial undervaluation, the split could unlock value for shareholders.",
+   "downside": "The new entities may be undervalued at launch, and the large acquisition deal may not close.",
+   "watch": [
+    "Completion and market reaction to the demerger",
+    "Price movement after the CO Promoter Group’s share purchase",
+    "Status of the SEBI-regulated acquisition deal"
+   ],
+   "about": "",
+   "basis": "f0e9f5e1da35",
+   "items": 3,
+   "updated": "2026-12-16T06:30+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "COALINDIA": {
    "summary": "Coal India secured a ₹115.04 crore Letter of Award from Mahanadi Coalfields to hire payloaders and tippers under a 3‑year contract, and it won a Rs 1,074 crore order from Pace Digitek for a 187.5 MW battery storage system. A US trade representative said India may buy $500 billion of US goods, including coal, which could raise demand for coal.",
    "why": "These moves show the company is expanding its coal handling capacity and investing in modern energy solutions, which could support its operations and revenue.",
@@ -395,19 +411,19 @@
    "model": "gemini-flash-lite-latest"
   },
   "OIL": {
-   "summary": "Oil India Ltd. shares are under pressure as global crude oil prices fell to a four-month low. The company's sector index also dropped, reflecting a broader decline in the oil and gas market.",
-   "why": "Since Oil India earns money by selling oil, lower global prices can reduce its revenue and profit, which may affect the value of its shares.",
-   "upside": "If crude oil prices rebound due to supply cuts or other factors, the company's earnings could improve.",
-   "downside": "Continued low oil prices or a stronger US dollar could further reduce the company's profits and share price.",
+   "summary": "Oil India Ltd. shares are under pressure as global crude oil prices have fallen to a four-month low. This drop is happening because oil supplies are flowing smoothly through key shipping routes like the Strait of Hormuz.",
+   "why": "Since the company sells oil, lower global prices mean it likely earns less money, which can lead to a lower share price for investors.",
+   "upside": "If geopolitical events suddenly disrupt supply, oil prices could spike, potentially boosting the company's revenue.",
+   "downside": "If oil prices stay low or fall further, the company's profits and share value may continue to decline.",
    "watch": [
-    "Global crude oil price movements, especially Brent and US futures.",
-    "News about supply disruptions, such as attacks on oil infrastructure.",
-    "Changes in interest rates by the US Federal Reserve, which can affect commodity prices."
+    "Changes in oil supply through the Strait of Hormuz",
+    "Global oil price movements",
+    "News on government-owned oil companies and dividends"
    ],
-   "about": "Oil India Ltd. is an Indian company in the Oil Gas & Consumable Fuels sector that is part of the Nifty 500 index.",
-   "basis": "d9c5de9730bf",
-   "items": 20,
-   "updated": "2026-12-16T03:34+05:30",
+   "about": "Oil India Ltd. is a company in the Oil Gas & Consumable Fuels sector that is part of the Nifty 500 index.",
+   "basis": "6f4c11b1ee4a",
+   "items": 21,
+   "updated": "2026-12-16T06:30+05:30",
    "model": "qwen/qwen3.8-27b"
   },
   "SOLARINDS": {
@@ -947,38 +963,6 @@
    "about": "CreditAccess Grameen Ltd. is a financial services lender that provides microloans.",
    "basis": "2b8250c56463",
    "items": 2,
-   "updated": "2026-12-15T19:21+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "HFCL": {
-   "summary": "HFCL Ltd. disclosed a substantial acquisition of shares under SEBI regulations, and its promoter group bought 15 lakh shares on December 14 via the open market.",
-   "why": "This shows significant shareholding activity by the promoter group, which can influence the company's share price.",
-   "upside": "The promoter group's purchase may signal confidence in the company.",
-   "downside": "The disclosed acquisition deal may not close.",
-   "watch": [
-    "Price movement following the announcement",
-    "Any further changes in promoter holdings",
-    "Regulatory approval or completion status of the acquisition"
-   ],
-   "about": "HFCL Ltd. operates in the telecommunication sector.",
-   "basis": "ccdd6246d658",
-   "items": 2,
-   "updated": "2026-12-15T11:01+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
-  "DABUR": {
-   "summary": "Dabur India has announced plans to create new business entities and has set up a new subsidiary in the Middle East. These moves show that the company is working on expansion. At the same time, its sector index has seen recent declines.",
-   "why": "This matters because expanding into new markets and creating new entities can shape the company's future growth, even though the exact financial impact is not clear yet.",
-   "upside": "Expanding into international markets like the Middle East could help grow the company's customer base and revenue over time.",
-   "downside": "There are risks related to executing plans in a new foreign market and a lack of immediate financial details on the new entities.",
-   "watch": [
-    "Updates on the scale and impact of the new business entities",
-    "Progress and performance of the Middle East subsidiary",
-    "Movements in the FMCG sector index"
-   ],
-   "about": "Dabur India Ltd. is a Fast Moving Consumer Goods company included in the Nifty 500 index.",
-   "basis": "5071fe2997c6",
-   "items": 3,
    "updated": "2026-12-15T19:21+05:30",
    "model": "gemini-flash-lite-latest"
   },
