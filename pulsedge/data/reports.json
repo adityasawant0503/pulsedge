@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-16T12:30+05:30",
+ "updated": "2026-12-16T12:45+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -220,19 +220,19 @@
    "model": "qwen/qwen3.8-27b"
   },
   "GAIL": {
-   "summary": "GAIL shares dropped about 7% after JPMorgan cut its rating to neutral, citing earnings pressure. The broader oil‑and‑gas sector also slipped, down 0.4% in the last session.",
-   "why": "The downgrade could keep the stock under pressure, affecting shareholders' returns.",
-   "upside": "If crude oil prices improve, the earnings pressure may ease and the share price could recover.",
-   "downside": "Earnings pressure highlighted by the rating cut could continue to weigh on the stock.",
+   "summary": "GAIL announced an interim dividend of Rs.5 per share, showing cash availability. At the same time its shares fell about 7% after JPMorgan cut its rating to neutral, citing earnings pressure.",
+   "why": "The dividend signals cash flow strength, while the downgrade highlights earnings concerns that could affect share value.",
+   "upside": "If crude oil prices improve, earnings pressure could ease and the stock might recover.",
+   "downside": "Earnings pressure and the recent downgrade could keep the share price under pressure.",
    "watch": [
-    "JPMorgan’s rating outlook",
-    "Crude oil price trends",
-    "Oil & Gas sector index movement"
+    "Ex‑date impact on share price",
+    "JPMorgan rating and earnings outlook",
+    "Crude oil price movements"
    ],
    "about": "",
-   "basis": "e15cdfb24a4c",
-   "items": 1,
-   "updated": "2026-12-15T11:45+05:30",
+   "basis": "3923712a9d10",
+   "items": 2,
+   "updated": "2026-12-16T12:45+05:30",
    "model": "openai/gpt-oss-120b"
   },
   "PREMIERENE": {
@@ -283,6 +283,22 @@
    "updated": "2026-12-15T10:00+05:30",
    "model": "qwen/qwen3.8-27b"
   },
+  "ACE": {
+   "summary": "Action Construction Equipment Ltd. (ACE) is in focus as its prominent investor Vijay Kedia recently bought a 2.9% stake in Bajaj Healthcare, sending that stock up, and also sold shares in another small‑cap after a big loss. These moves are being watched for any spill‑over effect on ACE’s own share price.",
+   "why": "Shareholders care because Kedia’s buying and selling signals can shape market sentiment toward ACE, influencing how the stock trades.",
+   "upside": "If Kedia’s confidence in related investments lifts overall perception of his portfolio, ACE could benefit from positive sentiment.",
+   "downside": "If his recent sell‑off after wealth erosion raises concerns, it could weigh on ACE’s share price.",
+   "watch": [
+    "Vijay Kedia’s next buying or selling moves in ACE or related stocks",
+    "Market reaction to the Bajaj Healthcare stake purchase",
+    "Any new financial or operational updates from ACE"
+   ],
+   "about": "Action Construction Equipment Ltd. makes and sells construction equipment.",
+   "basis": "5db46f786b8f",
+   "items": 3,
+   "updated": "2026-12-16T12:45+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "HFCL": {
    "summary": "HFCL is undergoing a demerger, splitting into two separate listed companies. A large share purchase by the CO Promoter Group and a SEBI disclosure of a substantial acquisition have also been reported.",
    "why": "Shareholders will receive shares in two new entities, which may change how the company is valued. The recent large purchase could signal confidence or a potential takeover, affecting the stock.",
@@ -297,22 +313,6 @@
    "basis": "f0e9f5e1da35",
    "items": 3,
    "updated": "2026-12-16T06:30+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
-  "COALINDIA": {
-   "summary": "Coal India secured a ₹115.04 crore Letter of Award from Mahanadi Coalfields to hire payloaders and tippers under a 3‑year contract, and it won a Rs 1,074 crore order from Pace Digitek for a 187.5 MW battery storage system. A US trade representative said India may buy $500 billion of US goods, including coal, which could raise demand for coal.",
-   "why": "These moves show the company is expanding its coal handling capacity and investing in modern energy solutions, which could support its operations and revenue.",
-   "upside": "The new contract and BESS order could boost Coal India’s revenue and operational efficiency.",
-   "downside": "The US deal is not yet signed, so any increase in demand is uncertain.",
-   "watch": [
-    "Mahanadi Coalfields LOA contract details",
-    "Progress on Pace Digitek BESS project",
-    "Status of US $500B trade deal"
-   ],
-   "about": "Coal India Ltd. is India's largest coal producer.",
-   "basis": "be0ee65fda91",
-   "items": 3,
-   "updated": "2026-12-15T16:34+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "WOCKPHARMA": {
@@ -411,6 +411,22 @@
    "updated": "2026-12-16T08:15+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "SWIGGY": {
+   "summary": "Swiggy's share price recently jumped 22 percent over five sessions, drawing strong market attention. At the same time, the company faces fresh competition as a major ride-hailing app expands its food delivery operations into eight metro cities.",
+   "why": "Rapid price rallies increase the risk of profit-taking by investors, while new rivals entering the food delivery market could pressure profit margins and customer numbers.",
+   "upside": "Execution delays by the new competitor could limit their immediate impact on Swiggy's business.",
+   "downside": "The recent sharp stock run-up carries a higher near-term risk of a price pullback, and new competition could take customers away.",
+   "watch": [
+    "Whether the competitor's food delivery expansion gains rapid traction in major cities.",
+    "Signs of profit booking or a pullback in the stock price after its recent sharp rally.",
+    "Changes in profit margins as competition in the food delivery sector heats up."
+   ],
+   "about": "Swiggy Ltd. is a consumer services company operating in India's food delivery and quick commerce sectors.",
+   "basis": "6cf383ee679a",
+   "items": 2,
+   "updated": "2026-12-16T12:45+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "CMPDI": {
    "summary": "Central Mine Planning & Design Institute Ltd. saw a sudden jump in trading volume and an 8 percent rise in its share price while the broader market fell. The stock market regulator asked the company to share the latest relevant information with investors.",
    "why": "Sudden spikes in trading and share price often mean important news or rumors are circulating. Investors holding the stock need to watch for an official explanation from the company.",
@@ -458,6 +474,22 @@
    "updated": "2026-12-16T11:31+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "HDBFS": {
+   "summary": "HDB Financial Services recently raised seven hundred crores through secured debentures to fund its business activities. The company also teamed up with MobiKwik to offer personal loans and expand formal credit access in smaller Indian cities.",
+   "why": "These moves matter to share owners because raising funds and partnering with digital platforms can help the firm grow its loan book and reach new customers.",
+   "upside": "Expanding into smaller cities and new partnerships could help bring in more customers and grow the business over time.",
+   "downside": "Higher borrowing costs could impact profit margins, and intense competition in digital lending poses risks.",
+   "watch": [
+    "User adoption and revenue impact from the MobiKwik partnership",
+    "How borrowing costs affect net interest margins",
+    "Loan book growth in smaller cities"
+   ],
+   "about": "",
+   "basis": "49efd83c4eb4",
+   "items": 4,
+   "updated": "2026-12-16T12:45+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "WIPRO": {
    "summary": "Wipro is reorganizing its business structure by deregistering a Dutch subsidiary and announcing the sale of a business unit. The company also released research showing that its clients are moving from testing AI tools to using them for real business changes.",
    "why": "Selling a part of the business can change the company's income and future focus, while the AI research suggests its technology is becoming more useful to customers.",
@@ -473,22 +505,6 @@
    "items": 4,
    "updated": "2026-12-16T03:34+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "HDBFS": {
-   "summary": "HDB Financial Services Ltd. raised ₹700 crore through secured debentures and has teamed up with One Mobikwik to offer personal loans in smaller Indian cities. These moves aim to expand its loan book and reach new customers.",
-   "why": "The capital raise can fuel growth in the loan portfolio, potentially boosting earnings, but the higher borrowing costs may pressure net interest margins for shareholders.",
-   "upside": "The partnership with Mobikwik could broaden the customer base and accelerate loan growth.",
-   "downside": "Higher borrowing costs from the debentures could erode net interest margins.",
-   "watch": [
-    "Progress of debenture repayment and interest cost impact",
-    "Uptake and implementation of the Mobikwik partnership",
-    "Sector index movement and regulatory developments"
-   ],
-   "about": "HDB Financial Services Ltd. offers financial services including loans and credit products.",
-   "basis": "a07eeb4b231e",
-   "items": 3,
-   "updated": "2026-12-16T12:30+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "JINDALSTEL": {
    "summary": "Jindal Steel shares rose up to 2% as investors showed optimism about future profit margins, even though the broader metals index fell 0.3% in the last session and 3% over five sessions. PulsEdge flagged the stock amid a weak overall market.",
@@ -571,19 +587,19 @@
    "model": "gemini-flash-lite-latest"
   },
   "OIL": {
-   "summary": "Oil prices have fallen to a four-month low because of steady supplies through key shipping routes. This drop in global crude prices directly impacts companies in the oil sector, including Oil India Ltd.",
-   "why": "When the price of oil goes down, companies that sell oil can earn less money from their sales.",
-   "upside": "Sudden geopolitical events or supply cuts could cause oil prices to rebound and rise again.",
-   "downside": "If crude oil prices stay low or fall further, it could continue to reduce revenue for the company.",
+   "summary": "Oil prices have fallen to a four-month low because of steady supply through key shipping routes. This drop in global crude prices directly impacts companies in the oil sector.",
+   "why": "When oil prices go down, companies that sell oil can earn less money, which can affect their financial performance.",
+   "upside": "Sudden geopolitical events or supply cuts could push oil prices back up.",
+   "downside": "A continued drop in global oil prices could further reduce earnings for Oil India.",
    "watch": [
     "Changes in global crude oil prices",
     "Updates on shipping flows through key routes like the Strait of Hormuz",
-    "Overall movement in the Oil and Gas sector index"
+    "Movements in the broader oil and gas sector index"
    ],
    "about": "Oil India Ltd. is an energy company operating in the oil, gas, and consumable fuels sector.",
-   "basis": "17738550cf78",
-   "items": 18,
-   "updated": "2026-12-16T11:31+05:30",
+   "basis": "abb5416cd141",
+   "items": 16,
+   "updated": "2026-12-16T12:45+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "SOLARINDS": {
@@ -776,19 +792,20 @@
    "updated": "2026-12-15T18:31+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "ACE": {
-   "summary": "Action Construction Equipment Ltd. is a capital goods company listed in India. Recent news mentions various investor holdings and share sales, but does not provide details on the company's current business operations.",
-   "why": "For someone who owns shares, keeping track of major investor movements helps show how big market players are viewing different companies.",
-   "upside": "",
-   "downside": "",
+  "COALINDIA": {
+   "summary": "Coal India recently awarded a large battery storage project order to support its power plants. It also secured a three-year contract through its subsidiary for coal handling services.",
+   "why": "These updates show the company is making operational investments and working on modern energy solutions, which affect its long-term business direction.",
+   "upside": "Investing in modern energy solutions like battery storage could help the company adapt its long-term strategy.",
+   "downside": "The large battery order is for a third-party vendor rather than direct revenue for Coal India itself, and its sector index has recently declined.",
    "watch": [
-    "Updates on major investor buying or selling",
-    "Company business announcements"
+    "Progress on the battery storage project",
+    "Execution of the coal handling contract",
+    "Broader movement in the oil and gas sector index"
    ],
-   "about": "Action Construction Equipment Ltd. operates in the capital goods sector.",
-   "basis": "ec6b8ce0449f",
+   "about": "Coal India Ltd. is one of India's largest listed companies operating in the coal and energy sector.",
+   "basis": "8e5cdfa70b5b",
    "items": 2,
-   "updated": "2026-12-15T19:00+05:30",
+   "updated": "2026-12-16T12:45+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "GLAXO": {
