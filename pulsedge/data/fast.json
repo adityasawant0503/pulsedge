@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-16T19:18:55+05:30",
+ "updated": "2026-12-16T19:19:25+05:30",
  "items": [
+  {
+   "id": "3d59c6dbbf698322",
+   "time": "2026-12-16T19:19:08+05:30",
+   "headline": "10-year Treasury yield rises as investors weigh retail sales data, stock market moves",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Banks",
+    "IT",
+    "Realty"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: US rates",
+   "action": "Check how these sectors open",
+   "reason": [
+    "US rates news usually moves Indian Banks, IT, Realty",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about US rates abroad often moves Indian Banks, IT, Realty shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "Bond yields were flat Wednesday after yields fell for two straight sessions.",
+   "latency": 17.3,
+   "lane": "fast"
+  },
   {
    "id": "fabe5818f3f1edc7",
    "time": "2026-12-16T19:17:52+05:30",
@@ -2301,33 +2333,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "Indian equities fell for a third straight session on concerns about tighter US monetary policy, with the Sensex down 1.09% and Nifty 0.90%. Analysts see Nifty 50 support near 25,500 and resistance around 26,050–26,100, while recommending Data Patterns and Godrej Properties for a 2–3 week horizon.",
    "latency": 96.6,
-   "lane": "fast"
-  },
-  {
-   "id": "a50cfa51965d049d",
-   "time": "2026-12-16T17:52:40+05:30",
-   "headline": "Mehta Hitech Industries Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/MEHTA_16122026175200_trade_window.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Mehta Hitech Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 70.7,
    "lane": "fast"
   }
  ]
