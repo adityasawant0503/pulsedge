@@ -1,4 +1,4 @@
-# Part 2 key frames (slides 2-4 of 5): "So how do people fight back?"  Tax / Time / Mix. Light cream, 1080x1350.
+# Part 2 carousel (5 slides): "So how do people fight back?"  Tax / Time / Mix. Light cream, 1080x1350.
 # Coins drawn to scale by area: PPF coin radius = FD coin radius x sqrt(7,100 / 6,500) = x1.045.
 # usage: python3 -I build_part2.py <out.html>
 import sys, os, math
@@ -72,6 +72,12 @@ mix_svg = f'''<svg width="920" height="620" viewBox="0 0 920 620">
 </svg>'''
 
 slides = [
+f'''<section class="s">{TOP(1)}
+  <h2 class="h">Your FD lost to<br>your kitchen.</h2>
+  <p class="sub"><b>So how do people fight back?</b><br>Three moves, each with a catch.</p>
+  <div class="art"><svg width="690" height="616" viewBox="-40 0 850 760">{bag(0.495, bc.reveal_inner, tag_svg=bc.food_tag)}</svg></div>
+  <div class="pill">SWIPE FOR 3 WAYS →</div>
+  <p class="src">From Part 1: ₹1 lakh FD at 6.5% (SBI, 1 year), 30% slab + cess, against food prices +9.04% a year (Nov 2026, MoSPI).</p>{FOOT}</section>''',
 f'''<section class="s">{TOP(2)}
   <h2 class="h">1. Shrink the<br>tax bite.</h2>
   <p class="sub">Same ₹1 lakh, one year's interest.<br><b>Some options are taxed less.</b></p>
@@ -86,7 +92,14 @@ f'''<section class="s">{TOP(4)}
   <h2 class="h">3. Don't use one<br>basket.</h2>
   <p class="sub">Keep some steady. Let some grow. <b>Your split depends on when you need the money.</b></p>
   <div class="art">{mix_svg}</div>
-  <p class="src">Not a recommendation. A SEBI-registered investment adviser can help you set your mix.</p>{FOOT}</section>''',
+  <p class="src">Not a recommendation. The jars show the idea, not a split.</p>{FOOT}</section>''',
+f'''<section class="s">{TOP(5)}
+  <h2 class="h">Your mix = your<br>timeline.</h2>
+  <div class="art" style="flex-direction:column;gap:34px"><div style="background:#16182d;color:#f4efe6;border-radius:28px;padding:48px 52px;width:880px">
+    <div style="font:600 26px/1 PlexMono,monospace;letter-spacing:.14em;color:#a7a9bb">3 WAYS PEOPLE FIGHT BACK</div><div style="display:flex;align-items:baseline;gap:22px;margin-top:30px"><span style="font-size:52px;font-weight:700;color:#ff8a76;width:40px">1</span><span style="font-size:52px;font-weight:700">Tax</span><span style="font-size:34px;font-weight:500;color:#a7a9bb">pay less of it</span></div><div style="display:flex;align-items:baseline;gap:22px;margin-top:26px"><span style="font-size:52px;font-weight:700;color:#ff8a76;width:40px">2</span><span style="font-size:52px;font-weight:700">Time</span><span style="font-size:34px;font-weight:500;color:#a7a9bb">match money to when you need it</span></div><div style="display:flex;align-items:baseline;gap:22px;margin-top:26px"><span style="font-size:52px;font-weight:700;color:#ff8a76;width:40px">3</span><span style="font-size:52px;font-weight:700">Mix</span><span style="font-size:34px;font-weight:500;color:#a7a9bb">some steady, some growth</span></div></div>
+    <p class="sub" style="margin:0;text-align:center">Not advice. <b>A SEBI-registered investment adviser can help you set your mix.</b></p></div>
+  <div class="pill" style="background:#5b3fd6;color:#fff">FOLLOW @PULSEDGE.IN</div>
+  <p class="src">PPF 7.1% for Oct–Dec 2026 (Finance Ministry; reset every quarter). Educational, not investment advice. Save this for your next money decision.</p>{FOOT}</section>''',
 ]
 open(sys.argv[1], "w").write(bc.HEAD.replace("Your FD vs your kitchen: story carousel", "Part 2: how people fight back") + defs() + "\n".join(slides) + "\n</body></html>\n")
 print("ok", len(slides), "slides")
