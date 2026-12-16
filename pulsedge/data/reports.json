@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-16T14:15+05:30",
+ "updated": "2026-12-16T14:30+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -156,20 +156,20 @@
    "model": "openai/gpt-oss-120b"
   },
   "CREDITACC": {
-   "summary": "CreditAccess Grameen reported a sharp rise in early loan defaults in Maharashtra, with the delinquency rate climbing to 10.5% in November. At the same time, its assets under management grew 18.5% year‑on‑year to about ₹30,917 crore, and it expects a modest credit loss of 1.0‑1.2% of total assets due to drought‑related stress. The company also released its interim business update for December.",
-   "why": "Higher defaults could pressure earnings and increase risk for shareholders, while strong AUM growth shows the business is expanding. The estimated credit loss signals how much stress the lender expects from the drought‑hit region.",
-   "upside": "If management tightens credit standards or improves collections, the impact of rising defaults could be limited.",
-   "downside": "The jump in early borrower delinquencies may hurt earnings and raise overall credit risk.",
+   "summary": "CreditAccess Grameen reported that early loan defaults in Maharashtra jumped to 10.5% in November, up from 2.1% in September. The company attributes this stress to drought-related issues and expects credit losses of 1.0-1.2% of its total assets. Its total loan book grew 18.5% year-on-year to reach ₹30,917 crore.",
+   "why": "Higher defaults mean the company may lose more money on unpaid loans, which can reduce its profits. Shareholders need to watch if this stress spreads to other regions or affects the company's ability to lend safely.",
+   "upside": "Management could tighten lending rules or improve collection efforts to control the rise in defaults.",
+   "downside": "The sharp increase in early defaults signals rising repayment stress that could hurt earnings.",
    "watch": [
-    "Trend in early borrower delinquencies in Maharashtra",
-    "Actual credit loss versus the 1.0‑1.2% estimate",
-    "Results from the upcoming quarterly earnings release"
+    "Whether the default rate in Maharashtra continues to rise or stabilizes.",
+    "The final quarterly earnings report to see the actual financial impact.",
+    "Any changes in the company's lending policies to manage risk."
    ],
-   "about": "CreditAccess Grameen is a financial services company that provides micro‑finance loans to borrowers, primarily in rural and semi‑urban areas.",
-   "basis": "abdce7dd1ee1",
-   "items": 3,
-   "updated": "2026-12-16T09:30+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "CreditAccess Grameen is a financial services company that provides loans, primarily in the microfinance sector.",
+   "basis": "0be935975e32",
+   "items": 4,
+   "updated": "2026-12-16T14:30+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "MARUTI": {
    "summary": "Maruti Suzuki has announced a price increase of up to ₹30,000 for some car models starting January 2027 due to rising input costs. The company has informed the stock exchange of this advance intimation. The move is being monitored by investors as it could affect earnings and demand.",
@@ -186,22 +186,6 @@
    "items": 3,
    "updated": "2026-12-16T08:15+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "GAIL": {
-   "summary": "GAIL announced an interim dividend of Rs.5 per share, showing cash availability. At the same time its shares fell about 7% after JPMorgan cut its rating to neutral, citing earnings pressure.",
-   "why": "The dividend signals cash flow strength, while the downgrade highlights earnings concerns that could affect share value.",
-   "upside": "If crude oil prices improve, earnings pressure could ease and the stock might recover.",
-   "downside": "Earnings pressure and the recent downgrade could keep the share price under pressure.",
-   "watch": [
-    "Ex‑date impact on share price",
-    "JPMorgan rating and earnings outlook",
-    "Crude oil price movements"
-   ],
-   "about": "",
-   "basis": "3923712a9d10",
-   "items": 2,
-   "updated": "2026-12-16T12:45+05:30",
-   "model": "openai/gpt-oss-120b"
   },
   "CGCL": {
    "summary": "Capri Global Capital has increased its planned qualified institutional placement (QIP) share sale to $380 million, aiming to raise more capital. The move adds new shares to the market, which could affect the stock’s short‑term price.",
@@ -572,16 +556,20 @@
    "model": "openai/gpt-oss-20b"
   },
   "SOLARINDS": {
-   "summary": "No recent company‑specific news has been flagged for Solar Industries India Ltd. PulsEdge did not record any new announcements or events for the company.",
-   "why": "Without new developments, shareholders have no immediate changes to consider.",
+   "summary": "PulsEdge flagged several recent announcements from other companies in the solar and energy sectors, such as Vikram Solar and Waaree Energies. There are no specific news items or financial updates listed for Solar Industries India Ltd. in the provided facts.",
+   "why": "Since there is no direct news about Solar Industries India Ltd., this report does not provide specific reasons why this matters to its shareholders based on the given data.",
    "upside": "",
    "downside": "",
-   "watch": [],
-   "about": "",
-   "basis": "cbb9c8759e60",
-   "items": 10,
-   "updated": "2026-12-16T14:15+05:30",
-   "model": "openai/gpt-oss-20b"
+   "watch": [
+    "Check for any direct announcements from Solar Industries India Ltd. on the NSE website.",
+    "Monitor general news in the Chemicals sector, as the company operates in this space.",
+    "Look for updates on the Nifty 500 index performance, which includes this company."
+   ],
+   "about": "Solar Industries India Ltd. is a company listed in the Chemicals sector.",
+   "basis": "8615dcfc237c",
+   "items": 9,
+   "updated": "2026-12-16T14:30+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "BSE": {
    "summary": "PulsEdge flagged that BSE shares rallied 53% in a year while the wider Sensex index slipped into the red. At the same time, the broader stock market experienced a crash with the Nifty 50 dipping and the Sensex falling below 84,000. Additionally, the Securities Appellate Tribunal (SAT) dismissed an appeal by SpiceJet against BSE's suspension of its share trading.",
@@ -600,20 +588,36 @@
    "model": "gemini-flash-lite-latest"
   },
   "RELIANCE": {
-   "summary": "PulsEdge flagged that Jefferies has lowered its stake in Reliance Industries as part of a portfolio change. At the same time, the company's sector index for oil and gas fell over the last few sessions.",
-   "why": "This matters because a major broker reducing its stake can show lower confidence in the company. Also, falling sector indexes can affect the overall market mood around these shares.",
+   "summary": "Jefferies, a global investment bank, recently lowered its weight in Reliance Industries as part of a portfolio update. The broader Oil & Gas sector has also seen share prices fall recently, dropping 2.8% over the last five trading days.",
+   "why": "When major banks change their investment lists, it can influence how other investors view the stock, potentially affecting its price. Sector-wide declines can also drag down individual company shares even if the company itself has no specific bad news.",
    "upside": "",
-   "downside": "Broker sentiment may not always turn into actual market action.",
+   "downside": "The reduction in Jefferies' stake signals reduced confidence from a key institutional investor, which could pressure the share price alongside the recent sector-wide drop.",
    "watch": [
-    "Changes in broker portfolio weightings",
-    "Updates on mutual fund interval funds",
-    "Movements in the oil and gas sector index"
+    "Further changes in institutional investor portfolios",
+    "Performance of the Oil & Gas sector index",
+    "Announcements from Reliance Mutual Fund entities"
    ],
-   "about": "Reliance Industries Ltd. operates in the oil, gas, and consumable fuels sector and is one of India's 50 largest listed companies.",
-   "basis": "9c27b00eb886",
-   "items": 5,
-   "updated": "2026-12-16T10:30+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "Reliance Industries is a major Indian company operating in the oil, gas, and consumable fuels sector.",
+   "basis": "50c62a74049b",
+   "items": 6,
+   "updated": "2026-12-16T14:30+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "COFORGE": {
+   "summary": "Coforge was named a leader in Everest Group’s Software Product Engineering Services for Hi‑tech PEAK Matrix and appeared on a Jefferies watch list after the broker cut its weight, while the broader IT index slipped modestly.",
+   "why": "The leader recognition could boost client confidence, but the weight cut may temper investor sentiment.",
+   "upside": "If the Everest Group accolade translates into new contracts, Coforge could see revenue growth.",
+   "downside": "The Jefferies weight reduction and a falling IT sector could pressure the share price.",
+   "watch": [
+    "Future Everest Group rankings",
+    "Jefferies weight or rating changes",
+    "IT sector index performance"
+   ],
+   "about": "Coforge provides IT services, focusing on software product engineering and digital transformation.",
+   "basis": "d6d98aa09fff",
+   "items": 4,
+   "updated": "2026-12-16T14:30+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "KARURVYSYA": {
    "summary": "Karur Vysya Bank has secured a USD 125 million foreign borrowing commitment under the Overseas Foreign Currency Borrowing programme, with the first tranche of USD 50 million already disbursed. The bank plans to use the funds to lend to the agricultural and MSME sectors. It also requested a re‑classification of promoter shares to the public category.",
@@ -646,6 +650,38 @@
    "items": 4,
    "updated": "2026-12-16T13:00+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "BAJAJ-AUTO": {
+   "summary": "Bajaj Auto Ltd. has recently notified the stock exchange of regulatory actions, possibly involving tax or administrative orders. These notices suggest a potential penalty or operational restriction could affect the company.",
+   "why": "Shareholders should watch for any financial impact from the penalty, as it could influence the company's short‑term performance.",
+   "upside": "",
+   "downside": "A significant monetary penalty or operational restriction could dampen near‑term sentiment.",
+   "watch": [
+    "Regulatory or tax orders announced on 2026‑12‑16",
+    "Potential size of the penalty or restriction",
+    "Sector index movement (+0.8% last session, +1.8% over five sessions)"
+   ],
+   "about": "Bajaj Auto Ltd. is a major Indian automobile and auto components company.",
+   "basis": "704411687811",
+   "items": 3,
+   "updated": "2026-12-16T14:30+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "LGEINDIA": {
+   "summary": "LG Electronics India Ltd. (LGEINDIA) is a consumer durables company listed in the Nifty 500. Jefferies recently added it to its portfolio after trimming other holdings. The sector moved +0.5% in the last session.",
+   "why": "Broker changes can influence investor sentiment and trading volume for shareholders.",
+   "upside": "Jefferies adding the stock could attract more investors.",
+   "downside": "Sector has been down 2.1% over five sessions, which could weigh on the stock.",
+   "watch": [
+    "Jefferies' portfolio changes",
+    "Consumer Durables sector performance",
+    "Any further broker ratings"
+   ],
+   "about": "LG Electronics India Ltd. operates in the consumer durables sector.",
+   "basis": "18875c200f2e",
+   "items": 3,
+   "updated": "2026-12-16T14:30+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "ULTRACEMCO": {
    "summary": "UltraTech Cement announced it is buying another business. This move is part of its strategy as one of India's 50 largest listed companies.",
@@ -757,6 +793,38 @@
    "items": 3,
    "updated": "2026-12-15T17:30+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "EMMVEE": {
+   "summary": "No recent company‑specific updates have been flagged for Emmvee Photovoltaic Power Ltd.",
+   "why": "Without new information, the shares are unlikely to be affected by recent market moves.",
+   "upside": "",
+   "downside": "",
+   "watch": [
+    "Future PulsEdge flagged headlines about the company",
+    "Changes in the Nifty 500 index composition",
+    "Sector news for Capital Goods"
+   ],
+   "about": "",
+   "basis": "994a78e5088e",
+   "items": 2,
+   "updated": "2026-12-16T14:30+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "HINDZINC": {
+   "summary": "Brokerage firm Jefferies has completely exited its investment in Hindustan Zinc. Meanwhile, its broader sector, metals and mining, has seen negative movement recently.",
+   "why": "When major brokerages exit a stock, it can impact market sentiment and trading activity for current shareholders.",
+   "upside": "",
+   "downside": "The company's sector index has been falling over recent sessions, reflecting broader weakness in metals.",
+   "watch": [
+    "Brokerage reports and portfolio adjustments",
+    "Performance of the metals sector index",
+    "Overall market sentiment towards mining stocks"
+   ],
+   "about": "Hindustan Zinc Ltd. is a metals and mining company included in the Nifty 500 index.",
+   "basis": "e265a661fc3d",
+   "items": 2,
+   "updated": "2026-12-16T14:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "ONGC": {
    "summary": "ONGC secured a ₹208 crore letter of award from Deep Industries for a 3‑year gas compression, dehydration and dew point depression contract, and is being highlighted as a dividend‑paying PSU.",
@@ -933,22 +1001,6 @@
    "updated": "2026-12-16T12:18+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "COFORGE": {
-   "summary": "Coforge Ltd. was named a leader in software product engineering services by Everest Group and in engineering services by an independent research firm. The company highlighted these recognitions to the Exchange on December 16, 2026. The accolades suggest strength in its field but do not guarantee immediate revenue growth.",
-   "why": "The recognitions may boost investor confidence and signal potential long‑term growth for shareholders.",
-   "upside": "Recognition could support long‑term growth.",
-   "downside": "Recognition may not translate into immediate financial impact.",
-   "watch": [
-    "Upcoming financial results",
-    "Any further industry recognitions or awards",
-    "Sector index performance"
-   ],
-   "about": "Coforge Ltd. is an information technology company.",
-   "basis": "b06f8f3d3298",
-   "items": 3,
-   "updated": "2026-12-16T11:15+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "TATAELXSI": {
    "summary": "Tata Elxsi has signed a non‑binding MoU with Philips and Tata AutoComp to explore local manufacturing of diagnostic imaging systems in India. The agreement is still early and may or may not become a final deal.",
    "why": "Shareholders should note the potential for new business and job creation, but also the uncertainty of whether the MoU will turn into revenue.",
@@ -963,38 +1015,6 @@
    "basis": "81817313be6e",
    "items": 3,
    "updated": "2026-12-15T12:30+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
-  "LGEINDIA": {
-   "summary": "Jefferies recently added LG Electronics India Ltd. to its India portfolio, signalling a new broker bet, while the Consumer Durables sector saw a modest 0.5% rise in the last session but a 2.1% decline over five sessions.",
-   "why": "Shareholders may notice broker sentiment changes as they can influence investor interest in the stock.",
-   "upside": "Broker adding LG to its portfolio could attract new investors.",
-   "downside": "The sector’s recent decline over five sessions could weigh on the company’s share price.",
-   "watch": [
-    "Jefferies’ portfolio changes",
-    "Consumer Durables sector index movements",
-    "Any future broker calls on LG"
-   ],
-   "about": "LG Electronics India Ltd. is a consumer durables company.",
-   "basis": "da95e7f6fd45",
-   "items": 2,
-   "updated": "2026-12-16T10:45+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
-  "ICICIBANK": {
-   "summary": "PulsEdge flagged that ICICI Bank disclosed its latest credit rating. The broader financial sector index slipped 0.4% in the last session but rose 0.3% over five sessions.",
-   "why": "A credit rating change can affect investor sentiment and the cost of borrowing for the bank.",
-   "upside": "",
-   "downside": "If the rating remains unchanged, the positive impact on sentiment may be limited.",
-   "watch": [
-    "The actual credit rating outcome and any change from the previous rating",
-    "Sector index movement for Financials over the next sessions",
-    "Further corporate announcements from ICICI Bank"
-   ],
-   "about": "ICICI Bank Ltd. is a major Indian bank providing retail and corporate banking services.",
-   "basis": "8cef1dc317bf",
-   "items": 3,
-   "updated": "2026-12-16T01:02+05:30",
    "model": "openai/gpt-oss-120b"
   },
   "PIRAMALFIN": {
