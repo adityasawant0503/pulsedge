@@ -56,8 +56,9 @@ f'''<svg width="860" height="665" viewBox="0 0 880 680"><g transform="translate(
 f'''<svg width="820" height="692" viewBox="0 0 900 760"><g transform="translate(60 0)">{bag(None, badge, top_extra=veg, tag_svg=kitchen_tag)}</g></svg>''',
 f'''<svg width="800" height="715" viewBox="-40 0 850 760">{anim_bag(0.495, reveal_inner, food_tag4, 4, 0, 0.0)}</svg>''',
 f'''<div {P(5,0,0.1)} style="background:#16182d;color:#f4efe6;border-radius:28px;padding:56px 54px">
-    <div style="font:600 30px/1 PlexMono,monospace;letter-spacing:.14em;color:#a7a9bb">BEFORE YOUR NEXT FD, ASK</div>
-    <div style="font-size:84px;font-weight:700;line-height:1.08;letter-spacing:-.03em;margin-top:26px">After tax.<br>After prices.<br><span style="color:#ff8a76">What's left?</span></div></div>
+    <div style="font:600 30px/1 PlexMono,monospace;letter-spacing:.14em;color:#a7a9bb">PART 2 · COMING NEXT</div>
+    <div style="font-size:96px;font-weight:700;line-height:1.04;letter-spacing:-.03em;margin-top:26px">So how do you<br><span style="color:#ff8a76">beat this?</span></div>
+    <div style="display:flex;gap:16px;margin-top:40px"><div style="border:2px solid #4a4d6a;border-radius:999px;padding:14px 26px;font-size:34px;font-weight:600"><span style="color:#a7a9bb">1</span> Tax</div><div style="border:2px solid #4a4d6a;border-radius:999px;padding:14px 26px;font-size:34px;font-weight:600"><span style="color:#a7a9bb">2</span> Time</div><div style="border:2px solid #4a4d6a;border-radius:999px;padding:14px 26px;font-size:34px;font-weight:600"><span style="color:#a7a9bb">3</span> Mix</div></div></div>
   <div {P(5,1,0)} style="margin-top:50px;display:flex;align-items:center;gap:24px">
     <div style="font:600 34px/1 PlexMono,monospace;letter-spacing:.16em;display:flex;align-items:center;gap:14px"><i style="width:16px;height:16px;border-radius:50%;background:#5b3fd6;display:inline-block"></i>PULSEDGE</div>
     <div style="background:#5b3fd6;color:#fff;font-weight:700;font-size:40px;border-radius:999px;padding:22px 38px">Follow @pulsedge.in</div></div>''',
@@ -69,7 +70,7 @@ LINES = [
  ["Then, tax takes a bite.", "You keep about four and a half thousand."],
  ["Meanwhile, food prices rose nine percent.", "Onions more than doubled.", "Same groceries: about nine thousand more."],
  ["Your money grew.", "Your groceries grew faster."],
- ["So before your next FD, ask what's left after tax and prices.", "Follow PulsEdge."],
+ ["So how do you beat this?", "Part two is next. Follow PulsEdge, so you don't miss it."],
 ]
 CAPS = [
  ["Your FD is growing.", "So why is it buying less?"],
@@ -77,7 +78,7 @@ CAPS = [
  ["Then, tax takes a bite.", "You keep about ₹4,500."],
  ["Meanwhile, food prices rose 9%.", "Onions more than doubled.", "Same groceries: about ₹9,000 more."],
  ["Your money grew.", "Your groceries grew faster."],
- ["So before your next FD, ask what's left after tax and prices.", "Follow PulsEdge."],
+ ["So how do you beat this?", "Part 2 is next. Follow so you don't miss it."],
 ]
 HI = ["#e0503a", "#1c9467", "#e0503a", "#e0503a", "#e0503a", "#5b3fd6"]
 
@@ -196,8 +197,4 @@ svg text{{font-family:Rupee,Plex,sans-serif}}
 </div></body></html>"""
 open(os.path.join(D, "cover.html"), "w").write(COVER)
 
-speak = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "run-1214", "reel", "speak.py")).read()
-i, j = speak.index("LINES = ["), speak.index("\n]\n") + 3
-speak = speak[:i] + "LINES = " + json.dumps(LINES, indent=1) + "\n" + speak[j:]
-open(os.path.join(D, "speak.py"), "w").write(speak)
 print("ok", len(SCENES), "scenes")
