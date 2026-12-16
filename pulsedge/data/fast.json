@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-16T09:35:04+05:30",
+ "updated": "2026-12-16T09:38:36+05:30",
  "items": [
   {
    "id": "d9ec5bfe2411e142",
@@ -47,6 +47,60 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "5e30fb83e4a8beb3",
+   "time": "2026-12-16T09:28:18+05:30",
+   "headline": "Acme Solar Holdings among 5 stocks that dropped below their VWAPs",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/acme-solar-holdings-among-5-stocks-that-dropped-below-their-vwaps/slideshow/136777177.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 20,
+   "confidence": 70,
+   "category": "technical",
+   "action": "",
+   "reason": [
+    "Routine observation of stocks trading below their volume-weighted average price."
+   ],
+   "risks": [],
+   "plain": "Certain stocks ended the trading session below their average traded price.",
+   "why": "This is a routine market observation rather than new company information.",
+   "check": "",
+   "original": "​VWAP represents a stock’s average traded price during the day, weighted by volume. A close below VWAP indicates that the stock ended the session below its volume-weighted average price.",
+   "latency": 618.5,
+   "lane": "fast"
+  },
+  {
+   "id": "01e1c68801496e4e",
+   "time": "2026-12-16T09:21:39+05:30",
+   "headline": "Jubilant FoodWorks among 6 stocks showing RSI trending up",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/jubilant-foodworks-among-6-stocks-showing-rsi-trending-up/slideshow/136777102.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [],
+   "impact": 20,
+   "confidence": 70,
+   "category": "technical",
+   "action": "",
+   "reason": [
+    "Momentum indicator scan highlighting stocks with rising RSI."
+   ],
+   "risks": [],
+   "plain": "A technical screening tool identified stocks showing strengthening price momentum.",
+   "why": "Technical scans highlight past movement rather than fundamental changes in the business.",
+   "check": "",
+   "original": "Six Nifty500 stocks featured in StockEdge's RSI Trending Up scan on December 16, signalling strengthening price momentum after their RSI crossed above 50.",
+   "latency": 1017.5,
+   "lane": "fast"
   },
   {
    "id": "c3054b6d8d99d958",
@@ -283,6 +337,33 @@
    "check": "",
    "original": "US markets today: Oracle shares witnessed a sharp rebound on tUESDAY December 15, rising 9.86% to close at $108.32, compared with the previous session's close of $98.60.",
    "latency": 184.0,
+   "lane": "fast"
+  },
+  {
+   "id": "24e363dc890774e7",
+   "time": "2026-12-16T09:12:00+05:30",
+   "headline": "Gold, silver slide up to 2% on MCX amid rising US Fed rate hike bets: Gold Silver Prices Live Updates",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136777005.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [],
+   "impact": 30,
+   "confidence": 80,
+   "category": "commodities",
+   "action": "",
+   "reason": [
+    "Precious metals dropped due to global rate hike expectations."
+   ],
+   "risks": [],
+   "plain": "Gold and silver prices declined in commodity markets due to global economic expectations.",
+   "why": "Global commodity price shifts happen daily based on international interest rate outlooks.",
+   "check": "",
+   "original": "Gold, silver slide up to 2% on MCX amid rising US Fed rate hike bets: Gold Silver Prices Live Updates",
+   "latency": 1596.5,
    "lane": "fast"
   },
   {
@@ -688,6 +769,32 @@
    "check": "",
    "original": "Ananya Birla-led Svatantra Microfin on Tuesday raised ₹631 crore from anchor investors including SBI MF, ICICI Prudential MF, International Finance (IFC), ahead of its ₹2,115-crore IPO opening for subscription on December 16.",
    "latency": 1004.9,
+   "lane": "fast"
+  },
+  {
+   "id": "3c629d6bf3273914",
+   "time": "2026-12-16T07:03:07+05:30",
+   "headline": "Stock Market Live Updates: Sensex falls over 300 pts, Nifty below 25,850; Axis Bank, HCL Tech slip 1% each",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-maruti-share-price-16-december-2026/liveblog/136775058.cms",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [],
+   "impact": 20,
+   "confidence": 70,
+   "category": "market update",
+   "action": "",
+   "reason": [
+    "Live market round-up of indices and routine stock movements."
+   ],
+   "risks": [],
+   "plain": "The broader stock market saw a mild decline during the trading session.",
+   "why": "Routine market fluctuations do not require immediate action from long-term investors.",
+   "check": "",
+   "original": "Stock Market Live Updates: Sensex falls over 300 pts, Nifty below 25,850; Axis Bank, HCL Tech slip 1% each",
    "lane": "fast"
   },
   {
@@ -2221,120 +2328,6 @@
    "why": "A routine notice that companies must file. It rarely affects the share price.",
    "check": "",
    "original": "BBETF0432 : Edelweiss Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Edelweiss Mutual Fund - BHARAT Bond ETF - April 2032 - Growth as on December 15, 2026 is Rs. 1344.6113. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "b4f59b9689698d9d",
-   "time": "2026-12-16T07:00:00+05:30",
-   "headline": "Edelweiss Mutual Fund - BHARAT Bond ETF - April 2030",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Edelweiss Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Edelweiss Mutual Fund - BHARAT Bond ETF - April 2030 as on December 15, 2026 is Rs. 1615.9795. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "80cc30a9844631bc",
-   "time": "2026-12-16T07:00:00+05:30",
-   "headline": "Edelweiss Mutual Fund - BHARAT Bond ETF - April 2031",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Edelweiss Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Edelweiss Mutual Fund - BHARAT Bond ETF - April 2031 as on December 15, 2026 is Rs. 1436.7377. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "d36c8ea899910a0f",
-   "time": "2026-12-16T07:00:00+05:30",
-   "headline": "HDFC Mutual Fund - HDFC NIFTY100 Quality 30 ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "HDFCAMC",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "HDFCQUAL : HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Mutual Fund - HDFC NIFTY100 Quality 30 ETF as on December 15, 2026 is Rs. 62.21. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "f85cdfce2ff15c7a",
-   "time": "2026-12-16T07:00:00+05:30",
-   "headline": "HDFC Mutual Fund - HDFC NIFTY Midcap 150 ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "HDFCAMC",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Mutual Fund - HDFC NIFTY Midcap 150 ETF as on December 15, 2026 is Rs. 23.14. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
