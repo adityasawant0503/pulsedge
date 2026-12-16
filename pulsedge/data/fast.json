@@ -1,7 +1,42 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-16T12:24:13+05:30",
+ "updated": "2026-12-16T12:24:42+05:30",
  "items": [
+  {
+   "id": "7ea98ae9c4af2e58",
+   "time": "2026-12-16T12:23:36+05:30",
+   "headline": "NCC Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/NOTICE_OF_SHAREHOLDERS_MEETINGS_917_WebXMLFile_20261216_122335211.xml",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "NCC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Construction"
+   ],
+   "impact": 10,
+   "confidence": 90,
+   "category": "Corporate Governance",
+   "action": "",
+   "reason": [
+    "Routine shareholder meeting notice via postal ballot.",
+    "No material financial or operational impact from this filing."
+   ],
+   "risks": [],
+   "plain": "The company has sent a routine notice to its shareholders for a vote through a postal ballot.",
+   "why": "This is standard administrative procedure for corporate decisions and does not affect the company's business value today.",
+   "check": "",
+   "original": "NCC LIMITED has informed the Exchange about Notice of Shareholders Meeting for Postal Ballot |SUBJECT: Notice Of Shareholders Meetings-XBRL",
+   "latency": 66.1,
+   "lane": "fast"
+  },
   {
    "id": "638b74a363c7a00b",
    "time": "2026-12-16T12:22:52+05:30",
@@ -2598,33 +2633,6 @@
    "check": "",
    "original": "INCRED HOLDINGS: CO LISTS AT 129.8 RUPEES VS ISSUE PRICE SET OF 130 PER SHARE ON NSE",
    "latency": 24.4,
-   "lane": "fast"
-  },
-  {
-   "id": "cd5af75012dae8a2",
-   "time": "2026-12-16T10:01:27+05:30",
-   "headline": "M & B Engineering Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/MBENG_16122026100029_initmation.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "M & B Engineering Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "latency": 38.3,
    "lane": "fast"
   }
  ]
