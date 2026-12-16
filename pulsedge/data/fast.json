@@ -1,7 +1,59 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-16T10:46:35+05:30",
+ "updated": "2026-12-16T10:48:05+05:30",
  "items": [
+  {
+   "id": "d9b776c86ee95189",
+   "time": "2026-12-16T10:46:34+05:30",
+   "headline": "Biggest fall since June 2024! PSU Bank stock Bank of Maharashtra share price crashes 11% - What's spooking investors?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/biggest-fall-since-june-2024-psu-bank-stock-bank-of-maharashtra-share-price-crashes-11-whats-spooking-investors-11797397324134.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BANKINDIA",
+     "direction": "up"
+    },
+    {
+     "symbol": "MAHABANK",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Bank of Maharashtra shares fell 11.6% on Wednesday, their steepest single-day drop in two-and-a-half years, amid unusually heavy trading and broad selling in public sector banks. Investors are concerned about pension liabilities, accumulated arrears and upcoming changes to banks’ provisioning rules.",
+   "latency": 91.7,
+   "lane": "fast",
+   "quotes": {
+    "BANKINDIA": {
+     "px": 166.75,
+     "prev": 174.39,
+     "move": -4.38,
+     "at": "2026-12-16T10:48:05+05:30",
+     "delay": 900
+    },
+    "MAHABANK": {
+     "px": 93.07,
+     "prev": 104.26,
+     "move": -10.73,
+     "at": "2026-12-16T10:48:05+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "9f4ad25b79ce7e4f",
    "time": "2026-12-16T10:45:33+05:30",
@@ -2401,37 +2453,6 @@
    "why": "A routine notice that companies must file. It rarely affects the share price.",
    "check": "",
    "original": "HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Mutual Fund - HDFC FMP 1861D March 2022 - Series 46 - DPN - IDCW as on December 15, 2026 is Rs. 13.5657. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "61d70c4fd10c6f6e",
-   "time": "2026-12-16T07:00:00+05:30",
-   "headline": "HDFC Mutual Fund - HDFC FMP 1861D March 2022 - Series 46 - RP - G",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "HDFCAMC",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Mutual Fund - HDFC FMP 1861D March 2022 - Series 46 - RP - G as on December 15, 2026 is Rs. 13.4598. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
