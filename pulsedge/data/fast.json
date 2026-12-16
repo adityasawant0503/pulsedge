@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-16T16:01:49+05:30",
+ "updated": "2026-12-16T16:02:18+05:30",
  "items": [
   {
    "id": "5314888e2142f113",
@@ -361,6 +361,38 @@
    "check": "Open the source and read what the company actually said.",
    "original": "Rudrabhishek Enterprises Limited has informed the Exchange regarding 'Machine Readable Form / Legible copy of Financial Results'. |SUBJECT: Updates",
    "latency": 47.7,
+   "lane": "fast"
+  },
+  {
+   "id": "0928ef7b5febb89c",
+   "time": "2026-12-16T15:46:25+05:30",
+   "headline": "NTPC Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/akshatjain_16122026154607_50_Payment_Letter.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "NTPC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
+   "latency": 953.5,
    "lane": "fast"
   },
   {
@@ -2535,51 +2567,6 @@
    "original": "Sona Machinery Limited has informed the Exchange regarding Resignation of Mr Sanjiv Kumar as Chief Financial Officer of the company w.e.f. January 13, 2027. |SUBJECT: Resignation",
    "latency": 38.6,
    "lane": "fast"
-  },
-  {
-   "id": "86442a2d7821809b",
-   "time": "2026-12-16T13:14:03+05:30",
-   "headline": "City Union Bank Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/CUB_16122026131311_CARE_Rating.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "CUB",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Banking"
-   ],
-   "impact": 50,
-   "confidence": 70,
-   "category": "Corporate Action",
-   "action": "Watch for stock price reaction following the credit rating revision.",
-   "reason": [
-    "Credit rating revisions can impact borrowing costs and investor sentiment."
-   ],
-   "risks": [
-    "Rating upgrades are sometimes already priced in."
-   ],
-   "plain": "City Union Bank received an update on its credit rating from a rating agency.",
-   "why": "Better credit ratings can lower loan costs for banks and boost investor confidence.",
-   "check": "Look at the official filing to see if the rating was upgraded or downgraded.",
-   "original": "City Union Bank Limited has informed the Exchange about Credit Rating- Revision |SUBJECT: Credit Rating- Revision",
-   "latency": 73.0,
-   "lane": "fast",
-   "quotes": {
-    "CUB": {
-     "px": 197.69,
-     "prev": 202.12,
-     "move": -2.19,
-     "at": "2026-12-16T13:15:15+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
