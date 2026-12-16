@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-16T11:15:36+05:30",
+ "updated": "2026-12-16T11:18:05+05:30",
  "items": [
   {
    "id": "5e5ee8dd1ae542cb",
@@ -1098,6 +1098,47 @@
      "prev": 299.1,
      "move": 0.13,
      "at": "2026-12-16T10:33:40+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "d125bac7547aee2d",
+   "time": "2026-12-16T10:29:14+05:30",
+   "headline": "Shriram Finance Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/Mathew_16122026102831_NSE_IntimationALM_Nov2026s.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "SHRIRAMFIN",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Asset/Liability management Statement |SUBJECT: Asset/Liability management Statement",
+   "latency": 2931.1,
+   "lane": "fast",
+   "quotes": {
+    "SHRIRAMFIN": {
+     "px": 894.8,
+     "prev": 897.0,
+     "move": -0.25,
+     "at": "2026-12-16T11:18:05+05:30",
      "delay": 900
     }
    }
@@ -2494,32 +2535,6 @@
    "why": "No listed company is clearly affected.",
    "check": "",
    "original": "Invesco Asset Management (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Invesco MF-Summit Active Asset Allocator Long-Short Fund-Direct Growth as on December 15, 2026 is Rs. 10.1135. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "9b69ab7c947fdb24",
-   "time": "2026-12-16T08:46:00+05:30",
-   "headline": "Invesco MF-Summit Active Asset Allocator Long-Short Fund-RegularGrowth",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Invesco Asset Management (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Invesco MF-Summit Active Asset Allocator Long-Short Fund-RegularGrowth as on December 15, 2026 is Rs. 10.1015. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
