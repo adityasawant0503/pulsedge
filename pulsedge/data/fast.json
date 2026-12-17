@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-17T14:27:02+05:30",
+ "updated": "2026-12-17T14:28:01+05:30",
  "items": [
   {
    "id": "8c17747e2f8577c5",
@@ -27,6 +27,33 @@
    "check": "",
    "original": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
    "latency": 40.0,
+   "lane": "fast"
+  },
+  {
+   "id": "ecd4819bad4858dc",
+   "time": "2026-12-17T14:25:04+05:30",
+   "headline": "Aditya Birla Money Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/BIRLAMONEY_17122026142454_NSE_Intimation_Confirmation_of_Payment_INE865C14RK0_17122026_Sgd.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
+   "latency": 177.9,
    "lane": "fast"
   },
   {
@@ -2573,69 +2600,6 @@
    "original": "NACL Industries Limited has informed the Exchange about Newspaper Publication for Relodgement of Shares. |SUBJECT: General Updates",
    "latency": 64.6,
    "lane": "fast"
-  },
-  {
-   "id": "08b969ba415ee763",
-   "time": "2026-12-17T11:36:22+05:30",
-   "headline": "Gold rates fluctuations impact: IIFL Finance vs Muthoot vs Manappuram shares - JPMorgan warns of worst quarter in 20 yrs",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/gold-rates-fluctuations-impact-iifl-finance-vs-muthoot-vs-manappuram-shares-jpmorgan-warns-of-worst-quarter-in-20-yrs-11797486913725.html",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "IIFL",
-     "direction": "up"
-    },
-    {
-     "symbol": "MANAPPURAM",
-     "direction": "up"
-    },
-    {
-     "symbol": "MUTHOOTFIN",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "JPMorgan expects falling gold prices to pressure Indian gold-loan lenders’ growth, margins and asset quality over the next one to two quarters. Despite near-term risks, it sees the recent share-price declines as a buying opportunity in IIFL Finance and Muthoot Finance.",
-   "latency": 82.9,
-   "lane": "fast",
-   "quotes": {
-    "IIFL": {
-     "px": 527.1,
-     "prev": 532.15,
-     "move": -0.95,
-     "at": "2026-12-17T11:37:44+05:30",
-     "delay": 900
-    },
-    "MANAPPURAM": {
-     "px": 253.5,
-     "prev": 257.0,
-     "move": -1.36,
-     "at": "2026-12-17T11:37:44+05:30",
-     "delay": 900
-    },
-    "MUTHOOTFIN": {
-     "px": 2493.4,
-     "prev": 2500.4,
-     "move": -0.28,
-     "at": "2026-12-17T11:37:44+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
