@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-17T14:20:27+05:30",
+ "updated": "2026-12-17T14:24:45+05:30",
  "items": [
   {
    "id": "50791a2614ef6b11",
@@ -351,6 +351,34 @@
    "check": "",
    "original": "Stock under ₹200: Orient Electric share price zoomed 16% on Thursday after HDFC Securities maintained ‘buy’ rating on the stock. The brokerage sees 85 per cent upside in the stock.",
    "latency": 109.5,
+   "lane": "fast"
+  },
+  {
+   "id": "04ec86a9a10a8e4b",
+   "time": "2026-12-17T13:53:29+05:30",
+   "headline": "Sebi, exchanges tighten action against listed firms with fundamental issues",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/sebi-exchanges-revise-trading-suspension-norms-listed-firms-126121700545_1.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 30,
+   "confidence": 80,
+   "category": "regulatory",
+   "action": "",
+   "reason": [
+    "Broader regulatory tightening for companies with fundamental issues.",
+    "No specific listed company named."
+   ],
+   "risks": [],
+   "plain": "Market regulators have introduced stricter rules to penalize companies with fake or unverifiable operations and ownership.",
+   "why": "This helps protect investors from fraudulent companies, though it does not affect well-established businesses directly.",
+   "check": "",
+   "original": "Companies with unverifiable operations, assets or ownership could face suspension; promoters' entire shareholding to be frozen",
+   "latency": 1876.7,
    "lane": "fast"
   },
   {
@@ -2608,47 +2636,6 @@
    "original": "OM POWER TRANSMISSION:: CO GETS LETTER OF INTENT FROM GETCO FOR UNDERGROUND CABLING PROJECT AT A CONTACT PRICE OF RS. 229.74 CRORES; CO'S M,CAP IS 500 CR",
    "latency": 42.4,
    "lane": "fast"
-  },
-  {
-   "id": "c8a4df258716432b",
-   "time": "2026-12-17T11:32:18+05:30",
-   "headline": "Patanjali Foods shares crash 9% despite buyback at 21% premium; Should shareholders hold or exit? Key levels to watch",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-crash-9-despite-buyback-at-21-premium-should-shareholders-hold-or-exit-key-levels-to-watch-11797485737953.html",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "PATANJALI",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Patanjali Foods shares have plunged to a fresh 52-week low despite the company's ₹965-crore buyback announcement at a 21 per cent premium. With the stock down nearly 44 per cent in 2026, should investors hold, exit or buy more?",
-   "latency": 113.4,
-   "lane": "fast",
-   "quotes": {
-    "PATANJALI": {
-     "px": 309.95,
-     "prev": 330.0,
-     "move": -6.08,
-     "at": "2026-12-17T11:34:11+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
