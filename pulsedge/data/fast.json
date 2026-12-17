@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-17T12:38:11+05:30",
+ "updated": "2026-12-17T12:38:42+05:30",
  "items": [
   {
    "id": "31f6ca8c338e913b",
@@ -81,6 +81,33 @@
    "check": "",
    "original": "Life Insurance Corporation of India has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 65.1,
+   "lane": "fast"
+  },
+  {
+   "id": "9aac0288ccdcac50",
+   "time": "2026-12-17T12:35:34+05:30",
+   "headline": "After 34% fall in 2026, small-cap textile stock skyrockets 14% today | What's driving the rally? Target, stop-loss",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/after-34-fall-in-2026-small-cap-textile-stock-himatsingka-seide-skyrockets-14-today-whats-driving-the-rally-11797487420243.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "No listed-stock impact",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "No listed company is clearly affected.",
+   "check": "",
+   "original": "Himatsingka Seide shares opened at ₹65.35 apiece on NSE today, as compared to previous close of ₹65.98 on Wednesday and touched an intraday high of ₹78.33 on December 17.",
+   "latency": 188.0,
    "lane": "fast"
   },
   {
@@ -2731,43 +2758,6 @@
    "check": "",
    "original": "Five Nifty500 stocks featured in StockEdge's RSI Trending Up scan on December 16, indicating strengthening price momentum as their RSI values crossed above 50 from below.",
    "latency": 1527.4,
-   "lane": "fast"
-  },
-  {
-   "id": "821c31cc227d8e1c",
-   "time": "2026-12-17T09:27:50+05:30",
-   "headline": "Laurus Labs among 5 stocks close crossing below VWAP",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/laurus-labs-among-5-stocks-close-crossing-below-vwap/slideshow/136808911.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "LAURUSLABS",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Pharma"
-   ],
-   "impact": 10,
-   "confidence": 80,
-   "category": "Technical Indicator",
-   "action": "Monitor if the stock stabilizes above its daily low.",
-   "reason": [
-    "Closing below VWAP indicates intraday selling pressure.",
-    "This is a routine technical observation, not fundamental news."
-   ],
-   "risks": [
-    "Could signal continued weakness if volume remains high on the downside."
-   ],
-   "plain": "A pharmaceutical stock ended the day trading lower than its average price for the day.",
-   "why": "This is a common daily market observation and does not signal a major change in the company's health.",
-   "check": "",
-   "original": "Five Nifty500 stocks closed more than 1.5% below their volume-weighted average prices on December 16, signalling intraday weakness, according to StockEdge technical scan data.",
-   "latency": 562.2,
    "lane": "fast"
   }
  ]
