@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-17T08:27:41+05:30",
+ "updated": "2026-12-17T08:28:41+05:30",
  "items": [
   {
    "id": "6b4dc969e4257f6b",
@@ -35,6 +35,39 @@
    "check": "",
    "original": "Best Tata Group stocks to buy: Brokerages have recommended buy rating on three top Tata Group stocks for long term. The top recommendations are: Tata Power, Voltas, and Tata Consumer Products.&nbsp;",
    "latency": 197.0,
+   "lane": "fast"
+  },
+  {
+   "id": "fbeece54a85f5da1",
+   "time": "2026-12-17T08:07:15+05:30",
+   "headline": "US market today: Micron shares rise on Apple deal; NVIDIA, Anthropic, other AI stocks rise following Wall Street rebound",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-micron-shares-rise-on-apple-deal-nvidia-micron-other-ai-stocks-rise-following-wall-street-rebound-11797473040776.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Technology"
+   ],
+   "impact": 10,
+   "confidence": 20,
+   "category": "Global Markets",
+   "action": "Monitor Nifty IT opening sentiment for any spillover from US tech gains.",
+   "reason": [
+    "US tech rally is external to Indian listed stocks.",
+    "No specific Indian company or sector is directly impacted."
+   ],
+   "risks": [
+    "Global sentiment shifts can indirectly affect Indian IT stocks.",
+    "No direct fundamental change for Indian companies."
+   ],
+   "plain": "US technology stocks went up because of a new deal and general market recovery.",
+   "why": "This news is about American companies and does not directly change the business of Indian listed firms.",
+   "check": "",
+   "original": "US markets today: AMD stock led the gains by surging 9.3%, Micron Technology stock jumped 7.9%, Nvidia stock rose as much as 3.4%, and Broadcom stock advanced 3.1%. Arm Holdings stock also climbed around 9%, while Anthropic shares rose 1.7% amid speculation around a more powerful Claude model.",
+   "latency": 1286.3,
    "lane": "fast"
   },
   {
@@ -2335,38 +2368,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "Indian government bond yields edged higher on Wednesday, ending a three-session rally as crude oil prices and US Treasury yields rebounded. The benchmark 2036 yield rose two basis points, while the newly issued 2036 bond yield ticked up. Brent gained after US inventory data, and the ten-year Treasur",
    "latency": 669.0,
-   "lane": "fast"
-  },
-  {
-   "id": "2d7e2f3d3cced55f",
-   "time": "2026-12-16T18:22:24+05:30",
-   "headline": "Kajaria Ceramics Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/KAJARIACER_16122026181417_Disclosure.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "KAJARIACER",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Kajaria Ceramics Limited has informed the Exchange regarding Appointment of Mr. Rohan Sharma as Vice President - Supply Chain Management of the company w.e.f. December 19, 2026. |SUBJECT: Appointment",
-   "latency": 58.9,
    "lane": "fast"
   }
  ]
