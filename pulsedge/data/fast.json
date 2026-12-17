@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-17T09:02:11+05:30",
+ "updated": "2026-12-17T09:03:41+05:30",
  "items": [
+  {
+   "id": "f8288711d58ed2cb",
+   "time": "2026-12-17T09:02:38+05:30",
+   "headline": "INDIA RUPEE OPENS AT 92.30 AGAINST DOLLAR VS 92.09 PREVIOUS CLOSE",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/11678",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Currency"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Market Colour",
+   "action": "Monitor currency-sensitive sectors like IT and Pharma for intraday volatility.",
+   "reason": [
+    "Routine daily opening rate.",
+    "No specific corporate news."
+   ],
+   "risks": [
+    "Sustained rupee weakness could hurt importers."
+   ],
+   "plain": "The Indian rupee started trading slightly weaker against the US dollar today.",
+   "why": "This is a standard daily market update with no specific news about any company.",
+   "check": "",
+   "original": "INDIA RUPEE OPENS AT 92.30 AGAINST DOLLAR VS 92.09 PREVIOUS CLOSE",
+   "latency": 63.1,
+   "lane": "fast"
+  },
   {
    "id": "4ad2d6612209a06c",
    "time": "2026-12-17T09:01:38+05:30",
@@ -2480,38 +2512,6 @@
    "why": "It names a listed company or a kind of event that often moves share prices.",
    "check": "Open the source and read what the company actually said.",
    "original": "Motilal Oswal Financial Services Limited has informed the Exchange regarding allotment of 562535 securities pursuant to ESOP/ESPS at its meeting held on December 16, 2026 |SUBJECT: Allotment of Securities",
-   "lane": "fast"
-  },
-  {
-   "id": "e772e62e7c64fb07",
-   "time": "2026-12-16T18:58:42+05:30",
-   "headline": "India swaps fiscal 2028-maturity bonds with central bank for longer-dated securities",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/india-swaps-fiscal-2028-maturity-bonds-with-central-bank-for-longer-dated-securities/articleshow/136792627.cms",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "BANKINDIA",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "The government repurchased 1.25 trillion rupees of bonds due in 2027-28 from the Reserve Bank of India, then issued 1.28 trillion rupees in longer-term securities maturing in 2036 and 2039 through a switch operation. The central bank reported prices ranging from 95.78 to 102.20 rupees, with shorter ",
-   "latency": 312.8,
    "lane": "fast"
   }
  ]
