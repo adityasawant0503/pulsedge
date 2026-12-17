@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-17T18:45:43+05:30",
+ "updated": "2026-12-17T18:46:13+05:30",
  "items": [
+  {
+   "id": "7d8a526546f8af3b",
+   "time": "2026-12-17T18:45:41+05:30",
+   "headline": "European Central Bank follows Fed with interest rate hike",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Banks",
+    "IT",
+    "Realty"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: US rates",
+   "action": "Check how these sectors open",
+   "reason": [
+    "US rates news usually moves Indian Banks, IT, Realty",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about US rates abroad often moves Indian Banks, IT, Realty shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "European Central Bank follows Fed with interest rate hike",
+   "latency": 32.5,
+   "lane": "fast"
+  },
   {
    "id": "b392fb852f4cadff",
    "time": "2026-12-17T18:43:38+05:30",
@@ -2303,33 +2335,6 @@
    "check": "",
    "original": "Jindal Saw Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
    "latency": 46.1,
-   "lane": "fast"
-  },
-  {
-   "id": "4846df9108689bb7",
-   "time": "2026-12-17T17:13:14+05:30",
-   "headline": "Usha Financial Services Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/USHAFIN_17122026171250_USHAFIN_Outcome_of_BM_17122026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Usha Financial Services Limited has informed the Exchange regarding Outcome of Board Meeting held on December 17, 2026. |SUBJECT: Outcome of Board Meeting",
-   "latency": 27.5,
    "lane": "fast"
   }
  ]
