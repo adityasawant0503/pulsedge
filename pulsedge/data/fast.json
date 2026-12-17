@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-17T11:35:41+05:30",
+ "updated": "2026-12-17T11:36:10+05:30",
  "items": [
   {
    "id": "855765ae23f8a273",
@@ -69,6 +69,36 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "b7ab56cfd08a1a28",
+   "time": "2026-12-17T11:30:01+05:30",
+   "headline": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "IT"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: AI and chips",
+   "action": "Check how these sectors open",
+   "reason": [
+    "AI and chips news usually moves Indian IT",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about AI and chips abroad often moves Indian IT shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
+   "latency": 369.7,
+   "lane": "fast"
   },
   {
    "id": "09f39fd5c86c33ac",
@@ -2745,39 +2775,6 @@
    "check": "Check if oil prices stay high for a few days.",
    "original": "Oil prices climbed Thursday as tanker attacks across the Middle East revived fears of crude supply disruptions. Brent and U.S. crude futures extended Wednesday’s gains after rebounding from four-month lows. Iran said four tankers were burning in the Strait of Hormuz, while vessels near Iraq’s Basra ",
    "latency": 416.4,
-   "lane": "fast"
-  },
-  {
-   "id": "224fc6f36e63342f",
-   "time": "2026-12-17T07:31:09+05:30",
-   "headline": "Gold holds steady as markets assess Fed rate outlook",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-assess-fed-rate-outlook/articleshow/136806777.cms",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Metals",
-    "Precious Metals"
-   ],
-   "impact": 10,
-   "confidence": 50,
-   "category": "Commodity Price Move",
-   "action": "No specific action required for general investors.",
-   "reason": [
-    "Gold price movement is driven by global dollar strength and Fed expectations.",
-    "No specific Indian listed company is named or directly impacted in a unique way."
-   ],
-   "risks": [
-    "None specific to this headline."
-   ],
-   "plain": "Gold prices stayed flat because the US dollar got stronger and people are guessing about interest rates.",
-   "why": "This is general market news that does not point to a specific company's performance.",
-   "check": "",
-   "original": "Gold steadied after a two-week low as a stronger dollar and rate expectations pressured bullion. Spot gold held steady, while US futures rose after the dollar reached a 21-month high. Retail sales were flat, but spending elsewhere could soften the slowdown. Officials said data would guide policy, as",
-   "latency": 542.4,
    "lane": "fast"
   }
  ]
