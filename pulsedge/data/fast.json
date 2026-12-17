@@ -1,7 +1,59 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-17T11:49:56+05:30",
+ "updated": "2026-12-17T11:51:10+05:30",
  "items": [
+  {
+   "id": "02daf87f0eb783c0",
+   "time": "2026-12-17T11:50:07+05:30",
+   "headline": "JM Financial Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/team_jfutak_17122026105653_Dis2.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "JMFINANCIL",
+     "direction": "up"
+    },
+    {
+     "symbol": "RELIANCE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "JM Financial Limited has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) Regulations, 2011. |SUBJECT: Disclosure under SEBI Takeover Regulations",
+   "latency": 64.0,
+   "lane": "fast",
+   "quotes": {
+    "JMFINANCIL": {
+     "px": 110.0,
+     "prev": 109.07,
+     "move": 0.85,
+     "at": "2026-12-17T11:51:10+05:30",
+     "delay": 900
+    },
+    "RELIANCE": {
+     "px": 1229.3,
+     "prev": 1240.0,
+     "move": -0.86,
+     "at": "2026-12-17T11:51:10+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "e6f90ef0f5738958",
    "time": "2026-12-17T11:48:28+05:30",
@@ -171,6 +223,33 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "8540c27b1f46c60e",
+   "time": "2026-12-17T11:45:00+05:30",
+   "headline": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 18, 2026",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64210",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "No listed-stock impact",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "No listed company is clearly affected.",
+   "check": "",
+   "original": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 18, 2026",
+   "latency": 371.0,
+   "lane": "fast"
   },
   {
    "id": "9f70974c57adb0ec",
@@ -2787,66 +2866,6 @@
    "check": "Check Accenture’s earnings release and subsequent IT sector index movement.",
    "original": "Indian equities outperformed Asian peers this quarter, as attention turns to Accenture’s earnings for clues on worldwide technology spending. Nifty IT climbed nearly 19%, while its regional benchmark fell 28%. Accenture is expected to post revenue growth, but bookings and forecast changes will matte",
    "latency": 821.2,
-   "lane": "fast"
-  },
-  {
-   "id": "6b4dc969e4257f6b",
-   "time": "2026-12-17T08:24:25+05:30",
-   "headline": "Best Tata Group stocks to buy: Tata Power, Voltas, Tata Consumer Products; check price targets",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/best-tata-group-stocks-to-buy-tata-power-voltas-tata-consumer-products-check-price-targets-11797475562648.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "positional",
-   "direction": "up",
-   "tickers": [],
-   "sectors": [
-    "Utilities",
-    "Consumer",
-    "Electronics"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Broker Recommendation",
-   "action": "No immediate action required; broker opinions do not guarantee price movement.",
-   "reason": [
-    "Headline is a list of broker buy ratings.",
-    "No new company-specific fundamental data provided."
-   ],
-   "risks": [
-    "Relying solely on broker targets can lead to poor timing.",
-    "Ratings are often lagging indicators."
-   ],
-   "plain": "Stock analysts suggest buying three Tata group companies for the long term.",
-   "why": "This is just an opinion from advisors, not a new fact about the companies that changes their value today.",
-   "check": "",
-   "original": "Best Tata Group stocks to buy: Brokerages have recommended buy rating on three top Tata Group stocks for long term. The top recommendations are: Tata Power, Voltas, and Tata Consumer Products.&nbsp;",
-   "latency": 197.0,
-   "lane": "fast"
-  },
-  {
-   "id": "50f38243f7bd728f",
-   "time": "2026-12-17T08:17:25+05:30",
-   "headline": "Anthropic eyes $17 billion debt for Nvidia chips",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropic-eyes-17-billion-debt-for-nvidia-chips/articleshow/136807497.cms",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "macro",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "Anthropic is seeking $17 billion to buy Nvidia chips.",
-   "why": "This financing plan concerns a U.S. AI firm and has no direct effect on Indian listed stocks.",
-   "check": "",
-   "original": "Anthropic is reportedly in talks with lenders to secure roughly $17 billion for buying Nvidia chips, according to Bloomberg News, which cited people familiar with the discussions. Goldman Sachs, Apollo Global Management and Blackstone are reportedly exploring ways to arrange the financing. The deal ",
-   "latency": 1339.2,
    "lane": "fast"
   }
  ]
