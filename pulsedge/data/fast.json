@@ -1,7 +1,37 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-17T11:17:41+05:30",
+ "updated": "2026-12-17T11:18:11+05:30",
  "items": [
+  {
+   "id": "d67445f3a81bc05f",
+   "time": "2026-12-17T11:17:17+05:30",
+   "headline": "BSE Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/BSE1_17122026111623_NSEIntimation17122026.pdf",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Financial Services"
+   ],
+   "impact": 0,
+   "confidence": 95,
+   "category": "Corporate Action",
+   "action": "",
+   "reason": [
+    "Routine intimation of analyst or institutional investor meetings.",
+    "No new financial results or material business updates disclosed."
+   ],
+   "risks": [],
+   "plain": "The stock exchange company announced a routine meeting with financial analysts and institutional investors.",
+   "why": "Investor meetings are standard communication events and do not contain immediate new business updates or financial results.",
+   "check": "",
+   "original": "BSE Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+   "latency": 54.2,
+   "lane": "fast"
+  },
   {
    "id": "99c2c2da03956801",
    "time": "2026-12-17T11:16:16+05:30",
@@ -2702,37 +2732,6 @@
    "why": "This is a general market update, not news about a specific company, so it does not change the value of any single stock.",
    "check": "",
    "original": "Stock Market Live Updates | Opening Bell: Sensex falls 500 pts, Nifty below 25,550; tech stocks among top laggards",
-   "lane": "fast"
-  },
-  {
-   "id": "3fb3fc22fc3f909e",
-   "time": "2026-12-17T07:02:40+05:30",
-   "headline": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a negative start; Asian shares trade higher",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-jio-hindalco-share-price-17-december-2026/liveblog/136806568.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [],
-   "sectors": [
-    "Market"
-   ],
-   "impact": 10,
-   "confidence": 60,
-   "category": "Market Colour",
-   "action": "Observe the opening 15 minutes to see if the negative sentiment persists.",
-   "reason": [
-    "GIFT Nifty indicates a potential negative start for the Indian market.",
-    "This is a broad market indicator, not specific to any single stock."
-   ],
-   "risks": [
-    "Domestic news could reverse the negative sentiment quickly."
-   ],
-   "plain": "Early indicators suggest the stock market might open lower today.",
-   "why": "This is a general market trend and does not point to any specific company's news.",
-   "check": "Check the opening price of the main market index to confirm the trend.",
-   "original": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a negative start; Asian shares trade higher",
    "lane": "fast"
   }
  ]
