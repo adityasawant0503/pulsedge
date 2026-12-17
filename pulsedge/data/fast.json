@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-17T17:31:42+05:30",
+ "updated": "2026-12-17T17:32:12+05:30",
  "items": [
   {
    "id": "7b79370405981623",
@@ -711,6 +711,35 @@
    "check": "Open the source and read what the company actually said.",
    "original": "Five BSE 200 stocks, including Apollo Hospitals, Marico, NSE, Sun Pharma and Zydus Lifesciences, touched fresh 52-week highs as Sensex gained 49 points. NSE led monthly gains at nearly 27%, followed by Sun Pharma and Apollo Hospitals.",
    "latency": 1354.4,
+   "lane": "fast"
+  },
+  {
+   "id": "f160d08aa6472536",
+   "time": "2026-12-17T17:02:00+05:30",
+   "headline": "Small Industries Development Bank of India",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/SIDBI_2_17122026165953_cpredemption17122026s.pdf",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 0,
+   "confidence": 90,
+   "category": "Corporate Action",
+   "action": "",
+   "reason": [
+    "Routine confirmation of debt servicing."
+   ],
+   "risks": [],
+   "plain": "The bank confirmed the timely payment of interest and principal on its bonds.",
+   "why": "This is a routine operational update that has no impact on the stock's future business value.",
+   "check": "",
+   "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
+   "latency": 1812.4,
    "lane": "fast"
   },
   {
@@ -2283,38 +2312,6 @@
    "check": "",
    "original": "New Delhi Television Limited has submitted the Exchange a copy Scrutinizer's report and voting results of the postal ballot. |SUBJECT: Shareholders meeting",
    "latency": 51.2,
-   "lane": "fast"
-  },
-  {
-   "id": "3a639745f3224891",
-   "time": "2026-12-17T15:59:15+05:30",
-   "headline": "Nuvoco Vistas Corporation Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/NUVOCO_17122026155903_SEIntimation_17122026_.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "NUVOCO",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Nuvoco Vistas Corporation Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company |SUBJECT: Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-   "latency": 56.6,
    "lane": "fast"
   }
  ]
