@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-17T03:27+05:30",
+ "updated": "2026-12-17T06:30+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "Three major Indian energy firms signed a deal to work on an oil project in Venezuela, which could add future business. Global gold and silver prices fell sharply, which may pressure Indian metal companies. Sector indices showed mixed results, with FMCG up slightly and PSU banks down sharply. Foreign funds were slightly less long than the previous day.",
+  "summary": "European central banks are expected to raise rates this week, which could make borrowing more expensive for Indian banks. Three big Indian energy firms signed a deal to work on a Venezuelan oil project, adding potential future income but also geopolitical risk. Global gold and silver prices are falling sharply, which may pressure Indian metal stocks. Sector indices saw FMCG and metals rise slightly, while PSU banks, IT and oil & gas fell.",
   "themes": [
-   "International oil deals could boost earnings",
-   "Falling gold and silver prices may hurt metal stocks",
-   "Sector performance varied with some gains and losses"
+   "Interest rate hikes in Europe",
+   "International energy deals",
+   "Commodity price movements"
   ],
   "watch": [
-   "Monitor the Venezuelan oil project progress",
-   "Watch global metal prices for further decline",
-   "Keep an eye on foreign fund positions"
+   "European rate hikes and their impact on Indian banks",
+   "The Venezuelan oil project and its geopolitical risks",
+   "The ongoing decline in global gold and silver prices"
   ],
   "date": "2026-12-17",
-  "basis": "d1d967747f89",
-  "updated": "2026-12-17T03:27+05:30",
+  "basis": "d7f5bc121870",
+  "updated": "2026-12-17T06:30+05:30",
   "model": "openai/gpt-oss-20b",
-  "items": 2
+  "items": 3
  },
  "stocks": {
   "JIOFIN": {
@@ -712,6 +712,22 @@
    "updated": "2026-12-17T03:27+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "BANKINDIA": {
+   "summary": "Bank of India shares are part of the broader Financials sector, which has seen a slight decline recently. Global news suggests major central banks may raise interest rates, which could make borrowing more expensive for Indian banks.",
+   "why": "Changes in global interest rates can affect how much it costs for banks to borrow money, which might influence their profits and the value of their shares.",
+   "upside": "",
+   "downside": "If global interest rates rise, it could pressure Indian bond markets and currency stability, potentially affecting the bank's operations.",
+   "watch": [
+    "Decisions by European central banks on interest rates this week.",
+    "How the Financials sector index performs in the coming sessions.",
+    "Any new regulatory updates from the RBI regarding bank branches."
+   ],
+   "about": "Bank of India is a financial services company listed on the NSE.",
+   "basis": "6b5ec923bbfe",
+   "items": 7,
+   "updated": "2026-12-17T06:30+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "RELIANCE": {
    "summary": "Reliance signed an agreement with Venezuelan authorities to develop an oil project in the Orinoco Belt. Jefferies recently trimmed its stake in Reliance, indicating reduced confidence. The Oil & Gas sector index has been falling.",
    "why": "The new oil project could add future revenue, while the broker’s reduced stake may signal short‑term sentiment pressure.",
@@ -727,22 +743,6 @@
    "items": 7,
    "updated": "2026-12-17T03:27+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "BANKINDIA": {
-   "summary": "Bank of India is listed on NSE and part of the Nifty 500. No specific recent news about the bank was flagged by PulsEdge. The Financials sector index fell 1.0% in the last session and 0.7% over five sessions.",
-   "why": "Shareholders may be concerned about sector trends that can affect the bank’s performance.",
-   "upside": "",
-   "downside": "",
-   "watch": [
-    "Sector index movement for Financials",
-    "RBI branch authorisation amendments",
-    "PSU bank news such as Bank of Maharashtra and Bank of Baroda"
-   ],
-   "about": "Bank of India is a public sector bank that offers banking and financial services.",
-   "basis": "21fceff35cce",
-   "items": 6,
-   "updated": "2026-12-16T19:13+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "BAJAJ-AUTO": {
    "summary": "Bajaj Auto recently informed the stock exchange about orders or actions initiated by authorities. These regulatory or tax orders can sometimes cause mild short-term negative sentiment.",
@@ -1156,20 +1156,36 @@
    "model": "gemini-flash-lite-latest"
   },
   "MOTILALOFS": {
-   "summary": "Motilal Oswal Financial Services Ltd. has experienced recent changes in its leadership team. A senior leader and full-time director has resigned, while a new senior leader has been appointed to the board.",
-   "why": "Changes at the top can bring uncertainty to day-to-day management or introduce new ideas for growth. This matters for anyone holding shares as leadership stability affects how a company is run.",
-   "upside": "New leaders can bring fresh ideas and help the company grow in different ways.",
-   "downside": "Losing a key leader creates uncertainty and potential disruption, while integrating new leadership may take time.",
+   "summary": "Motilal Oswal Financial Services announced that Mr. Ajay Menon has resigned as a Whole-time Director. On the same day, the company appointed a new senior leader to its board.",
+   "why": "Changes in top management can affect how the company is run day-to-day and may create short-term uncertainty for investors.",
+   "upside": "The new board member may bring fresh ideas that help the company grow in different ways.",
+   "downside": "The departure of a full-time director could disrupt daily management or signal internal issues.",
    "watch": [
-    "How the new leader settles into their role",
-    "Any further changes in senior management",
-    "Day-to-day business operations"
+    "How quickly the company fills the gap left by the resigning director.",
+    "The specific role and background of the newly appointed board member.",
+    "Whether other senior leaders also leave the company."
    ],
-   "about": "Motilal Oswal Financial Services Ltd. operates in the financial services sector and is part of the Nifty 500 index.",
-   "basis": "ee32e0da87ce",
+   "about": "Motilal Oswal Financial Services is a company in the Financial Services sector.",
+   "basis": "d14049cdec58",
+   "items": 4,
+   "updated": "2026-12-17T06:30+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "APARINDS": {
+   "summary": "Apar Industries has announced it is acquiring another business to expand its operations. The company also shared an update regarding its wholly owned subsidiary in the United States.",
+   "why": "These moves show the company is actively trying to grow its business and international presence, which can impact the value of its shares.",
+   "upside": "Successfully buying another business could help the company earn more money and grow its operations.",
+   "downside": "Merging with a new company can be difficult, and changes in currency exchange rates could hurt profits from its US business.",
+   "watch": [
+    "Details on which company Apar Industries is buying",
+    "How the US subsidiary is performing",
+    "Any updates on the integration of the new business"
+   ],
+   "about": "Apar Industries operates in the Capital Goods sector.",
+   "basis": "e84d96d837ad",
    "items": 3,
-   "updated": "2026-12-16T12:18+05:30",
-   "model": "gemini-flash-lite-latest"
+   "updated": "2026-12-17T06:30+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "HDFCBANK": {
    "summary": "HDFC Bank recently appeared in market watchlists alongside other major companies as experts issued buy recommendations. At the same time, the broader financial sector index saw small declines over the last one and five sessions.",
@@ -1201,6 +1217,22 @@
    "basis": "a82408f3fe6f",
    "items": 3,
    "updated": "2026-12-16T14:45+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "LEMONTREE": {
+   "summary": "Lemon Tree Hotels Ltd. has announced the termination of a franchise agreement, ending a partnership with another business. The move could affect the company's future revenue streams.",
+   "why": "Shareholders need to know because reduced franchise revenue may impact earnings and cash flow.",
+   "upside": "",
+   "downside": "The termination may lead to a loss of revenue from the discontinued franchise.",
+   "watch": [
+    "Details of the franchise termination agreement",
+    "Plans to replace the lost franchise revenue",
+    "Quarterly revenue impact from the termination"
+   ],
+   "about": "Lemon Tree Hotels Ltd. operates hotels and related hospitality services in India.",
+   "basis": "d4ef0cb0d3e5",
+   "items": 2,
+   "updated": "2026-12-17T06:30+05:30",
    "model": "openai/gpt-oss-120b"
   },
   "GMDCLTD": {
@@ -1298,20 +1330,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "WAAREEENER": {
-   "summary": "Waaree Energies started operating the 170 MW Unit 3 of its solar power facility at the Neemuch Solar Park in Madhya Pradesh. At the same time, the company reported updates regarding the commencement or postponement of a project and announced its ESG rating.",
-   "why": "Project timing and new solar plants affect the company's future earnings and growth. ESG ratings can also influence interest from sustainability-focused investors.",
-   "upside": "Starting a new plant allows the company to produce and sell more energy.",
-   "downside": "There are risks related to project execution delays, lower-than-expected output, regulatory approvals, and whether ESG ratings will change investor behavior.",
+   "summary": "Waaree Energies Ltd. reported that a project may start soon or be postponed, and it disclosed its ESG rating. Both items could affect future earnings and investor interest.",
+   "why": "Project timing and ESG rating can influence the company’s revenue outlook and appeal to sustainability‑focused investors.",
+   "upside": "If the project begins as planned, earnings could improve and the ESG rating may attract more investors.",
+   "downside": "A delay in the project or failure to obtain required regulatory approvals could hurt earnings.",
    "watch": [
-    "Updates on project timelines and regulatory approvals",
-    "Performance and output of the new solar power facility",
-    "Impact of the ESG rating on investor interest"
+    "Exact start date or postponement of the flagged project",
+    "Progress on regulatory approvals for the project",
+    "Market reaction to the disclosed ESG rating"
    ],
-   "about": "Waaree Energies Ltd. is a capital goods company and part of India's 500 largest listed companies.",
-   "basis": "fc38f566c1c9",
-   "items": 5,
-   "updated": "2026-12-16T11:31+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "",
+   "basis": "3a92183aea90",
+   "items": 3,
+   "updated": "2026-12-17T06:30+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "MAXHEALTH": {
    "summary": "PulsEdge flagged that Max Healthcare Institute Ltd. has informed the exchange about a pending legal dispute, and a separate generic watch notice was also issued. The healthcare sector index rose 1.0% in the last session and 2.1% over the past five sessions.",
@@ -1330,18 +1362,35 @@
    "model": "openai/gpt-oss-120b"
   },
   "BSE": {
-   "summary": "PulsEdge flagged that BSE shares rallied 53% in a year even as the broader market saw a Sensex dip. Meanwhile, the broader market faced a stock market crash with the Nifty 50 dipping and the Sensex falling below 84,000.",
-   "why": "This matters because BSE shares have shown strong gains over the past year despite broader market drops.",
-   "upside": "PulsEdge noted that the shares have rallied strongly over the past year.",
-   "downside": "PulsEdge noted that the broader market experienced a crash and the Sensex slipped.",
+   "summary": "PulsEdge flagged that the Financials sector, which includes BSE Ltd., slipped 1% in the last session and 0.7% over the past five sessions. The broader market showed a dip, with the Nifty 50 falling amid a wider sell‑off.",
+   "why": "Sector moves often influence BSE’s share price, so the recent decline could affect investors holding the stock.",
+   "upside": "If the Financials sector rebounds, BSE could see a lift in its share price.",
+   "downside": "Continued weakness in the sector or broader market could keep pressure on BSE’s stock.",
    "watch": [
-    "Broader market movements like the Sensex and Nifty 50",
-    "Whether the share price rally continues"
+    "Financials sector index performance",
+    "Overall Nifty 50 movement",
+    "Any upcoming earnings or regulatory announcements for BSE"
    ],
-   "about": "",
-   "basis": "b0ac9e23f292",
-   "items": 6,
-   "updated": "2026-12-16T17:20+05:30",
+   "about": "BSE Ltd. operates India’s oldest stock exchange, offering trading, clearing and market data services.",
+   "basis": "6f88bd8b96f5",
+   "items": 9,
+   "updated": "2026-12-17T06:30+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "TATACAP": {
+   "summary": "Tata Capital Ltd. has recently informed the exchange about the allotment of new securities, specifically non-convertible debentures. These are fixed-income instruments that companies use to raise money. Meanwhile, the wider financial services sector has seen a slight decline over the past few sessions.",
+   "why": "New security allotments change the capital structure of the company, which is important for current shareholders to track. Also, broader sector trends can influence overall market sentiment.",
+   "upside": "",
+   "downside": "",
+   "watch": [
+    "Further announcements regarding security allotments",
+    "Performance of the financial services sector",
+    "Updates on how the raised capital is utilized"
+   ],
+   "about": "Tata Capital Ltd. is a company operating in the financial services sector and is part of India's Nifty 500 index.",
+   "basis": "e5e976974085",
+   "items": 3,
+   "updated": "2026-12-17T06:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "TATAPOWER": {
