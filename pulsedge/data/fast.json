@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-17T13:49:18+05:30",
+ "updated": "2026-12-17T14:07:51+05:30",
  "items": [
+  {
+   "id": "83c7ade80a7636a9",
+   "time": "2026-12-17T14:06:02+05:30",
+   "headline": "Stock under ₹200: Orient Electric share price zooms 16% as HDFC Securities tags 'Buy'; target price, rating rationale",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/stock-under-rs-200-orient-electric-share-price-zooms-16-as-hdfc-securities-tags-buy-target-price-rating-rationale-11797496095107.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Consumer Durables"
+   ],
+   "impact": 20,
+   "confidence": 90,
+   "category": "Brokerage Report",
+   "action": "",
+   "reason": [
+    "Brokerage rating report after the stock has already moved significantly.",
+    "Per rules, broker ratings and past moves cannot trigger buy/sell actions."
+   ],
+   "risks": [
+    "Buying based on past news can lead to chasing highs."
+   ],
+   "plain": "A brokerage firm issued a positive report on Orient Electric, causing its share price to jump significantly.",
+   "why": "Broker reports can spark temporary excitement, but acting on news after the price has already surged carries high risk.",
+   "check": "",
+   "original": "Stock under ₹200: Orient Electric share price zoomed 16% on Thursday after HDFC Securities maintained ‘buy’ rating on the stock. The brokerage sees 85 per cent upside in the stock.",
+   "latency": 109.5,
+   "lane": "fast"
+  },
   {
    "id": "2ea5ce81eb4b7330",
    "time": "2026-12-17T13:48:39+05:30",
@@ -2631,39 +2663,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "2678235b55e1dbeb",
-   "time": "2026-12-17T10:56:29+05:30",
-   "headline": "ASHOKA BUILDCON LTD: CO. SELLS 100% STAKE IN THREE SPVS TO EPIC CONCESIONES 2 PRIVATE LIMITED FOR ₹450.60 CRORES; TRANSACTION COMPLETED ON DECEMBER 16, 2026",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/11686",
-   "section": "news",
-   "call": "buy",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [],
-   "sectors": [
-    "Infrastructure"
-   ],
-   "impact": 70,
-   "confidence": 80,
-   "category": "Asset Sale",
-   "action": "Watch for debt reduction updates in upcoming quarterly reports.",
-   "reason": [
-    "Monetization of road assets reduces debt burden.",
-    "Cash inflow improves liquidity for future projects."
-   ],
-   "risks": [
-    "Lower future revenue contribution from sold SPVs."
-   ],
-   "plain": "The company sold its entire stake in three special purpose vehicles for over four hundred fifty crores.",
-   "why": "Selling completed projects brings in cash and reduces debt, which can help the company take on new growth opportunities.",
-   "check": "Look at the next financial report to see how the cash from this sale is used.",
-   "original": "ASHOKA BUILDCON LTD: CO. SELLS 100% STAKE IN THREE SPVS TO EPIC CONCESIONES 2 PRIVATE LIMITED FOR ₹450.60 CRORES; TRANSACTION COMPLETED ON DECEMBER 16, 2026",
-   "latency": 73.1,
-   "lane": "fast",
-   "checked": "confirmed by a second AI check"
   }
  ]
 }
