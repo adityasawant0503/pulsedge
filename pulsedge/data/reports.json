@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-17T07:20+05:30",
+ "updated": "2026-12-17T08:15+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "Indian tech stocks are positioned for their best quarterly performance against Asian peers since 2000, driven by strong momentum. However, the broader market saw weakness in IT and PSU Bank sectors during the last session. Global attention is also on European central banks, which are expected to raise interest rates this week. This move could make borrowing more expensive and affect Indian bond markets and currency stability.",
+  "summary": "Oil prices rose due to Middle East security issues, while Asian tech stocks showed strong momentum. European central banks are expected to raise interest rates, which may affect global borrowing costs. Indian IT and PSU bank stocks fell in the previous session, while FMCG and metals held steady.",
   "themes": [
-   "Indian tech stocks are outperforming Asian peers significantly.",
-   "Global interest rate hikes may impact Indian borrowing costs.",
-   "Energy companies are expanding operations with a new oil project in Venezuela."
+   "Rising oil costs from geopolitical tensions",
+   "Strong performance of Indian tech stocks in Asia",
+   "Global interest rate hikes and currency strength"
   ],
   "watch": [
-   "Whether European central banks proceed with rate hikes this week.",
-   "How global oil price movements affect Indian energy stocks.",
-   "The impact of falling global gold and silver prices on Indian metal stocks."
+   "Potential impact of European rate decisions on Indian bonds",
+   "Whether AI spending concerns affect tech stock sentiment",
+   "Continued volatility in gold and silver prices"
   ],
   "date": "2026-12-17",
-  "basis": "102d3d3ef6f1",
-  "updated": "2026-12-17T07:20+05:30",
+  "basis": "27de9d32db0e",
+  "updated": "2026-12-17T08:15+05:30",
   "model": "qwen/qwen3.8-27b",
-  "items": 5
+  "items": 8
  },
  "stocks": {
   "JIOFIN": {
@@ -233,6 +233,22 @@
    "updated": "2026-12-16T13:31+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "OIL": {
+   "summary": "Oil India Ltd. is facing mixed signals as global oil prices recently hit a four-month low due to steady supply, but recent attacks on Middle East tankers have caused prices to rise again. The company's sector index has declined over the last week, reflecting broader market caution.",
+   "why": "Since Oil India earns money by selling oil, changes in global oil prices directly affect how much profit the company can make, which in turn influences the value of its shares.",
+   "upside": "Higher oil prices driven by supply concerns or new international deals, such as the project in Venezuela, could increase the company's revenue.",
+   "downside": "If oil prices stay low due to strong supply or if geopolitical tensions ease, the company may earn less money, which could pressure its share price.",
+   "watch": [
+    "Changes in global oil prices due to Middle East supply issues",
+    "Updates on the new oil project in Venezuela",
+    "Performance of the Oil & Gas sector index"
+   ],
+   "about": "Oil India Ltd. is an Indian company in the oil and gas sector that produces and sells crude oil and natural gas.",
+   "basis": "ba172d0b7782",
+   "items": 11,
+   "updated": "2026-12-17T08:15+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "PREMIERENE": {
    "summary": "Premier Energies Ltd. has entered a partnership with Heliene Inc in the United States to strengthen its solar manufacturing growth strategy.",
    "why": "The move could open new revenue streams and support long‑term growth for shareholders, but it also involves execution risks in a foreign market.",
@@ -293,22 +309,6 @@
    ],
    "about": "Vedanta Ltd is a metals and mining company in India.",
    "basis": "ac135438072a",
-   "items": 3,
-   "updated": "2026-12-16T21:00+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
-  "ENGINERSIN": {
-   "summary": "Engineers India Ltd. (ENGINERSIN) has not reported any specific corporate events in recent days. It remains a listed construction company and a constituent of the Nifty 500 index.",
-   "why": "Shareholders watch the firm because its performance reflects the health of the construction sector and influences the broader index.",
-   "upside": "",
-   "downside": "",
-   "watch": [
-    "Upcoming quarterly earnings release",
-    "Potential new project orders or contracts",
-    "Any merger or restructuring announcements affecting the company"
-   ],
-   "about": "Engineers India Ltd. is a construction sector company listed on the NSE.",
-   "basis": "d77cf755cbdc",
    "items": 3,
    "updated": "2026-12-16T21:00+05:30",
    "model": "openai/gpt-oss-120b"
@@ -376,6 +376,22 @@
    "items": 2,
    "updated": "2026-12-16T21:30+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "ENGINERSIN": {
+   "summary": "PulsEdge flagged two recent announcements involving companies with similar names, Aesthetik Engineers Limited and Enviro Infra Engineers Limited. These events are not directly related to Engineers India Ltd., but they may cause confusion for new investors scanning the market.",
+   "why": "It matters to ensure you are tracking the correct company, as news about other firms with similar names does not impact Engineers India Ltd.'s share price or operations.",
+   "upside": "",
+   "downside": "Investors might mistakenly attribute news about other engineering firms to Engineers India Ltd., leading to confusion or incorrect assumptions about the company's performance.",
+   "watch": [
+    "Check the exact company name in any news headline before reacting.",
+    "Monitor official NSE announcements for Engineers India Ltd. specifically.",
+    "Review the company's own filings to confirm no similar merger or corporate action is planned."
+   ],
+   "about": "",
+   "basis": "f9660571f6b0",
+   "items": 2,
+   "updated": "2026-12-17T08:15+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "CLEANMAX": {
    "summary": "Clean Max Enviro Energy Solutions announced it will issue new shares to raise capital. This move means the total number of shares in the company will increase.",
@@ -696,36 +712,20 @@
    "updated": "2026-12-16T19:01+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "OIL": {
-   "summary": "Oil India shares are under pressure because global oil prices have fallen to a four-month low. The sector index dropped 1.6% in the last session and 4.1% over the past five days.",
-   "why": "Since Oil India sells oil, lower global prices mean less revenue for the company, which can lead to lower share prices.",
-   "upside": "A recent rise in Asian markets driven by optimism and higher oil prices could help lift the stock.",
-   "downside": "If oil prices stay low or drop further, the company's earnings and share value could continue to decline.",
-   "watch": [
-    "Changes in global oil prices",
-    "News about the new oil project in Venezuela",
-    "Movements in the Oil & Gas sector index"
-   ],
-   "about": "Oil India is an Indian company in the oil and gas sector that is part of the Nifty 500 index.",
-   "basis": "03cdc673addf",
-   "items": 11,
-   "updated": "2026-12-17T07:20+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
   "BANKINDIA": {
-   "summary": "Bank of India shares are part of the broader Financials sector, which has seen a slight decline recently. Global news suggests major central banks may raise interest rates, which could make borrowing more expensive for Indian banks.",
-   "why": "Changes in global interest rates can affect how much it costs for banks to borrow money, which might influence their profits and the value of their shares.",
-   "upside": "",
-   "downside": "If global interest rates rise, it could pressure Indian bond markets and currency stability, potentially affecting the bank's operations.",
+   "summary": "Bank of India shares are part of the Financials sector, which has seen a slight decline recently. Global news about strong US dollars and rising interest rates in Europe is creating some uncertainty for banks, though there is no specific bad news about Bank of India itself.",
+   "why": "Changes in global interest rates and currency values can make it more expensive for banks to borrow money or affect the value of their foreign loans. This can influence how well the bank performs and, in turn, the value of its shares.",
+   "upside": "If global interest rates stabilize or currency volatility decreases, the pressure on the bank's foreign-currency loans may ease.",
+   "downside": "Continued strong dollar and rising global rates could hurt the bank's loan performance and increase borrowing costs.",
    "watch": [
-    "Decisions by European central banks on interest rates this week.",
-    "How the Financials sector index performs in the coming sessions.",
-    "Any new regulatory updates from the RBI regarding bank branches."
+    "Updates on the ECB and BoE interest rate decisions",
+    "Movements in the US dollar exchange rate",
+    "RBI regulations regarding bank branch authorizations"
    ],
-   "about": "Bank of India is a financial services company listed on the NSE.",
-   "basis": "6b5ec923bbfe",
-   "items": 7,
-   "updated": "2026-12-17T06:30+05:30",
+   "about": "Bank of India is a financial services company listed in India's Nifty 500 index.",
+   "basis": "3deae7c93aad",
+   "items": 8,
+   "updated": "2026-12-17T08:15+05:30",
    "model": "qwen/qwen3.8-27b"
   },
   "RELIANCE": {
