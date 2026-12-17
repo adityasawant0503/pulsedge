@@ -1,7 +1,32 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-17T09:46:12+05:30",
+ "updated": "2026-12-17T09:47:43+05:30",
  "items": [
+  {
+   "id": "6ed2f8916663a673",
+   "time": "2026-12-17T09:46:09+05:30",
+   "headline": "Stock market crash: Nifty near 25,500, Sensex tanks 1500 points in two days; why is market down today? 5 reasons",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/stock-market-crash-nifty-near-25-500-sensex-tanks-1500-points-in-two-days-why-is-market-down-today-5-reasons-11797479626537.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "macro",
+   "action": "",
+   "reason": [],
+   "risks": [],
+   "plain": "The market fell sharply, with the main index dropping to around 25,500 and the Sensex losing 1,500 points.",
+   "why": "It's broad market movement without specific company news, so it doesn't affect individual stocks directly.",
+   "check": "",
+   "original": "Stock market crash: Despite big deals like India-EU trade deal and India-Canada trade deals, the Indian stock market continued to remain under the bears' grip on Thursday",
+   "latency": 94.0,
+   "lane": "fast"
+  },
   {
    "id": "ce91bef8ce3a8f0f",
    "time": "2026-12-17T09:45:37+05:30",
@@ -46,6 +71,53 @@
      "prev": 774.7,
      "move": 2.24,
      "at": "2026-12-17T09:46:13+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "a59b7922f9ee2531",
+   "time": "2026-12-17T09:44:06+05:30",
+   "headline": "Demerger News: HFCL promoter group MNV Alliances raises stake ahead of business split - What should investors know",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/demerger-news-hfcl-promoter-group-mnv-alliances-raises-stake-ahead-of-business-split-what-should-investors-know-11797480390769.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "HFCL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "telecom"
+   ],
+   "impact": 60,
+   "confidence": 50,
+   "category": "company",
+   "action": "Watch for price reaction after the demerger details are released.",
+   "reason": [
+    "Promoter increasing stake signals confidence.",
+    "Demerger could unlock value but also adds execution risk."
+   ],
+   "risks": [
+    "Execution delays could hurt the stock.",
+    "Market may view the split negatively if synergies are unclear."
+   ],
+   "plain": "HFCL’s promoter group increased its holding before the company splits into separate businesses.",
+   "why": "Stake increase may be seen as confidence, but the split adds uncertainty, so investors should stay cautious.",
+   "check": "Look for the official demerger announcement and any price movement in the next few days.",
+   "original": "Demerger News: MNV Alliances, a promoter group entity of HFCL, has raised stake in the company ahead of the business split plan. HFCL demerger will create a new company HFCL Connectivity Systems. Its shares will list separately on exchanges.&nbsp;",
+   "latency": 217.0,
+   "lane": "fast",
+   "quotes": {
+    "HFCL": {
+     "px": 181.24,
+     "prev": 183.6,
+     "move": -1.29,
+     "at": "2026-12-17T09:47:43+05:30",
      "delay": 900
     }
    }
@@ -2520,77 +2592,6 @@
    "check": "",
    "original": "R. S. Software (India) Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot |SUBJECT: Shareholders meeting",
    "latency": 44.9,
-   "lane": "fast"
-  },
-  {
-   "id": "5038698e56ebec9b",
-   "time": "2026-12-16T19:22:05+05:30",
-   "headline": "Stocks to buy tomorrow: Lupin, HAL, Groww, Bajaj Auto; check price targets",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-tomorrow-lupin-hal-groww-bajaj-auto-check-price-targets-11797428731089.html",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "BAJAJ-AUTO",
-     "direction": "up"
-    },
-    {
-     "symbol": "GROWW",
-     "direction": "up"
-    },
-    {
-     "symbol": "HAL",
-     "direction": "up"
-    },
-    {
-     "symbol": "LUPIN",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Stocks to buy tomorrow for short term: Harish Jujarey of Prithvi Finmart has recommended four stocks to buy for swing trading. The top stocks to buy recommendations are: Lupin, HAL, Groww, and Bajaj Auto.",
-   "latency": 79.9,
-   "lane": "fast"
-  },
-  {
-   "id": "e8b589a8486e1ac0",
-   "time": "2026-12-16T19:21:10+05:30",
-   "headline": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
-   "source": "CNBC World Markets",
-   "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-   "section": "global",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Global: no clear India link",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "World news with no clear link to Indian shares.",
-   "check": "",
-   "original": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
-   "latency": 45.1,
    "lane": "fast"
   }
  ]
