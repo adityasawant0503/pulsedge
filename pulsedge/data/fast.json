@@ -1,7 +1,40 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-17T09:03:41+05:30",
+ "updated": "2026-12-17T09:04:41+05:30",
  "items": [
+  {
+   "id": "e58f94322ece262a",
+   "time": "2026-12-17T09:04:14+05:30",
+   "headline": "Singapore non-oil exports growth plunges sharply in November, missing expectations by a wide margin",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+   "section": "global",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Oil & Gas",
+    "Exports"
+   ],
+   "impact": 10,
+   "confidence": 20,
+   "category": "Global Macro",
+   "action": "No immediate action required for Indian oil stocks based on this specific Singapore data point.",
+   "reason": [
+    "Singapore export data is a regional indicator, not a direct driver for Indian oil majors.",
+    "No clear causal link to Indian crude demand or pricing in the short term."
+   ],
+   "risks": [
+    "Potential broader signal of slowing Asian demand, but too weak to act on alone."
+   ],
+   "plain": "Singapore's non-oil exports dropped more than expected in November.",
+   "why": "This is a local economic statistic that does not directly change the business outlook for Indian oil companies.",
+   "check": "",
+   "original": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
+   "latency": 27.4,
+   "lane": "fast"
+  },
   {
    "id": "f8288711d58ed2cb",
    "time": "2026-12-17T09:02:38+05:30",
@@ -2481,37 +2514,6 @@
    "why": "A routine notice that companies must file. It rarely affects the share price.",
    "check": "",
    "original": "Le Merite Exports Limited has informed the Exchange about Notice of Shareholders Meeting for Extra-ordinary Meeting to be held on 08-Jan-2027 |SUBJECT: Notice Of Shareholders Meetings-XBRL",
-   "lane": "fast"
-  },
-  {
-   "id": "dbc1e65de0bf6f4c",
-   "time": "2026-12-16T18:58:43+05:30",
-   "headline": "Motilal Oswal Financial Services Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/MOTILALOFS_16122026185657_ESOP_Allotment_16122026_signed.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "MOTILALOFS",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Motilal Oswal Financial Services Limited has informed the Exchange regarding allotment of 562535 securities pursuant to ESOP/ESPS at its meeting held on December 16, 2026 |SUBJECT: Allotment of Securities",
    "lane": "fast"
   }
  ]
