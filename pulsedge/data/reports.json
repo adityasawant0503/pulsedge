@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-17T11:16+05:30",
+ "updated": "2026-12-17T11:31+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "Welspun Corp won a ₹2,200 crore US line‑pipe contract, raising its backlog to a record high. Unimech Aerospace started a ₹320 crore semiconductor plant in Bengaluru, while oil prices climbed after Middle East tanker attacks. Domestic graphite electrode prices rose 17% in November tenders, and major IT stocks have fallen for six days in a row. Foreign funds remain 24% long on Indian index futures.",
+  "summary": "PulsEdge flagged a major legal liability for Tata Power, which faces a potential $490 million bill over an inactive coal project. In the pharma sector, Zydus Lifesciences and Unichem Labs received clean inspection reports from US regulators, removing key hurdles for selling medicines in America. Welspun Corp secured a large $2,200 crore order, boosting its total backlog to a record high. Meanwhile, oil prices rose due to supply concerns in the Middle East, while foreign investors slightly reduced their long positions in Indian markets.",
   "themes": [
-   "New contracts and projects boosting future earnings",
-   "Commodity price movements affecting margins",
-   "Sectoral volatility in IT, metals and banks"
+   "US regulatory approvals are unlocking growth for Indian drug makers.",
+   "Large corporate orders are boosting confidence in industrial companies.",
+   "Geopolitical tensions are pushing up global oil prices."
   ],
   "watch": [
-   "Execution of Welspun’s US order and its impact on revenue timing",
-   "Progress and cost control of Unimech’s semiconductor centre",
-   "Oil price sensitivity to geopolitical developments"
+   "The legal outcome for Tata Power’s coal project liability.",
+   "Whether the recent sharp rise in small-cap steel stocks continues or corrects.",
+   "How higher oil prices affect fuel-selling companies and overall inflation."
   ],
   "date": "2026-12-17",
-  "basis": "c6f9d509554c",
-  "updated": "2026-12-17T10:45+05:30",
-  "model": "openai/gpt-oss-20b",
-  "items": 32
+  "basis": "ea622ccb8f38",
+  "updated": "2026-12-17T11:31+05:30",
+  "model": "qwen/qwen3.8-27b",
+  "items": 46
  },
  "stocks": {
   "TATAPOWER": {
@@ -265,20 +265,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "CGCL": {
-   "summary": "Capri Global Capital has increased its planned qualified institutional placement (QIP) share sale to $380 million, aiming to raise more capital. The move adds new shares to the market, which could affect the stock’s short‑term price.",
-   "why": "Existing shareholders may see dilution of their ownership and possible price pressure, while the extra funds could support business growth.",
-   "upside": "If the raised capital is deployed effectively, it could boost the company’s growth prospects.",
-   "downside": "The larger share issue may dilute existing holdings and create short‑term downward pressure on the share price.",
+   "summary": "Capri Global Capital has increased its planned share sale to $380 million, targeting institutional investors. The move means more shares will be issued in the near future.",
+   "why": "Raising capital can fund growth, but issuing new shares dilutes existing shareholders’ ownership and may affect the share price.",
+   "upside": "Potential growth opportunities from the raised capital.",
+   "downside": "Potential short‑term pressure on the stock price due to increased share supply.",
    "watch": [
-    "Progress of the $380 million QIP share sale",
-    "Impact of the share issuance on CGCL’s stock price",
-    "Financials sector performance trends"
+    "Share sale execution date",
+    "Immediate share price reaction",
+    "Sector index trend"
    ],
-   "about": "Capri Global Capital Ltd. provides financial services.",
-   "basis": "e60fd59ba9b8",
-   "items": 2,
-   "updated": "2026-12-16T13:31+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "",
+   "basis": "dde31bfeabe7",
+   "items": 1,
+   "updated": "2026-12-17T11:31+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "OIL": {
    "summary": "Oil India Ltd. is seeing mixed signals as global oil prices fluctuate due to Middle East tanker attacks and steady supply flows. At the same time, its sector index has dropped over the last few sessions, reflecting broader market pressures.",
@@ -312,6 +312,22 @@
    "updated": "2026-12-16T10:00+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "PATANJALI": {
+   "summary": "Patanjali Foods Ltd. announced a ₹965 crore share buyback at ₹400 per share following a board meeting on 16‑Dec‑2026.",
+   "why": "Shareholders may see the buyback as a sign of cash availability and potential support for the share price.",
+   "upside": "The buyback could support the share price.",
+   "downside": "The market may already have priced in the buyback, or it could be funded by debt, increasing leverage.",
+   "watch": [
+    "Market reaction to the buyback announcement",
+    "Changes in the company’s debt levels",
+    "Share price movement in the next few days"
+   ],
+   "about": "Patanjali Foods Ltd. is a fast‑moving consumer goods company.",
+   "basis": "8d192ed0f6da",
+   "items": 4,
+   "updated": "2026-12-17T11:31+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "ULTRACEMCO": {
    "summary": "UltraTech Cement announced it is acquiring another business, a move that could boost growth but also adds cost and risk. The news has put the stock on investors' watch lists, including Motilal Oswal’s radar.",
    "why": "Shareholders should watch because the acquisition could affect earnings and profit margins.",
@@ -343,22 +359,6 @@
    "items": 3,
    "updated": "2026-12-17T10:15+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "PATANJALI": {
-   "summary": "Patanjali Foods Ltd. announced a ₹965 crore share buyback at ₹400 per share, approved by its board on December 16. The move is intended to return cash to shareholders and may support the stock price.",
-   "why": "Shareholders care because a buyback can boost earnings per share and signal confidence, but the financing method could affect the company’s balance sheet.",
-   "upside": "If the buyback is funded from excess cash, it could enhance share value and investor sentiment.",
-   "downside": "If the buyback relies on additional debt, it may increase financial leverage and risk.",
-   "watch": [
-    "Execution and funding source of the buyback",
-    "Changes in the company’s debt levels",
-    "Any further board decisions that affect operations"
-   ],
-   "about": "Patanjali Foods Ltd. is an Indian fast moving consumer goods company that produces and sells food products.",
-   "basis": "9929d8000b21",
-   "items": 3,
-   "updated": "2026-12-17T01:00+05:30",
-   "model": "openai/gpt-oss-120b"
   },
   "VEDL": {
    "summary": "PulsEdge flagged that Vedanta Aluminium Metal Limited reported a credit rating update, its shares rose after announcing plans to increase billet capacity, and a recent demerger analysis showed mixed performance among group stocks.",
@@ -744,6 +744,22 @@
    "updated": "2026-12-17T10:15+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "INOXINDIA": {
+   "summary": "INOX India Ltd. (INOXINDIA) announced a grant of options to the Exchange and its subsidiary INOX AIR PRODUCTS signed a long‑term industrial gas supply contract with SAIL for the Bhilai steel plant.",
+   "why": "The options grant may influence the company’s share price, while the new contract could provide a steady revenue stream for the business.",
+   "upside": "The long‑term supply agreement could secure consistent business for INOX AIR PRODUCTS.",
+   "downside": "Delays in the Bhilai plant’s operations could postpone expected revenue from the contract.",
+   "watch": [
+    "Details of the options grant and its impact on share price",
+    "Performance and delivery timelines of the gas supply contract",
+    "Operational status of the Bhilai steel plant"
+   ],
+   "about": "",
+   "basis": "049371a16b68",
+   "items": 2,
+   "updated": "2026-12-17T11:31+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "ICICILIFE": {
    "summary": "ICICI Life Insurance Ltd. reported receiving regulatory approvals, including a nod from the Insurance Regulatory and Development Authority to reclassify its Prudential Corporation Holdings stake. The company also disclosed other key licenses and approvals.",
    "why": "These approvals could affect the company’s investment returns and therefore matter to shareholders.",
@@ -775,21 +791,6 @@
    "items": 2,
    "updated": "2026-12-16T21:30+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "INOXINDIA": {
-   "summary": "PulsEdge flagged that Inox Air Products has signed a long-term industrial gas supply contract with SAIL for the Bhilai Steel Plant. This agreement involves supplying gas to support steel plant operations.",
-   "why": "Such contracts can secure steady, long-term business for the supplier and reliable inputs for the manufacturer.",
-   "upside": "",
-   "downside": "Delays in plant operations could defer expected revenue realization.",
-   "watch": [
-    "Plant operation timelines",
-    "Revenue realization from the SAIL contract"
-   ],
-   "about": "",
-   "basis": "4271c8501f81",
-   "items": 1,
-   "updated": "2026-12-16T15:31+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "SAIL": {
    "summary": "Steel Authority of India Ltd. signed a long-term contract with Inox Air Products to supply industrial gas to its Bhilai steel plant. The company is part of the Nifty 500 index, and its sector index recently fell over five sessions despite a small daily gain.",
@@ -982,6 +983,22 @@
    "updated": "2026-12-16T11:31+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "M&M": {
+   "summary": "PulsEdge flagged that Mahindra & Mahindra Employees Stock Option Trust transferred equity shares to stock option grantees. Also, a report from Mint Markets noted that M&M was added to a list by Jefferies.",
+   "why": "These updates involve internal share transfers and changes in attention from market watchers, which can sometimes influence trading interest in the company.",
+   "upside": "Being added to a watchlist by financial firms like Jefferies could bring fresh attention to the company.",
+   "downside": "The broader auto sector index recently dropped by 1.3% in a single session.",
+   "watch": [
+    "Further updates on employee stock options",
+    "Changes in the auto sector index",
+    "Brokerage portfolio adjustments"
+   ],
+   "about": "Mahindra & Mahindra Ltd. is an auto and auto components company that is one of India's 50 largest listed companies.",
+   "basis": "1b106e3ceb72",
+   "items": 2,
+   "updated": "2026-12-17T11:31+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "DIVISLAB": {
    "summary": "PulsEdge flagged that Divi's Laboratories shares have doubled in value since the start of 2026. The company is part of the Nifty 500 index, which tracks India's 500 largest listed firms.",
    "why": "This matters because it shows the stock has delivered strong returns over the past year, which may influence how investors view its performance.",
@@ -1170,22 +1187,6 @@
    "updated": "2026-12-16T16:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "M&M": {
-   "summary": "Mahindra & Mahindra (M&M) was recently highlighted by Jefferies in a watchlist of stocks to watch, and its auto sector index rose modestly in recent sessions. The company is among India’s top 50 listed firms.",
-   "why": "Being added to a Jefferies watchlist can draw investor attention, while sector strength may support the stock’s performance.",
-   "upside": "Positive sentiment from the Jefferies inclusion could boost demand for the shares.",
-   "downside": "If the broader market or auto sector turns negative, the stock could face pressure.",
-   "watch": [
-    "Future Jefferies recommendations on M&M",
-    "Auto sector index movements",
-    "Overall market sentiment"
-   ],
-   "about": "Mahindra & Mahindra Ltd. is an Indian manufacturer of automobiles and auto components.",
-   "basis": "36fcd185551f",
-   "items": 1,
-   "updated": "2026-12-16T14:45+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
   "BANKINDIA": {
    "summary": "Bank of India currently has no specific company‑level news. The market environment includes a strong US dollar and expectations of higher global interest rates.",
    "why": "Currency volatility and rising global rates can affect the bank’s foreign‑currency exposure and borrowing costs, which matters to shareholders.",
@@ -1200,6 +1201,22 @@
    "basis": "a5cb2b35fa55",
    "items": 6,
    "updated": "2026-12-17T10:45+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "HDFCBANK": {
+   "summary": "HDFC Bank is in the news again – a major brokerage named it in its top 10 picks for 2027 and several financial advisors have issued fresh buy calls. The bank’s shares were also highlighted in daily watch lists, and the broader financials sector slipped slightly in recent sessions.",
+   "why": "These analyst mentions can influence how investors think about the bank, which may affect its share price and the value of your investment.",
+   "upside": "If the brokerage’s long‑term outlook and the buy calls prove accurate, the bank’s shares could rise.",
+   "downside": "The recommendations may not materialise and the financials sector has been trending lower, which could weigh on the bank’s stock.",
+   "watch": [
+    "Jefferies’ 2027 top 10 picks list",
+    "Fresh buy calls from financial advisors",
+    "Recent NSE announcements and sector index movement"
+   ],
+   "about": "HDFC Bank is a major Indian bank that offers a range of retail and corporate banking services.",
+   "basis": "54a132cc69dd",
+   "items": 4,
+   "updated": "2026-12-17T11:31+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "MOTILALOFS": {
@@ -1249,22 +1266,6 @@
    "items": 3,
    "updated": "2026-12-17T06:30+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "HDFCBANK": {
-   "summary": "HDFC Bank recently appeared in market watchlists alongside other major companies as experts issued buy recommendations. At the same time, the broader financial sector index saw small declines over the last one and five sessions.",
-   "why": "This matters because expert recommendations and sector-wide price movements can influence daily trading interest in the company's shares.",
-   "upside": "Some financial advisors expect the stock to rise, which could attract more investors.",
-   "downside": "Expert recommendations are not guarantees, and a falling sector index could weigh on the stock.",
-   "watch": [
-    "Future analyst recommendations and price calls",
-    "Movements in the financial sector index",
-    "Official company announcements from the NSE"
-   ],
-   "about": "HDFC Bank Ltd. is a major financial services company and one of India's largest listed firms.",
-   "basis": "7c73983857d4",
-   "items": 3,
-   "updated": "2026-12-16T17:20+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "MCX": {
    "summary": "Gold prices on MCX are rising, boosting trading volumes and transaction revenue potential. The US dollar and interest‑rate expectations could limit further gains.",
@@ -1425,19 +1426,19 @@
    "model": "openai/gpt-oss-120b"
   },
   "BSE": {
-   "summary": "BSE Ltd. is a Nifty 50 company in the financial services sector. The sector index fell 1.0% in the last session and 0.7% over five sessions.",
-   "why": "Its share price can be influenced by the overall performance of the financial services sector and the Nifty 50 index.",
+   "summary": "BSE Ltd. has not been mentioned in recent headline alerts. The Financials sector index fell 1.0% in the last session and 0.7% over five sessions.",
+   "why": "As a Nifty 50 company, BSE’s performance can influence the overall market sentiment and the index’s movement.",
    "upside": "",
-   "downside": "A decline in the financial services sector may weigh on BSE Ltd.'s shares.",
+   "downside": "",
    "watch": [
-    "Sector index performance",
-    "Nifty 50 index movement",
-    "Any future corporate announcements from BSE Ltd."
+    "Sector index trend in the Financials sector",
+    "Any upcoming earnings or regulatory announcements",
+    "Overall market direction and Nifty 50 performance"
    ],
-   "about": "BSE Ltd. operates in the financial services sector.",
-   "basis": "d5df99a56008",
-   "items": 8,
-   "updated": "2026-12-17T08:45+05:30",
+   "about": "BSE Ltd. is a financial services company listed in the Nifty 50 index.",
+   "basis": "f5846cc072e5",
+   "items": 7,
+   "updated": "2026-12-17T11:31+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "TATACAP": {
