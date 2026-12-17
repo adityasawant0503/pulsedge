@@ -1,7 +1,40 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-17T18:47:43+05:30",
+ "updated": "2026-12-17T18:48:13+05:30",
  "items": [
+  {
+   "id": "f56c1da60b6bd6ef",
+   "time": "2026-12-17T18:47:33+05:30",
+   "headline": "Treasury yields rise for a second day as stocks recover and oil climbs",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Oil & Gas",
+    "Paints",
+    "Aviation",
+    "Banks"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: Oil, US rates",
+   "action": "Check how these sectors open",
+   "reason": [
+    "Oil news usually moves Indian Oil & Gas, Paints, Aviation",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about Oil abroad often moves Indian Oil & Gas, Paints, Aviation shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "Treasury yields continued to push higher on Thursday as investors weighed a rise in U.S. equity prices and oil prices.",
+   "latency": 40.5,
+   "lane": "fast"
+  },
   {
    "id": "7d8a526546f8af3b",
    "time": "2026-12-17T18:45:41+05:30",
@@ -2303,38 +2336,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "Silver price prediction: The MCX silver rate today climbed over ₹4,000 after depreciation in the Indian Rupee, and the US Dollar",
    "latency": 189.7,
-   "lane": "fast"
-  },
-  {
-   "id": "ca52041d2cba8c23",
-   "time": "2026-12-17T17:14:55+05:30",
-   "headline": "Jindal Saw Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/JINDALSAW_17122026171439_InvestormeetSE23122026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "JINDALSAW",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Jindal Saw Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "latency": 46.1,
    "lane": "fast"
   }
  ]
