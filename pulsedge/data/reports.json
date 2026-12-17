@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-18T00:12+05:30",
+ "updated": "2026-12-18T01:00+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "Today the market was shaped by a mix of corporate news and sector performance. Tata Power faced a huge potential legal bill of about ₹4,500 crore over a coal project that never ran, raising concerns about cash flow. Zydus Lifesciences got a clean safety report from the U.S. regulator for its Moraiya plant and announced a Keytruda biosimilar under review, which could add a high‑margin product. Other highlights included Welspun Corp’s ₹2,200 crore order, National Fertilizers’ plan to add capacity, and a new ₹320 crore project by Unimech Aerospace.",
+  "summary": "PulsEdge flagged a jump in oil prices after attacks on Middle‑East tankers, which could boost oil producers but also risk a slowdown if prices stay high. A court in Allahabad stayed a ₹704 crore GST demand on a Paytm subsidiary, easing immediate pressure on the group though the issue remains unresolved. Sector-wise, pharma, healthcare and energy led gains while IT, metals and auto lagged. Foreign investors kept a steady 24 % long stance in futures.",
   "themes": [
-   "Regulatory approvals and safety clearances",
-   "Capacity expansion and new projects",
-   "Investor activity in block trades"
+   "Rising oil prices amid geopolitical tension",
+   "Paytm tax demand stay and its lingering uncertainty",
+   "Mixed sector performance with health‑care up and IT down"
   ],
   "watch": [
-   "Tata Power’s legal outcome and any cash impact",
-   "Zydus Lifesciences’ biosimilar review progress",
-   "Block trades involving Honasa Consumer and their potential signals"
+   "Whether oil prices continue to rise or stabilize",
+   "Possible reinstatement of the GST demand on Paytm’s subsidiary",
+   "Any change in foreign fund positioning in Indian futures"
   ],
-  "date": "2026-12-17",
-  "basis": "a5d0d097d2cf",
-  "updated": "2026-12-17T19:00+05:30",
-  "model": "openai/gpt-oss-20b",
-  "items": 241
+  "date": "2026-12-18",
+  "basis": "1838d7ae7a6b",
+  "updated": "2026-12-18T01:00+05:30",
+  "model": "openai/gpt-oss-120b",
+  "items": 2
  },
  "stocks": {
   "TATAPOWER": {
@@ -170,20 +170,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "OIL": {
-   "summary": "Oil India announced it is joining a consortium with Repsol, Reliance, Indian Oil and ONGC Videsh to develop Venezuela's Petrocarabobo‑1 field. At the same time, oil prices have jumped about 3% as attacks on tankers in the Middle East raise supply concerns. The oil‑and‑gas sector index was up 0.3% in the last session but down 2.3% over the past five sessions.",
-   "why": "New Venezuelan assets could expand Oil India's production and earnings, while higher global oil prices generally improve profitability for oil producers.",
-   "upside": "If the Petrocarabobo‑1 project moves forward smoothly, it could add significant reserves and revenue.",
-   "downside": "Geopolitical tensions in Venezuela and the Middle East could delay the project or disrupt oil supplies, hurting earnings.",
+   "summary": "Oil India Ltd. is seeing oil prices rise due to attacks on tankers in the Middle East. The company also announced a partnership with global firms to develop a new oil field in Venezuela.",
+   "why": "Higher oil prices can increase the profits for companies that produce oil. The new agreement in Venezuela could help the company grow its business over time.",
+   "upside": "Rising oil prices and access to new oil sources in Venezuela could boost the company's earnings.",
+   "downside": "A global economic slowdown from high oil prices or geopolitical risks in Venezuela could hurt the company's performance.",
    "watch": [
-    "Progress on the Petrocarabobo‑1 agreement and any regulatory approvals",
-    "Oil price trends amid Middle East tanker attacks",
-    "Rupee movements and sector index performance"
+    "Changes in global oil prices",
+    "Updates on the Venezuela oil field agreement",
+    "Developments in the Middle East conflict"
    ],
-   "about": "Oil India Ltd explores, produces and markets oil and gas in India and internationally.",
-   "basis": "cbd6adb90119",
-   "items": 15,
-   "updated": "2026-12-18T00:12+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "Oil India Ltd. is an oil and gas company listed on the NSE.",
+   "basis": "c060dc8b7b06",
+   "items": 16,
+   "updated": "2026-12-18T01:00+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "GRAVITA": {
    "summary": "The EU has approved India, including Gravita, to import ferrous scrap and other recyclable waste, with non‑hazardous waste imports starting in May 2027. This creates new raw‑material sources and export opportunities, though the impact may be felt later.",
@@ -664,6 +664,22 @@
    "updated": "2026-12-17T13:45+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "PAYTM": {
+   "summary": "A court has stayed a ₹704 crore GST demand against a Paytm subsidiary, so the company does not have to pay the amount immediately.",
+   "why": "The stay protects cash flow for shareholders, but the tax issue remains unresolved.",
+   "upside": "If the stay remains, the company avoids a large cash outflow.",
+   "downside": "If the stay is lifted, the company could face a significant liability.",
+   "watch": [
+    "Outcome of the GST demand case",
+    "Any further SEBI disclosures related to the tax issue",
+    "Movement of the Financials sector index"
+   ],
+   "about": "One 97 Communications Ltd. operates Paytm, a digital payments and financial services platform.",
+   "basis": "8f8766917b97",
+   "items": 2,
+   "updated": "2026-12-18T01:00+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "PVRINOX": {
    "summary": "PVR INOX shares have gained 81% over the past six months, while analysts note positive momentum on price charts. Experts are now discussing whether upcoming major movie releases can drive further gains for the multiplex operator.",
    "why": "This matters because upcoming film performance and technical momentum can heavily influence short-term price movements and overall revenue for theater owners.",
@@ -1008,21 +1024,6 @@
    "updated": "2026-12-17T21:31+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "GMDCLTD": {
-   "summary": "PulsEdge noted that Gujarat Mineral Development Corporation Ltd. signed a partnership agreement with Gujarat Narmada Valley Fertilizers & Chemicals. The two firms plan to explore the coal-to-chemicals value chain through gasification.",
-   "why": "This partnership agreement could lead to better business opportunities and efficiency for the company. However, the agreement is currently non-binding.",
-   "upside": "The collaboration could successfully open up new business opportunities in the coal-to-chemicals value chain.",
-   "downside": "The agreement is non-binding, which means it may not lead to a firm final deal.",
-   "watch": [
-    "Updates on whether the non-binding agreement turns into a firm contract",
-    "Further details on the coal-to-chemicals gasification project"
-   ],
-   "about": "Gujarat Mineral Development Corporation Ltd. operates in the metals and mining sector and is part of India's 500 largest listed companies.",
-   "basis": "aab738b16480",
-   "items": 3,
-   "updated": "2026-12-17T15:45+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "NUVOCO": {
    "summary": "Nuvoco Vistas Corporation Limited has informed the stock exchange about a pending legal dispute or litigation that could impact the company. Legal fights can sometimes cost money or distract the people running the business.",
    "why": "This matters to shareholders because ongoing legal disputes carry the risk of large financial penalties that could affect the company's value.",
@@ -1037,6 +1038,22 @@
    "items": 2,
    "updated": "2026-12-17T17:00+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "GMDCLTD": {
+   "summary": "GMDCLTD has signed a non‑binding MoU with Gujarat Narmada Valley Fertilizers & Chemicals Ltd to explore a coal‑to‑chemicals value chain through gasification. The partnership was announced in a press release on Dec 16, 2026.",
+   "why": "The MoU could open new business opportunities and improve operational efficiency for shareholders, but it is not a binding contract.",
+   "upside": "If the coal‑to‑chemicals project moves forward, GMDCLTD could gain additional revenue streams.",
+   "downside": "Because the MoU is non‑binding, the collaboration may not materialise, limiting any benefit.",
+   "watch": [
+    "Progress on the coal‑to‑chemicals gasification project",
+    "Any binding agreements or commercial contracts following the MoU",
+    "Movement of the Metals sector index and broader market sentiment"
+   ],
+   "about": "GMDCLTD is a state‑owned company that develops and extracts mineral resources in India.",
+   "basis": "09cb9351a9e7",
+   "items": 2,
+   "updated": "2026-12-18T01:00+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "BLS": {
    "summary": "BLS International Services Ltd. announced that its board will meet on December 22, 2026, to discuss raising funds. The company is considering raising money through preferential issues of equity shares, convertible warrants, debentures, or other securities.",
