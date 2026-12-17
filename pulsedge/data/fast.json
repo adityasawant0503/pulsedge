@@ -1,7 +1,77 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-17T09:22:41+05:30",
+ "updated": "2026-12-17T09:37:12+05:30",
  "items": [
+  {
+   "id": "2d5aa54b7c5f1761",
+   "time": "2026-12-17T09:34:17+05:30",
+   "headline": "MiniMax’s New Model Sparks Valuation Rethink With 150% Rally",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/minimaxs-new-model-sparks-valuation-rethink-with-150-rally-11797480258065.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "AI",
+    "Tech"
+   ],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Global Tech",
+   "action": "No direct action for Indian listed stocks.",
+   "reason": [
+    "News concerns a Chinese AI company (MiniMax).",
+    "No Indian listed entity is named or directly impacted."
+   ],
+   "risks": [
+    "Potential indirect sentiment shift in global AI sector, but negligible for specific Indian stocks."
+   ],
+   "plain": "A Chinese AI company's stock price rose sharply, causing investors to rethink its value.",
+   "why": "This news is about a foreign company and does not directly affect Indian stock prices.",
+   "check": "",
+   "original": "A nearly 150% rally since November has prompted a fresh look at MiniMax Group Inc.’s battered stock, as optimism grew about the Chinese AI lab’s low cost-driven innovation and resilience against US curbs.",
+   "latency": 175.2,
+   "lane": "fast"
+  },
+  {
+   "id": "821c31cc227d8e1c",
+   "time": "2026-12-17T09:27:50+05:30",
+   "headline": "Laurus Labs among 5 stocks close crossing below VWAP",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/laurus-labs-among-5-stocks-close-crossing-below-vwap/slideshow/136808911.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "LAURUSLABS",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Pharma"
+   ],
+   "impact": 10,
+   "confidence": 80,
+   "category": "Technical Indicator",
+   "action": "Monitor if the stock stabilizes above its daily low.",
+   "reason": [
+    "Closing below VWAP indicates intraday selling pressure.",
+    "This is a routine technical observation, not fundamental news."
+   ],
+   "risks": [
+    "Could signal continued weakness if volume remains high on the downside."
+   ],
+   "plain": "A pharmaceutical stock ended the day trading lower than its average price for the day.",
+   "why": "This is a common daily market observation and does not signal a major change in the company's health.",
+   "check": "",
+   "original": "Five Nifty500 stocks closed more than 1.5% below their volume-weighted average prices on December 16, signalling intraday weakness, according to StockEdge technical scan data.",
+   "latency": 562.2,
+   "lane": "fast"
+  },
   {
    "id": "0620474b5ead5f92",
    "time": "2026-12-17T09:22:12+05:30",
@@ -1139,6 +1209,37 @@
    "check": "",
    "original": "Top stocks to watch today, Thursday, 17 December 2026: Jio Financial Services, Hindalco, Maruti Suzuki India, Patanajali Foods, PNB Bank among shares in focus on Thursday.",
    "latency": 125.8,
+   "lane": "fast"
+  },
+  {
+   "id": "3fe344c3533d0a8a",
+   "time": "2026-12-17T07:02:40+05:30",
+   "headline": "Stock Market Live Updates: Sensex falls over 350 pts, Nifty below 25,550; tech stocks among top laggards",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-jio-hindalco-share-price-17-december-2026/liveblog/136806568.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Market Index"
+   ],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Market Summary",
+   "action": "No specific stock action required.",
+   "reason": [
+    "General market decline summary.",
+    "No specific company news or new information provided."
+   ],
+   "risks": [
+    "Broad market weakness may affect all stocks, but this is already reflected in prices."
+   ],
+   "plain": "The main stock market indices fell slightly during the day, with technology stocks dropping the most.",
+   "why": "This is a general summary of the day's trading and does not provide new information about any specific company.",
+   "check": "",
+   "original": "Stock Market Live Updates: Sensex falls over 350 pts, Nifty below 25,550; tech stocks among top laggards",
    "lane": "fast"
   },
   {
@@ -2437,101 +2538,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "Bharti Airtel Limited has informed the Exchange regarding 'Update on conversion of partly paid-up equity shares into fully paid-up equity shares, upon receipt of First and Final Call pursuant to Second Reminder Notice issued by the Company.' |SUBJECT: Updates",
    "latency": 87.4,
-   "lane": "fast"
-  },
-  {
-   "id": "fabe5818f3f1edc7",
-   "time": "2026-12-16T19:17:52+05:30",
-   "headline": "Bank of India",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/BANKINDIA2_16122026191741_AnalystMeet16122026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "BANKINDIA",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Bank Of India has informed the Exchange about Investor/Analyst meet - Outcome |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "latency": 64.0,
-   "lane": "fast"
-  },
-  {
-   "id": "75b0fe15a5160949",
-   "time": "2026-12-16T19:12:54+05:30",
-   "headline": "Clean Max Enviro Energy Solutions Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/CLEANMAX_16122026191245_ESOP_Allotment_.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "CLEANMAX",
-     "direction": "up"
-    },
-    {
-     "symbol": "CLEAN",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Clean Max Enviro Energy Solutions Limited has informed the Exchange regarding Allotment of 3600 Shares. |SUBJECT: ESOP/ESOS/ESPS",
-   "latency": 91.8,
-   "lane": "fast"
-  },
-  {
-   "id": "3abb68c450552965",
-   "time": "2026-12-16T19:11:46+05:30",
-   "headline": "Travelstack Tech Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_27537_WebXMLFile_20261216_191145971.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "TRAVELSTACK TECH LIMITED has informed the Exchange about Board Meeting to be held on 21-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended September 2026 . |SUBJECT: Board Meeting Intimation",
-   "latency": 47.0,
    "lane": "fast"
   }
  ]
