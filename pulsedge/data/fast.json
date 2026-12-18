@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-18T10:25:21+05:30",
+ "updated": "2026-12-18T10:26:50+05:30",
  "items": [
   {
    "id": "8358f44044f1514e",
@@ -95,6 +95,33 @@
    "check": "Check the filing for the target’s name and deal value.",
    "original": "PC Jeweller Limited has informed the Exchange about Acquisition |SUBJECT: Acquisition",
    "latency": 27.8,
+   "lane": "fast"
+  },
+  {
+   "id": "f2d475dbd75c5c51",
+   "time": "2026-12-18T10:09:04+05:30",
+   "headline": "Stellar listing! Atomberg Technologies shares debut at 31% premium",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stellar-listing-atomberg-technologies-shares-debut-at-31-premium-126121800174_1.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 20,
+   "confidence": 50,
+   "category": "ipo",
+   "action": "",
+   "reason": [
+    "Listing gains are already realized and reported."
+   ],
+   "risks": [],
+   "plain": "A new company started trading on the stock exchange at a price higher than its issue price.",
+   "why": "It shows strong initial demand, but past performance of a new listing does not guarantee future results.",
+   "check": "",
+   "original": "The stock listed at ₹530.50 per share on the NSE, while on the BSE, it debuted at ₹164.90, a premium of 29 per cent over the issue price of ₹127 apiece.",
+   "latency": 1066.4,
    "lane": "fast"
   },
   {
@@ -1528,6 +1555,32 @@
    "lane": "fast"
   },
   {
+   "id": "86b40903f8db153e",
+   "time": "2026-12-18T07:49:41+05:30",
+   "headline": "Stock Market LIVE: Sensex trades volatile, Nifty around 25,600; Brent crude nears $90",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 10,
+   "confidence": 40,
+   "category": "market_update",
+   "action": "",
+   "reason": [
+    "Live market updates and broad market movements provide no actionable single-stock trigger."
+   ],
+   "risks": [],
+   "plain": "The stock market is moving up and down during the trading day while oil prices change.",
+   "why": "General market chatter helps track overall mood but does not point to specific stock opportunities.",
+   "check": "",
+   "original": "Sensex Today | Stock Market LIVE Updates Friday: In the broader markets, the Nifty MidCap 100 fell 0.03 per cent, while the Nifty SmallCap 100 rose 0.08 per cent",
+   "lane": "fast"
+  },
+  {
    "id": "7ee1f5bddad5df09",
    "time": "2026-12-18T07:49:35+05:30",
    "headline": "Stock Market LIVE: Sensex drops 300 pts, Nifty below 25,600; BSE shares jump over 5%",
@@ -2616,61 +2669,6 @@
    "why": "No listed company is clearly affected.",
    "check": "",
    "original": "US Stock Market Live: Nasdaq, S&P surge over 2% as chip stocks extend rally",
-   "lane": "fast"
-  },
-  {
-   "id": "dc2b0dd2f088f3a4",
-   "time": "2026-12-17T18:36:35+05:30",
-   "headline": "US Stock Market Live: Nasdaq, S&P 500 surge 1% at open as chip stocks extend rally",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-accenture-micron-nvidia-broadcom-intel-amd-chip-earnings-wall-street-futures-treasury-yield-fed-rate-hike-jobless-claims-housing-data-brent-oil-price-news-17th-december-2026/liveblog/136823094.cms",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "IT"
-   ],
-   "impact": 10,
-   "confidence": 50,
-   "category": "Global Markets",
-   "action": "",
-   "reason": [
-    "Live blog update on foreign markets, which carries no specific actionable news for Indian equities."
-   ],
-   "risks": [],
-   "plain": "A live report tracking ongoing stock price movements in the United States technology sector.",
-   "why": "Live market blogs contain continuous general updates rather than firm news you need to act upon.",
-   "check": "",
-   "original": "US Stock Market Live: Nasdaq, S&P 500 surge 1% at open as chip stocks extend rally",
-   "lane": "fast"
-  },
-  {
-   "id": "b8134c57b7e335de",
-   "time": "2026-12-17T18:36:35+05:30",
-   "headline": "US Stock Market Live: US stock futures extend rally as chipmakers climb, Micron earnings in focus",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-accenture-micron-nvidia-broadcom-intel-amd-chip-earnings-wall-street-futures-treasury-yield-fed-rate-hike-jobless-claims-housing-data-brent-oil-price-news-17th-december-2026/liveblog/136823094.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "US Stock Market Live: US stock futures extend rally as chipmakers climb, Micron earnings in focus",
-   "latency": 1651.2,
    "lane": "fast"
   }
  ]
