@@ -1,7 +1,34 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-18T20:48:09+05:30",
+ "updated": "2026-12-18T20:48:41+05:30",
  "items": [
+  {
+   "id": "8b6120f24df43b2a",
+   "time": "2026-12-18T20:47:51+05:30",
+   "headline": "EPL Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/NOTICE_OF_SHAREHOLDERS_MEETINGS_310_WebXMLFile_20261218_204750916.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 90,
+   "category": "regulatory",
+   "action": "",
+   "reason": [
+    "Shareholder meeting notice only"
+   ],
+   "risks": [],
+   "plain": "The company announced a shareholders meeting scheduled for Jan 18 2027.",
+   "why": "No new business or financial information was disclosed, so the stock is unlikely to move.",
+   "check": "",
+   "original": "EPL LIMITED has informed the Exchange about Notice of Shareholders Meeting for NCLT/ Court Convened Meeting to be held on 18-Jan-2027 |SUBJECT: Notice Of Shareholders Meetings-XBRL",
+   "latency": 50.3,
+   "lane": "fast"
+  },
   {
    "id": "54f4ace2154b5fba",
    "time": "2026-12-18T20:45:48+05:30",
@@ -2261,38 +2288,6 @@
    "check": "",
    "original": "Amines & Plasticizers Limited has informed the Exchange about Notice sent to the concerned Shareholders of the Company regarding potential transfer of their Equity Shares and Unclaimed/Unpaid Dividend to the Investor Education and Protection Fund. |SUBJECT: General Updates",
    "latency": 67.0,
-   "lane": "fast"
-  },
-  {
-   "id": "f1d8a2afd4734c2f",
-   "time": "2026-12-18T18:16:02+05:30",
-   "headline": "Gold, silver prices today: MCX gold falls ₹1,944, silver ₹3,125; is a strong dollar, Fed rate hike fears weighing?",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/gold-silver-prices-today-mcx-gold-falls-rs-1-944-silver-rs-3-125-is-strong-dollar-fed-rate-hike-fears-weighing-11797596723147.html",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "MCX",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Gold and silver fell on Friday, putting both metals on course for a second consecutive weekly decline. A stronger US dollar, expectations of further Federal Reserve rate hikes, elevated Treasury yields and inflation concerns weighed on prices.&nbsp;",
-   "latency": 309.0,
    "lane": "fast"
   }
  ]
