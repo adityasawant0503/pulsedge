@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-18T10:00+05:30",
+ "updated": "2026-12-18T10:15+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -266,19 +266,35 @@
    "model": "qwen/qwen3.8-27b"
   },
   "OIL": {
-   "summary": "Oil prices have jumped after attacks on tankers in the Middle East, with Brent crude above $89 a barrel. The Oil & Gas sector index rose 0.3% in the last session but fell 2.3% over the past five sessions, showing mixed sentiment.",
-   "why": "Higher crude prices can boost Oil India Ltd's earnings, but rising fuel costs for other businesses may reduce overall demand.",
-   "upside": "Sustained high oil prices could improve OIL's profit margins.",
-   "downside": "Further supply disruptions or a sharp price correction could hurt earnings.",
+   "summary": "Oil prices have jumped about 4% as attacks on Middle East tankers raise concerns, pushing Brent and US crude higher. The oil‑and‑gas sector index rose 0.3% in the last session but is down 2.3% over the past five sessions.",
+   "why": "Higher crude prices can lift Oil India’s earnings, while a price correction could cut them.",
+   "upside": "Sustained high oil prices would improve the company’s profit outlook.",
+   "downside": "A sharp correction in oil prices or a broader economic slowdown could hurt earnings.",
    "watch": [
-    "Brent and US crude price movements",
-    "Developments in Middle East tanker attacks",
-    "US sanctions or changes in global oil trade patterns"
+    "Brent crude price trends",
+    "US crude price trends",
+    "Geopolitical developments affecting oil supply (e.g., Middle East tanker attacks)"
    ],
-   "about": "Oil India Ltd is an Indian oil and gas exploration and production company.",
-   "basis": "81dd33ea05eb",
-   "items": 19,
-   "updated": "2026-12-18T08:15+05:30",
+   "about": "Oil India Ltd. explores and produces oil and gas in India.",
+   "basis": "9a9e5c1a6658",
+   "items": 20,
+   "updated": "2026-12-18T10:15+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "BSE": {
+   "summary": "BSE raised fees on all options contracts and cut cash‑segment charges, which helped its shares jump over 5% even as the broader market fell. The fee increase aligns BSE’s pricing with the NSE and could lift earnings.",
+   "why": "Higher fees may boost BSE’s revenue, but they could also curb trading activity, affecting shareholders’ returns.",
+   "upside": "Revenue could rise if the higher fees are absorbed without a big drop in trading volume.",
+   "downside": "Trading volume might fall if higher costs deter market participants.",
+   "watch": [
+    "Trading volume trends after the fee hike",
+    "Further share price moves versus the Sensex/Nifty",
+    "Any adjustments to cash‑segment charges or throttle limits"
+   ],
+   "about": "BSE Ltd. operates India’s stock exchange, providing trading, clearing and market data services.",
+   "basis": "2d5c8f7bf932",
+   "items": 12,
+   "updated": "2026-12-18T10:15+05:30",
    "model": "openai/gpt-oss-120b"
   },
   "GRAVITA": {
@@ -377,6 +393,22 @@
    "updated": "2026-12-17T20:31+05:30",
    "model": "qwen/qwen3.8-27b"
   },
+  "IOC": {
+   "summary": "Indian Oil Corporation Ltd. (IOC) is set to hold a board meeting on Dec 23 to decide on an interim dividend that could yield about 6%. The company also joined a consortium with other Indian majors and Repsol to develop the Carabobo‑1 oil block in Venezuela.",
+   "why": "The dividend decision directly affects cash returns to shareholders, while the Venezuela project could boost future earnings if it proceeds successfully.",
+   "upside": "Successful development of the Carabobo‑1 block could increase IOC's profits over time.",
+   "downside": "The dividend amount might fall short of market expectations and the Venezuela project faces geopolitical risks.",
+   "watch": [
+    "Outcome of the Dec 23 board meeting and dividend amount",
+    "Progress on the Carabobo‑1 oil block development in Venezuela",
+    "Sector index performance and oil price trends"
+   ],
+   "about": "Indian Oil Corporation Ltd. is an Indian oil and gas company.",
+   "basis": "238053f95f91",
+   "items": 6,
+   "updated": "2026-12-18T10:15+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "INDIACEM": {
    "summary": "PulsEdge noted recent exchange updates regarding cement sector companies. These notices mention merger plans and creditor meetings related to corporate restructuring.",
    "why": "Corporate restructuring and mergers can change company valuations and market dynamics for sector participants.",
@@ -392,22 +424,6 @@
    "items": 6,
    "updated": "2026-12-17T19:20+05:30",
    "model": "gemini-flash-lite-latest"
-  },
-  "IOC": {
-   "summary": "Indian Oil Corporation (IOC) is set to hold a board meeting on 23‑Dec‑2026 to decide on a dividend. The company is also part of a group of Indian oil firms partnering with Repsol and Reliance to develop a new oil field in Venezuela.",
-   "why": "A dividend decision directly returns cash to shareholders, while involvement in a new Venezuelan field could influence future earnings.",
-   "upside": "A higher dividend payout or successful development of the Venezuelan field could benefit shareholders.",
-   "downside": "The dividend may be lower than expected, and geopolitical risks in Venezuela could affect the project.",
-   "watch": [
-    "Board meeting on 23‑Dec‑2026 and dividend outcome",
-    "Progress updates on the Venezuela Petrocarabobo‑1 project",
-    "Sector index performance (Oil & Gas) moving downwards"
-   ],
-   "about": "IOC is a major Indian oil and gas company.",
-   "basis": "b645eace8ff5",
-   "items": 5,
-   "updated": "2026-12-17T16:01+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "LUPIN": {
    "summary": "Lupin has launched a new eco‑friendly inhaler, Esiflo® GreenHaler, which cuts greenhouse gas emissions by over 90% compared to conventional inhalers. The launch was announced on December 17, 2026, and has attracted analyst attention. Technical analysis shows a breakout pattern, but it could be temporary.",
@@ -455,6 +471,38 @@
    "basis": "565e929f0cef",
    "items": 4,
    "updated": "2026-12-17T19:20+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "INFY": {
+   "summary": "Infosys shares are under pressure as Indian IT stocks have fallen for six sessions, driven by weak global demand and a stronger rupee, while a recent Accenture earnings beat lifted the sector but came with a warning on future sales.",
+   "why": "The sector weakness and revenue guidance concerns could affect Infosys's profitability and share price, while dividend payouts are also on investors' radar.",
+   "upside": "Positive sentiment from Accenture's earnings could boost Infosys if the warning on future sales does not materialize.",
+   "downside": "Weak global IT spending, a stronger rupee and cautious revenue guidance could keep the stock under pressure.",
+   "watch": [
+    "Accenture Q1 results and any revenue guidance from Infosys",
+    "Global IT spending trends and rupee movements",
+    "Dividend announcements or payouts from Infosys"
+   ],
+   "about": "Infosys provides IT consulting, software development, and outsourcing services.",
+   "basis": "d303c8549708",
+   "items": 3,
+   "updated": "2026-12-18T10:15+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "TCS": {
+   "summary": "Tata Consultancy Services Ltd. recently saw its shares react to earnings reports from global peers and a broader sector drop. Major Indian IT stocks have fallen over several sessions due to weak global demand and a stronger rupee.",
+   "why": "This matters to shareholders because shifting global demand and currency changes can directly impact the company's future profits and share price.",
+   "upside": "Optimism around the broader software sector could help support stock prices.",
+   "downside": "Weak future sales warnings and further global IT spending cuts could extend the recent downtrend.",
+   "watch": [
+    "Global IT spending trends",
+    "Rupee currency movements",
+    "Upcoming sector earnings reports"
+   ],
+   "about": "Tata Consultancy Services Ltd. is an information technology services and consulting company.",
+   "basis": "d303c8549708",
+   "items": 3,
+   "updated": "2026-12-18T10:15+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "MCX": {
@@ -536,38 +584,6 @@
    "items": 2,
    "updated": "2026-12-17T17:30+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "INFY": {
-   "summary": "Infosys shares are falling along with other Indian IT stocks, as the sector has slipped about 8% over six sessions due to weak global demand and a stronger rupee.",
-   "why": "Shareholders see price pressure because lower demand and currency strength can hurt earnings.",
-   "upside": "A rebound in global IT spending or a softer rupee could lift earnings.",
-   "downside": "Further cuts in global IT spending could keep the downtrend alive.",
-   "watch": [
-    "Global IT spending trends",
-    "Rupee exchange rate",
-    "Dividend announcements from Infosys"
-   ],
-   "about": "Infosys Ltd. provides information technology services.",
-   "basis": "423866680fac",
-   "items": 2,
-   "updated": "2026-12-17T15:31+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
-  "TCS": {
-   "summary": "Tata Consultancy Services Ltd. is facing a downward trend alongside other major Indian IT stocks. Reports point to weak global demand and a stronger rupee as key pressures.",
-   "why": "Such market drops and sector sell-offs can create uncertainty for people who own shares in the company.",
-   "upside": "Dividends remain a point of focus for investors looking at top-paying companies.",
-   "downside": "Further global IT spending cuts could extend the current downtrend.",
-   "watch": [
-    "Global IT spending trends",
-    "Movements in the rupee",
-    "Overall Nifty IT index performance"
-   ],
-   "about": "Tata Consultancy Services Ltd. is an information technology company and one of India's 50 largest listed companies.",
-   "basis": "423866680fac",
-   "items": 2,
-   "updated": "2026-12-17T15:16+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "PNB": {
    "summary": "Punjab National Bank recently shared the outcome of its board of directors meeting with the exchange. The public sector bank also disclosed that regulators have taken action against it.",
@@ -1056,22 +1072,6 @@
    "updated": "2026-12-16T17:20+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "BSE": {
-   "summary": "BSE shares jumped over 5% on December 18, even though the main market indices fell. The company also announced changes to its trading fees, raising costs for options trading while lowering them for cash segment trades.",
-   "why": "Shareholders may see their investment value rise due to the recent price jump, but fee changes could affect how much money the exchange earns from traders in the future.",
-   "upside": "Strong demand for BSE stock helped it outperform the broader market during a period of weakness.",
-   "downside": "Higher fees for options trading might discourage some traders, potentially reducing overall trading activity and revenue.",
-   "watch": [
-    "How traders react to the new options and cash segment fee structure.",
-    "Whether BSE shares can hold their gains if the broader market continues to fall.",
-    "Changes in daily trading volume on the exchange."
-   ],
-   "about": "BSE is one of India's largest stock exchanges, operating in the financial services sector.",
-   "basis": "67b7b52efb4f",
-   "items": 11,
-   "updated": "2026-12-18T10:00+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
   "HDFCBANK": {
    "summary": "HDFC Bank recently announced the allotment of new shares, including a batch for employees. This move adds to the total number of shares in circulation.",
    "why": "When a company issues new shares, the value of each existing share can be slightly reduced because the company's total value is spread across more pieces.",
@@ -1182,21 +1182,6 @@
    "updated": "2026-12-17T12:15+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "DMART": {
-   "summary": "Avenue Supermarts has announced a Rs 500 crore commercial paper issuance, which is a way to raise short-term debt. At the same time, the major supermarket chain is expanding by opening a new store.",
-   "why": "Taking on short-term debt and opening new stores affect the company's cash flow and costs, which matters for people who own its shares.",
-   "upside": "Opening new stores means the company is growing and expects to sell more products.",
-   "downside": "Higher short-term debt and high setup costs for new stores could concern investors.",
-   "watch": [
-    "How the new store performs",
-    "The impact of the commercial paper issuance on finances"
-   ],
-   "about": "Avenue Supermarts operates a major supermarket chain.",
-   "basis": "07194b5eb295",
-   "items": 3,
-   "updated": "2026-12-16T19:13+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "URBANCO": {
    "summary": "PulsEdge noted recent news about Urban Company Ltd. (NSE: URBANCO), which belongs to the Consumer Services sector and is part of the Nifty 500 index. The available facts do not provide specific operational updates for this exact company beyond general market data.",
    "why": "Staying informed helps investors understand how events in the wider market and regulatory space relate to their holdings in large companies.",
@@ -1211,6 +1196,22 @@
    "items": 2,
    "updated": "2026-12-17T19:20+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "DMART": {
+   "summary": "PulsEdge flagged that Avenue Supermarts announced a Rs 500 crore commercial paper issuance, adding short‑term debt to its balance sheet.",
+   "why": "This matters because the new debt could change how investors view the company’s cash flow and leverage.",
+   "upside": "",
+   "downside": "Higher short‑term leverage could worry investors.",
+   "watch": [
+    "Details on how the Rs 500 crore will be used",
+    "Impact on the company’s leverage ratios",
+    "Any further financing announcements or changes in cash‑flow outlook"
+   ],
+   "about": "Avenue Supermarts runs the DMart chain of discount retail stores in India.",
+   "basis": "16c16168e00d",
+   "items": 2,
+   "updated": "2026-12-18T10:15+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "COALINDIA": {
    "summary": "Coal India Ltd is facing a regulatory issue with a circular issued against two directors who have been missing since recent blasts, while also signing an MOU to explore a coal‑to‑chemicals value chain through gasification. The broader oil & gas sector index was up 0.3% in the last session but down 2.3% over five sessions.",
