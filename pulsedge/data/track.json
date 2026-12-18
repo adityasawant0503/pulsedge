@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18T09:30:44+05:30",
+ "updated": "2026-12-18T09:45:43+05:30",
  "summary": {
-  "calls": 4920,
-  "scored_calls": 2784,
+  "calls": 4922,
+  "scored_calls": 2786,
   "d1": {
    "scored": 2652,
    "hits": 1243,
@@ -31,7 +31,7 @@
    "name": "RedBox Act verdicts",
    "rule": "An Act (buy or sell) verdict on a stock whose news came from RedBox Global India.",
    "registered": "2026-12-15T14:00:00+05:30",
-   "calls": 10,
+   "calls": 11,
    "d1": {
     "scored": 6,
     "hits": 3,
@@ -52,7 +52,7 @@
    "name": "Sell-side Act verdicts",
    "rule": "An Act verdict that says the stock will fall (a sell), from any source.",
    "registered": "2026-12-15T14:00:00+05:30",
-   "calls": 2,
+   "calls": 3,
    "d1": {
     "scored": 1,
     "hits": 1,
@@ -70,6 +70,21 @@
   }
  ],
  "calls": [
+  {
+   "id": "6f423d644bfcd669",
+   "symbol": "JMFINANCIL",
+   "time": "2026-12-18T09:35:58+05:30",
+   "call": "sell",
+   "dir": "down",
+   "scored": true,
+   "source": "RedBox Global India",
+   "headline": "JM FINANCIAL: DCR MODULE PRICES HAVE DECLINED SHARPLY TO ₹15–16/WP FOR FY28 SUPPLIES FROM ₹22–22.5/WP IN Q2FY27, DRIVEN BY RISING DOMESTIC CELL CAPACITY DESPITE",
+   "url": "https://t.me/Indiaredboxglobal/11785",
+   "alert_px": 108.19,
+   "alert_move": -0.14,
+   "alert_at": "2026-12-18T09:36:20+05:30",
+   "alert_delay": 900
+  },
   {
    "id": "5f70506a2582cf1d",
    "symbol": "WAAREEENER",
@@ -176,6 +191,21 @@
    "source": "RedBox Global India",
    "headline": "BLACK BOX: CO. SECURES ADDITIONAL US$140 MILLION (₹1,400 CRORE) ORDER FROM AN EXISTING U.S.-BASED TIER-1 HYPERSCALER, TAKING ITS TOTAL ENGAGEMENT VALUE TO US$27",
    "url": "https://t.me/Indiaredboxglobal/11770"
+  },
+  {
+   "id": "7ee1f5bddad5df09",
+   "symbol": "BSE",
+   "time": "2026-12-18T07:49:35+05:30",
+   "call": "watch",
+   "dir": "up",
+   "scored": true,
+   "source": "Business Standard",
+   "headline": "Stock Market LIVE: Sensex drops 300 pts, Nifty below 25,600; BSE shares jump over 5%",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html",
+   "alert_px": 4114.3,
+   "alert_move": 4.08,
+   "alert_at": "2026-12-18T09:36:50+05:30",
+   "alert_delay": 900
   },
   {
    "id": "4424d486e2b442d9",
