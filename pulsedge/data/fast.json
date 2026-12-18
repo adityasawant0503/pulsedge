@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-18T09:52:19+05:30",
+ "updated": "2026-12-18T09:52:50+05:30",
  "items": [
   {
    "id": "d7d135407e7376bf",
@@ -45,6 +45,53 @@
      "prev": 1423.8,
      "move": 0.63,
      "at": "2026-12-18T09:52:19+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "e450576c43b9da05",
+   "time": "2026-12-18T09:39:34+05:30",
+   "headline": "APL Apollo Tubes among 5 stocks flashing White Marubozu signal",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/apl-apollo-tubes-among-5-stocks-flashing-white-marubozu-signal/slideshow/136839153.cms",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "APLAPOLLO",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Steel"
+   ],
+   "impact": 30,
+   "confidence": 40,
+   "category": "technical",
+   "action": "Watch for price breaking above recent resistance levels",
+   "reason": [
+    "White Marubozu indicates strong buying pressure",
+    "Needs confirmation on next session"
+   ],
+   "risks": [
+    "Pattern may fail and reverse direction",
+    "Low trading volume could limit move"
+   ],
+   "plain": "APL Apollo Tubes showed a bullish white Marubozu candlestick pattern.",
+   "why": "The pattern suggests possible upward momentum, but it requires confirmation before affecting the stock price.",
+   "check": "Observe the next day’s price action and volume for confirmation.",
+   "original": "A White Marubozu is a bullish candlestick pattern in technical analysis that occurs when the opening price is the lowest for a given period and the closing price is the highest.",
+   "latency": 796.4,
+   "lane": "fast",
+   "quotes": {
+    "APLAPOLLO": {
+     "px": 1655.3,
+     "prev": 1670.0,
+     "move": -0.88,
+     "at": "2026-12-18T09:52:50+05:30",
      "delay": 900
     }
    }
@@ -1079,6 +1126,30 @@
    "why": "This is just a daily snapshot of prices, not a new event that changes the company's value.",
    "check": "",
    "original": "Sensex Today | Stock Market LIVE Updates Friday: In the broader markets, the Nifty MidCap 100 fell 0.03 per cent, while the Nifty SmallCap 100 rose 0.08 per cent",
+   "lane": "fast"
+  },
+  {
+   "id": "c9f2e169daf23b16",
+   "time": "2026-12-18T07:00:01+05:30",
+   "headline": "Stock Market Live Updates: Sensex falls over 150 pts, Nifty below 26,000; FMCG stocks struggle",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-pv-adani-enterprises-share-price-18-december-2026/liveblog/136837045.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "market",
+   "action": "",
+   "reason": [],
+   "risks": [],
+   "plain": "Sensex fell over 150 points and Nifty slipped below 26,000, with FMCG stocks under pressure.",
+   "why": "It reflects overall market movement, not specific company news, so no direct impact on individual stocks.",
+   "check": "",
+   "original": "Stock Market Live Updates: Sensex falls over 150 pts, Nifty below 26,000; FMCG stocks struggle",
    "lane": "fast"
   },
   {
@@ -2510,60 +2581,6 @@
    "check": "",
    "original": "Entertainment Network (India) Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 60.1,
-   "lane": "fast"
-  },
-  {
-   "id": "b32cb8c3766a5c01",
-   "time": "2026-12-17T18:07:43+05:30",
-   "headline": "Axita Cotton Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/AXITA_17122026180721_4th_BM_Outcome-17-12-2026_N.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Axita Cotton Limited has informed the Exchange regarding Outcome of Board Meeting held on December 17, 2026. |SUBJECT: Outcome of Board Meeting",
-   "latency": 60.6,
-   "lane": "fast"
-  },
-  {
-   "id": "62a90676fda21ec2",
-   "time": "2026-12-17T18:07:41+05:30",
-   "headline": "Medico Remedies Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_20639_WebXMLFile_20261217_180740365.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "MEDICO REMEDIES LIMITED has informed the Exchange about Change in Directors/KMP/SMP/Auditor/RTA |SUBJECT: Change in Directors/KMP/SMP/Auditor/RTA",
-   "latency": 62.6,
    "lane": "fast"
   }
  ]
