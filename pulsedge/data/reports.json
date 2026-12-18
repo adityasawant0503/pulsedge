@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-18T16:30+05:30",
+ "updated": "2026-12-18T17:01+05:30",
  "nifty50": {
   "updated": "2026-12-14",
   "symbols": [
@@ -57,40 +57,24 @@
   ]
  },
  "today": {
-  "summary": "Capacite Infra secured a ₹981 crore government housing contract, giving it a clear revenue stream for the next 29 months. City Union Bank raised its profit margin targets, signalling stronger earnings from lending, though interest rate moves could affect it. JM Financial saw its DCR module prices fall sharply to ₹15‑16 per watt‑peak, which may cut its earnings. Several companies faced financial stress or new orders: Arshiya and GVK entered insolvency, while BEML may partner for tunnel machines and Black Box secured a $140 m US contract.",
+  "summary": "PulsEdge noted major contract wins and strategic investments by several infrastructure and finance firms on Friday. Companies announced acquisitions, funding updates, and new manufacturing partnerships. Meanwhile, a few firms faced legal notices or entered insolvency proceedings. Sector performance varied, with PSU Banks leading and Realty seeing declines.",
   "themes": [
-   "Government contracts boosting revenue",
-   "Price pressures in tech and energy sectors",
-   "Financial distress signals"
+   "Large order wins and expansion plans by infrastructure firms",
+   "Corporate actions including new share allotments and acquisitions",
+   "Financial distress and insolvency processes for select companies"
   ],
   "watch": [
-   "Will BEML partnership and order close?",
-   "Outcomes of Arshiya and GVK insolvency processes?",
-   "Impact of BSE options fee increase on trading volume?"
+   "Execution of newly awarded government contracts and expansion plans",
+   "Updates on ongoing corporate insolvency and legal notice proceedings",
+   "Shifts in foreign funds' index-futures positions"
   ],
   "date": "2026-12-18",
-  "basis": "64d5dda1a20e",
-  "updated": "2026-12-18T14:31+05:30",
-  "model": "openai/gpt-oss-20b",
-  "items": 142
+  "basis": "1617e842130b",
+  "updated": "2026-12-18T17:01+05:30",
+  "model": "gemini-flash-lite-latest",
+  "items": 224
  },
  "stocks": {
-  "ZYDUSLIFE": {
-   "summary": "Zydus Lifesciences shares jumped 8% on heavy trading volume after its key manufacturing plant received a clean report from US health regulators. The company also announced that a biosimilar version of the cancer drug Keytruda is now under regulatory review.",
-   "why": "A clean inspection report helps remove barriers for selling products in the US, while a new drug approval could add a high-margin product to the company's lineup.",
-   "upside": "Approval of the Keytruda biosimilar would add a high-margin product, potentially supporting future revenue.",
-   "downside": "The stock has already risen significantly, which increases the risk that investors may sell to lock in profits, and regulatory reviews do not always lead to approval.",
-   "watch": [
-    "The outcome of the US regulatory review for the Keytruda biosimilar.",
-    "Whether the stock price stabilizes after the recent 8% surge.",
-    "Further updates on the status of the manufacturing plant inspection."
-   ],
-   "about": "Zydus Lifesciences is a healthcare company that manufactures drugs.",
-   "basis": "8573831f5b9a",
-   "items": 3,
-   "updated": "2026-12-18T16:01+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
   "CUB": {
    "summary": "City Union Bank has raised its expected profit margins for the coming years. The bank now projects a higher return on its lending business compared to earlier estimates.",
    "why": "Higher profit margins suggest the bank expects to earn more from its core lending activities, which can support its overall earnings.",
@@ -106,6 +90,22 @@
    "items": 1,
    "updated": "2026-12-18T13:31+05:30",
    "model": "qwen/qwen3.8-27b"
+  },
+  "BPCL": {
+   "summary": "Bharat Petroleum Corporation Ltd. (BPCL) has received a show‑cause notice from the exchange, indicating a legal issue that could affect the company. The firm is also working on diversifying its portfolio with a new refinery project in Andhra Pradesh, which depends on strong execution. These events are being closely watched by investors and the market.",
+   "why": "Legal or regulatory actions can impact BPCL’s profitability and investor sentiment, while the success of the Andhra refinery project could influence future earnings.",
+   "upside": "If the Andhra refinery project is executed successfully, it could strengthen BPCL’s future revenue streams.",
+   "downside": "The show‑cause notice could lead to penalties or operational disruptions if not resolved favorably.",
+   "watch": [
+    "Resolution of the show‑cause notice and any resulting regulatory decisions",
+    "Progress and execution quality of the Andhra refinery diversification project",
+    "Performance of the Oil & Gas sector index, which has shown recent volatility"
+   ],
+   "about": "Bharat Petroleum Corporation Ltd. operates in the oil, gas, and consumable fuels sector.",
+   "basis": "8e6df11cfe9f",
+   "items": 3,
+   "updated": "2026-12-18T17:01+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "BEML": {
    "summary": "BEML is partnering with an Austrian company to start making tunnel boring machines. The company expects to secure its first order for two of these machines soon.",
@@ -123,21 +123,37 @@
    "updated": "2026-12-18T09:15+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "JMFINANCIL": {
-   "summary": "JM Financial reported a sharp drop in its DCR module prices to ₹15‑16 per watt‑peak for FY28, down from ₹22‑22.5 in Q2FY27, as domestic cell capacity rose while overall demand stayed steady.",
-   "why": "Lower module prices could cut earnings from this product line.",
-   "upside": "If demand stays stable and prices recover, earnings from the DCR module could improve.",
-   "downside": "A further slowdown in demand could worsen earnings as prices have already fallen.",
+  "BELRISE": {
+   "summary": "Belrise Industries Ltd. has announced its plan to acquire Audeline Investments, S.L., with the deal supported by a corporate guarantee and approved by its board. The company has also released an investor presentation outlining the acquisition.",
+   "why": "The acquisition could change the company’s earnings and debt profile, which directly impacts shareholders.",
+   "upside": "If the acquisition succeeds, it could expand the company’s capabilities and revenue base.",
+   "downside": "Integration challenges or increased debt could hurt the company’s financial health.",
    "watch": [
-    "DCR module price movements",
-    "Domestic cell capacity trends",
-    "Financial sector index performance"
+    "Details of the corporate guarantee and its impact on debt levels",
+    "Progress and risks of integrating Audeline Investments",
+    "Any updates in the investor presentation that modify guidance"
    ],
-   "about": "JM Financial Ltd provides financial services.",
-   "basis": "407b4c8f4e8b",
-   "items": 2,
-   "updated": "2026-12-18T09:45+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "",
+   "basis": "c87d98e2e045",
+   "items": 4,
+   "updated": "2026-12-18T17:01+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "JMFINANCIL": {
+   "summary": "JM Financial reported that its DCR module prices have dropped sharply to ₹15 to 16 per watt-peak for FY28 supplies. This drop comes as rising domestic cell capacity outpaces stable annual demand.",
+   "why": "Lower prices for these modules may reduce the company's earnings from this specific product line.",
+   "upside": "",
+   "downside": "A further slowdown in demand could worsen earnings.",
+   "watch": [
+    "DCR module price trends",
+    "Changes in domestic cell capacity",
+    "Overall demand for solar modules"
+   ],
+   "about": "JM Financial Ltd. is a financial services company included in the Nifty 500 index.",
+   "basis": "7c7260d532fd",
+   "items": 1,
+   "updated": "2026-12-18T17:01+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "HONASA": {
    "summary": "Honasa Consumer saw several large block trades on Dec 17, with both institutions buying and selling shares at ₹512.06. The FMCG sector index was up 0.3% in the last session but down 0.3% over five sessions.",
@@ -156,20 +172,20 @@
    "model": "openai/gpt-oss-120b"
   },
   "SOLARINDS": {
-   "summary": "Solar Industries India Ltd., a chemicals company listed on NSE, has been flagged by PulsEdge due to recent news about falling solar module prices and updates from the renewable energy ministry. These developments could affect the broader solar supply chain.",
-   "why": "If solar module prices drop, demand for chemicals used in solar panel manufacturing may decline, impacting Solar Industries' sales.",
+   "summary": "PulsEdge noted recent news surrounding the renewable energy sector, including updates on rooftop solar applications and manufacturing norms. At the same time, falling solar panel prices have been highlighted as a risk for manufacturers.",
+   "why": "This matters because changes in government rules and dropping selling prices can directly affect the profits and business environment for companies linked to the solar sector.",
    "upside": "",
-   "downside": "A continued fall in solar module prices could reduce demand for chemicals in the solar sector, hurting the company's revenue.",
+   "downside": "Solar panel prices are falling further, which could hurt profits if global demand does not make up for the drop.",
    "watch": [
-    "Solar module price trend",
-    "Renewable energy ministry updates",
-    "Demand for solar panel manufacturing"
+    "Implementation of ALMM 2 norms on December 31",
+    "Future updates on rooftop solar applications",
+    "Trends in solar module prices and demand"
    ],
-   "about": "Solar Industries India Ltd. is a chemicals company listed on NSE.",
-   "basis": "b755ff05c84b",
-   "items": 4,
-   "updated": "2026-12-18T15:31+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "",
+   "basis": "fc11b8ef3929",
+   "items": 5,
+   "updated": "2026-12-18T17:01+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "WAAREEENER": {
    "summary": "Waaree Energies shares dropped sharply recently after reports that a key government subsidy portal stopped working. At the same time, falling prices for solar panels are squeezing profit margins for Indian manufacturers.",
@@ -218,6 +234,22 @@
    "items": 2,
    "updated": "2026-12-18T11:10+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "ZYDUSLIFE": {
+   "summary": "PulsEdge flagged that Zydus Lifesciences gained 8% with high trading volumes after getting a clean inspection report from US health regulators for a key plant. The stock also touched a 52-week high, having gained up to 27% in a month alongside positive moves in the broader healthcare sector.",
+   "why": "A clear regulatory review removes obstacles to launching new products in the US, which can improve the company's future earnings.",
+   "upside": "Passing the US health inspection opens the door for new product launches that could boost future revenue.",
+   "downside": "Because the share price jumped 8% quickly, investors might decide to sell to lock in their gains, leading to profit booking.",
+   "watch": [
+    "Signs of profit booking following the recent 8% jump",
+    "Progress on new product launches in the US market",
+    "Further performance trends across the broader healthcare sector"
+   ],
+   "about": "Zydus Lifesciences is a healthcare and drug-making company listed in India's Nifty 500 index.",
+   "basis": "4554c4af7987",
+   "items": 2,
+   "updated": "2026-12-18T17:01+05:30",
+   "model": "gemini-flash-latest"
   },
   "OIL": {
    "summary": "PulsEdge noted that Indian refiners are seeking new clauses to skip buying oil during unexpected events amid supply uncertainty. At the same time, rising crude oil prices and supply concerns are impacting the wider market and bond prices. Meanwhile, the broader oil and gas sector saw a slight gain of 0.3% in the last session despite a 5-day drop of 2.3%.",
@@ -299,22 +331,6 @@
    "updated": "2026-12-18T11:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "GRAVITA": {
-   "summary": "The EU has approved India, including Gravita, to import ferrous scrap and other recyclable waste, with non‑hazardous waste imports starting in May 2027. This creates new raw‑material sources and export opportunities, though the impact may be felt later.",
-   "why": "Shareholders could see lower input costs and higher sales if the approvals translate into more scrap imports and export demand.",
-   "upside": "If imported scrap arrives at competitive prices, Gravita could boost production and margins.",
-   "downside": "Import costs and shipping rates may rise, and the benefits may not materialise until after May 2027.",
-   "watch": [
-    "Implementation timeline of the EU waste‑import approvals (May 2027)",
-    "Fluctuations in global scrap metal prices and shipping costs",
-    "Metals sector index performance and broader market trends"
-   ],
-   "about": "Gravita India Ltd. processes and recycles metal scrap and other recyclable waste.",
-   "basis": "b653ae26cee2",
-   "items": 2,
-   "updated": "2026-12-17T12:00+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
   "SBIN": {
    "summary": "State Bank of India, a major public sector bank in India, is part of the Nifty 50. A bill to raise the foreign investment cap in public sector banks from 20% to 49% has been flagged for discussion in Parliament.",
    "why": "Shareholders may see changes in capital structure and potential growth from increased foreign investment.",
@@ -332,52 +348,20 @@
    "model": "openai/gpt-oss-20b"
   },
   "RELIANCE": {
-   "summary": "Reliance Industries shares have fallen 10 percent in the past month. Meanwhile, the company has joined a global group to develop an oil field in Venezuela.",
-   "why": "Investors are watching to see if this new oil deal can help reverse the recent drop in share prices. However, geopolitical risks and sanctions could delay the actual flow of oil.",
-   "upside": "New oil sources and cheaper raw materials could boost profits for oil refiners.",
+   "summary": "Reliance Industries shares fell 10 percent over the past month. The company has now joined a landmark agreement to help re-commence oil operations in Venezuela's Petrocarabobo-1 block alongside other major firms.",
+   "why": "This matters because finding new oil sources and cheaper raw materials can impact the business and potentially affect investor interest after a recent drop in share prices.",
+   "upside": "The new oil deal with Venezuela could help revive investor interest and boost profits for oil refiners.",
    "downside": "Geopolitical complexities and sanctions enforcement could delay actual oil flows from Venezuela.",
    "watch": [
-    "Updates on the Venezuela oil project",
-    "Further movements in the share price",
-    "Broader sector trends in oil and gas"
+    "Updates on the Venezuela oil project operations",
+    "Any changes in share price trends",
+    "Announcements regarding Den Networks Limited"
    ],
-   "about": "",
-   "basis": "55beb32ae846",
-   "items": 6,
-   "updated": "2026-12-18T14:45+05:30",
+   "about": "Reliance Industries Ltd. is one of India's 50 largest listed companies operating in the oil, gas, and consumable fuels sector.",
+   "basis": "3a9745c35f85",
+   "items": 5,
+   "updated": "2026-12-18T17:01+05:30",
    "model": "gemini-flash-lite-latest"
-  },
-  "IOC": {
-   "summary": "Indian Oil Corporation Ltd. (IOC) is set to hold a board meeting on Dec 23 to decide on an interim dividend that could yield about 6%. The company also joined a consortium with other Indian majors and Repsol to develop the Carabobo‑1 oil block in Venezuela.",
-   "why": "The dividend decision directly affects cash returns to shareholders, while the Venezuela project could boost future earnings if it proceeds successfully.",
-   "upside": "Successful development of the Carabobo‑1 block could increase IOC's profits over time.",
-   "downside": "The dividend amount might fall short of market expectations and the Venezuela project faces geopolitical risks.",
-   "watch": [
-    "Outcome of the Dec 23 board meeting and dividend amount",
-    "Progress on the Carabobo‑1 oil block development in Venezuela",
-    "Sector index performance and oil price trends"
-   ],
-   "about": "Indian Oil Corporation Ltd. is an Indian oil and gas company.",
-   "basis": "238053f95f91",
-   "items": 6,
-   "updated": "2026-12-18T10:15+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
-  "GABRIEL": {
-   "summary": "Gabriel India Ltd. has announced it is acquiring another business, faced a regulatory clarification request for its latest quarterly filing, and reported a disruption in its operations. These events have drawn PulsEdge’s attention.",
-   "why": "Shareholders should note that an acquisition could change the company’s growth prospects, a regulatory query may signal compliance concerns, and operational disruptions can impact earnings.",
-   "upside": "If the acquisition proceeds smoothly and adds value, it could strengthen the company’s market position.",
-   "downside": "Regulatory issues or prolonged operational disruptions could hurt the company’s performance.",
-   "watch": [
-    "Details of the acquisition target and valuation",
-    "Outcome of the regulatory clarification from SEBI",
-    "Recovery status of the disrupted operations"
-   ],
-   "about": "",
-   "basis": "cba9777d6c1d",
-   "items": 4,
-   "updated": "2026-12-18T11:30+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "MCX": {
    "summary": "MCX is in focus as crude oil shows oversold signals that could spark a recovery, while gold and silver prices are fluctuating around key levels. These commodity price moves are being watched for their impact on trading activity on the exchange.",
@@ -394,6 +378,22 @@
    "items": 4,
    "updated": "2026-12-18T15:46+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "IOC": {
+   "summary": "Indian Oil Corporation has announced a board meeting for December 23 to declare an interim dividend. Additionally, the company has joined a landmark agreement to help develop an oil field in Venezuela.",
+   "why": "Dividends provide regular payouts to shareholders, while new oil projects can help the company grow its business over time.",
+   "upside": "Finding new oil sources could help the company grow its profits.",
+   "downside": "The upcoming dividend might be lower than what the market expects, and the Venezuela project carries geopolitical risks.",
+   "watch": [
+    "The board meeting on December 23 for the dividend decision",
+    "Updates on operations in Venezuela",
+    "How the oil and gas sector performs overall"
+   ],
+   "about": "Indian Oil Corporation Ltd. is an energy company operating in the oil, gas, and consumable fuels sector.",
+   "basis": "ead5efe01488",
+   "items": 4,
+   "updated": "2026-12-18T17:01+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "TATASTEEL": {
    "summary": "Tata Steel has received court approval to merge with Neelachal Ispat Nigam Limited, simplifying its business structure. The company also filed an update regarding a major acquisition or sale, indicating significant upcoming changes.",
@@ -490,18 +490,6 @@
    "updated": "2026-12-18T11:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "ENGINERSIN": {
-   "summary": "No recent events reported for Engineers India Ltd. No new announcements or contracts were noted in the provided data.",
-   "why": "No recent events to explain significance.",
-   "upside": "",
-   "downside": "",
-   "watch": [],
-   "about": "",
-   "basis": "c4ffb97f9f47",
-   "items": 8,
-   "updated": "2026-12-18T16:01+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "APARINDS": {
    "summary": "Apar Industries has announced that its promoter group entities are merging, which includes a change in the group's name. This corporate restructuring aims to streamline ownership.",
    "why": "Corporate restructuring can change how control and future strategy work within the company, making it important for shareholders to stay alert.",
@@ -517,6 +505,18 @@
    "items": 2,
    "updated": "2026-12-18T13:46+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "ENGINERSIN": {
+   "summary": "No recent events reported for Engineers India Ltd. No new announcements or contracts were noted in the provided data.",
+   "why": "No recent events to explain significance.",
+   "upside": "",
+   "downside": "",
+   "watch": [],
+   "about": "",
+   "basis": "c4ffb97f9f47",
+   "items": 8,
+   "updated": "2026-12-18T16:01+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "TEGA": {
    "summary": "Tega Industries recently announced that it has bagged new business orders or contracts. At the same time, the company reported that it is selling a part of its business or a separate company it owns.",
@@ -565,20 +565,20 @@
    "updated": "2026-12-18T14:31+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "SIEMENS": {
-   "summary": "Siemens shares rallied 12% on 17 Dec, extending a winning streak. On 18 Dec, the company announced a change in its top management team. These events signal both market enthusiasm and potential operational shifts.",
-   "why": "The management change could alter the company's strategy, affecting future performance. The recent rally shows strong buying interest but may reverse if profit booking occurs.",
-   "upside": "New leaders may bring strategies that improve performance.",
-   "downside": "Leadership transition may cause temporary operational uncertainty and the rally could reverse.",
+  "GABRIEL": {
+   "summary": "Gabriel India Ltd. has announced it is acquiring another business, faced a regulatory clarification request for its latest quarterly filing, and reported a disruption in its operations. These events have drawn PulsEdge’s attention.",
+   "why": "Shareholders should note that an acquisition could change the company’s growth prospects, a regulatory query may signal compliance concerns, and operational disruptions can impact earnings.",
+   "upside": "If the acquisition proceeds smoothly and adds value, it could strengthen the company’s market position.",
+   "downside": "Regulatory issues or prolonged operational disruptions could hurt the company’s performance.",
    "watch": [
-    "Details of the new management team",
-    "Share price movement after the rally",
-    "Key technical levels for the stock"
+    "Details of the acquisition target and valuation",
+    "Outcome of the regulatory clarification from SEBI",
+    "Recovery status of the disrupted operations"
    ],
-   "about": "Siemens Ltd. operates in the capital goods sector.",
-   "basis": "15b477855c0e",
-   "items": 2,
-   "updated": "2026-12-18T11:45+05:30",
+   "about": "",
+   "basis": "cba9777d6c1d",
+   "items": 4,
+   "updated": "2026-12-18T11:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "KEC": {
@@ -613,21 +613,21 @@
    "updated": "2026-12-18T01:00+05:30",
    "model": "openai/gpt-oss-120b"
   },
-  "PATANJALI": {
-   "summary": "PulsEdge flagged that Patanjali Foods shares fell 9% to a 52-week low. This drop happened even though the company announced a ₹965 crore share buyback.",
-   "why": "This matters because the share price is falling despite a corporate action usually meant to support it, suggesting investors are worried about the company's future.",
-   "upside": "",
-   "downside": "The stock is facing strong selling pressure that is overpowering the company's buyback efforts.",
+  "SIEMENS": {
+   "summary": "Siemens shares rallied 12% on 17 Dec, extending a winning streak. On 18 Dec, the company announced a change in its top management team. These events signal both market enthusiasm and potential operational shifts.",
+   "why": "The management change could alter the company's strategy, affecting future performance. The recent rally shows strong buying interest but may reverse if profit booking occurs.",
+   "upside": "New leaders may bring strategies that improve performance.",
+   "downside": "Leadership transition may cause temporary operational uncertainty and the rally could reverse.",
    "watch": [
-    "Whether the share price stabilizes after hitting the 52-week low",
-    "How the market reacts to the ongoing ₹965 crore buyback",
-    "If the broader FMCG sector trend improves"
+    "Details of the new management team",
+    "Share price movement after the rally",
+    "Key technical levels for the stock"
    ],
-   "about": "PulsEdge notes that Patanjali Foods operates in the Fast Moving Consumer Goods sector.",
-   "basis": "c74298269b32",
+   "about": "Siemens Ltd. operates in the capital goods sector.",
+   "basis": "15b477855c0e",
    "items": 2,
-   "updated": "2026-12-18T16:30+05:30",
-   "model": "qwen/qwen3.8-27b"
+   "updated": "2026-12-18T11:45+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "PIRAMALFIN": {
    "summary": "Piramal Finance recently shared an update on the growth and status of its retail lending portfolio. This portfolio tracks the consumer loans the company offers to everyday borrowers.",
@@ -691,22 +691,6 @@
    "items": 3,
    "updated": "2026-12-17T20:00+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "INOXINDIA": {
-   "summary": "INOX India Ltd. saw its stock soar by 12 percent to hit a new high. This rise was driven by a healthy business outlook.",
-   "why": "Big jumps in share price and new highs show that the market is feeling very positive about the company's current direction.",
-   "upside": "A healthy business outlook could continue to support strong company performance.",
-   "downside": "",
-   "watch": [
-    "Further company announcements",
-    "Updates on the business outlook",
-    "Stock price movements"
-   ],
-   "about": "",
-   "basis": "bcccae40b0ee",
-   "items": 2,
-   "updated": "2026-12-18T16:01+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "AIAENG": {
    "summary": "PulsEdge flagged that AIA Engineering Limited has informed the stock exchange about an acquisition, meaning it is buying another business. Buying a business can help a company grow, but it also costs money.",
@@ -972,21 +956,6 @@
    "updated": "2026-12-17T17:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "BLS": {
-   "summary": "BLS International Services Ltd. announced that its board will meet on December 22, 2026, to discuss raising funds. The company is considering raising money through preferential issues of equity shares, convertible warrants, debentures, or other securities.",
-   "why": "Plans to raise funds matter to shareholders because issuing new shares or similar securities can change the value of existing holdings, a process known as equity dilution.",
-   "upside": "",
-   "downside": "The risk of dilution depends on the specific method and pricing chosen for raising the funds.",
-   "watch": [
-    "The outcome of the board meeting on December 22, 2026",
-    "Details on the method and pricing of the fund raising"
-   ],
-   "about": "",
-   "basis": "1b5278cc3343",
-   "items": 2,
-   "updated": "2026-12-17T19:20+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "ADANIENT": {
    "summary": "Adani Enterprises shares recently rose by up to 3.6 percent even though the wider market fell. The stock exchange also asked the company to clarify news about talks regarding a possible airline venture.",
    "why": "This matters because news reports and market trends can cause sudden price swings in your shares. Until the company confirms the talks, the airline news remains a rumor.",
@@ -1035,6 +1004,21 @@
    "updated": "2026-12-18T16:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "URBANCO": {
+   "summary": "PulsEdge noted recent news about Urban Company Ltd. (NSE: URBANCO), which belongs to the Consumer Services sector and is part of the Nifty 500 index. The available facts do not provide specific operational updates for this exact company beyond general market data.",
+   "why": "Staying informed helps investors understand how events in the wider market and regulatory space relate to their holdings in large companies.",
+   "upside": "",
+   "downside": "",
+   "watch": [
+    "Future exchange announcements from the company",
+    "Broader sector developments in consumer services"
+   ],
+   "about": "",
+   "basis": "5b7736f88e9a",
+   "items": 2,
+   "updated": "2026-12-17T19:20+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "HDFCAMC": {
    "summary": "HDFC Asset Management Company Ltd. has informed the exchange about a portfolio update. The company also announced that its new investment fund, the HDFC AMC Structured Credit Fund I, has achieved a final close at over Rs. 1,800 crore.",
    "why": "This matters because raising money for a new fund shows that investors are willing to put money into their products, though the success of a single fund may not reflect broader market trends.",
@@ -1066,21 +1050,6 @@
    "items": 2,
    "updated": "2026-12-18T12:45+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "URBANCO": {
-   "summary": "PulsEdge noted recent news about Urban Company Ltd. (NSE: URBANCO), which belongs to the Consumer Services sector and is part of the Nifty 500 index. The available facts do not provide specific operational updates for this exact company beyond general market data.",
-   "why": "Staying informed helps investors understand how events in the wider market and regulatory space relate to their holdings in large companies.",
-   "upside": "",
-   "downside": "",
-   "watch": [
-    "Future exchange announcements from the company",
-    "Broader sector developments in consumer services"
-   ],
-   "about": "",
-   "basis": "5b7736f88e9a",
-   "items": 2,
-   "updated": "2026-12-17T19:20+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "ITC": {
    "summary": "ITC Hotels recently announced the allotment of securities. Meanwhile, ITC was highlighted among top dividend-paying companies for 2026 and drew positive attention in the hotel sector from analysts.",
