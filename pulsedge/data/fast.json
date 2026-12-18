@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-18T16:07:18+05:30",
+ "updated": "2026-12-18T16:08:34+05:30",
  "items": [
+  {
+   "id": "eb5c5ff4d2fed111",
+   "time": "2026-12-18T16:06:48+05:30",
+   "headline": "Wipro Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/Wipro_Secretarial_18122026160558_GI.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "WIPRO",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Wipro Limited has informed the Exchange regarding 'Grant of Restricted Stock Units'. |SUBJECT: Updates",
+   "latency": 106.3,
+   "lane": "fast"
+  },
   {
    "id": "e60dd52aade5335b",
    "time": "2026-12-18T16:06:12+05:30",
@@ -2406,37 +2438,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "1cb78247e64cb0b5",
-   "time": "2026-12-18T14:04:16+05:30",
-   "headline": "Arshiya Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CIRP_3001_WebXMLFile_20261218_140415350.xml",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "down",
-   "tickers": [],
-   "sectors": [],
-   "impact": 80,
-   "confidence": 70,
-   "category": "company",
-   "action": "Watch for resolution updates and potential delisting announcements",
-   "reason": [
-    "Kept at Watch: Insolvency resolution process is distress news, not positive material growth.",
-    "Insolvency indicates severe financial distress."
-   ],
-   "risks": [
-    "Process may be prolonged; outcome uncertain."
-   ],
-   "plain": "Arshiya Limited announced it is entering a corporate insolvency resolution process.",
-   "why": "This signals serious financial trouble that could hurt share value if the company is listed.",
-   "check": "Look for official filings on the insolvency proceedings and any court orders.",
-   "original": "ARSHIYA LIMITED has informed the Exchange about Corporate Insolvency Resolution Process for the event related to Prior or Post-facto intimation of the meetings of Committee of Creditors |SUBJECT: Corporate Insolvency Resolution Process-XBRL",
-   "latency": 52.8,
-   "lane": "fast",
-   "checked": "Insolvency resolution process is distress news, not positive material growth."
   }
  ]
 }
