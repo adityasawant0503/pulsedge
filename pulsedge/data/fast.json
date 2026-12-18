@@ -1,7 +1,40 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-18T08:19:18+05:30",
+ "updated": "2026-12-18T08:24:48+05:30",
  "items": [
+  {
+   "id": "ba83809a239be4c0",
+   "time": "2026-12-18T08:24:16+05:30",
+   "headline": "BOJ INTEREST RATE DECISION ACTUAL: 1.50% VS 1.25% PREVIOUS; EST 1.50%",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/11768",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Macro"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Global Macro",
+   "action": "Monitor Nifty 50 for initial reaction to global risk sentiment shifts.",
+   "reason": [
+    "Bank of Japan rate hike is a global macro event.",
+    "No direct impact on specific Indian listed stocks."
+   ],
+   "risks": [
+    "Potential volatility in global markets.",
+    "Indirect impact on Indian rupee and FII flows."
+   ],
+   "plain": "Japan's central bank raised its main interest rate to 1.50%.",
+   "why": "This is a global event that might slightly affect Indian markets but does not directly change any specific Indian company's business.",
+   "check": "Look at how the Nifty 50 index moves in the first hour of trading.",
+   "original": "BOJ INTEREST RATE DECISION ACTUAL: 1.50% VS 1.25% PREVIOUS; EST 1.50%",
+   "latency": 32.7,
+   "lane": "fast"
+  },
   {
    "id": "c19064120aeaca37",
    "time": "2026-12-18T08:17:09+05:30",
@@ -2330,36 +2363,6 @@
    "check": "Look for updates on how quickly the company can manufacture and deliver these transformers.",
    "original": "TMC TRANSFORMERS: CO RECEIVES ₹106.15 CR LOI FROM GETCO FOR SUPPLY OF 44 POWER TRANSFORMERS WITH 740 MVA CAPACITY",
    "latency": 83.0,
-   "lane": "fast"
-  },
-  {
-   "id": "bbc49cf5ca61a26d",
-   "time": "2026-12-17T17:47:24+05:30",
-   "headline": "Gandhar Oil Refinery (India) Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/GANDHAROIL_17122026173153_Closure_of_Trading_Window.pdf",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Energy"
-   ],
-   "impact": 0,
-   "confidence": 95,
-   "category": "Compliance",
-   "action": "",
-   "reason": [
-    "Routine trading window closure intimation.",
-    "No price-sensitive business information."
-   ],
-   "risks": [],
-   "plain": "The company announced a routine temporary closure of its trading window for insiders.",
-   "why": "This is standard regulatory compliance and has no impact on the actual business operations or share price.",
-   "check": "",
-   "original": "Gandhar Oil Refinery (India) Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 53.7,
    "lane": "fast"
   }
  ]
