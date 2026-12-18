@@ -1,7 +1,49 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-18T18:22:29+05:30",
+ "updated": "2026-12-18T18:23:03+05:30",
  "items": [
+  {
+   "id": "7c8443f1dd4136a0",
+   "time": "2026-12-18T18:22:12+05:30",
+   "headline": "ACC Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/ACC_1_18122026182145_ACC_Disclosure_NCLT_Order.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "ACC",
+     "direction": "up"
+    },
+    {
+     "symbol": "AMBUJACEM",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Cement"
+   ],
+   "impact": 60,
+   "confidence": 80,
+   "category": "Corporate Action",
+   "action": "Watch for stock reaction and updates on share swap ratios.",
+   "reason": [
+    "Scheme of amalgamation sanctioned between ACC and Ambuja Cements.",
+    "Corporate restructuring can impact shareholder value and stock liquidity."
+   ],
+   "risks": [
+    "Delays in operational integration.",
+    "Unfavorable market volatility post-merger."
+   ],
+   "plain": "ACC Limited announced the official sanction of its amalgamation scheme with Ambuja Cements.",
+   "why": "Mergers change how companies operate and share capital is structured, directly affecting current shareholders.",
+   "check": "Look at official exchange filings for details on share exchange ratios and effective dates.",
+   "original": "ACC Limited has informed the exchange regarding the Sanction of Scheme of Amalgamation of ACC Limited (Amalgamating Company or Company) with Ambuja Cements Limited (Amalgamated Company) |SUBJECT: Scheme of Arrangement",
+   "latency": 51.6,
+   "lane": "fast"
+  },
   {
    "id": "c009e49108ffc95a",
    "time": "2026-12-18T18:20:06+05:30",
@@ -2275,33 +2317,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "Cohance Lifesciences Limited has informed the Exchange about Update on USFDA Inspection for Company s API manufacturing facility at Jaggaiahpet |SUBJECT: General Updates",
    "latency": 68.7,
-   "lane": "fast"
-  },
-  {
-   "id": "52806ae29f9c6c43",
-   "time": "2026-12-18T16:42:59+05:30",
-   "headline": "Fairchem Organics Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_19010_WebXMLFile_20261218_164258474.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "FAIRCHEM ORGANICS LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-   "latency": 78.7,
    "lane": "fast"
   }
  ]
