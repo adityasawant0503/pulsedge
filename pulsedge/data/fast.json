@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-18T13:19:21+05:30",
+ "updated": "2026-12-18T13:20:49+05:30",
  "items": [
   {
    "id": "07b79fbfc208da21",
@@ -58,6 +58,36 @@
    "check": "",
    "original": "SMC Global Securities Limited has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
    "latency": 55.0,
+   "lane": "fast"
+  },
+  {
+   "id": "e04b9defdb41b6ec",
+   "time": "2026-12-18T13:17:49+05:30",
+   "headline": "Piramal Finance bond: Get 9.15% fixed return every year; check maturity date, minimum investment, credit rating",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/piramal-finance-bond-get-9-15-fixed-return-every-year-check-maturity-date-minimum-investment-credit-rating-11797578430164.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Financials"
+   ],
+   "impact": 10,
+   "confidence": 90,
+   "category": "Debt",
+   "action": "",
+   "reason": [
+    "Routine advertisement for a non-convertible debenture (NCD) issue.",
+    "Does not directly impact the listed equity price of the parent company."
+   ],
+   "risks": [],
+   "plain": "A financial company is offering fixed bonds to the public with a yearly payout.",
+   "why": "This is just an investment option for fixed income seekers, not a news event that changes the company's stock value.",
+   "check": "",
+   "original": "Piramal Finance bond issue: Piramal Finance bond issue carries a fixed interest rate of 9.15%, payable annually. Piramal Finance comes with AA+ rating. It will mature in September 2031.&nbsp;",
+   "latency": 180.2,
    "lane": "fast"
   },
   {
@@ -2530,58 +2560,6 @@
      "prev": 1405.1,
      "move": 0.47,
      "at": "2026-12-18T11:21:49+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "664e0a7abb12d0bc",
-   "time": "2026-12-18T11:18:20+05:30",
-   "headline": "Adani Enterprises Limited",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "ADANIENT",
-     "direction": "up"
-    },
-    {
-     "symbol": "INDIGO",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "The Exchange has sought clarification from Adani Enterprises Limited with respect to recent news item captioned Adani in talks with IndiGo co-founder Rakesh Gangwal over airline venture, sources say. The response from the Company is awaited. |SUBJECT: News Verification",
-   "latency": 58.6,
-   "lane": "fast",
-   "quotes": {
-    "ADANIENT": {
-     "px": 2405.7,
-     "prev": 2401.7,
-     "move": 0.17,
-     "at": "2026-12-18T11:19:18+05:30",
-     "delay": 900
-    },
-    "INDIGO": {
-     "px": 5490.0,
-     "prev": 5710.0,
-     "move": -3.85,
-     "at": "2026-12-18T11:19:18+05:30",
      "delay": 900
     }
    }
