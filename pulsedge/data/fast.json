@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-18T13:33:48+05:30",
+ "updated": "2026-12-18T13:36:18+05:30",
  "items": [
+  {
+   "id": "7d3545d87eba3f5e",
+   "time": "2026-12-18T13:34:47+05:30",
+   "headline": "Tega Industries Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/TEGA_18122026133435_Intimation_dissolution_Vinton_Ball_LLC_sd.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "TEGA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Tega Industries Limited has informed the Exchange about intimation pursuant to Reg. 30 of the SEBI (LODR) Regulations, 2015. |SUBJECT: General Updates",
+   "latency": 91.0,
+   "lane": "fast",
+   "quotes": {
+    "TEGA": {
+     "px": 1505.2,
+     "prev": 1526.8,
+     "move": -1.41,
+     "at": "2026-12-18T13:36:18+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "f5d0d3d767b935cb",
    "time": "2026-12-18T13:32:32+05:30",
@@ -2526,33 +2567,6 @@
    "check": "",
    "original": "NEUEON CORPORATION LIMITED has informed the Exchange about Awarding of order(s)/contract(s)-(Sub-para 4-Para B) |SUBJECT: Awarding of order(s)/contract(s)-(Sub-para 4-Para B)",
    "latency": 58.1,
-   "lane": "fast"
-  },
-  {
-   "id": "b5de914485dcebdc",
-   "time": "2026-12-18T11:35:26+05:30",
-   "headline": "WE WIN LIMITED",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_15404_WebXMLFile_20261218_113525284.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 10,
-   "confidence": 50,
-   "category": "Corporate Action",
-   "action": "",
-   "reason": [
-    "Routine order win disclosure without significant size or financial context."
-   ],
-   "risks": [],
-   "plain": "A company announced securing a new business contract.",
-   "why": "Without details on the size of the order, it is hard to know if it will actually boost profits.",
-   "check": "",
-   "original": "WE WIN LIMITED has informed the Exchange about Bagging/Receiving of orders/contracts (Sub-para 4-Para B) |SUBJECT: Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
-   "latency": 89.1,
    "lane": "fast"
   }
  ]
