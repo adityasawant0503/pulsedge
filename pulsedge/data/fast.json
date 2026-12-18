@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-18T09:12:49+05:30",
+ "updated": "2026-12-18T09:22:18+05:30",
  "items": [
   {
    "id": "bbaa27f53705c18e",
@@ -742,6 +742,47 @@
    "check": "",
    "original": "HDFC Asset Management Company Limited has informed the Exchange regarding a press release dated December 18, 2026, titled \"HDFC AMC Structured Credit Fund I achieves final close at over Rs. 1,800 crore\". |SUBJECT: Press Release",
    "latency": 807.6,
+   "lane": "fast"
+  },
+  {
+   "id": "202b75320f9ab0ae",
+   "time": "2026-12-18T07:00:01+05:30",
+   "headline": "Stock Market Live Updates | Opening Bell: Sensex falls over 300 pts, Nifty below 25,600; Indigo, Asian Paints slip up to 3%",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-pv-adani-enterprises-share-price-18-december-2026/liveblog/136837045.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "ASIANPAINT",
+     "direction": "down"
+    },
+    {
+     "symbol": "INDIGO",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Paints",
+    "Aviation"
+   ],
+   "impact": 20,
+   "confidence": 80,
+   "category": "market_open",
+   "action": "Observe if the broader market stabilizes before reacting to individual stock moves.",
+   "reason": [
+    "Routine market opening summary describing a broad index decline.",
+    "No specific new corporate news provided for the named stocks."
+   ],
+   "risks": [
+    "Broad market sentiment could drag down unrelated stocks."
+   ],
+   "plain": "The stock market opened lower today, with two major companies seeing their share prices drop.",
+   "why": "This is just a general report on how the market started the day, not a specific news event about those companies.",
+   "check": "Look at the overall market trend to see if the drop is widespread or specific to those stocks.",
+   "original": "Stock Market Live Updates | Opening Bell: Sensex falls over 300 pts, Nifty below 25,600; Indigo, Asian Paints slip up to 3%",
    "lane": "fast"
   },
   {
@@ -2416,35 +2457,6 @@
    "why": "This enforcement action targets a specific individual and has no material impact on general shareholders.",
    "check": "",
    "original": "General Remittance Order dated December 17, 2026 against Aditya N Agarwal (PAN: AKTPA4024B) in the matter of Kalahridhaan Trendz Limited under RC No. 9310 of 2026",
-   "latency": 5.6,
-   "lane": "fast"
-  },
-  {
-   "id": "12eb069a1e6edee6",
-   "time": "2026-12-17T18:00:14+05:30",
-   "headline": "Settlement order in the matter of Aavishkaar India Micro Venture Capital Fund",
-   "source": "SEBI",
-   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-aavishkaar-india-micro-venture-capital-fund_106335.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Regulatory"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "settlement",
-   "action": "",
-   "reason": [
-    "Routine settlement order regarding a venture capital fund."
-   ],
-   "risks": [],
-   "plain": "A regulatory settlement order was issued for a venture fund.",
-   "why": "Settlement orders for private funds generally do not impact public stock markets.",
-   "check": "",
-   "original": "Settlement order in the matter of Aavishkaar India Micro Venture Capital Fund",
    "latency": 5.6,
    "lane": "fast"
   }
