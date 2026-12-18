@@ -1,7 +1,52 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-18T11:31:19+05:30",
+ "updated": "2026-12-18T11:31:54+05:30",
  "items": [
+  {
+   "id": "1f85e768635cc77c",
+   "time": "2026-12-18T11:31:03+05:30",
+   "headline": "Siemens Energy India Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/ENRIN2_18122026113043_Reg30SMP18122026.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "SIEMENS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Capital Goods"
+   ],
+   "impact": 50,
+   "confidence": 60,
+   "category": "Management",
+   "action": "Watch for clarity on the strategic direction under the new leadership.",
+   "reason": [
+    "Change in key management personnel can influence strategic execution."
+   ],
+   "risks": [
+    "Leadership transitions may cause temporary operational uncertainty."
+   ],
+   "plain": "The company announced a change in its top management team.",
+   "why": "New leaders often bring different strategies that can change how the business performs over time.",
+   "check": "Look for statements from the new leaders regarding their business plans.",
+   "original": "Siemens Energy India Limited has informed the Exchange about change in Management |SUBJECT: Change in Management",
+   "latency": 51.1,
+   "lane": "fast",
+   "quotes": {
+    "SIEMENS": {
+     "px": 3826.0,
+     "prev": 3807.0,
+     "move": 0.5,
+     "at": "2026-12-18T11:31:54+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "bc9ed62b1851cd65",
    "time": "2026-12-18T11:29:48+05:30",
@@ -2781,39 +2826,6 @@
    "check": "",
    "original": "BOJ SETS RATE POLICY WITH 7-2 SPLIT VOTE",
    "latency": 60.9,
-   "lane": "fast"
-  },
-  {
-   "id": "ba83809a239be4c0",
-   "time": "2026-12-18T08:24:16+05:30",
-   "headline": "BOJ INTEREST RATE DECISION ACTUAL: 1.50% VS 1.25% PREVIOUS; EST 1.50%",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/11768",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Macro"
-   ],
-   "impact": 10,
-   "confidence": 50,
-   "category": "Global Macro",
-   "action": "Monitor Nifty 50 for initial reaction to global risk sentiment shifts.",
-   "reason": [
-    "Bank of Japan rate hike is a global macro event.",
-    "No direct impact on specific Indian listed stocks."
-   ],
-   "risks": [
-    "Potential volatility in global markets.",
-    "Indirect impact on Indian rupee and FII flows."
-   ],
-   "plain": "Japan's central bank raised its main interest rate to 1.50%.",
-   "why": "This is a global event that might slightly affect Indian markets but does not directly change any specific Indian company's business.",
-   "check": "Look at how the Nifty 50 index moves in the first hour of trading.",
-   "original": "BOJ INTEREST RATE DECISION ACTUAL: 1.50% VS 1.25% PREVIOUS; EST 1.50%",
-   "latency": 32.7,
    "lane": "fast"
   }
  ]
