@@ -1,7 +1,86 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-18T11:43:18+05:30",
+ "updated": "2026-12-18T11:43:48+05:30",
  "items": [
+  {
+   "id": "3b6588e8c97f3220",
+   "time": "2026-12-18T11:42:56+05:30",
+   "headline": "OCCL Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/OCCLLTD_18122026114232_IntimationReg30ADD18122026.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "No listed-stock impact",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "No listed company is clearly affected.",
+   "check": "",
+   "original": "OCCL Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
+   "latency": 52.3,
+   "lane": "fast"
+  },
+  {
+   "id": "dd7d008f36164cb1",
+   "time": "2026-12-18T11:42:55+05:30",
+   "headline": "PVR INOX Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/PVRINOXLTD_18122026114239_PVRINOXPressRelease18122026.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "INOXINDIA",
+     "direction": "up"
+    },
+    {
+     "symbol": "PVRINOX",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "PVR INOX Limited has informed the Exchange regarding a press release dated December 18, 2026, titled \"PVR INOX ENTERS INTO STRATEGIC PARTNERSHIP WITH M3M INDIA GROUP TO BRING 11 PREMIUM CINEMA SCREENS TO NOIDA AND GURUGRAM\". |SUBJECT: Press Release",
+   "latency": 53.3,
+   "lane": "fast",
+   "quotes": {
+    "INOXINDIA": {
+     "px": 2646.5,
+     "prev": 2686.4,
+     "move": -1.49,
+     "at": "2026-12-18T11:43:48+05:30",
+     "delay": 900
+    },
+    "PVRINOX": {
+     "px": 1683.0,
+     "prev": 1740.1,
+     "move": -3.28,
+     "at": "2026-12-18T11:43:48+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "b83be1a9498f2620",
    "time": "2026-12-18T11:42:21+05:30",
@@ -2715,78 +2794,6 @@
    "check": "Look at how Indian technology stocks open on the exchange.",
    "original": "Micron shares fell more than 6% in extended trading after its second-quarter sales outlook exceeded analyst averages but missed some higher investor expectations. The company cited risks including weaker consumer demand and export controls, while strong AI data-centre orders continue to drive growth",
    "latency": 33.3,
-   "lane": "fast"
-  },
-  {
-   "id": "59fbce504f9f1f30",
-   "time": "2026-12-18T08:47:39+05:30",
-   "headline": "UNITED SPIRITS: CO. COMPLETES ₹16,660 CRORE SALE OF ROYAL CHALLENGERS SPORTS; EXITS RCB OWNERSHIP",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/11773",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "UNITDSPR",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "FMCG",
-    "Beverages"
-   ],
-   "impact": 65,
-   "confidence": 70,
-   "category": "Corporate Action",
-   "action": "Monitor if the cash inflow is explicitly linked to debt reduction or buybacks in upcoming disclosures.",
-   "reason": [
-    "Completion of a ₹16,660 crore asset sale provides significant liquidity.",
-    "Exit from non-core sports ownership signals a strategic refocus on the core business."
-   ],
-   "risks": [
-    "Market may have already priced in the deal completion.",
-    "Uncertainty regarding the specific deployment of the raised funds."
-   ],
-   "plain": "The company finished selling its cricket team stake for a large sum of money.",
-   "why": "This brings in a lot of cash, which can help the company pay off debts or invest in its main business.",
-   "check": "Look for official statements on how the company plans to use the new cash.",
-   "original": "UNITED SPIRITS: CO. COMPLETES ₹16,660 CRORE SALE OF ROYAL CHALLENGERS SPORTS; EXITS RCB OWNERSHIP",
-   "latency": 39.6,
-   "lane": "fast"
-  },
-  {
-   "id": "3042aa963fce2107",
-   "time": "2026-12-18T08:45:54+05:30",
-   "headline": "HDFC AMC: CO'S STRUCTURED CREDIT FUND RAISES OVER ₹1,800 CRORE AT FINAL CLOSE; ANCHORED BY IFC",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/11772",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "AMC",
-    "Finance"
-   ],
-   "impact": 10,
-   "confidence": 50,
-   "category": "Fundraising",
-   "action": "No specific stock action required; monitor AMC sector sentiment if volume spikes.",
-   "reason": [
-    "Routine fund closing for an asset management company.",
-    "No direct listed entity named in the headline."
-   ],
-   "risks": [
-    "None specific to listed stocks."
-   ],
-   "plain": "A major fund manager successfully raised money for a new investment fund.",
-   "why": "This is normal business activity for fund managers and does not directly change the value of any specific stock.",
-   "check": "",
-   "original": "HDFC AMC: CO'S STRUCTURED CREDIT FUND RAISES OVER ₹1,800 CRORE AT FINAL CLOSE; ANCHORED BY IFC",
-   "latency": 24.2,
    "lane": "fast"
   }
  ]
