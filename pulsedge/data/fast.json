@@ -1,7 +1,59 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-18T13:01:17+05:30",
+ "updated": "2026-12-18T13:01:48+05:30",
  "items": [
+  {
+   "id": "14f109799e6f64a2",
+   "time": "2026-12-18T13:01:19+05:30",
+   "headline": "Stocks to buy: IHCL, ITC Hotels, Leela and Chalet - Nomura turns bullish on 4 hotel stocks, raises targets. Do you own?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-ihcl-itc-hotels-leela-and-chalet-nomura-turns-bullish-on-4-hotel-stocks-raises-targets-do-you-own-11797578349325.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "ITCHOTELS",
+     "direction": "up"
+    },
+    {
+     "symbol": "ITC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Nomura raised price targets for IHCL, ITC Hotels, Leela Hotels and Chalet Hotels, upgrading Chalet to Buy. It expects limited room supply, strong occupancy, weddings and major events to support hotel rates.",
+   "latency": 29.2,
+   "lane": "fast",
+   "quotes": {
+    "ITCHOTELS": {
+     "px": 202.28,
+     "prev": 204.86,
+     "move": -1.26,
+     "at": "2026-12-18T13:01:48+05:30",
+     "delay": 900
+    },
+    "ITC": {
+     "px": 302.05,
+     "prev": 304.4,
+     "move": -0.77,
+     "at": "2026-12-18T13:01:48+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "974659e72baba8ec",
    "time": "2026-12-18T12:58:05+05:30",
@@ -2544,33 +2596,6 @@
    "check": "",
    "original": "Ambika Cotton Mills Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 56.3,
-   "lane": "fast"
-  },
-  {
-   "id": "6bf1cc4090a0e4cc",
-   "time": "2026-12-18T10:53:26+05:30",
-   "headline": "SONAM LIMITED",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/SONAMCLOCK_18122026105249_New_Prodcut_Sonam.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 50,
-   "category": "Corporate Updates",
-   "action": "",
-   "reason": [
-    "No matching listed candidate symbol provided."
-   ],
-   "risks": [],
-   "plain": "An unlisted company announced a new product launch.",
-   "why": "It does not affect any listed stocks we track.",
-   "check": "",
-   "original": "SONAM LIMITED has informed the Exchange regarding 'NEW PRODUCT LAUNCH'. |SUBJECT: Updates",
-   "latency": 53.5,
    "lane": "fast"
   }
  ]
