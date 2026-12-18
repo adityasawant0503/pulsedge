@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-18T14:53:34+05:30",
+ "updated": "2026-12-18T14:54:09+05:30",
  "items": [
   {
    "id": "cedde7ab9cdcefc7",
@@ -30,6 +30,34 @@
    "check": "",
    "original": "Dwarikesh Sugar Industries Limited has informed the Exchange regarding Proceedings of Postal Ballot |SUBJECT: Shareholders meeting",
    "latency": 57.5,
+   "lane": "fast"
+  },
+  {
+   "id": "ef223f0b36ce17a8",
+   "time": "2026-12-18T14:48:01+05:30",
+   "headline": "Unimech Aerospace hits 52-week high, gains 4%; MOFSL reiterates BUY rating",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/unimech-aerospace-hits-52-week-high-gains-4-mofsl-reiterates-buy-rating-126121800553_1.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 90,
+   "category": "market_report",
+   "action": "",
+   "reason": [
+    "Brokerage rating reiteration and historical price movement.",
+    "No direct actionable trade triggers from this news."
+   ],
+   "risks": [],
+   "plain": "An aerospace company hit a new high after a brokerage recommended buying its shares.",
+   "why": "Broker recommendations on stocks that have already moved heavily are generally safe to skip for new positions.",
+   "check": "",
+   "original": "Unimech Aerospace has rallied nearly 15% in the last two trading sessions, after the company said it held the groundbreaking ceremony for its ₹320 crore semiconductor manufacturing plant in Bengaluru.",
+   "latency": 368.4,
    "lane": "fast"
   },
   {
@@ -2549,47 +2577,6 @@
    "original": "Repro India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 32.4,
    "lane": "fast"
-  },
-  {
-   "id": "99cd9be0f5193349",
-   "time": "2026-12-18T12:47:01+05:30",
-   "headline": "Adani Energy Solutions Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/ADANITRANS_18122026124650_AESL_-_SE_Intimation.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "ADANIENSOL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Adani Energy Solutions Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
-   "latency": 47.4,
-   "lane": "fast",
-   "quotes": {
-    "ADANIENSOL": {
-     "px": 1301.1,
-     "prev": 1313.0,
-     "move": -0.91,
-     "at": "2026-12-18T12:47:48+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
