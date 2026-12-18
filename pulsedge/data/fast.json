@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-18T14:09:16+05:30",
+ "updated": "2026-12-18T14:09:35+05:30",
  "items": [
   {
    "id": "30e05f1c5dd06cd9",
@@ -29,6 +29,47 @@
    "original": "THE MOTOR & GENERAL FINANCE LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 96.5,
    "lane": "fast"
+  },
+  {
+   "id": "e67986e7506630a2",
+   "time": "2026-12-18T14:05:42+05:30",
+   "headline": "Black Box shares surge 11% on ₹1,400 cr order from US-based hyperscaler",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/black-box-shares-surge-11-on-1-400-cr-order-from-us-based-hyperscaler-126121800493_1.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BBOX",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Black Box said that it has secured an additional order worth $140 million (~₹1,400 crore) from an existing customer.",
+   "latency": 233.3,
+   "lane": "fast",
+   "quotes": {
+    "BBOX": {
+     "px": 1102.65,
+     "prev": 1025.45,
+     "move": 7.53,
+     "at": "2026-12-18T14:09:35+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "1cb78247e64cb0b5",
@@ -2520,47 +2561,6 @@
    "original": "Dilip Buildcon Limited has informed the Exchange about Bagging/Receiving of orders/contracts (Sub-para 4-Para B) |SUBJECT: Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
    "latency": 56.0,
    "lane": "fast"
-  },
-  {
-   "id": "5ec328115e79c748",
-   "time": "2026-12-18T11:53:05+05:30",
-   "headline": "Den Networks Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/team_jfutak_18122026114914_Dis8.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "RELIANCE",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Reliance Industries Limited has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 |SUBJECT: Disclosure under SEBI Takeover Regulations",
-   "latency": 73.0,
-   "lane": "fast",
-   "quotes": {
-    "RELIANCE": {
-     "px": 1257.6,
-     "prev": 1244.0,
-     "move": 1.09,
-     "at": "2026-12-18T11:54:17+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
