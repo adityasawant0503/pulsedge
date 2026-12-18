@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-18T14:39:35+05:30",
+ "updated": "2026-12-18T14:43:47+05:30",
  "items": [
+  {
+   "id": "1cc4c990d2c2cb69",
+   "time": "2026-12-18T14:42:21+05:30",
+   "headline": "Oil Country Tubular Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/team_jfutak_18122026143751_Dis10.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "OIL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Kamineni Life Sciences Private Limited has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011. |SUBJECT: Disclosure under SEBI Takeover Regulations",
+   "latency": 86.8,
+   "lane": "fast",
+   "quotes": {
+    "OIL": {
+     "px": 428.85,
+     "prev": 423.6,
+     "move": 1.24,
+     "at": "2026-12-18T14:43:47+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "d3bdfae8cec3ce66",
    "time": "2026-12-18T14:38:33+05:30",
@@ -2534,35 +2575,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "ROSSELL TECHSYS LIMITED has informed the Exchange about Bagging/Receiving of orders/contracts (Sub-para 4-Para B) |SUBJECT: Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
    "latency": 84.2,
-   "lane": "fast"
-  },
-  {
-   "id": "56e50f2d89309909",
-   "time": "2026-12-18T12:40:00+05:30",
-   "headline": "626 th Meeting of Central Board of the Reserve Bank of India",
-   "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Banking"
-   ],
-   "impact": 0,
-   "confidence": 90,
-   "category": "Regulatory",
-   "action": "",
-   "reason": [
-    "Routine board meeting announcement with no specific policy changes or actionable financial impact."
-   ],
-   "risks": [],
-   "plain": "The central bank held a routine board meeting to discuss general administrative matters.",
-   "why": "This is a standard administrative update that does not change bank policies or affect share prices.",
-   "check": "",
-   "original": "626 th Meeting of Central Board of the Reserve Bank of India",
-   "latency": 80.5,
    "lane": "fast"
   }
  ]
