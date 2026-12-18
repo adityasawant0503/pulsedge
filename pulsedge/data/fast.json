@@ -1,7 +1,70 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-18T17:18:54+05:30",
+ "updated": "2026-12-18T17:19:50+05:30",
  "items": [
+  {
+   "id": "f1e2d0ec986dca74",
+   "time": "2026-12-18T17:19:04+05:30",
+   "headline": "Thirumalai Chemicals Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/TIRUMALCHM1_18122026171828_Intimation_GSTSD.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Thirumalai Chemicals Limited has informed the Exchange about Action(s) taken or orders passed |SUBJECT: Action(s) taken or orders passed",
+   "latency": 46.3,
+   "lane": "fast"
+  },
+  {
+   "id": "dfe433a01cadfc47",
+   "time": "2026-12-18T17:18:44+05:30",
+   "headline": "Acme Solar Holdings Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/ACMECS_18122026171726_Intimation18122026.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "ACMESOLAR",
+     "direction": "up"
+    },
+    {
+     "symbol": "SOLARINDS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Acme Solar Holdings Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+   "latency": 66.3,
+   "lane": "fast"
+  },
   {
    "id": "db38146c7f870110",
    "time": "2026-12-18T17:17:07+05:30",
@@ -2235,69 +2298,6 @@
    "check": "",
    "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
    "latency": 127.3,
-   "lane": "fast"
-  },
-  {
-   "id": "09b230c210f05665",
-   "time": "2026-12-18T15:43:09+05:30",
-   "headline": "UNO Minda Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/MINDAIND1_18122026154226_tradingwindow31122026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "MINDACORP",
-     "direction": "up"
-    },
-    {
-     "symbol": "UNOMINDA",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "UNO Minda Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 39.5,
-   "lane": "fast"
-  },
-  {
-   "id": "4c508540bfd79aa5",
-   "time": "2026-12-18T15:42:38+05:30",
-   "headline": "SFC Environmental Technologies Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/COMPLIANCE_SFC_18122026154152_SE_Intimation_Cover_letter_Signed.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "SFC Environmental Technologies Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
-   "latency": 70.5,
    "lane": "fast"
   }
  ]
