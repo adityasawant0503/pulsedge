@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-18T17:05:12+05:30",
+ "updated": "2026-12-18T17:05:44+05:30",
  "items": [
   {
    "id": "b524933aee3b172d",
@@ -506,6 +506,33 @@
    "check": "",
    "original": "AEROFLEX INDUSTRIES: CO TO CONSIDER FUNDRAISING VIA PREFERENTIAL ISSUE, CAPACITY EXPANSION AND INCORPORATION OF US SUBSIDIARY AT BOARD MEETING ON DEC 23",
    "latency": 87.5,
+   "lane": "fast"
+  },
+  {
+   "id": "8e8555458d45dc3f",
+   "time": "2026-12-18T16:44:04+05:30",
+   "headline": "Micron earnings test tech-fueled stock market rally",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
+   "section": "global",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Global: no clear India link",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "World news with no clear link to Indian shares.",
+   "check": "",
+   "original": "Thursday's bumper tech-led rally in U.S. stock indexes is at risk from a sharp drop in Micron shares in extended trading.",
+   "latency": 1300.8,
    "lane": "fast"
   },
   {
@@ -2253,47 +2280,6 @@
    "original": "KohinoorFoods Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 30.8,
    "lane": "fast"
-  },
-  {
-   "id": "708df8b1a6670ce8",
-   "time": "2026-12-18T15:26:27+05:30",
-   "headline": "Meesho Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/MEESHO_18122026152615_MLIntimationAllotmentofESOPs18Dec2026.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "MEESHO",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Meesho Limited has informed the Exchange regarding Allotment of 547213 Shares. |SUBJECT: ESOP/ESOS/ESPS",
-   "latency": 66.6,
-   "lane": "fast",
-   "quotes": {
-    "MEESHO": {
-     "px": 268.35,
-     "prev": 263.75,
-     "move": 1.74,
-     "at": "2026-12-18T15:27:33+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
