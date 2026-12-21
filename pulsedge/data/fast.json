@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-21T10:38:59+05:30",
+ "updated": "2026-12-21T10:39:27+05:30",
  "items": [
   {
    "id": "9673bad105038a0b",
@@ -2426,6 +2426,48 @@
    ],
    "plain": "The stock market is down today, and one specific company's shares are falling.",
    "why": "This is just a report of what is happening right now, not a new reason why the price is moving.",
+   "check": "",
+   "original": "Sensex Today | Stock Market LIVE Updates Monday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.59 per cent and 0.53 per cent, respectively",
+   "lane": "fast"
+  },
+  {
+   "id": "3c0cdca174c32ba3",
+   "time": "2026-12-21T07:54:44+05:30",
+   "headline": "Stock Market LIVE: Sensex falls 300 pts; Kalyan Jewellers, LG Electronics top MidCap losers",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "KALYANKJIL",
+     "direction": "down"
+    },
+    {
+     "symbol": "LGEINDIA",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Jewellery",
+    "Consumer Electronics"
+   ],
+   "impact": 20,
+   "confidence": 80,
+   "category": "market_colour",
+   "action": "No specific action; observe if these stocks underperform the broader market index.",
+   "reason": [
+    "Headline is a live market summary indicating general weakness.",
+    "No new company-specific fundamental news is provided."
+   ],
+   "risks": [
+    "Market-wide volatility may continue.",
+    "Lack of specific catalyst for the drop."
+   ],
+   "plain": "The stock market fell today, with two specific companies dropping more than others.",
+   "why": "This is just a report of current prices, not new news that changes the company's value.",
    "check": "",
    "original": "Sensex Today | Stock Market LIVE Updates Monday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.59 per cent and 0.53 per cent, respectively",
    "lane": "fast"
