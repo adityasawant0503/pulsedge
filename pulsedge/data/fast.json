@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-21T10:55:58+05:30",
+ "updated": "2026-12-21T10:56:29+05:30",
  "items": [
   {
    "id": "cec6656132844946",
@@ -243,6 +243,53 @@
    "original": "ATLANTA ELECTRICALS: CO SAYS 15% OF ORDER REVENUE TO BE RECOGNISED IN FY27; WILL BOOK PART OF THE ORDER REVENUE IN FY27, WITH THE REMAINDER RECOGNISED IN FY28",
    "latency": 34.2,
    "lane": "fast"
+  },
+  {
+   "id": "06754a96e0088893",
+   "time": "2026-12-21T10:38:18+05:30",
+   "headline": "Hospital stock Narayana Hrudayalaya plunges 13%; what's behind the fall?",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/hospital-stock-narayana-hrudayalaya-plunges-13-what-s-behind-the-fall-126122100171_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "NH",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Healthcare"
+   ],
+   "impact": 65,
+   "confidence": 70,
+   "category": "Management Change",
+   "action": "Monitor for further management updates or clarification on the resignation's impact on operations.",
+   "reason": [
+    "Resignation of a senior executive (Whole-time Director/Executive Vice Chairman) creates uncertainty.",
+    "Stock has already dropped 13%, indicating significant market reaction."
+   ],
+   "risks": [
+    "Potential for further selling if no clear succession plan is announced.",
+    "Operational disruption concerns."
+   ],
+   "plain": "A top leader at a hospital company quit, causing the stock price to drop sharply.",
+   "why": "Leadership changes can worry investors about the company's future direction and stability.",
+   "check": "Look for official company statements explaining the reason for the resignation.",
+   "original": "Viren Prasad Shetty, Narayana Hrudayalaya's Whole-time Director designated as Executive Vice Chairman, resigned with effect December 18, 2026.",
+   "latency": 1091.8,
+   "lane": "fast",
+   "quotes": {
+    "NH": {
+     "px": 1879.6,
+     "prev": 2115.9,
+     "move": -11.17,
+     "at": "2026-12-21T10:56:29+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "b3739c8bd571fcd4",
@@ -2714,6 +2761,37 @@
    "lane": "fast"
   },
   {
+   "id": "da2352b35ff2b122",
+   "time": "2026-12-21T07:54:38+05:30",
+   "headline": "Stock Market LIVE: Sensex falls 300 pts, Nifty below 25,600; Nifty PSU Bank down over 2%",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 10,
+   "confidence": 90,
+   "category": "Market Update",
+   "action": "No specific action required for individual stocks based on this general market update.",
+   "reason": [
+    "General market decline with no specific company news.",
+    "PSU bank weakness is a sector trend, not a specific stock event."
+   ],
+   "risks": [
+    "Broad market volatility may affect all holdings."
+   ],
+   "plain": "The overall stock market went down, with bank stocks falling the most.",
+   "why": "This is a general market movement, not news about a specific company.",
+   "check": "",
+   "original": "Sensex Today | Stock Market LIVE Updates Monday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 1.13 per cent and 0.75 per cent, respectively",
+   "lane": "fast"
+  },
+  {
    "id": "28767b9ed1b06db5",
    "time": "2026-12-21T07:54:26+05:30",
    "headline": "Stock Market LIVE: Sensex drops 400 pts, Nifty below 25,600; Adani Enterprises drops nearly 6%",
@@ -2745,76 +2823,6 @@
    ],
    "plain": "The overall stock market fell slightly, and one major company's shares dropped by about 6 percent.",
    "why": "This is just a report of current prices moving down, not new news about the company's business.",
-   "check": "",
-   "original": "Sensex Today | Stock Market LIVE Updates Monday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.59 per cent and 0.53 per cent, respectively",
-   "lane": "fast"
-  },
-  {
-   "id": "b9da0d746913cc20",
-   "time": "2026-12-21T07:54:24+05:30",
-   "headline": "Stock Market LIVE: Sensex falls 300 pts, Nifty around 25,600; VIX rises over 5%",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [],
-   "sectors": [
-    "Market"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "market-color",
-   "action": "No specific action for individual stocks based on this general market update.",
-   "reason": [
-    "General market movement without specific new information.",
-    "No specific listed company named."
-   ],
-   "risks": [],
-   "plain": "The overall stock market index fell slightly during the trading day.",
-   "why": "This is a general market update and does not provide specific news about any single company.",
-   "check": "",
-   "original": "Sensex Today | Stock Market LIVE Updates Monday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.59 per cent and 0.53 per cent, respectively",
-   "lane": "fast"
-  },
-  {
-   "id": "c220882dc63ced00",
-   "time": "2026-12-21T07:54:15+05:30",
-   "headline": "Stock Market LIVE: Sensex drops 400 pts; Kalyan Jewellers, LG Electronics top MidCap losers",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "KALYANKJIL",
-     "direction": "down"
-    },
-    {
-     "symbol": "LGEINDIA",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Jewellery",
-    "Consumer Electronics"
-   ],
-   "impact": 20,
-   "confidence": 50,
-   "category": "Market Live Blog",
-   "action": "No specific action required as this is a live market update reflecting current price movements.",
-   "reason": [
-    "Headline is a live blog summary of current price action, not new fundamental news.",
-    "Mentions stocks as top losers, which is a description of the current state, not a catalyst."
-   ],
-   "risks": [
-    "Price drops may continue if broader market sentiment weakens, but no new company-specific risk is identified."
-   ],
-   "plain": "The stock market went down today, and two specific companies had some of the biggest drops.",
-   "why": "This is just a report of what is happening right now in the market, not new information that changes the future value of the companies.",
    "check": "",
    "original": "Sensex Today | Stock Market LIVE Updates Monday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.59 per cent and 0.53 per cent, respectively",
    "lane": "fast"
