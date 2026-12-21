@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-21T09:44+05:30",
+ "updated": "2026-12-21T10:01+05:30",
  "nifty50": {
   "updated": "2026-12-21",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged Alembic Pharma's US FDA approval for Vortioxetine tablets, boosting pharma outlook. Renewable energy firms like Crompton Greaves and Sterling & Wilson won large solar contracts, showing strong demand despite a cancelled project. The government is weighing a ₹335 billion incentive for locally made small passenger planes and BSE's fee hike could lift earnings, while Flipkart paused its food‑delivery launch, possibly helping Swiggy. US Senate cleared AI‑chip export rules, which could affect Indian IT firms providing AI services.",
+  "summary": "PulsEdge flagged a busy day for Indian stocks, with strong news in defence and renewable energy. HAL shares hit a new high after reports that the air force is adopting its Tejas fighter jet. Several companies, including Sterling and Wilson and Skipper, announced large new contracts worth hundreds of crores. Meanwhile, Bandhan Bank said its owners plan to reduce their stake, which could affect the share price.",
   "themes": [
-   "Regulatory approvals are lifting sector sentiment",
-   "Renewable energy contracts are expanding future revenue",
-   "Policy moves and corporate actions are creating mixed signals"
+   "Defence sector momentum with new orders and government support",
+   "Renewable energy companies securing large-scale solar and power projects",
+   "Regulatory approvals and government incentives driving business growth"
   ],
   "watch": [
-   "Execution risk on large solar projects for Crompton Greaves and Sterling & Wilson",
-   "Progress of the ₹335 billion airline incentive and its effect on HAL",
-   "How US AI‑chip export rules may influence Indian IT service providers"
+   "How the market reacts to Bandhan Bank's plan to reduce promoter ownership",
+   "Execution timelines for the large new contracts in solar and power equipment",
+   "Further details on the government's proposed incentive for small passenger planes"
   ],
   "date": "2026-12-21",
-  "basis": "f1950a6a1d9a",
-  "updated": "2026-12-21T09:16+05:30",
-  "model": "openai/gpt-oss-120b",
-  "items": 21
+  "basis": "3aada4545161",
+  "updated": "2026-12-21T10:01+05:30",
+  "model": "qwen/qwen3.8-27b",
+  "items": 37
  },
  "stocks": {
   "CUB": {
@@ -235,6 +235,22 @@
    "updated": "2026-12-18T17:30+05:30",
    "model": "qwen/qwen3.8-27b"
   },
+  "HAL": {
+   "summary": "Hindustan Aeronautics Ltd. (HAL) shares rose 7% to a new high after reports that the Indian Air Force is adopting the Tejas Mk1A fighter jet. Additionally, the government is considering a large incentive program to encourage airlines to buy locally made small passenger planes.",
+   "why": "These developments suggest potential for increased future orders and business activity for the company, which could impact the value of its shares.",
+   "upside": "If the government finalizes the incentive program, it could lead to more orders for locally made aircraft.",
+   "downside": "The stock has already risen sharply, so investors might sell to lock in profits, causing the price to drop.",
+   "watch": [
+    "Official confirmation of the Tejas Mk1A induction by the Indian Air Force.",
+    "Final details and timeline of the government's aircraft purchase incentive program.",
+    "Updates on supply chain activities, such as orders for aerospace-grade materials from suppliers."
+   ],
+   "about": "Hindustan Aeronautics Ltd. is an Indian state aircraft manufacturer involved in the production of fighter jets and other aircraft.",
+   "basis": "f5a67ddb6704",
+   "items": 7,
+   "updated": "2026-12-21T10:01+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "INDIGO": {
    "summary": "IndiGo shares have slipped 4‑6% after a spike in crude oil prices and rumors that Adani is in talks with co‑founder Rakesh Gangwal about a new airline venture. The stock exchange has asked IndiGo to comment on these reports, adding to the uncertainty.",
    "why": "Shareholders see price swings from higher fuel costs and the possibility of a new partnership that could reshape the competitive landscape.",
@@ -295,22 +311,6 @@
    ],
    "about": "Azad Engineering Ltd. operates in the capital goods sector, providing engineering and manufacturing services.",
    "basis": "0d3ae61042b4",
-   "items": 3,
-   "updated": "2026-12-21T09:01+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
-  "HAL": {
-   "summary": "The Indian government is considering a 335 billion‑rupee incentive and a $3.6 billion subsidy to encourage airlines to buy locally made small passenger planes, which could boost orders for Hindustan Aeronautics Ltd (HAL). The proposals are still under review, so the outcome is uncertain.",
-   "why": "Shareholders could see higher revenue if the incentives lead to more aircraft orders for HAL, but the benefit depends on the final policy decision.",
-   "upside": "If the incentive and subsidy are approved, HAL could receive additional orders and improve earnings.",
-   "downside": "If the government delays or drops the proposals, expected order growth may not materialise.",
-   "watch": [
-    "Final approval of the 335 billion‑rupee incentive program",
-    "Implementation details of the $3.6 billion aircraft subsidy",
-    "Any new contracts or orders for HAL's small passenger planes"
-   ],
-   "about": "HAL is an Indian aerospace and defence company that designs and manufactures aircraft, including small passenger planes.",
-   "basis": "68052020a89a",
    "items": 3,
    "updated": "2026-12-21T09:01+05:30",
    "model": "openai/gpt-oss-120b"
@@ -473,6 +473,22 @@
    "items": 2,
    "updated": "2026-12-18T13:46+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "BANDHANBNK": {
+   "summary": "Bandhan Bank plans to reduce its owners' stake from 37% to 26% by selling shares to the general public. A senior leader confirmed this will happen through open market sales rather than to a single specific buyer.",
+   "why": "Selling a large number of shares increases the supply available to buy, which can put downward pressure on the share price for existing investors.",
+   "upside": "The bank noted that spreading these sales over a long period could minimize any immediate impact on the price.",
+   "downside": "A significant increase in shares available for sale may lower the share price over time as the owners reduce their holding.",
+   "watch": [
+    "The specific timeline for when the share sales will begin.",
+    "How the market reacts to the increased supply of shares.",
+    "Any updates on the bank's trading plan filed with the exchange."
+   ],
+   "about": "Bandhan Bank is a financial services company listed on the NSE.",
+   "basis": "9dbf614ccaa8",
+   "items": 3,
+   "updated": "2026-12-21T10:01+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "COHANCE": {
    "summary": "Cohance Lifesciences received a USFDA OAI classification for its Jaggaiahpet API facility. The company noted that US sales from this site contributed less than 2% of its FY26 revenue.",
@@ -851,6 +867,22 @@
    "updated": "2026-12-18T19:31+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "BANKINDIA": {
+   "summary": "Bank of India shares recently rose as part of a broader rally in public sector banks, driven by news of a proposed increase in foreign investment limits. The bank also announced it would disclose its latest credit rating to the stock exchange.",
+   "why": "Changes in foreign investment rules and credit ratings can affect how much it costs the bank to borrow money and how confident investors feel about its stability.",
+   "upside": "If the credit rating remains strong and the new foreign investment rules are approved, it could boost investor confidence in the bank.",
+   "downside": "A lower credit rating or a failure of the new investment rules to pass could lead to a drop in the share price.",
+   "watch": [
+    "The final outcome of the proposed foreign investment limit increase.",
+    "The specific details of the upcoming credit rating disclosure.",
+    "Whether the recent buying pattern continues or reverses."
+   ],
+   "about": "Bank of India is a financial services company listed on the NSE.",
+   "basis": "7555aad082dd",
+   "items": 5,
+   "updated": "2026-12-21T10:01+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "LUPIN": {
    "summary": "Lupin is in the news after announcing the sale of a step‑down subsidiary and being highlighted in recent watch lists, while analysts have flagged it as a top pick ahead of a possible Nifty pullback.",
    "why": "Shareholders should note the cash inflow from the sale and the impact of analyst sentiment on the stock.",
@@ -867,22 +899,6 @@
    "updated": "2026-12-21T08:17+05:30",
    "model": "openai/gpt-oss-120b"
   },
-  "BANKINDIA": {
-   "summary": "Bank of India shares rose recently after news that the government may raise foreign investment limits for public sector banks. The bank also announced it will disclose its latest credit rating on the stock exchange.",
-   "why": "Changes in foreign investment rules can affect how much money flows into the bank, while the credit rating shows how safe lenders view the company.",
-   "upside": "If the credit rating is strong, it may help the bank borrow money at lower costs.",
-   "downside": "If the credit rating is downgraded, it could hurt the bank's reputation and share price.",
-   "watch": [
-    "The final credit rating announcement",
-    "Official government updates on foreign investment limits",
-    "How the Financials sector index moves in the coming days"
-   ],
-   "about": "Bank of India is a public sector bank in the financial services sector.",
-   "basis": "2748c785f04c",
-   "items": 4,
-   "updated": "2026-12-21T06:31+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
   "TITAGARH": {
    "summary": "Titagarh Rail Systems achieved back-to-back milestones by delivering a new rail system to the Indian Navy. It also signed an agreement for the transfer of technology to make defense equipment.",
    "why": "These updates show that the company is expanding into new, high-value defense areas and winning important government contracts.",
@@ -897,6 +913,21 @@
    "basis": "3e6d213d0a5a",
    "items": 3,
    "updated": "2026-12-18T20:30+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "CIPLA": {
+   "summary": "PulsEdge flagged that Cipla is one of India's largest listed companies in the Nifty 50 index. Its healthcare sector recently saw gains of 1.4% in the last session and 4.8% over five sessions.",
+   "why": "This matters because sector momentum and inclusion in major indices can influence overall market interest in the company.",
+   "upside": "Broader healthcare sector gains could support positive momentum for companies in the industry.",
+   "downside": "Broader market sentiment shifts can cause technical patterns to fail.",
+   "watch": [
+    "Healthcare sector performance trends",
+    "Broader market sentiment changes"
+   ],
+   "about": "Cipla Ltd. is a healthcare company operating in the Indian stock market.",
+   "basis": "880230c62a6f",
+   "items": 2,
+   "updated": "2026-12-21T10:01+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "INFY": {
@@ -979,38 +1010,6 @@
    "updated": "2026-12-18T11:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "ANURAS": {
-   "summary": "Anupam Rasayan India Ltd. gets about 20‑25% of its business from Europe and is watching the pending EU‑India free trade agreement that could lower duties on chemicals. Both factors are currently influencing its outlook.",
-   "why": "Shareholders should note that a European slowdown could hit earnings, while a successful FTA could boost profitability through lower tariffs.",
-   "upside": "If the EU‑India free trade deal is finalized and duties are reduced, the company could see higher margins.",
-   "downside": "A slowdown in Europe or a delay in the FTA negotiations could pressure earnings.",
-   "watch": [
-    "European economic trends",
-    "Progress on the EU‑India free trade agreement",
-    "Updates on the company’s European sales mix"
-   ],
-   "about": "Anupam Rasayan India Ltd. manufactures and sells chemicals.",
-   "basis": "b6ec72e310b7",
-   "items": 2,
-   "updated": "2026-12-18T10:00+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
-  "ADANIENT": {
-   "summary": "Adani Enterprises shares recently rose by up to 3.6 percent even though the wider market fell. The stock exchange also asked the company to clarify news about talks regarding a possible airline venture.",
-   "why": "This matters because news reports and market trends can cause sudden price swings in your shares. Until the company confirms the talks, the airline news remains a rumor.",
-   "upside": "Investor optimism could continue to push group stocks higher despite a weak broader market.",
-   "downside": "Broader market pressure could reverse recent gains, and rumor-driven volatility may cause sudden price swings.",
-   "watch": [
-    "The official response from the company regarding the airline venture rumor.",
-    "Whether broader market weakness pulls the share price down.",
-    "General stock price movements driven by market sentiment."
-   ],
-   "about": "Adani Enterprises Ltd. is one of India's 50 largest listed companies operating in the Metals & Mining sector.",
-   "basis": "9bce4e42ccf6",
-   "items": 3,
-   "updated": "2026-12-18T11:45+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "ADANIPORTS": {
    "summary": "Adani Ports and Special Economic Zone Limited recently submitted a regulatory update regarding a resolution plan for Tuticorin Coal Terminal Private Limited. This update concerns port assets and operations.",
    "why": "Updates on terminal resolutions affect asset efficiency and long-term capacity for port operators, which matters for the company's operations.",
@@ -1071,6 +1070,21 @@
    "items": 2,
    "updated": "2026-12-18T12:45+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "ADANIENT": {
+   "summary": "The stock exchange asked Adani Enterprises to clarify recent news about a possible airline partnership with IndiGo co-founder Rakesh Gangwal. Until the companies confirm this information, it remains just a rumor. Meanwhile, the company's sector index saw little change over the last few sessions.",
+   "why": "Unverified news and rumors can cause sudden swings in share prices without any underlying change in the business. Knowing whether reports are true helps you understand why the stock price might be moving.",
+   "upside": "",
+   "downside": "Unconfirmed reports can lead to sudden price swings driven purely by rumors.",
+   "watch": [
+    "An official response from Adani Enterprises to the stock exchange",
+    "Any confirmation or denial of the airline venture news"
+   ],
+   "about": "Adani Enterprises Ltd. is one of India's 50 largest listed companies operating in the Metals and Mining sector.",
+   "basis": "8093965d9257",
+   "items": 2,
+   "updated": "2026-12-21T10:01+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "MCX": {
    "summary": "MCX is currently in the news because gold and silver prices on its platform have dropped significantly. These moves are linked to a strong US dollar and fears about future interest rate hikes.",
