@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-21T12:45+05:30",
+ "updated": "2026-12-21T13:00+05:30",
  "nifty50": {
   "updated": "2026-12-21",
   "symbols": [
@@ -299,6 +299,22 @@
    "updated": "2026-12-21T11:16+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "SUPREMEIND": {
+   "summary": "PulsEdge flagged that Jindal Supreme (India) Limited announced it will acquire another company. Additionally, Supreme Facility Management Limited stated it will buy a 60% stake in Vision Engineering (Madras) Private Limited.",
+   "why": "These acquisitions could help the companies grow by adding new businesses, but they also bring the risk that merging operations might be difficult or costly.",
+   "upside": "The new deals could broaden the companies' services and drive future growth.",
+   "downside": "Integration challenges and higher debt from the purchases may hurt profitability.",
+   "watch": [
+    "How smoothly the new companies are merged into existing operations",
+    "Any increase in debt levels after the acquisitions",
+    "Official updates from NSE regarding the deal completion"
+   ],
+   "about": "",
+   "basis": "0ca0c32f0297",
+   "items": 4,
+   "updated": "2026-12-21T13:00+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "PATANJALI": {
    "summary": "Patanjali Foods shares fell to a new 52‑week low after the company paused a ₹965‑crore buyback. A board meeting is scheduled for 4 January 2027 to decide on the buyback. The pause has disappointed investors who were expecting short‑term price support.",
    "why": "Shareholders are watching the buyback decision because it can reduce the number of shares outstanding and potentially lift the stock price.",
@@ -314,22 +330,6 @@
    "items": 4,
    "updated": "2026-12-21T11:45+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "SUPREMEIND": {
-   "summary": "Supreme Facility Management Limited, a listed entity, announced it will acquire a 60% stake in Vision Engineering (Madras) Private Limited. This move is intended to broaden the company's service offerings and drive growth.",
-   "why": "For shareholders, this acquisition could expand the business scope, but it also introduces risks related to integrating the new company and managing increased debt.",
-   "upside": "The acquisition may successfully broaden the company's offerings and drive future growth.",
-   "downside": "Integration challenges and a higher debt load could negatively affect the company's profitability.",
-   "watch": [
-    "How smoothly the integration of Vision Engineering proceeds",
-    "Changes in the company's debt levels",
-    "Impact on profitability from the new acquisition"
-   ],
-   "about": "",
-   "basis": "81af8037cc40",
-   "items": 2,
-   "updated": "2026-12-18T17:30+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "BSE": {
    "summary": "BSE shares recently surged after the exchange announced a third increase in transaction fees for options trading. The company also revealed a broader overhaul of its transaction and minimum public shareholding charges, which will take effect in January 2027.",
@@ -616,22 +616,6 @@
    "updated": "2026-12-18T14:16+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "ADANIENSOL": {
-   "summary": "Adani Energy Solutions has secured new orders and signed a 25-year power purchase agreement with WBSEDCL for 2500 MW of renewable power supply, including a greenshoe option. These developments highlight ongoing business activity for the large infrastructure firm. Its broader energy sector index rose slightly in the last session but fell over five sessions.",
-   "why": "New contract wins and long-term power agreements matter because they support the company's future earnings growth and show its ability to win large projects. However, investors also need to keep execution risks in mind.",
-   "upside": "Winning new contracts and long-term power agreements validates the company's bidding strength and supports future growth.",
-   "downside": "Large infrastructure projects carry typical execution risks.",
-   "watch": [
-    "Updates on the execution of the newly awarded contracts",
-    "Progress on the 25-year renewable power supply agreement with WBSEDCL",
-    "Movements in the wider energy sector index"
-   ],
-   "about": "Adani Energy Solutions Ltd. is an energy solutions provider operating in the power sector.",
-   "basis": "b85b2a088437",
-   "items": 3,
-   "updated": "2026-12-18T14:31+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "GRASIM": {
    "summary": "Grasim Industries is updating investors on a plan to reorganize its renewable energy business. A stock advisor recently mentioned the company in a list of large Indian firms.",
    "why": "The reorganization could change how the company operates and how investors value it in the future.",
@@ -663,20 +647,36 @@
    "updated": "2026-12-18T21:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "OIL": {
-   "summary": "Oil India Ltd. (OIL) is facing uncertainty over next year’s oil supply contracts as Indian and Chinese refineries delay signing deals, while oil prices have risen due to Middle East attacks. The sector index moved up 0.8% in the last session.",
-   "why": "Supply delays could affect OIL’s future oil availability and costs, while higher oil prices may boost its revenue.",
-   "upside": "Higher oil prices could improve OIL’s margins.",
-   "downside": "Delays in signing contracts could lead to supply tightness or higher spot purchases, hurting margins.",
+  "ADANIENSOL": {
+   "summary": "Adani Energy Solutions Ltd. (ADANIENSOL) has announced it has been awarded new contracts. The company highlighted that these awards validate its bidding strength and could support future earnings growth.",
+   "why": "Shareholders may see potential for higher earnings as new contracts are expected to generate revenue.",
+   "upside": "The new contract awards could lead to increased earnings.",
+   "downside": "Execution risks typical of large infrastructure projects could affect delivery.",
    "watch": [
-    "Timing of next year’s oil supply contract signings",
-    "Oil price movements after Middle East attacks",
-    "Sector index performance"
+    "Progress on the newly awarded contracts",
+    "Execution milestones and any delays",
+    "Sector index performance for Energy sector"
+   ],
+   "about": "Adani Energy Solutions Ltd. is an energy solutions provider.",
+   "basis": "4a142721a46a",
+   "items": 1,
+   "updated": "2026-12-21T13:00+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "OIL": {
+   "summary": "Oil India Ltd. is in the news because oil prices have risen after Middle East attacks and Indian and Chinese refineries are delaying next‑year supply contracts. The company’s share price is being watched as these events could affect its earnings.",
+   "why": "Shareholders may see changes in profitability as oil prices and supply agreements influence margins.",
+   "upside": "Higher oil prices could boost earnings.",
+   "downside": "Delays in supply contracts could lead to higher costs or supply tightness.",
+   "watch": [
+    "Oil price movements after Middle East tensions",
+    "Status of next‑year supply contract negotiations",
+    "Sector index performance in Oil & Gas"
    ],
    "about": "Oil India Ltd. operates in the oil and gas sector.",
-   "basis": "91ff9088cbcb",
-   "items": 11,
-   "updated": "2026-12-21T11:45+05:30",
+   "basis": "e39eca6787ac",
+   "items": 9,
+   "updated": "2026-12-21T13:00+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "BANKINDIA": {
@@ -978,6 +978,22 @@
    "updated": "2026-12-18T21:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "IIFL": {
+   "summary": "IIFL Finance announced a private placement of new shares and non‑convertible debentures to raise capital. The move could dilute earnings per share and increase leverage.",
+   "why": "Existing shareholders may see their earnings per share reduced and the company’s debt load higher.",
+   "upside": "The capital raised could fund expansion.",
+   "downside": "Dilution of earnings and higher debt burden.",
+   "watch": [
+    "Details of the share allotment and pricing",
+    "Impact on earnings per share after the issuance",
+    "Changes in debt levels and leverage ratios"
+   ],
+   "about": "",
+   "basis": "a3959c486bd4",
+   "items": 4,
+   "updated": "2026-12-21T13:00+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "INDHOTEL": {
    "summary": "PulsEdge flagged that Indian Hotels Co. Ltd. has informed the stock exchange about ongoing legal disputes and litigation. The company is part of the Nifty 500 index of India's largest listed companies.",
    "why": "Legal disputes can affect future profits, making this an important update for anyone who owns shares in the company.",
@@ -991,6 +1007,22 @@
    "basis": "671c9bce8c1f",
    "items": 4,
    "updated": "2026-12-18T21:00+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "TEJASNET": {
+   "summary": "Tejas Networks successfully delivered a multi-terabit, long-haul DWDM link to PowerTel for data center interconnectivity. This milestone highlights the telecommunication company's project delivery capabilities.",
+   "why": "Large contracts and successful product deliveries can boost future earnings for companies in the Nifty 500.",
+   "upside": "Successful delivery of large projects could lead to more business and higher future earnings.",
+   "downside": "The company faces project execution risks.",
+   "watch": [
+    "Future contract wins",
+    "Project execution updates",
+    "Earnings reports"
+   ],
+   "about": "Tejas Networks is a telecommunication company in India's Nifty 500 index.",
+   "basis": "81f144e4469d",
+   "items": 2,
+   "updated": "2026-12-21T13:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "EICHERMOT": {
@@ -1055,6 +1087,22 @@
    "basis": "f19f01b5acd9",
    "items": 3,
    "updated": "2026-12-18T21:26+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "CHOICEIN": {
+   "summary": "Choice International announced a capital raise through an allotment of new securities and a bonus issue of shares. The allotment could dilute existing holdings but may fund growth initiatives. The bonus issue increases the number of shares but does not change the company’s overall value.",
+   "why": "Shareholders should note that the new allotment could dilute their ownership and affect earnings per share, while the bonus issue will increase the number of shares they hold.",
+   "upside": "The capital raised could support future growth initiatives.",
+   "downside": "The allotment may dilute earnings and the bonus issue could affect short‑term liquidity.",
+   "watch": [
+    "Completion details and pricing of the allotment",
+    "Allocation of the raised capital to growth projects",
+    "Impact on earnings per share and liquidity after the bonus issue"
+   ],
+   "about": "Choice International Ltd. is a financial services company.",
+   "basis": "e130866f5405",
+   "items": 2,
+   "updated": "2026-12-21T13:00+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "INDIANB": {
