@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-21T12:30:49+05:30",
+ "updated": "2026-12-21T12:31:20+05:30",
  "items": [
+  {
+   "id": "3295c8e02b9989ca",
+   "time": "2026-12-21T12:27:42+05:30",
+   "headline": "Stocks Gain in Asia After US Rally, Oil Advances: Markets Wrap",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stocks-gain-in-asia-after-us-rally-oil-advances-markets-wrap-11797836262628.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "OIL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Asian stocks rose, following Friday’s rally on Wall Street, as positive news about artificial intelligence projects last week helped boost sentiment. Investors largely shrugged off new US legislation aimed at curbing China’s access to AI technology.",
+   "latency": 218.9,
+   "lane": "fast",
+   "quotes": {
+    "OIL": {
+     "px": 425.4,
+     "prev": 431.5,
+     "move": -1.41,
+     "at": "2026-12-21T12:31:20+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "faf33702652e8551",
    "time": "2026-12-21T12:27:04+05:30",
@@ -2654,53 +2695,6 @@
    "check": "Look at the daily trading volume to see if it is unusually high.",
    "original": "BANDHAN BANK: CO EXEC SAYS WILL SELL SHARES TO MARKET INVESTORS RATHER THAN A SPECIFIC INVESTOR;",
    "latency": 26.6,
-   "lane": "fast",
-   "quotes": {
-    "BANDHANBNK": {
-     "px": 152.84,
-     "prev": 154.38,
-     "move": -1.0,
-     "at": "2026-12-21T09:51:28+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "a72c8997d564f4c1",
-   "time": "2026-12-21T09:50:42+05:30",
-   "headline": "BANDHAN BANK: BANK SAYS NEED TO REDUCE PROMOTER STAKE IN BANDHAN BANK FROM 37% TO 26% - INTERVIEW",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/11913",
-   "section": "news",
-   "call": "watch",
-   "horizon": "positional",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "BANDHANBNK",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Banking"
-   ],
-   "impact": 50,
-   "confidence": 65,
-   "category": "Corporate Action",
-   "action": "Assess the timeline for the stake reduction to gauge the duration of potential selling pressure.",
-   "reason": [
-    "Promoter stake reduction from 37% to 26% implies a significant volume of shares entering the market.",
-    "Regulatory or strategic need to reduce stake signals a long-term supply increase."
-   ],
-   "risks": [
-    "The reduction may happen via a private placement to a specific entity rather than open market.",
-    "Market may have already priced in this regulatory requirement."
-   ],
-   "plain": "The bank's owners plan to cut their ownership share from 37% to 26%.",
-   "why": "This means a large number of shares will likely be sold, which can lower the price over time.",
-   "check": "Check recent news for any announcements about who will buy these shares.",
-   "original": "BANDHAN BANK: BANK SAYS NEED TO REDUCE PROMOTER STAKE IN BANDHAN BANK FROM 37% TO 26% - INTERVIEW",
-   "latency": 46.6,
    "lane": "fast",
    "quotes": {
     "BANDHANBNK": {
