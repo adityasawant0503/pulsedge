@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-21T14:45:14+05:30",
+ "updated": "2026-12-21T14:45:45+05:30",
  "items": [
+  {
+   "id": "63556ad19f527ce5",
+   "time": "2026-12-21T14:44:07+05:30",
+   "headline": "Gold price prediction: Yellow metal continues its weak trend | Can it fall below ₹1,21,000 per 10 gm? Forecast by expert",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/commodities/gold-price-prediction-yellow-metal-continues-its-weak-trend-can-it-fall-below-1-21-000-per-10-gm-forecast-by-expert-11797842172572.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "MCX",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Gold price prediction: On the Multi Commodity Exchange (MCX), February 2027 gold futures were trading at around ₹1,25,738 per 10 grams, down ₹1,335 or 1.05% from the previous close of ₹1,27,073.",
+   "latency": 98.1,
+   "lane": "fast",
+   "quotes": {
+    "MCX": {
+     "px": 4058.0,
+     "prev": 4140.5,
+     "move": -1.99,
+     "at": "2026-12-21T14:45:45+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "6bd2fc802df1a3f7",
    "time": "2026-12-21T14:43:52+05:30",
@@ -2652,47 +2693,6 @@
    "original": "TWAMEV CONSTRUCTION AND INFRASTRUCTURE LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 85.9,
    "lane": "fast"
-  },
-  {
-   "id": "ccb3273282321e05",
-   "time": "2026-12-21T12:33:23+05:30",
-   "headline": "India bonds tread water; oil rally keeps traders wary",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "OIL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Indian government bonds remained range-bound on Monday as elevated oil prices and central bank policy minutes kept investors cautious. Brent crude held above $90 after regional attacks, stoking worries over import costs, the rupee and inflation. November retail inflation rose to 6.17%, above the tar",
-   "latency": 956.9,
-   "lane": "fast",
-   "quotes": {
-    "OIL": {
-     "px": 425.2,
-     "prev": 431.5,
-     "move": -1.46,
-     "at": "2026-12-21T12:49:19+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
