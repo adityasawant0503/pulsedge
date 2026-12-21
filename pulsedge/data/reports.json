@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-21T15:01+05:30",
+ "updated": "2026-12-21T15:08+05:30",
  "nifty50": {
   "updated": "2026-12-21",
   "symbols": [
@@ -235,22 +235,6 @@
    "updated": "2026-12-21T06:04+05:30",
    "model": "openai/gpt-oss-120b"
   },
-  "ACC": {
-   "summary": "ACC Limited has officially received the sanction for its scheme of amalgamation with Ambuja Cements Limited. This means the two cement companies are merging into one combined business. The merger will change how the companies operate and how their share capital is structured.",
-   "why": "This matters to shareholders because owners of ACC will get shares in Ambuja Cements, which changes their holdings. Mergers directly affect current shareholders as the corporate structure shifts.",
-   "upside": "",
-   "downside": "The market may react negatively to integration risks, and there is a risk of delays in operational integration.",
-   "watch": [
-    "The share exchange process with Ambuja Cements",
-    "Operational integration updates",
-    "Market reaction to the merger"
-   ],
-   "about": "ACC Limited is a construction materials company in India.",
-   "basis": "769c2dc81d60",
-   "items": 3,
-   "updated": "2026-12-18T18:30+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "ADANIENT": {
    "summary": "Adani Enterprises saw its share price drop sharply following a large private sale of stock. At the same time, the company has launched a public bond offering to raise funds with a fixed annual return.",
    "why": "This matters because large private stock sales can signal that major investors are reducing their stakes, while new bond offerings show the company is taking on debt to raise capital.",
@@ -265,6 +249,22 @@
    "basis": "a01c7ebe8fe0",
    "items": 2,
    "updated": "2026-12-21T12:00+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "ACC": {
+   "summary": "ACC Limited has officially received the sanction for its scheme of amalgamation with Ambuja Cements Limited. This means the two cement companies are merging into one combined business. The merger will change how the companies operate and how their share capital is structured.",
+   "why": "This matters to shareholders because owners of ACC will get shares in Ambuja Cements, which changes their holdings. Mergers directly affect current shareholders as the corporate structure shifts.",
+   "upside": "",
+   "downside": "The market may react negatively to integration risks, and there is a risk of delays in operational integration.",
+   "watch": [
+    "The share exchange process with Ambuja Cements",
+    "Operational integration updates",
+    "Market reaction to the merger"
+   ],
+   "about": "ACC Limited is a construction materials company in India.",
+   "basis": "769c2dc81d60",
+   "items": 3,
+   "updated": "2026-12-18T18:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "LENSKART": {
@@ -408,22 +408,6 @@
    "basis": "86d6ed1eab4d",
    "items": 2,
    "updated": "2026-12-21T11:01+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
-  "WAAREEENER": {
-   "summary": "Waaree Energies shares fell sharply, dropping about 8.36% to a 52‑week low after a government subsidy portal issue was reported.",
-   "why": "The drop matters because the company relies heavily on government subsidies for solar panel demand, so any disruption can affect its revenue.",
-   "upside": "If the subsidy portal is fixed quickly, demand could recover and the share price may bounce back.",
-   "downside": "If the portal remains offline or subsidy support is reduced, sales could stay weak and the stock may keep falling.",
-   "watch": [
-    "Resolution of the PM Surya Ghar subsidy portal issue",
-    "Any new government announcements on solar subsidies",
-    "Company statements on demand outlook"
-   ],
-   "about": "Waaree Energies Ltd. manufactures solar panels and provides solar power solutions.",
-   "basis": "0d17410f76d9",
-   "items": 2,
-   "updated": "2026-12-21T09:44+05:30",
    "model": "openai/gpt-oss-120b"
   },
   "VEDL": {
@@ -634,19 +618,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "BANKINDIA": {
-   "summary": "Bank of India announced it will disclose its credit rating on the exchange. A credit rating is an official score of how safe a bank is seen to be.",
-   "why": "This matters because a credit rating update can influence the bank's cost of funds and market perception.",
-   "upside": "A good score means the bank is seen as safe, which can help its share price.",
-   "downside": "If the rating is downgraded, the stock may fall.",
+   "summary": "Bank of India has announced it will disclose its credit rating on the exchange. The rating update could influence investor perception.",
+   "why": "The rating can affect the bank’s cost of funds and how investors view its safety.",
+   "upside": "If the rating is upgraded, it could improve investor confidence.",
+   "downside": "If the rating is downgraded, it could hurt the stock.",
    "watch": [
-    "The upcoming credit rating disclosure",
-    "Any updates on the bank's borrowing costs"
+    "Upcoming credit rating disclosure",
+    "Market reaction to rating",
+    "Sector index movement"
    ],
-   "about": "Bank of India is a listed financial services company included in the Nifty 500 index.",
-   "basis": "312afdda9d9b",
-   "items": 7,
-   "updated": "2026-12-21T14:18+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "Bank of India is a bank that provides financial services.",
+   "basis": "62a36cf94010",
+   "items": 8,
+   "updated": "2026-12-21T15:08+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "WIPRO": {
    "summary": "Wipro announced that two of its German subsidiaries merged on December 18, 2026. Meanwhile, Tech Mahindra recently surpassed Wipro in market capitalization, though Wipro still leads in revenue and profit.",
@@ -664,6 +649,22 @@
    "updated": "2026-12-21T08:30+05:30",
    "model": "qwen/qwen3.8-27b"
   },
+  "MAHABANK": {
+   "summary": "Bank of Maharashtra shares dropped 6% after a ₹92 crore cyber fraud incident. The company says the fraud has no material impact on its operations.",
+   "why": "Shareholders need to know the fraud could affect the bank’s financial health or reputation, which may influence future earnings.",
+   "upside": "",
+   "downside": "The fraud could lead to higher security costs or regulatory scrutiny, potentially hurting profitability.",
+   "watch": [
+    "Share price movement following the fraud announcement",
+    "Any regulatory or remedial actions taken by the bank",
+    "Sector index performance for context"
+   ],
+   "about": "Bank of Maharashtra is a bank operating in India’s financial services sector.",
+   "basis": "852b980c1186",
+   "items": 4,
+   "updated": "2026-12-21T15:08+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "MARICO": {
    "summary": "Marico Ltd. has filed an update regarding an acquisition and has submitted an XBRL update to the exchange. The announcements were flagged by PulsEdge as potentially price‑moving events.",
    "why": "Shareholders should note that the acquisition could boost revenue if the brand fits well, but it may also be small or dilutive in the short term.",
@@ -679,21 +680,6 @@
    "items": 4,
    "updated": "2026-12-18T20:30+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "MAHABANK": {
-   "summary": "Bank of Maharashtra recently faced a cyber attack and a cyber fraud involving about 92 crore rupees. Following this news, the bank's shares dropped by 6 percent. However, the bank stated that it sees no material impact from the incident.",
-   "why": "Events like cyber fraud can directly affect market confidence and share prices in the short term. Shareholders need to follow how such incidents are handled.",
-   "upside": "The bank stated that it sees no material impact from the cyber fraud.",
-   "downside": "The cyber attack and financial fraud led to a 6 percent fall in the company's share price.",
-   "watch": [
-    "Updates on the cyber fraud investigation",
-    "Any further statements from the bank regarding the incident"
-   ],
-   "about": "Bank of Maharashtra is a financial services company included in India's Nifty 500 index.",
-   "basis": "ca0707406781",
-   "items": 3,
-   "updated": "2026-12-21T14:18+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "ETERNAL": {
    "summary": "Eternal Ltd. is part of India's Nifty 50 index. Recent reports indicate that Flipkart has paused its food delivery plans, which likely delays its expansion into several cities.",
@@ -835,21 +821,6 @@
    "updated": "2026-12-18T23:58+05:30",
    "model": "openai/gpt-oss-120b"
   },
-  "KPIL": {
-   "summary": "Kalpataru Projects International Ltd. is a construction company listed on the NSE and part of the Nifty 500 index. Recently, the company was the subject of a watch alert on the NSE Announcements.",
-   "why": "This matters to shareholders because company announcements can sometimes bring new information that affects market interest in its shares.",
-   "upside": "",
-   "downside": "",
-   "watch": [
-    "New announcements from the NSE",
-    "Updates on company projects"
-   ],
-   "about": "Kalpataru Projects International Ltd. is a construction company in India.",
-   "basis": "5b147d257da9",
-   "items": 1,
-   "updated": "2026-12-18T15:15+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "LUPIN": {
    "summary": "Lupin is in the news after announcing the sale of a step‑down subsidiary and being highlighted in recent watch lists, while analysts have flagged it as a top pick ahead of a possible Nifty pullback.",
    "why": "Shareholders should note the cash inflow from the sale and the impact of analyst sentiment on the stock.",
@@ -881,6 +852,22 @@
    "items": 3,
    "updated": "2026-12-18T20:30+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "INDIGO": {
+   "summary": "InterGlobe Aviation (INDIGO) is in the news because Adani Enterprises said it had no material engagement with INDIGO co‑founder Rakesh Gangwal over an airline venture. The company has clarified that it is not involved in any such discussions.",
+   "why": "The clarification matters to shareholders because it removes uncertainty about potential business ties that could influence the company’s operations or regulatory scrutiny.",
+   "upside": "",
+   "downside": "",
+   "watch": [
+    "Any future disclosures from Adani Enterprises about potential engagement with INDIGO.",
+    "Updates on the airline venture that was discussed with Rakesh Gangwal.",
+    "Market reaction to the clarification in the days following the announcement."
+   ],
+   "about": "",
+   "basis": "d2bc3a27dc3f",
+   "items": 2,
+   "updated": "2026-12-21T15:08+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "GROWW": {
    "summary": "Billionbrains Garage Ventures Ltd., known as Groww, was recently named as a top stock pick for 2027 by a foreign investment firm. Its shares also showed a strong buying pattern on the chart, signaling recent buyer interest.",
@@ -960,6 +947,22 @@
    "items": 2,
    "updated": "2026-12-21T08:30+05:30",
    "model": "qwen/qwen3.8-27b"
+  },
+  "BAJFINANCE": {
+   "summary": "Bajaj Finance has appointed Rajeev Kumar as President of Credit Risk and Underwriting for its commercial business, effective December 21, 2026. The company is a member of the Nifty 50 and operates in the financial services sector.",
+   "why": "The new appointment could change how the company manages lending risk, which is important for shareholders who rely on the quality of the loan portfolio.",
+   "upside": "If the new leadership strengthens risk oversight, the loan book could improve.",
+   "downside": "If the transition creates key‑man risk or fails to improve risk controls, loan quality could suffer.",
+   "watch": [
+    "How Rajeev Kumar implements risk and underwriting policies",
+    "Any updates on the company’s loan book quality",
+    "Movements in the Financials sector index"
+   ],
+   "about": "Bajaj Finance is a financial services company.",
+   "basis": "8a8cde6c8db8",
+   "items": 2,
+   "updated": "2026-12-21T15:08+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "ADANIPORTS": {
    "summary": "Adani Ports and Special Economic Zone Limited recently submitted a regulatory update regarding a resolution plan for Tuticorin Coal Terminal Private Limited. This update concerns port assets and operations.",
@@ -1087,6 +1090,22 @@
    "updated": "2026-12-21T15:01+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "INDIANB": {
+   "summary": "Indian Bank has been highlighted as the best all‑round PSU lender by an expert, and the bank has announced the extension of its Chief Vigilance Officer's tenure. Both pieces of news are likely to influence investor sentiment.",
+   "why": "These developments can affect how investors view the bank’s management quality and overall performance, which can in turn impact the share price.",
+   "upside": "Positive perception from the expert comparison could boost confidence in the bank.",
+   "downside": "",
+   "watch": [
+    "Extension of the Chief Vigilance Officer’s tenure",
+    "Expert comparison of Indian Bank with SBI and Bank of Maharashtra",
+    "Movement of the Financials sector index (+0.5% last session, -0.7% over five sessions)"
+   ],
+   "about": "Indian Bank is a public sector bank listed on the National Stock Exchange of India.",
+   "basis": "6c348146de9e",
+   "items": 2,
+   "updated": "2026-12-21T15:08+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "CHOICEIN": {
    "summary": "Choice International announced a capital raise through an allotment of new securities and a bonus issue of shares. The allotment could dilute existing holdings but may fund growth initiatives. The bonus issue increases the number of shares but does not change the company’s overall value.",
    "why": "Shareholders should note that the new allotment could dilute their ownership and affect earnings per share, while the bonus issue will increase the number of shares they hold.",
@@ -1102,22 +1121,6 @@
    "items": 2,
    "updated": "2026-12-21T13:00+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "INDIANB": {
-   "summary": "Indian Bank extended the tenure of its Chief Vigilance Officer, Shri V Anand. The bank is part of the Nifty 500 index, which tracks India's 500 largest listed companies.",
-   "why": "This update confirms leadership continuity in the bank's internal oversight role. It helps investors track the stability of the bank's management structure.",
-   "upside": "",
-   "downside": "",
-   "watch": [
-    "Future announcements regarding the Chief Vigilance Officer",
-    "Performance of the Financials sector index",
-    "Other regulatory or management updates from the bank"
-   ],
-   "about": "Indian Bank operates in the Financial Services sector.",
-   "basis": "9a3615557d51",
-   "items": 2,
-   "updated": "2026-12-18T21:26+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "KARURVYSYA": {
    "summary": "Karur Vysya Bank Limited has informed the stock exchange about the disbursement of Tranche II. This money comes from a USD 125 million commitment involving the International Finance Corporation and Commerzbank.",
