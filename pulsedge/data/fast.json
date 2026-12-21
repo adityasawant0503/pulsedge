@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-21T14:57:14+05:30",
+ "updated": "2026-12-21T14:57:44+05:30",
  "items": [
+  {
+   "id": "617763d9a2a32341",
+   "time": "2026-12-21T14:56:43+05:30",
+   "headline": "Bajaj Finance Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_1257_WebXMLFile_20261221_145642786.xml",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BAJFINANCE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "BAJAJ FINANCE LIMITED has informed the Exchange about Change in Directors/KMP/SMP/Auditor/RTA |SUBJECT: Change in Directors/KMP/SMP/Auditor/RTA",
+   "latency": 61.7,
+   "lane": "fast",
+   "quotes": {
+    "BAJFINANCE": {
+     "px": 1084.0,
+     "prev": 1088.0,
+     "move": -0.37,
+     "at": "2026-12-21T14:57:44+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "c2d51b0550788e2e",
    "time": "2026-12-21T14:55:21+05:30",
@@ -2636,47 +2677,6 @@
    "original": "KEYNOTE FINANCIAL SERVICES LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 67.5,
    "lane": "fast"
-  },
-  {
-   "id": "5368a7ca7a26e73f",
-   "time": "2026-12-21T12:50:08+05:30",
-   "headline": "IIFL FINANCE: CO. ALLOTTED NCDS AGGREGATING TO ₹250 CRORES ON PRIVATE PLACEMENT BASIS",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/11939",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "IIFL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "IIFL FINANCE: CO. ALLOTTED NCDS AGGREGATING TO ₹250 CRORES ON PRIVATE PLACEMENT BASIS",
-   "latency": 42.8,
-   "lane": "fast",
-   "quotes": {
-    "IIFL": {
-     "px": 502.6,
-     "prev": 523.15,
-     "move": -3.93,
-     "at": "2026-12-21T12:50:50+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
