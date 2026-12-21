@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-21T17:30+05:30",
+ "updated": "2026-12-21T18:01+05:30",
  "nifty50": {
   "updated": "2026-12-21",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged a major risk for IIFL Finance, which faces a potential tax penalty equal to nearly half its market value. In the pharma sector, Lupin and Alembic Pharma both received US FDA approval for a new antidepressant, which could boost their overseas sales. ABB India won a large contract to supply technology for Indian Railways, while Adani Enterprises shares fell sharply after reports of a large private stock sale.",
+  "summary": "PulsEdge flagged major regulatory updates and new business contracts across several sectors today. While some companies faced severe legal risks and tax penalties, others secured key product approvals and large government orders. Meanwhile, broader market sentiment showed weakness in banking and metals, contrasted with slight gains in IT.",
   "themes": [
-   "Regulatory actions hit IIFL Finance and Zee Entertainment with penalties and searches.",
-   "Pharma companies Lupin and Alembic gained from new US drug approvals.",
-   "Industrial firms like ABB and HAL secured major government contracts."
+   "Regulatory actions and tax penalties creating high uncertainty for specific firms",
+   "New business orders and international product approvals driving growth potential",
+   "Diverging sector performance with banking under pressure and IT holding firm"
   ],
   "watch": [
-   "Whether IIFL Finance can handle the liquidity strain from the potential tax fine.",
-   "If Adani Enterprises sees further selling after the reported stake reduction.",
-   "The next board meeting date for Patanjali Foods regarding its paused buyback."
+   "Updates on IIFL Finance's potential tax penalty and its liquidity impact",
+   "Execution and delivery timelines for ABB India's new railway contract",
+   "Further developments regarding regulatory and investigative searches on companies"
   ],
   "date": "2026-12-21",
-  "basis": "b27092fbe9ad",
-  "updated": "2026-12-21T17:01+05:30",
-  "model": "qwen/qwen3.8-27b",
-  "items": 196
+  "basis": "659d8d0f896a",
+  "updated": "2026-12-21T18:01+05:30",
+  "model": "gemini-flash-lite-latest",
+  "items": 217
  },
  "stocks": {
   "IIFL": {
@@ -204,20 +204,20 @@
    "model": "openai/gpt-oss-20b"
   },
   "AMBUJACEM": {
-   "summary": "Ambuja Cements Ltd. filed a routine regulatory disclosure and announced that the scheme of amalgamation with ACC Limited has been sanctioned, meaning the two cement makers will merge into a single entity.",
-   "why": "Shareholders of ACC will receive Ambuja shares, altering their holdings, and the merger could affect the combined company's performance.",
-   "upside": "If the merger delivers cost savings and a stronger market position, the combined firm could benefit.",
-   "downside": "Integration challenges or delays could hurt the company's operations and share value.",
+   "summary": "Ambuja Cements and ACC Limited have officially received sanction for their merger, meaning the two companies will combine into one entity. This follows a period of market weakness where several large stocks, including Ambuja, saw their prices drop to one-year lows.",
+   "why": "The merger changes the company's structure and scale, which can affect how the business operates and how shares are valued for existing owners.",
+   "upside": "Combining two major cement makers could lead to a stronger, larger company with better market position.",
+   "downside": "Mergers often bring integration challenges that can disrupt operations or cause the stock price to fall if investors worry about the transition.",
    "watch": [
-    "Final approval and closing of the ACC‑Ambuja merger",
-    "Details of the regulatory disclosure under SEBI LODR rules",
-    "Market reaction to the amalgamation announcement"
+    "How the stock price reacts to the official merger sanction",
+    "Details on how ACC shareholders will be compensated in the new company",
+    "Any further regulatory disclosures from the company"
    ],
-   "about": "Ambuja Cements Ltd. manufactures and sells cement and related construction materials in India.",
-   "basis": "0da805b31063",
-   "items": 4,
-   "updated": "2026-12-21T06:04+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "Ambuja Cements is a major player in the construction materials sector, specifically known for manufacturing cement.",
+   "basis": "5d7f8ce6b061",
+   "items": 5,
+   "updated": "2026-12-21T18:01+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "ADANIENT": {
    "summary": "Adani Enterprises has launched a bond offering with a fixed annual return of 8.80%, while its shares fell about 9% after a large block sale was reported. The company also clarified that it has no material engagement with Indigo co‑founder Rakesh Gangwal regarding an airline venture.",
@@ -267,6 +267,22 @@
    "updated": "2026-12-21T08:17+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "PATANJALI": {
+   "summary": "Patanjali Foods shares fell to a 52‑week low, dropping 24% in a month. The ₹965‑crore share buyback plan has been put on hold, and a board meeting is scheduled for 4 January 2027 to consider the buyback.",
+   "why": "Shareholders may see a change in demand for the stock because a buyback can support the price, while its pause could reduce that support.",
+   "upside": "If the board approves the buyback, it could help lift the share price.",
+   "downside": "If the buyback is not approved or market sentiment stays weak, the share price could fall further.",
+   "watch": [
+    "Date and outcome of the 4 January 2027 board meeting on the buyback",
+    "Any announcement about resuming or canceling the ₹965‑crore buyback",
+    "Movement of the FMCG sector index, which is down 1.1% in the last session"
+   ],
+   "about": "Patanjali Foods Ltd. is a fast‑moving consumer goods company.",
+   "basis": "86bf2013e363",
+   "items": 6,
+   "updated": "2026-12-21T18:01+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "AZAD": {
    "summary": "Azad Engineering extended its supply agreement with GE Vernova until 2032 and secured new business worth ₹1,481 crore. The company also announced changes to some existing contracts, which may affect future earnings.",
    "why": "These contract updates provide a clearer picture of the company's future income stream, which directly impacts the value of its shares.",
@@ -283,22 +299,6 @@
    "updated": "2026-12-21T16:30+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "PATANJALI": {
-   "summary": "Pat... shares fell about 5% and hit a 52‑week low after the company paused its ₹965 crore share buyback, with a board meeting set for Jan 4 2027 to consider the repurchase.",
-   "why": "The buyback pause removes a source of demand and could affect the stock’s short‑term price, which matters to shareholders.",
-   "upside": "If the board approves the buyback, it could reduce share count and support the price.",
-   "downside": "If the buyback is not approved, selling pressure may continue and the stock could fall further.",
-   "watch": [
-    "Outcome of the Jan 4 board meeting on the buyback",
-    "Any new updates on the ₹965 crore buyback terms",
-    "Share price movement versus the FMCG sector index"
-   ],
-   "about": "Patanjali Foods Ltd. is an Indian fast‑moving consumer goods company.",
-   "basis": "297140431c22",
-   "items": 5,
-   "updated": "2026-12-21T13:30+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
   "NH": {
    "summary": "Narayana Hrudayalaya’s shares fell about 13% after a top leader quit, while the company announced the appointment of Mr Viren Prasad Shetty as an additional non‑executive director and disclosed board meeting outcomes.",
    "why": "The leadership change and sharp price drop could affect the value of existing shares, while the new director may influence future governance.",
@@ -314,6 +314,22 @@
    "items": 5,
    "updated": "2026-12-21T16:30+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "BELRISE": {
+   "summary": "Belrise Industries Ltd. (BELRISE) has seen a sharp rise in its share price after announcing the acquisition of aerospace firm Aercal, signalling a move into the aerospace sector. The company also disclosed the issuance of financial guarantees or indemnities, adding a layer of contingent liability. The stock’s recent 14% jump on 21 December occurred amid a broader market decline.",
+   "why": "Shareholders should note that the aerospace acquisition could open new revenue streams for the company, but it also introduces integration challenges and potential financial exposure from the guarantees issued.",
+   "upside": "The entry into the aerospace sector could provide a new growth engine for the company.",
+   "downside": "Integration risks from the overseas acquisition and the possibility of the guarantees being invoked could negatively impact the company’s financial health.",
+   "watch": [
+    "Monitor progress of the Aercal acquisition integration",
+    "Watch for any triggers or claims on the issued guarantees or indemnities",
+    "Observe how broader market movements affect the stock’s performance"
+   ],
+   "about": "Belrise Industries Ltd. operates in the automobile and auto components sector.",
+   "basis": "a7e8dde76cad",
+   "items": 4,
+   "updated": "2026-12-21T18:01+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "BBOX": {
    "summary": "Black Box Ltd. reported strong new business orders for the quarter and maintained its target for next year's income. The company also noted that its data center business is growing and could become a larger part of its total earnings.",
@@ -343,22 +359,6 @@
    ],
    "about": "HCL Technologies Ltd. is an IT services company.",
    "basis": "bf96d814101d",
-   "items": 3,
-   "updated": "2026-12-21T17:01+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
-  "BELRISE": {
-   "summary": "Belrise Industries shares surged 14% after acquiring Aercal, boosting its aerospace presence. The jump occurred while the broader market fell, and the company has also issued financial guarantees.",
-   "why": "The share price movement reflects company‑specific news that may affect investors, and the guarantees could add hidden financial risk.",
-   "upside": "Aercal acquisition could open new revenue streams in aerospace.",
-   "downside": "Guarantees may create hidden financial risks if the backed entity faces trouble.",
-   "watch": [
-    "Progress of Aercal acquisition integration",
-    "Impact of guarantees on financial health",
-    "Market reaction to broader index movement"
-   ],
-   "about": "Belrise Industries Ltd. operates in the automobile and auto components sector.",
-   "basis": "ffdc3d90907e",
    "items": 3,
    "updated": "2026-12-21T17:01+05:30",
    "model": "openai/gpt-oss-20b"
@@ -508,19 +508,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "BSE": {
-   "summary": "PulsEdge noted that analysts are evaluating the positive earnings impact of fee revisions for BSE Ltd. The premier stock exchange is seeing discussion around its pricing power and options trading fees.",
-   "why": "This matters because higher fees from options trading can affect operating profits.",
-   "upside": "Higher fees from options trading could expand operating profits.",
+   "summary": "BSE Ltd. is being evaluated for its pricing power, with analysts looking at how fee revisions could boost earnings. The company's sector, Financials, has seen a decline of 0.9% in the last session and 1.9% over five sessions.",
+   "why": "Shareholders should note that higher fees from options trading could lift profits, but changes in regulations around equity derivatives could limit that growth.",
+   "upside": "Positive earnings impact from fee revisions could strengthen the company.",
    "downside": "Regulatory changes to equity derivatives volumes could temper growth.",
    "watch": [
-    "Fee revisions and pricing power updates",
-    "Equity derivatives volumes and regulatory changes"
+    "Any regulatory updates on equity derivatives volumes",
+    "Progress on fee revision implementation",
+    "Sector index performance in the coming days"
    ],
-   "about": "BSE Ltd. operates a premier stock exchange in India.",
-   "basis": "edeb84bb69d7",
-   "items": 10,
-   "updated": "2026-12-21T16:30+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "BSE Ltd. operates India's largest stock exchange.",
+   "basis": "f24efb90e70a",
+   "items": 9,
+   "updated": "2026-12-21T18:01+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "ENDURANCE": {
    "summary": "Endurance Technologies Ltd. has announced that its group chief financial officer, R. S. Raja Gopal Sastry, is resigning for personal and family reasons effective February 28, 2027. The auto component maker also reported other changes in its top management and the departure of a senior manager. These leadership shifts mean new people may step into key roles at the company.",
@@ -554,6 +555,22 @@
    "updated": "2026-12-21T10:01+05:30",
    "model": "qwen/qwen3.8-27b"
   },
+  "ZYDUSLIFE": {
+   "summary": "Zydus Lifesciences has announced it will acquire the remaining 50% stake in Zydus Hospira Oncology, turning the unit into a wholly owned subsidiary. It also said it is buying another business, though details are not yet disclosed.",
+   "why": "The moves could give the company more control over its oncology drugs and help it grow, which matters to shareholders who want the company to expand its product reach.",
+   "upside": "Full ownership of the oncology unit could boost future profits.",
+   "downside": "The cost of the acquisitions may reduce short‑term cash flow.",
+   "watch": [
+    "Completion of the oncology acquisition by the end of December",
+    "How the company integrates the new business and manages costs",
+    "Impact on the company’s cash flow and working capital"
+   ],
+   "about": "Zydus Lifesciences is a healthcare company.",
+   "basis": "a370c33694e0",
+   "items": 2,
+   "updated": "2026-12-21T18:01+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "GRASIM": {
    "summary": "Grasim Industries is updating investors on a plan to reorganize its renewable energy business. A stock advisor recently mentioned the company in a list of large Indian firms.",
    "why": "The reorganization could change how the company operates and how investors value it in the future.",
@@ -583,6 +600,37 @@
    "basis": "7a923cb0a5b8",
    "items": 2,
    "updated": "2026-12-18T21:00+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "SUZLON": {
+   "summary": "Suzlon Energy Ltd. was recently flagged in a market report alongside other well-known stocks that dropped to their lowest prices in a year. This price drop happened during a weak market session as investors sold their shares.",
+   "why": "This matters to shareholders because a drop to a yearly low can signal either ongoing weakness in the stock price or a potential buying opportunity for others.",
+   "upside": "It could turn out to be a buying opportunity if the market recovers and the stock bounces back.",
+   "downside": "Further price drops could happen if the broader market indices continue to fall.",
+   "watch": [
+    "Whether market indices continue to fall or start to recover",
+    "If the stock price stabilizes or drops further from its yearly low"
+   ],
+   "about": "",
+   "basis": "4ef77a02e05c",
+   "items": 1,
+   "updated": "2026-12-21T18:01+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "WAAREEENER": {
+   "summary": "Waaree Energies is part of the Nifty 500 index of India's largest listed companies. The broader market has recently seen some stocks drop to their lowest prices in a year during weak market sessions.",
+   "why": "This matters to shareholders because general market weakness and selling pressure can affect the prices of major stocks.",
+   "upside": "Market downturns can sometimes present a buying opportunity if investor sentiment turns around.",
+   "downside": "Further correction is possible if overall market indices continue to fall.",
+   "watch": [
+    "Overall market index movements",
+    "Whether selling pressure on major stocks continues",
+    "Signs of a market recovery"
+   ],
+   "about": "",
+   "basis": "4ef77a02e05c",
+   "items": 1,
+   "updated": "2026-12-21T18:01+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "OIL": {
@@ -682,34 +730,19 @@
    "model": "openai/gpt-oss-20b"
   },
   "MARICO": {
-   "summary": "Marico Ltd. has filed an update regarding an acquisition and has submitted an XBRL update to the exchange. The announcements were flagged by PulsEdge as potentially price‑moving events.",
-   "why": "Shareholders should note that the acquisition could boost revenue if the brand fits well, but it may also be small or dilutive in the short term.",
-   "upside": "The acquisition could enhance Marico’s revenue growth if it integrates successfully.",
-   "downside": "If the deal is minor or dilutive, it could weigh on earnings.",
+   "summary": "Marico Ltd. recently announced an acquisition agreement through an intimation to the stock exchange. At the same time, the broader Fast Moving Consumer Goods sector saw a slight decline in its recent trading sessions.",
+   "why": "New brand acquisitions can help boost revenue growth for a consumer goods company, making this an important development for shareholders.",
+   "upside": "New brand acquisitions can boost revenue growth, depending on price and fit.",
+   "downside": "The deal size may be minor or dilutive in the short term.",
    "watch": [
-    "Details of the acquisition agreement and its size",
-    "Impact of the XBRL update on financial reporting",
-    "Short‑term earnings effect of the deal"
+    "Details of the acquisition agreement",
+    "Updates on how the new brand fits into the business",
+    "Sector performance trends"
    ],
-   "about": "Marico is a fast moving consumer goods company.",
-   "basis": "4fa3bc0cefe5",
-   "items": 4,
-   "updated": "2026-12-18T20:30+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
-  "ETERNAL": {
-   "summary": "Eternal Ltd. is part of India's Nifty 50 index. Recent reports indicate that Flipkart has paused its food delivery plans, which likely delays its expansion into several cities.",
-   "why": "This news matters because food delivery was a key growth plan for Flipkart's parent company, though the delay could mean less competition for rivals like Swiggy.",
-   "upside": "Reduced competition in the food delivery space could benefit industry players if rivals pull back.",
-   "downside": "A delayed expansion plan means growth targets may be missed.",
-   "watch": [
-    "Updates on Flipkart's food delivery plans",
-    "Broader market conditions in the consumer services sector"
-   ],
-   "about": "Eternal Ltd. is a consumer services company and one of India's 50 largest listed firms.",
-   "basis": "310d5428da55",
+   "about": "Marico Ltd. is a Fast Moving Consumer Goods company included in the Nifty 500 index.",
+   "basis": "e688eaee85d0",
    "items": 3,
-   "updated": "2026-12-21T13:30+05:30",
+   "updated": "2026-12-21T18:01+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "ONGC": {
@@ -756,6 +789,21 @@
    "basis": "e21845eb9494",
    "items": 2,
    "updated": "2026-12-21T14:31+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "ETERNAL": {
+   "summary": "Eternal Ltd. is part of India's Nifty 50 index. Recent reports indicate that Flipkart has paused its food delivery plans, which likely delays its expansion into several cities.",
+   "why": "This news matters because food delivery was a key growth plan for Flipkart's parent company, though the delay could mean less competition for rivals like Swiggy.",
+   "upside": "Reduced competition in the food delivery space could benefit industry players if rivals pull back.",
+   "downside": "A delayed expansion plan means growth targets may be missed.",
+   "watch": [
+    "Updates on Flipkart's food delivery plans",
+    "Broader market conditions in the consumer services sector"
+   ],
+   "about": "Eternal Ltd. is a consumer services company and one of India's 50 largest listed firms.",
+   "basis": "310d5428da55",
+   "items": 3,
+   "updated": "2026-12-21T13:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "NTPC": {
@@ -900,21 +948,6 @@
    "basis": "f918d5c94be6",
    "items": 2,
    "updated": "2026-12-21T11:45+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "CIPLA": {
-   "summary": "PulsEdge flagged that Cipla is one of India's largest listed companies in the Nifty 50 index. Its healthcare sector recently saw gains of 1.4% in the last session and 4.8% over five sessions.",
-   "why": "This matters because sector momentum and inclusion in major indices can influence overall market interest in the company.",
-   "upside": "Broader healthcare sector gains could support positive momentum for companies in the industry.",
-   "downside": "Broader market sentiment shifts can cause technical patterns to fail.",
-   "watch": [
-    "Healthcare sector performance trends",
-    "Broader market sentiment changes"
-   ],
-   "about": "Cipla Ltd. is a healthcare company operating in the Indian stock market.",
-   "basis": "880230c62a6f",
-   "items": 2,
-   "updated": "2026-12-21T10:01+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "TCS": {
