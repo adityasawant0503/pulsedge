@@ -17,6 +17,7 @@ Two channels, two voices, one production system. Claude drafts and renders on a 
 **How we work (Aditya, 15 Dec):** ask before making. Each run pitches 2–3 ideas (hook, format, verified numbers, post day) and builds only what Aditya picks: script plus 2–3 key frames for sign-off first, then the final render. Every piece must be informative and creative, not a generic explainer.
 
 **Instagram: 2–3 feed posts a week**
+- **Feedback (Aditya, 21 Dec):** the FD Part 2 reel felt amateur: it played like a slideshow (the same layout every scene, things just popping in, a synthetic voice, thin music). The PPF-rate, money-calendar and "2026 receipt" pitches didn't stop his scroll. He wants big-picture market stories (the year in markets, where we're headed), each told through one strong visual idea. "Where we're headed" = signposts to watch, never forecasts. Ideate first; build only after he picks.
 - **Short and simple (Aditya, 15 Dec, overrides older notes):** made for a layman scrolling Instagram.
   - Carousels are 3–6 slides at most, told as a story: hook, setup, twist, reveal, one takeaway.
   - One idea and one big number per slide, about 25 words at most. Big visual on every slide (a large icon or emoji, or a simple bar). Plain words: no jargon such as "CFPI", "real return" or "slab" unless it's explained in five words.
