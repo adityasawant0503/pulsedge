@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-21T16:17:44+05:30",
+ "updated": "2026-12-21T16:18:14+05:30",
  "items": [
   {
    "id": "dc2d11277857ff12",
@@ -27,6 +27,38 @@
    "check": "",
    "original": "Isgec Heavy Engineering Limited has informed the Exchange about Schedule of Investor Meeting |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
    "latency": 61.2,
+   "lane": "fast"
+  },
+  {
+   "id": "8cd7fbd66ca1660f",
+   "time": "2026-12-21T16:16:26+05:30",
+   "headline": "NSE SME stock with 1:10 stock split history jumps 5% despite weak trends on Dalal Street; do you own?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-5-despite-weak-trends-on-dalal-street-do-you-own-11797848629435.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BSE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Multibagger stock: The NSE SME stock recently received BSE nod for mainboard listing",
+   "latency": 108.9,
    "lane": "fast"
   },
   {
@@ -2454,58 +2486,6 @@
      "prev": 230.74,
      "move": -2.41,
      "at": "2026-12-21T14:34:44+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "7e32f45b1bed28da",
-   "time": "2026-12-21T14:22:09+05:30",
-   "headline": "Volume shocker: Capri Global Capital plunges 10% post QIB issue",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/volume-shocker-capri-global-capital-plunges-10-post-qib-issue-126122100446_1.html",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "BSE",
-     "direction": "up"
-    },
-    {
-     "symbol": "CGCL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Till 01:42 PM on Monday, a combined 16.98 million shares representing 1.5% of Capri Global Capital's total equity changed hands on the NSE and BSE.",
-   "latency": 937.3,
-   "lane": "fast",
-   "quotes": {
-    "BSE": {
-     "px": 4260.0,
-     "prev": 4317.1,
-     "move": -1.32,
-     "at": "2026-12-21T14:37:46+05:30",
-     "delay": 900
-    },
-    "CGCL": {
-     "px": 234.27,
-     "prev": 257.74,
-     "move": -9.11,
-     "at": "2026-12-21T14:37:46+05:30",
      "delay": 900
     }
    }
