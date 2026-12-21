@@ -1,7 +1,59 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-21T12:41:50+05:30",
+ "updated": "2026-12-21T12:42:21+05:30",
  "items": [
+  {
+   "id": "c7ed83c0fbc51501",
+   "time": "2026-12-21T12:40:02+05:30",
+   "headline": "Bank of Maharashtra shares fall 6% after cyber attack, ₹92.54 crore fraud; should you buy, sell or hold?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/bank-of-maharashtra-shares-fall-6-after-cyber-attack-92-54-crore-fraud-should-you-buy-sell-or-hold-11797835354470.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BANKINDIA",
+     "direction": "up"
+    },
+    {
+     "symbol": "MAHABANK",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Bank of Maharashtra shares fell over 6% after an alleged ₹92.54 crore cyber fraud. With the stock near its crucial support level of ₹88, should you buy on dips or wait?",
+   "latency": 139.1,
+   "lane": "fast",
+   "quotes": {
+    "BANKINDIA": {
+     "px": 163.05,
+     "prev": 171.99,
+     "move": -5.2,
+     "at": "2026-12-21T12:42:21+05:30",
+     "delay": 900
+    },
+    "MAHABANK": {
+     "px": 88.22,
+     "prev": 94.0,
+     "move": -6.15,
+     "at": "2026-12-21T12:42:21+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "6605f27f1f177d70",
    "time": "2026-12-21T12:38:40+05:30",
@@ -2126,6 +2178,37 @@
    "lane": "fast"
   },
   {
+   "id": "ad950504bc8f72fe",
+   "time": "2026-12-21T10:46:00+05:30",
+   "headline": "UTI Mutual Fund - UTI Nifty IT ETF",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "UTIAMC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "ITBETA : UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Nifty IT ETF as on December 18, 2026 is Rs. 345.1662. |SUBJECT: Declaration of NAV",
+   "lane": "fast"
+  },
+  {
    "id": "bde25c2f4f03bac3",
    "time": "2026-12-21T10:46:00+05:30",
    "headline": "UTI Mutual Fund - UTI Nifty 1D Rate Liquid ETF - Growth",
@@ -2539,68 +2622,6 @@
    "why": "A routine notice that companies must file. It rarely affects the share price.",
    "check": "",
    "original": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Nifty 500 Exchange Traded Fund as on December 18, 2026 is Rs. 38.8345. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "80cb9e3044c0c8e1",
-   "time": "2026-12-21T10:46:00+05:30",
-   "headline": "UTI Mutual Fund - UTI Nifty Midcap 150 Exchange Traded Fund (ETF)",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "UTIAMC",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Nifty Midcap 150 Exchange Traded Fund (ETF) as on December 18, 2026 is Rs. 231.4214. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "f63cc832eac35b5e",
-   "time": "2026-12-21T10:46:00+05:30",
-   "headline": "UTI Mutual Fund - UTI Silver Exchange Traded Fund (UTI Silver ETF)",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "UTIAMC",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Silver Exchange Traded Fund (UTI Silver ETF) as on December 18, 2026 is Rs. 142.1172. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
