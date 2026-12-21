@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-21T18:32+05:30",
+ "updated": "2026-12-21T19:00+05:30",
  "nifty50": {
   "updated": "2026-12-21",
   "symbols": [
@@ -283,22 +283,6 @@
    "updated": "2026-12-21T14:18+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "HCLTECH": {
-   "summary": "HCL Technologies Ltd. has secured a multi‑year partnership with a leading Swedish commercial‑vehicle maker for application‑managed services and AI‑led SRE transformation. The deal could bring recurring revenue and showcase its AI capabilities. The company is also benefiting from a broader AI boom following US Senate approval of export control bills.",
-   "why": "Shareholders may see the partnership add steady revenue streams and enhance HCLTech’s AI service portfolio.",
-   "upside": "The multi‑year deal with the Swedish commercial‑vehicle major could provide recurring revenue and strengthen HCLTech’s AI offerings.",
-   "downside": "Execution risk on delivering the large‑scale AI‑led services could affect the deal’s success.",
-   "watch": [
-    "Execution of the Swedish partnership",
-    "Impact of US AI export controls on demand",
-    "IT sector index performance"
-   ],
-   "about": "HCL Technologies Ltd. is an IT services company.",
-   "basis": "bf96d814101d",
-   "items": 3,
-   "updated": "2026-12-21T17:01+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "SOLARINDS": {
    "summary": "Solar Industries India Ltd. has no company‑specific announcements in the recent news. However, recent sector activity includes power purchase agreements for solar and wind projects and large solar contract wins by other firms, which could influence market sentiment toward Solar Industries. The company remains listed in the Nifty 500 chemicals sector.",
    "why": "Shareholders watch sector developments because growth in solar projects can affect demand for the chemicals Solar Industries produces. Conversely, execution risks in those projects could impact the company's prospects.",
@@ -314,6 +298,22 @@
    "items": 2,
    "updated": "2026-12-21T17:30+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "HCLTECH": {
+   "summary": "HCL Technologies Ltd. has secured a multi‑year partnership with a leading Swedish commercial‑vehicle maker for application‑managed services and AI‑led SRE transformation. The deal could bring recurring revenue and showcase its AI capabilities. The company is also benefiting from a broader AI boom following US Senate approval of export control bills.",
+   "why": "Shareholders may see the partnership add steady revenue streams and enhance HCLTech’s AI service portfolio.",
+   "upside": "The multi‑year deal with the Swedish commercial‑vehicle major could provide recurring revenue and strengthen HCLTech’s AI offerings.",
+   "downside": "Execution risk on delivering the large‑scale AI‑led services could affect the deal’s success.",
+   "watch": [
+    "Execution of the Swedish partnership",
+    "Impact of US AI export controls on demand",
+    "IT sector index performance"
+   ],
+   "about": "HCL Technologies Ltd. is an IT services company.",
+   "basis": "bf96d814101d",
+   "items": 3,
+   "updated": "2026-12-21T17:01+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "SHYAMMETL": {
    "summary": "Shyam Metalics and Energy Ltd. announced a ₹1,800 crore investment to build new factories for steel pipes and other metal products. The large capital expenditure signals expansion but may pressure cash flow.",
@@ -603,19 +603,35 @@
    "model": "gemini-flash-lite-latest"
   },
   "BANKINDIA": {
-   "summary": "Bank of India recently informed the exchange about an upcoming credit rating disclosure. Meanwhile, the broader financial sector index has seen negative movement over the past few sessions.",
-   "why": "Credit rating updates can impact the bank's cost of funds and how the market perceives its financial health. This matters to share owners because such updates often influence market sentiment.",
+   "summary": "Bank of India operates in the financial sector and is part of the Nifty 500 index. Recently, the wider banking sector experienced heavy losses, with PSU (Public Sector Undertaking) banks leading the drop as the Nifty Bank index fell sharply.",
+   "why": "Broader market drops and losses in state-owned banks can impact market sentiment for Bank of India shares, as sector-wide trends often influence individual bank stocks.",
    "upside": "",
-   "downside": "If the bank's credit rating is downgraded, the stock may face downward pressure.",
+   "downside": "A broader market fall and heavy losses among PSU banks could weigh on the stock.",
    "watch": [
-    "The upcoming credit rating disclosure from the bank.",
-    "Overall trends in the financial sector index.",
-    "Broader market sentiment."
+    "Overall trends in PSU bank stocks",
+    "Broader market sentiment and the Nifty Bank index movement",
+    "Sector performance for financial services"
    ],
-   "about": "Bank of India is a financial services company included in the Nifty 500 index of India's largest listed companies.",
-   "basis": "d13d26649d44",
+   "about": "Bank of India is a financial services company operating as a commercial bank.",
+   "basis": "79ecad9dd3f7",
    "items": 7,
-   "updated": "2026-12-21T18:32+05:30",
+   "updated": "2026-12-21T19:00+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "MAHABANK": {
+   "summary": "Bank of Maharashtra shares fell 6 percent after the bank reported a cyber fraud involving about 92.54 crore rupees. However, the bank stated that it sees no material impact from the incident.",
+   "why": "This matters because sudden news about fraud and cyber attacks can cause sharp drops in share prices and worry investors.",
+   "upside": "The bank stated that the cyber fraud incident has no material impact on its operations.",
+   "downside": "The cyber attack and fraud could hurt investor confidence and add pressure to the stock.",
+   "watch": [
+    "Updates on the cyber fraud investigation",
+    "Overall movement of PSU bank stocks",
+    "Bank performance compared to other lenders"
+   ],
+   "about": "Bank of Maharashtra is a financial services company operating as a public sector bank in India.",
+   "basis": "1b51a1f60d0b",
+   "items": 5,
+   "updated": "2026-12-21T19:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "HDFCBANK": {
@@ -632,22 +648,6 @@
    "basis": "2df977affe62",
    "items": 5,
    "updated": "2026-12-21T17:30+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
-  "MAHABANK": {
-   "summary": "Bank of Maharashtra shares dropped 6% after a ₹92 crore cyber fraud incident. The company says the fraud has no material impact on its operations.",
-   "why": "Shareholders need to know the fraud could affect the bank’s financial health or reputation, which may influence future earnings.",
-   "upside": "",
-   "downside": "The fraud could lead to higher security costs or regulatory scrutiny, potentially hurting profitability.",
-   "watch": [
-    "Share price movement following the fraud announcement",
-    "Any regulatory or remedial actions taken by the bank",
-    "Sector index performance for context"
-   ],
-   "about": "Bank of Maharashtra is a bank operating in India’s financial services sector.",
-   "basis": "852b980c1186",
-   "items": 4,
-   "updated": "2026-12-21T15:08+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "SUPREMEIND": {
@@ -760,6 +760,21 @@
    "updated": "2026-12-21T18:32+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "GESHIP": {
+   "summary": "Great Eastern Shipping Co. Ltd. (GESHIP) recently appeared in a watch notice from the NSE announcements. The company is part of the Nifty 500 index, which includes India's 500 largest listed companies.",
+   "why": "Company announcements can bring new information to light that may influence how the market views the stock.",
+   "upside": "",
+   "downside": "",
+   "watch": [
+    "New announcements from the company",
+    "General updates in the services sector"
+   ],
+   "about": "",
+   "basis": "3c0b56eef80b",
+   "items": 1,
+   "updated": "2026-12-21T19:00+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "NTPC": {
    "summary": "NTPC has revived a previously terminated EPC contract with G R Infraprojects. This contract is for setting up a Battery Energy Storage System (BESS) at thermal power stations. NTPC will now meet the revival conditions and move forward with the project execution.",
    "why": "Reviving this contract means the BESS project at thermal power stations is back on track. For shareholders, project progress is key to future operations in the power sector.",
@@ -839,22 +854,6 @@
    "items": 4,
    "updated": "2026-12-21T17:30+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "TITAGARH": {
-   "summary": "Titagarh Rail Systems achieved back-to-back milestones by delivering a new rail system to the Indian Navy. It also signed an agreement for the transfer of technology to make defense equipment.",
-   "why": "These updates show that the company is expanding into new, high-value defense areas and winning important government contracts.",
-   "upside": "Successful technology transfers and defense projects could help the company grow its business further.",
-   "downside": "Defense contracts and technology transfers can take a long time to convert into actual revenue.",
-   "watch": [
-    "Updates on defense contract timelines",
-    "Progress on the technology transfer agreement",
-    "Future orders from government projects"
-   ],
-   "about": "Titagarh Rail Systems Ltd. is a capital goods company that manufactures rail systems and defense equipment.",
-   "basis": "3e6d213d0a5a",
-   "items": 3,
-   "updated": "2026-12-18T20:30+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "BEML": {
    "summary": "BEML Ltd. recently informed the stock exchange about receiving new business orders and contracts. However, the company did not specify the financial value of these orders in its announcements.",
@@ -968,6 +967,21 @@
    "updated": "2026-12-21T08:30+05:30",
    "model": "qwen/qwen3.8-27b"
   },
+  "TARIL": {
+   "summary": "Transformers And Rectifiers (India) Ltd. recently faced a request from the stock exchange to explain its financial results for the quarter ended September 30, 2026. At the same time, a key director or manager has resigned from the company. These events bring recent focus to the capital goods firm.",
+   "why": "Management changes can alter a company's direction, and regulatory questions may signal issues or turn out to be routine checks. This matters for shareholders tracking leadership stability and regulatory compliance.",
+   "upside": "",
+   "downside": "The company faces potential regulatory scrutiny and the loss of key strategic leadership.",
+   "watch": [
+    "The company's response to the stock exchange regarding its financial results",
+    "Further updates on leadership changes and management direction"
+   ],
+   "about": "Transformers And Rectifiers (India) Ltd. is a capital goods company included in the Nifty 500 index of India's 500 largest listed companies.",
+   "basis": "f975cba96154",
+   "items": 2,
+   "updated": "2026-12-21T19:00+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "BAJFINANCE": {
    "summary": "Bajaj Finance has appointed Rajeev Kumar as President of Credit Risk and Underwriting for its commercial business, effective December 21, 2026. The company is a member of the Nifty 50 and operates in the financial services sector.",
    "why": "The new appointment could change how the company manages lending risk, which is important for shareholders who rely on the quality of the loan portfolio.",
@@ -1027,22 +1041,6 @@
    ],
    "about": "Eicher Motors Ltd. manufactures motorcycles, primarily under the Royal Enfield brand.",
    "basis": "79df3f01f02b",
-   "items": 2,
-   "updated": "2026-12-21T11:01+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
-  "M&M": {
-   "summary": "Mahindra & Mahindra Ltd. announced the name of its new flagship electric SUV, called Beacon. The auto sector index has slipped slightly in recent sessions.",
-   "why": "The new EV could shape future revenue streams, but there is no guarantee it will sell quickly or be profitable.",
-   "upside": "Strong demand for Beacon could lift sales and improve earnings.",
-   "downside": "If Beacon fails to attract buyers, the launch may not add to revenue or profit.",
-   "watch": [
-    "First‑quarter sales figures for the Beacon SUV",
-    "Updates on production capacity or delivery timelines for the EV",
-    "Further movements in the auto sector index"
-   ],
-   "about": "Mahindra & Mahindra Ltd. is an Indian automobile and auto components manufacturer and a member of the Nifty 50 index.",
-   "basis": "c7d6194ab0f7",
    "items": 2,
    "updated": "2026-12-21T11:01+05:30",
    "model": "openai/gpt-oss-120b"
