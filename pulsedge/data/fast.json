@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-21T12:31:20+05:30",
+ "updated": "2026-12-21T12:31:49+05:30",
  "items": [
+  {
+   "id": "023fe3ea2160ae99",
+   "time": "2026-12-21T12:31:00+05:30",
+   "headline": "POWERGRID Infrastructure Investment Trust",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/PGINVIT_21122026122959_INTIMATION.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "POWERGRID",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "POWERGRID Infrastructure Investment Trust has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+   "latency": 49.7,
+   "lane": "fast"
+  },
   {
    "id": "3295c8e02b9989ca",
    "time": "2026-12-21T12:27:42+05:30",
@@ -2658,53 +2690,6 @@
    "original": "LMW: CO. COMMENCES COMMERCIAL OPERATIONS AT MACHINE TOOL DIVISION UNIT III IN COIMBATORE",
    "latency": 57.8,
    "lane": "fast"
-  },
-  {
-   "id": "6c9006706315ac8b",
-   "time": "2026-12-21T09:51:02+05:30",
-   "headline": "BANDHAN BANK: CO EXEC SAYS WILL SELL SHARES TO MARKET INVESTORS RATHER THAN A SPECIFIC INVESTOR;",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/11914",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "BANDHANBNK",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Banking"
-   ],
-   "impact": 40,
-   "confidence": 60,
-   "category": "Corporate Action",
-   "action": "Monitor order book depth for signs of large block sales or sustained selling pressure.",
-   "reason": [
-    "Co-executive confirms intent to sell shares to the open market.",
-    "Open market sales create direct supply pressure on the stock price."
-   ],
-   "risks": [
-    "Sales may be spread over a long period, minimizing immediate impact.",
-    "Institutional demand could absorb the supply without significant price drop."
-   ],
-   "plain": "A senior leader said the bank will sell its extra shares to the general public.",
-   "why": "More shares being sold can push the price down because there are more of them available to buy.",
-   "check": "Look at the daily trading volume to see if it is unusually high.",
-   "original": "BANDHAN BANK: CO EXEC SAYS WILL SELL SHARES TO MARKET INVESTORS RATHER THAN A SPECIFIC INVESTOR;",
-   "latency": 26.6,
-   "lane": "fast",
-   "quotes": {
-    "BANDHANBNK": {
-     "px": 152.84,
-     "prev": 154.38,
-     "move": -1.0,
-     "at": "2026-12-21T09:51:28+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
