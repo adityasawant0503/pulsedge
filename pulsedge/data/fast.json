@@ -1,7 +1,66 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-21T12:51:49+05:30",
+ "updated": "2026-12-21T12:52:19+05:30",
  "items": [
+  {
+   "id": "0d6487d8e218e525",
+   "time": "2026-12-21T12:51:51+05:30",
+   "headline": "Sansera Engineering Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_19738_WebXMLFile_20261221_125151004.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "SANSERA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Sansera Engineering Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+   "latency": 28.5,
+   "lane": "fast"
+  },
+  {
+   "id": "3b7eed47c124f45c",
+   "time": "2026-12-21T12:51:12+05:30",
+   "headline": "Keynote Financial Services Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_1376_WebXMLFile_20261221_125111653.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "KEYNOTE FINANCIAL SERVICES LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+   "latency": 67.5,
+   "lane": "fast"
+  },
   {
    "id": "5368a7ca7a26e73f",
    "time": "2026-12-21T12:50:08+05:30",
@@ -2543,83 +2602,6 @@
    "why": "A routine notice that companies must file. It rarely affects the share price.",
    "check": "",
    "original": "GOLDBND : Bandhan AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Bandhan Mutual Fund - Bandhan Gold ETF as on December 18, 2026 is Rs. 124.2666. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "1a1e96441559feb1",
-   "time": "2026-12-21T10:46:00+05:30",
-   "headline": "UTI BSE Sensex Next 50 ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "BSE",
-     "direction": "up"
-    },
-    {
-     "symbol": "UTIAMC",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI S&P BSE Sensex Next 50 ETF as on December 18, 2026 is Rs. 94.8489. |SUBJECT: Declaration of NAV",
-   "lane": "fast",
-   "quotes": {
-    "BSE": {
-     "px": 4294.1,
-     "prev": 4317.1,
-     "move": -0.53,
-     "at": "2026-12-21T12:45:25+05:30",
-     "delay": 900
-    },
-    "UTIAMC": {
-     "px": 816.0,
-     "prev": 820.7,
-     "move": -0.57,
-     "at": "2026-12-21T12:45:25+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "4388e651c51d9667",
-   "time": "2026-12-21T10:46:00+05:30",
-   "headline": "Bandhan Mutual Fund - Bandhan Silver ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "SILVERBND : Bandhan AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Bandhan Mutual Fund - Bandhan Silver ETF as on December 18, 2026 is Rs. 149.1273. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
