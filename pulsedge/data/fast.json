@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-21T17:19:46+05:30",
+ "updated": "2026-12-21T17:20:15+05:30",
  "items": [
   {
    "id": "027a76f7833d3566",
@@ -376,6 +376,35 @@
    "check": "",
    "original": "BSL Limited has informed the Exchange about Re-lodgement of Transfer Requests of Physical Shares |SUBJECT: General Updates",
    "latency": 48.9,
+   "lane": "fast"
+  },
+  {
+   "id": "645071f95014d19a",
+   "time": "2026-12-21T16:56:35+05:30",
+   "headline": "Rupee falls 4 paise to close at 92.42 against US dollar",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar/articleshow/136920432.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Macro"
+   ],
+   "impact": 20,
+   "confidence": 80,
+   "category": "Currency",
+   "action": "",
+   "reason": [
+    "Routine currency fluctuation with minimal direct impact on the candidate stock."
+   ],
+   "risks": [],
+   "plain": "The Indian rupee fell slightly against the US dollar amid global market pressures.",
+   "why": "Currency movements affect importers and exporters, but minor daily changes rarely alter a company's fundamental value.",
+   "check": "",
+   "original": "The rupee slipped four paise to close at 92.42, extending its losses to a fourth straight session. A stronger dollar, crude oil pressures and weak equities weighed on the currency, though inflows offered some support. It moved between 92.24 and 92.45, after Friday’s 11-paise fall. Brent futures ease",
+   "latency": 1420.3,
    "lane": "fast"
   },
   {
@@ -2253,58 +2282,6 @@
    "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
    "latency": 83.1,
    "lane": "fast"
-  },
-  {
-   "id": "a73e8147596371cb",
-   "time": "2026-12-21T15:19:41+05:30",
-   "headline": "Nifty PSU Bank index tanks 4%; BOI, PNB, UBI, Indian Bank slip up to 6%",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/nifty-psu-bank-index-tanks-4-boi-pnb-ubi-indian-bank-slip-up-to-6-126122100557_1.html",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "INDIANB",
-     "direction": "up"
-    },
-    {
-     "symbol": "PNB",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "In the past six trading days, the Nifty PSU Bank index plunged 7% against a 1.4% fall in the Nifty 50.",
-   "latency": 333.6,
-   "lane": "fast",
-   "quotes": {
-    "INDIANB": {
-     "px": 879.45,
-     "prev": 927.35,
-     "move": -5.17,
-     "at": "2026-12-21T15:25:14+05:30",
-     "delay": 900
-    },
-    "PNB": {
-     "px": 140.77,
-     "prev": 148.7,
-     "move": -5.33,
-     "at": "2026-12-21T15:25:14+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
