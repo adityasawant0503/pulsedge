@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-21T10:28:28+05:30",
+ "updated": "2026-12-21T10:30:59+05:30",
  "items": [
   {
    "id": "437a7f84fbe9061c",
@@ -155,6 +155,39 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "96ba0ed717702dcc",
+   "time": "2026-12-21T10:17:39+05:30",
+   "headline": "Rupee rises 14 paise to 92.24 against US dollar in early trade",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-14-paise-to-92-24-against-us-dollar-in-early-trade/articleshow/136910574.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Currency",
+    "Macro"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Market Colour",
+   "action": "Monitor currency moves for potential spillover into export-heavy sectors.",
+   "reason": [
+    "Routine daily currency fluctuation.",
+    "No specific company news or structural change."
+   ],
+   "risks": [
+    "Sustained rupee weakness could hurt importers."
+   ],
+   "plain": "The Indian rupee gained slightly against the US dollar in early trading.",
+   "why": "Small daily currency moves are normal and do not signal a major change for specific stocks.",
+   "check": "",
+   "original": "The rupee rose 14 paise to 92.24 against the US dollar in early Monday trading, aided by inflows, despite concerns over higher oil prices, a stronger dollar and possible Federal Reserve rate hikes. Foreign investor purchases may offer support, while the dollar index and Brent crude futures climbed. ",
+   "latency": 800.3,
+   "lane": "fast"
   },
   {
    "id": "6f6b65472e42837d",
@@ -380,6 +413,36 @@
    "latency": 1.3,
    "lane": "fast",
    "checked": "confirmed by a second AI check"
+  },
+  {
+   "id": "6312566a39e4593b",
+   "time": "2026-12-21T09:59:36+05:30",
+   "headline": "56% rise in a year! Small-cap stock jumps 8% on Spanish Aerospace acquisition deal | What should investors do?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-belrise-industries-jumps-8-after-acquisition-of-spanish-defence-firm-what-should-investors-do-11797825521640.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "Small Cap"
+   ],
+   "impact": 0,
+   "confidence": 0,
+   "category": "No Candidate",
+   "action": "No action required as no specific listed stock from the candidate list is mentioned.",
+   "reason": [
+    "Headline refers to an unnamed small-cap stock.",
+    "No candidate symbols provided to map this news."
+   ],
+   "risks": [],
+   "plain": "A small company's stock price jumped because it bought a Spanish aerospace firm.",
+   "why": "This news is about a specific small company not listed in your watchlist, so it does not affect your holdings.",
+   "check": "",
+   "original": "The small-cap stock opened at ₹258.02 apiece on NSE today, as compared to previous close of ₹242.23 on Friday last week and touched an intraday high of ₹262 on December 21.",
+   "latency": 1883.3,
+   "lane": "fast"
   },
   {
    "id": "c3adb673af0fbd84",
@@ -2311,6 +2374,38 @@
    "why": "This is just a report of what is happening right now in the market, not new information that changes the future value of the companies.",
    "check": "",
    "original": "Sensex Today | Stock Market LIVE Updates Monday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.59 per cent and 0.53 per cent, respectively",
+   "lane": "fast"
+  },
+  {
+   "id": "8a42fdc5fca1d6b0",
+   "time": "2026-12-21T07:11:25+05:30",
+   "headline": "Stock Market Live Updates: Sensex tumbles 500 pts, Nifty below 25,600; PSU bank stocks lead losses",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-indigo-share-price-21-december-2026/liveblog/136907994.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Banking",
+    "PSU"
+   ],
+   "impact": 20,
+   "confidence": 60,
+   "category": "Market Colour",
+   "action": "Observe if the broad market decline stabilizes or continues in the next hour.",
+   "reason": [
+    "General market decline with no specific company catalyst.",
+    "PSU bank weakness is a sector trend, not a single stock event."
+   ],
+   "risks": [
+    "Broad market sell-off could drag down individual holdings."
+   ],
+   "plain": "The overall stock market fell significantly, with government-owned bank stocks dropping the most.",
+   "why": "This is a general market move, not news about a specific company, so it affects all stocks broadly rather than one in particular.",
+   "check": "",
+   "original": "Stock Market Live Updates: Sensex tumbles 500 pts, Nifty below 25,600; PSU bank stocks lead losses",
    "lane": "fast"
   },
   {
