@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-21T10:21:58+05:30",
+ "updated": "2026-12-21T10:24:59+05:30",
  "items": [
   {
    "id": "e0bc214628ae0c0a",
@@ -108,6 +108,38 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "6f6b65472e42837d",
+   "time": "2026-12-21T10:12:21+05:30",
+   "headline": "Retail flow moderation can trigger market volatility: Sandip Bansal",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/retail-flow-moderation-can-trigger-market-volatility-sandip-bansal-ask-investment-managers-126122100161_1.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Market"
+   ],
+   "impact": 10,
+   "confidence": 20,
+   "category": "Market Commentary",
+   "action": "Monitor overall market breadth for signs of retail participation slowing down.",
+   "reason": [
+    "General market commentary without specific new data or company news.",
+    "No specific listed stock is named or directly impacted."
+   ],
+   "risks": [
+    "Potential for increased volatility if retail buying slows, but this is a general observation."
+   ],
+   "plain": "An expert suggests that if small investors buy less, the market might become more unstable.",
+   "why": "It is a general opinion about market behavior, not news about a specific company, so it does not change individual stock values.",
+   "check": "",
+   "original": "If retail flows moderate, there could be volatility particularly in segments where expectations have run ahead of fundamentals, says Sandip Bansal, Deputy CIO at ASK Investment Managers.",
+   "latency": 759.0,
+   "lane": "fast"
   },
   {
    "id": "bdade29260a52ac3",
@@ -2189,6 +2221,47 @@
    "risks": [],
    "plain": "The overall stock market index fell slightly during the trading day.",
    "why": "This is a general market update and does not provide specific news about any single company.",
+   "check": "",
+   "original": "Sensex Today | Stock Market LIVE Updates Monday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.59 per cent and 0.53 per cent, respectively",
+   "lane": "fast"
+  },
+  {
+   "id": "c220882dc63ced00",
+   "time": "2026-12-21T07:54:15+05:30",
+   "headline": "Stock Market LIVE: Sensex drops 400 pts; Kalyan Jewellers, LG Electronics top MidCap losers",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "KALYANKJIL",
+     "direction": "down"
+    },
+    {
+     "symbol": "LGEINDIA",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Jewellery",
+    "Consumer Electronics"
+   ],
+   "impact": 20,
+   "confidence": 50,
+   "category": "Market Live Blog",
+   "action": "No specific action required as this is a live market update reflecting current price movements.",
+   "reason": [
+    "Headline is a live blog summary of current price action, not new fundamental news.",
+    "Mentions stocks as top losers, which is a description of the current state, not a catalyst."
+   ],
+   "risks": [
+    "Price drops may continue if broader market sentiment weakens, but no new company-specific risk is identified."
+   ],
+   "plain": "The stock market went down today, and two specific companies had some of the biggest drops.",
+   "why": "This is just a report of what is happening right now in the market, not new information that changes the future value of the companies.",
    "check": "",
    "original": "Sensex Today | Stock Market LIVE Updates Monday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.59 per cent and 0.53 per cent, respectively",
    "lane": "fast"
