@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-21T12:31:49+05:30",
+ "updated": "2026-12-21T12:32:20+05:30",
  "items": [
   {
    "id": "023fe3ea2160ae99",
@@ -593,6 +593,33 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "b8a9326a620b50e6",
+   "time": "2026-12-21T11:46:38+05:30",
+   "headline": "Ambium Finserve Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/WINTCAPITAL1_21122026114546_Reg_51_2_NCD_issuance_Outcome_of_ExecCom_Sd.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "No listed-stock impact",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "No listed company is clearly affected.",
+   "check": "",
+   "original": "Disclosure Under Regulation 51 |SUBJECT: Disclosure Under Regulation 51",
+   "latency": 2742.9,
+   "lane": "fast"
   },
   {
    "id": "fe5993933bc605aa",
@@ -1708,6 +1735,37 @@
    "lane": "fast"
   },
   {
+   "id": "4a3dda1cac857d58",
+   "time": "2026-12-21T10:54:02+05:30",
+   "headline": "Patanjali Foods Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_17681_WebXMLFile_20261221_105401394.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "PATANJALI",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Patanjali Foods Limited has informed the Exchange about Board Meeting to be held on 04-Jan-2027 to consider Buyback. |SUBJECT: Board Meeting Intimation",
+   "lane": "fast"
+  },
+  {
    "id": "2d46a91804203443",
    "time": "2026-12-21T10:50:51+05:30",
    "headline": "Khaitan Chemicals & Fertilizers Limited",
@@ -1791,6 +1849,555 @@
    "original": "MASTEK: CO. COMPLETES ORACLE FUSION CLOUD GO-LIVE FOR EIGHT DUBAI INVESTMENTS GROUP ENTITIES; ENHANCES FINANCIAL GOVERNANCE AND OPERATIONAL EFFICIENCY WITH UNIFIED ERP PLATFORM.",
    "latency": 55.5,
    "lane": "fast"
+  },
+  {
+   "id": "1a1e96441559feb1",
+   "time": "2026-12-21T10:46:00+05:30",
+   "headline": "UTI BSE Sensex Next 50 ETF",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BSE",
+     "direction": "up"
+    },
+    {
+     "symbol": "UTIAMC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI S&P BSE Sensex Next 50 ETF as on December 18, 2026 is Rs. 94.8489. |SUBJECT: Declaration of NAV",
+   "lane": "fast",
+   "quotes": {
+    "BSE": {
+     "px": 4307.9,
+     "prev": 4317.1,
+     "move": -0.21,
+     "at": "2026-12-21T12:32:20+05:30",
+     "delay": 900
+    },
+    "UTIAMC": {
+     "px": 814.75,
+     "prev": 820.7,
+     "move": -0.72,
+     "at": "2026-12-21T12:32:20+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "f416f64d719195d3",
+   "time": "2026-12-21T10:46:00+05:30",
+   "headline": "UTI Nifty Bank ETF",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "UTIAMC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "BANKBETA : UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Bank Exchange Traded Fund as on December 18, 2026 is Rs. 66.1719. |SUBJECT: Declaration of NAV",
+   "lane": "fast"
+  },
+  {
+   "id": "7ef9a74a0eca31fc",
+   "time": "2026-12-21T10:46:00+05:30",
+   "headline": "UTI Nifty 50 ETF",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "UTIAMC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "NIFTYBETA : UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI-Nifty Exchange Traded Fund as on December 18, 2026 is Rs. 285.7611. |SUBJECT: Declaration of NAV",
+   "lane": "fast"
+  },
+  {
+   "id": "3392491e908c56a8",
+   "time": "2026-12-21T10:46:00+05:30",
+   "headline": "UTI BSE Sensex ETF",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BSE",
+     "direction": "up"
+    },
+    {
+     "symbol": "UTIAMC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI-Sensex Exchange Traded Fund as on December 18, 2026 is Rs. 928.5298. |SUBJECT: Declaration of NAV",
+   "lane": "fast"
+  },
+  {
+   "id": "93211ce10fa3a472",
+   "time": "2026-12-21T10:46:00+05:30",
+   "headline": "UTI Mutual Fund - UTI Gold Exchange Traded Fund",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "UTIAMC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "GOLDBETA : UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Gold Exchange Traded Fund as on December 18, 2026 is Rs. 104.2877. |SUBJECT: Declaration of NAV",
+   "lane": "fast"
+  },
+  {
+   "id": "b2cd0fcf9e5a5d68",
+   "time": "2026-12-21T10:46:00+05:30",
+   "headline": "UTI Mutual Fund - UTI NIfty Next 50 Exchange Traded Fund - UTI NIFTY N",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "UTIAMC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI NIfty Next 50 Exchange Traded Fund - UTI NIFTY N as on December 18, 2026 is Rs. 79.0425. |SUBJECT: Declaration of NAV",
+   "lane": "fast"
+  },
+  {
+   "id": "64a75eea167e301f",
+   "time": "2026-12-21T10:46:00+05:30",
+   "headline": "UTI Mutual Fund - UTI Nifty 10 yr Benchmark G-Sec ETF",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "UTIAMC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Nifty 10 yr Benchmark G-Sec ETF as on December 18, 2026 is Rs. 26.5392. |SUBJECT: Declaration of NAV",
+   "lane": "fast"
+  },
+  {
+   "id": "d349db19b8033cbc",
+   "time": "2026-12-21T10:46:00+05:30",
+   "headline": "UTI Mutual Fund - UTI BSE India Sector Leaders Exchange Traded Fund",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BSE",
+     "direction": "up"
+    },
+    {
+     "symbol": "UTIAMC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI BSE India Sector Leaders Exchange Traded Fund as on December 18, 2026 is Rs. 15.325. |SUBJECT: Declaration of NAV",
+   "lane": "fast"
+  },
+  {
+   "id": "b3c2448f51d1173e",
+   "time": "2026-12-21T10:46:00+05:30",
+   "headline": "UTI Mutual Fund - UTI Nifty 500 Exchange Traded Fund",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "UTIAMC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Nifty 500 Exchange Traded Fund as on December 18, 2026 is Rs. 38.8345. |SUBJECT: Declaration of NAV",
+   "lane": "fast"
+  },
+  {
+   "id": "80cb9e3044c0c8e1",
+   "time": "2026-12-21T10:46:00+05:30",
+   "headline": "UTI Mutual Fund - UTI Nifty Midcap 150 Exchange Traded Fund (ETF)",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "UTIAMC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Nifty Midcap 150 Exchange Traded Fund (ETF) as on December 18, 2026 is Rs. 231.4214. |SUBJECT: Declaration of NAV",
+   "lane": "fast"
+  },
+  {
+   "id": "f63cc832eac35b5e",
+   "time": "2026-12-21T10:46:00+05:30",
+   "headline": "UTI Mutual Fund - UTI Silver Exchange Traded Fund (UTI Silver ETF)",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "UTIAMC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Silver Exchange Traded Fund (UTI Silver ETF) as on December 18, 2026 is Rs. 142.1172. |SUBJECT: Declaration of NAV",
+   "lane": "fast"
+  },
+  {
+   "id": "ad950504bc8f72fe",
+   "time": "2026-12-21T10:46:00+05:30",
+   "headline": "UTI Mutual Fund - UTI Nifty IT ETF",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "UTIAMC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "ITBETA : UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Nifty IT ETF as on December 18, 2026 is Rs. 345.1662. |SUBJECT: Declaration of NAV",
+   "lane": "fast"
+  },
+  {
+   "id": "bde25c2f4f03bac3",
+   "time": "2026-12-21T10:46:00+05:30",
+   "headline": "UTI Mutual Fund - UTI Nifty 1D Rate Liquid ETF - Growth",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "UTIAMC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Nifty 1D Rate Liquid ETF - Growth as on December 18, 2026 is Rs. 1021.8408. |SUBJECT: Declaration of NAV",
+   "lane": "fast"
+  },
+  {
+   "id": "611c4074a854ce8e",
+   "time": "2026-12-21T10:46:00+05:30",
+   "headline": "Bandhan Nifty 50 ETF",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Bandhan AMC Limited has informed the Exchange that the Net Asset Value (per unit) of IDFC Mutual Fund - IDFC Nifty ETF as on December 18, 2026 is Rs. 284.8246. |SUBJECT: Declaration of NAV",
+   "lane": "fast"
+  },
+  {
+   "id": "de931bbc2b5f89d9",
+   "time": "2026-12-21T10:46:00+05:30",
+   "headline": "Bandhan Mutual Fund - Bandhan Gold ETF",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "GOLDBND : Bandhan AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Bandhan Mutual Fund - Bandhan Gold ETF as on December 18, 2026 is Rs. 124.2666. |SUBJECT: Declaration of NAV",
+   "lane": "fast"
+  },
+  {
+   "id": "4388e651c51d9667",
+   "time": "2026-12-21T10:46:00+05:30",
+   "headline": "Bandhan Mutual Fund - Bandhan Silver ETF",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "SILVERBND : Bandhan AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Bandhan Mutual Fund - Bandhan Silver ETF as on December 18, 2026 is Rs. 149.1273. |SUBJECT: Declaration of NAV",
+   "lane": "fast"
+  },
+  {
+   "id": "795402266aa8356a",
+   "time": "2026-12-21T10:45:18+05:30",
+   "headline": "Shyam Metalics and Energy Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/SHYAMMETL_21122026104500_SMELPressRelease21122026F.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "SHYAMMETL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Shyam Metalics And Energy Limited has informed the Exchange regarding a press release dated December 21, 2026, titled \"Press Release issued titled - \"Shyam Metalics and Energy Limited Announces ₹1,800 crore Investment in 1.2MTPA ERW Pipe Facility and 0.7 MTPA CRM Complex.\"\". |SUBJECT: Press Release",
+   "lane": "fast",
+   "quotes": {
+    "SHYAMMETL": {
+     "px": 1298.1,
+     "prev": 1283.0,
+     "move": 1.18,
+     "at": "2026-12-21T12:32:20+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "38469b61d8ce2d77",
@@ -1990,6 +2597,37 @@
    "lane": "fast"
   },
   {
+   "id": "50705f033929e16a",
+   "time": "2026-12-21T10:31:00+05:30",
+   "headline": "Angel One Mutual Fund - Angel One Silver ETF",
+   "source": "NSE Announcements",
+   "url": "",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "ANGELONE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Angel One Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Angel One Mutual Fund - Angel One Silver ETF as on December 18, 2026 is Rs. 5.6758. |SUBJECT: Declaration of NAV",
+   "lane": "fast"
+  },
+  {
    "id": "bea3eeb39bccde58",
    "time": "2026-12-21T10:30:03+05:30",
    "headline": "Ajax Engineering Limited",
@@ -2045,650 +2683,6 @@
    "check": "Check if the total amount lent was significantly different from recent days.",
    "original": "Result of the 28-day Variable Rate Repo (VRR) auction held on December 21, 2026",
    "latency": 358.2,
-   "lane": "fast"
-  },
-  {
-   "id": "437a7f84fbe9061c",
-   "time": "2026-12-21T10:26:11+05:30",
-   "headline": "Adani Enterprises shares tanks up to 9% after large block deal; did GQG Partners pare stake? Buy, sell or hold? Advice",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/adani-enterprises-shares-tanks-up-to-9-after-large-block-deal-did-gqg-partners-pare-stake-buy-sell-or-hold-advice-11797827798742.html",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "ADANIENT",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Conglomerate"
-   ],
-   "impact": 80,
-   "confidence": 60,
-   "category": "block_deal",
-   "action": "Monitor if the stock stabilizes after the initial drop or continues to test lower support levels.",
-   "reason": [
-    "Large block deal execution often creates immediate selling pressure.",
-    "Speculation about a major investor reducing their stake can dampen sentiment."
-   ],
-   "risks": [
-    "Further selling if the stake reduction is confirmed.",
-    "Volatility may remain high throughout the session."
-   ],
-   "plain": "Shares of a major company dropped sharply after a large private sale of stock was reported.",
-   "why": "Big private sales can signal that large investors are leaving, which often worries other buyers and lowers the price.",
-   "check": "Look for official company statements or exchange filings confirming the details of the sale.",
-   "original": "Adani Enterprises shares fell as much as 9% after a large block deal on Monday. The deal has also sparked speculation over a possible stake sale by GQG Partners.",
-   "latency": 137.2,
-   "lane": "fast",
-   "quotes": {
-    "ADANIENT": {
-     "px": 2275.7,
-     "prev": 2385.8,
-     "move": -4.61,
-     "at": "2026-12-21T10:28:28+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "e0bc214628ae0c0a",
-   "time": "2026-12-21T10:21:24+05:30",
-   "headline": "TVS SRICHAKRA LIMITED: CO. OPENS 22ND EXCLUSIVE RETAIL STORE IN FARIDABAD TO STRENGTHEN BRANDED RETAIL NETWORK; STORE OFFERS COMPLETE RANGE OF TYRES AND SERVICES FOR 2 & 3-WHEELERS.",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/11916",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [],
-   "sectors": [
-    "Automobile"
-   ],
-   "impact": 30,
-   "confidence": 60,
-   "category": "company",
-   "action": "Watch for sales growth trends in upcoming quarterly results",
-   "reason": [
-    "Expansion of retail footprint could increase tyre sales",
-    "New store may improve brand visibility"
-   ],
-   "risks": [
-    "Execution risk if store underperforms",
-    "Overall tyre demand could be weak"
-   ],
-   "plain": "TVS Srichakra opened its 22nd exclusive tyre retail store in Faridabad.",
-   "why": "The new store could boost sales and brand presence, but impact on earnings is uncertain.",
-   "check": "Look for the next quarterly sales report for store performance",
-   "original": "TVS SRICHAKRA LIMITED: CO. OPENS 22ND EXCLUSIVE RETAIL STORE IN FARIDABAD TO STRENGTHEN BRANDED RETAIL NETWORK; STORE OFFERS COMPLETE RANGE OF TYRES AND SERVICES FOR 2 & 3-WHEELERS.",
-   "latency": 34.9,
-   "lane": "fast"
-  },
-  {
-   "id": "4da40b72f98dc0a2",
-   "time": "2026-12-21T10:20:14+05:30",
-   "headline": "Hybrid Financial Services Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_21379_WebXMLFile_20261221_102013244.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "regulatory",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "The company announced a temporary closure of its trading window.",
-   "why": "It’s a routine filing with no immediate effect on share price.",
-   "check": "",
-   "original": "HYBRID FINANCIAL SERVICES LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-   "latency": 75.5,
-   "lane": "fast"
-  },
-  {
-   "id": "e6ad901a7fda461b",
-   "time": "2026-12-21T10:18:51+05:30",
-   "headline": "HAL shares skyrocket 7%; Jefferies sees 25% more returns, says Tejas Mk1A IAF induction key re-rating trigger for stock",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/hal-shares-skyrocket-7-jefferies-sees-25-more-returns-says-tejas-mk1a-iaf-induction-key-re-rating-trigger-for-stock-11797827568872.html",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "HAL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Aerospace & Defense"
-   ],
-   "impact": 80,
-   "confidence": 75,
-   "category": "company",
-   "action": "Watch for confirmation on order‑book growth and defence budget announcements",
-   "reason": [
-    "Kept at Watch: a broker's view, not news from the company",
-    "Tejas Mk1A induction boosts future revenue",
-    "HAL’s defence segment is a large earnings contributor"
-   ],
-   "risks": [
-    "Potential production or certification delays",
-    "Reliance on government defence spending"
-   ],
-   "plain": "India’s Air Force cleared HAL’s Tejas Mk1A for induction, a key product for the company.",
-   "why": "This could increase HAL’s future earnings, making the stock more attractive.",
-   "check": "Look at HAL’s upcoming order‑book update and defence spending news.",
-   "original": "HAL share price: Reports said that Tejas Mk1A induction has been cleared for induction by the IAF. The aircraft has been built by HAL and accounts for 45% of the company's order book.&nbsp;",
-   "checked": "a broker's view, not news from the company",
-   "latency": 127.6,
-   "lane": "fast",
-   "quotes": {
-    "HAL": {
-     "px": 5827.0,
-     "prev": 5561.5,
-     "move": 4.77,
-     "at": "2026-12-21T10:20:58+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "96ba0ed717702dcc",
-   "time": "2026-12-21T10:17:39+05:30",
-   "headline": "Rupee rises 14 paise to 92.24 against US dollar in early trade",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-14-paise-to-92-24-against-us-dollar-in-early-trade/articleshow/136910574.cms",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Currency",
-    "Macro"
-   ],
-   "impact": 10,
-   "confidence": 50,
-   "category": "Market Colour",
-   "action": "Monitor currency moves for potential spillover into export-heavy sectors.",
-   "reason": [
-    "Routine daily currency fluctuation.",
-    "No specific company news or structural change."
-   ],
-   "risks": [
-    "Sustained rupee weakness could hurt importers."
-   ],
-   "plain": "The Indian rupee gained slightly against the US dollar in early trading.",
-   "why": "Small daily currency moves are normal and do not signal a major change for specific stocks.",
-   "check": "",
-   "original": "The rupee rose 14 paise to 92.24 against the US dollar in early Monday trading, aided by inflows, despite concerns over higher oil prices, a stronger dollar and possible Federal Reserve rate hikes. Foreign investor purchases may offer support, while the dollar index and Brent crude futures climbed. ",
-   "latency": 800.3,
-   "lane": "fast"
-  },
-  {
-   "id": "81694ce80928ac6e",
-   "time": "2026-12-21T10:12:55+05:30",
-   "headline": "Raymond, KSH International among 5 smallcap stocks that turned every Rs 1 lakh into over Rs 2 lakh in 2026",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/raymond-ksh-international-among-5-smallcap-stocks-that-turned-every-rs-1-lakh-into-over-rs-2-lakh-in-2026/slideshow/136911119.cms",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "positional",
-   "direction": "up",
-   "tickers": [],
-   "sectors": [
-    "Smallcap"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Market Round-up",
-   "action": "No specific action required as this is a general market summary.",
-   "reason": [
-    "This is a retrospective summary of past performance, not a new event.",
-    "No specific new information or catalyst is provided for immediate trading."
-   ],
-   "risks": [
-    "Past performance does not guarantee future results."
-   ],
-   "plain": "A list of five small companies that doubled in value this year was published.",
-   "why": "This is just a summary of past gains and does not predict future price moves.",
-   "check": "",
-   "original": "Smallcap stocks have outperformed midcaps in 2026, with five companies delivering over 100% returns. Bliss GVS Pharma topped the list, multiplying Rs 1 lakh into Rs 4.63 lakh.",
-   "latency": 2433.3,
-   "lane": "fast"
-  },
-  {
-   "id": "6f6b65472e42837d",
-   "time": "2026-12-21T10:12:21+05:30",
-   "headline": "Retail flow moderation can trigger market volatility: Sandip Bansal",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/retail-flow-moderation-can-trigger-market-volatility-sandip-bansal-ask-investment-managers-126122100161_1.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Market"
-   ],
-   "impact": 10,
-   "confidence": 20,
-   "category": "Market Commentary",
-   "action": "Monitor overall market breadth for signs of retail participation slowing down.",
-   "reason": [
-    "General market commentary without specific new data or company news.",
-    "No specific listed stock is named or directly impacted."
-   ],
-   "risks": [
-    "Potential for increased volatility if retail buying slows, but this is a general observation."
-   ],
-   "plain": "An expert suggests that if small investors buy less, the market might become more unstable.",
-   "why": "It is a general opinion about market behavior, not news about a specific company, so it does not change individual stock values.",
-   "check": "",
-   "original": "If retail flows moderate, there could be volatility particularly in segments where expectations have run ahead of fundamentals, says Sandip Bansal, Deputy CIO at ASK Investment Managers.",
-   "latency": 759.0,
-   "lane": "fast"
-  },
-  {
-   "id": "8caced73c03bcc8b",
-   "time": "2026-12-21T10:10:06+05:30",
-   "headline": "US markets today: NVIDIA stock jumps 12.50% after reinstatement of Jensen Huang as company CEO; will rally continue?",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/nvidia-share-price-ai-stock-jumps-12-50-after-reinstatement-of-jensen-huang-as-company-ceo-will-rally-continue-11797824580822.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 90,
-   "category": "Global Markets",
-   "action": "",
-   "reason": [
-    "Foreign market news with no direct Indian listed stock impact."
-   ],
-   "risks": [],
-   "plain": "An international technology company saw its share price rise following leadership updates.",
-   "why": "This news concerns an overseas market and does not affect companies listed on Indian stock exchanges.",
-   "check": "",
-   "original": "NVIDIA share price: AI stock has risen from $125.53 to $141.22 per share after reinstatement of Jensen Huang as company CEO, delivering 12.50% rturns to shareholders in one month",
-   "lane": "fast"
-  },
-  {
-   "id": "bdade29260a52ac3",
-   "time": "2026-12-21T10:10:06+05:30",
-   "headline": "NVIDIA share price: AI stock jumps 12.50% after reinstatement of Jensen Huang as company CEO; will rally continue?",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/nvidia-share-price-ai-stock-jumps-12-50-after-reinstatement-of-jensen-huang-as-company-ceo-will-rally-continue-11797824580822.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "general",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "NVIDIA’s share price rose 12.5% after its CEO was reinstated.",
-   "why": "It doesn’t affect Indian listed companies, so no impact on your portfolio.",
-   "check": "",
-   "original": "NVIDIA share price: AI stock has risen from $125.53 to $141.22 per share after reinstatement of Jensen Huang as company CEO, delivering 12.50% rturns to shareholders in one month",
-   "latency": 142.7,
-   "lane": "fast"
-  },
-  {
-   "id": "dcd7ecc38a112dcb",
-   "time": "2026-12-21T10:09:25+05:30",
-   "headline": "Dynacons Systems & Solutions Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/DSSL_19122026192321_CLARIFICATIONLETTERDSSLRESULTSNSESEPT2026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "regulatory",
-   "action": "No action required for this routine regulatory clarification.",
-   "reason": [
-    "Routine SEBI clarification request.",
-    "No specific listed stock impact identified."
-   ],
-   "risks": [],
-   "plain": "The stock exchange asked a company to explain its recent financial reports.",
-   "why": "This is a standard check by regulators and does not change the company's business or value.",
-   "check": "",
-   "original": "The Exchange had sought clarification from Dynacons Systems & Solutions Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following: The re",
-   "latency": 62.2,
-   "lane": "fast"
-  },
-  {
-   "id": "b5660d6cde19f7ae",
-   "time": "2026-12-21T10:07:56+05:30",
-   "headline": "Gillanders Arbuthnot & Company Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/GILLANDERS_21122026100633_Closure_of_Trading_Window.pdf",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "regulatory",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "The company said its trading window is closed as per insider‑trading rules.",
-   "why": "No new business information, just a compliance notice, so share price is unlikely to change.",
-   "check": "",
-   "original": "Gillanders Arbuthnot & Company Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 35.3,
-   "lane": "fast"
-  },
-  {
-   "id": "590778fdd99ce363",
-   "time": "2026-12-21T10:07:29+05:30",
-   "headline": "Samvardhana Motherson’s twin buys could power growth beyond auto components",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/mark-to-market/samvardhana-motherson-imi-akebono-acquisitions-11797822732678.html",
-   "section": "news",
-   "call": "buy",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "MOTHERSON",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "auto components"
-   ],
-   "impact": 70,
-   "confidence": 80,
-   "category": "company",
-   "action": "Watch for earnings guidance update after integration progress.",
-   "reason": [
-    "Acquisitions expand product range and reduce reliance on automotive segment."
-   ],
-   "risks": [
-    "Integration challenges could delay synergies."
-   ],
-   "plain": "Motherson plans to buy IMI and Akebono, expanding its product line beyond auto parts.",
-   "why": "The deals could increase revenue and diversify the business, which may lift the share price.",
-   "check": "Look for the companies’ filing on the acquisition details in the next few days.",
-   "original": "The IMI and Akebono acquisitions could broaden the company’s product portfolio, add new growth engines and address its dependence on a few key segments.",
-   "latency": 62.3,
-   "lane": "fast",
-   "checked": "confirmed by a second AI check",
-   "quotes": {
-    "MOTHERSON": {
-     "px": 164.08,
-     "prev": 166.17,
-     "move": -1.26,
-     "at": "2026-12-21T10:08:31+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "b39af2a2b4621726",
-   "time": "2026-12-21T10:01:47+05:30",
-   "headline": "Adani Enterprises sinks 9% on heavy volume; stock hits 8-month low",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/adani-enterprises-sinks-9-on-heavy-volume-stock-hits-8-month-low-126122100142_1.html",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "ADANIENT",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Conglomerate"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "market_colour",
-   "action": "No new fundamental information; observe if the price stabilizes or continues to trend with the broader market.",
-   "reason": [
-    "Headline reports a price drop and volume, which is a description of market action, not a new event.",
-    "No specific news catalyst (like earnings or regulatory action) is mentioned to explain the move."
-   ],
-   "risks": [
-    "High volatility may lead to further intraday swings."
-   ],
-   "plain": "The company's share price fell significantly today with high trading activity.",
-   "why": "This just describes what the price did, not why it happened, so it doesn't add new information for decision-making.",
-   "check": "",
-   "original": "Till 09:40 AM on Monday, a combined 67.29 million shares representing 4.97 per cent of Adani Enterprises' total equity changed hands on the NSE (61.51 mn shares) and BSE (5.78 mn shares).",
-   "latency": 580.3,
-   "lane": "fast"
-  },
-  {
-   "id": "5925eec0106eaeff",
-   "time": "2026-12-21T10:00:29+05:30",
-   "headline": "Notice of sale for e-auction of immovable property of Chromatic India Ltd under Recovery Certificate no. 3747 of 2021",
-   "source": "SEBI",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-sale-for-e-auction-of-immovable-property-of-chromatic-india-ltd-under-recovery-certificate-no-3747-of-2021_106377.html",
-   "section": "news",
-   "call": "sell",
-   "horizon": "swing",
-   "direction": "down",
-   "tickers": [],
-   "sectors": [],
-   "impact": 70,
-   "confidence": 80,
-   "category": "news",
-   "action": "Watch for price weakness and any further disclosures from the company or regulator.",
-   "reason": [
-    "SEBI ordered auction of Chromatic India's property to recover dues",
-    "Indicates financial distress and potential liquidity issues"
-   ],
-   "risks": [
-    "Legal proceedings may delay resolution",
-    "Market may overreact to the news"
-   ],
-   "plain": "SEBI announced an auction of Chromatic India's property to recover dues.",
-   "why": "The auction suggests the company is under financial stress, which could hurt its share price.",
-   "check": "Look for any follow‑up statements from the company or SEBI regarding the auction.",
-   "original": "Notice of sale for e-auction of immovable property of Chromatic India Ltd under Recovery Certificate no. 3747 of 2021",
-   "latency": 1.3,
-   "lane": "fast",
-   "checked": "confirmed by a second AI check"
-  },
-  {
-   "id": "6312566a39e4593b",
-   "time": "2026-12-21T09:59:36+05:30",
-   "headline": "56% rise in a year! Small-cap stock jumps 8% on Spanish Aerospace acquisition deal | What should investors do?",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-belrise-industries-jumps-8-after-acquisition-of-spanish-defence-firm-what-should-investors-do-11797825521640.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [],
-   "sectors": [
-    "Small Cap"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "No Candidate",
-   "action": "No action required as no specific listed stock from the candidate list is mentioned.",
-   "reason": [
-    "Headline refers to an unnamed small-cap stock.",
-    "No candidate symbols provided to map this news."
-   ],
-   "risks": [],
-   "plain": "A small company's stock price jumped because it bought a Spanish aerospace firm.",
-   "why": "This news is about a specific small company not listed in your watchlist, so it does not affect your holdings.",
-   "check": "",
-   "original": "The small-cap stock opened at ₹258.02 apiece on NSE today, as compared to previous close of ₹242.23 on Friday last week and touched an intraday high of ₹262 on December 21.",
-   "latency": 1883.3,
-   "lane": "fast"
-  },
-  {
-   "id": "c3adb673af0fbd84",
-   "time": "2026-12-21T09:59:36+05:30",
-   "headline": "56% rise in a year! Small-cap stock jumps 8% after acquisition of Spanish defense firm | What should investors do?",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-belrise-industries-jumps-8-after-acquisition-of-spanish-defence-firm-what-should-investors-do-11797825521640.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [],
-   "sectors": [
-    "Defense"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Market Colour",
-   "action": "No specific action required as the stock is not in the candidate list.",
-   "reason": [
-    "Headline describes a price move without naming a specific listed entity from the candidate pool.",
-    "No direct impact on the provided NSE symbols."
-   ],
-   "risks": [
-    "None for the specified candidate list."
-   ],
-   "plain": "A small company's stock price went up because it bought a foreign business.",
-   "why": "This news is about a specific stock not in your watchlist, so it does not affect your other holdings.",
-   "check": "",
-   "original": "The small-cap stock opened at ₹258.02 apiece on NSE today, as compared to previous close of ₹242.23 on Friday last week and touched an intraday high of ₹262 on December 21.",
-   "latency": 81.7,
-   "lane": "fast"
-  },
-  {
-   "id": "9de8e7b003e1ed63",
-   "time": "2026-12-21T09:57:29+05:30",
-   "headline": "Flair Writing Industries Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/flair2016_09122026161401_Reply_to_NSE_Clarification_Letter.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "regulatory",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "The exchange asked Flair Writing Industries for clarification on its quarterly filing.",
-   "why": "It's a routine request with no immediate impact on share price.",
-   "check": "",
-   "original": "The Exchange had sought clarification from Flair Writing Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following: The respon",
-   "latency": 88.6,
-   "lane": "fast"
-  },
-  {
-   "id": "4420ffe84b3daa6f",
-   "time": "2026-12-21T09:55:08+05:30",
-   "headline": "Gold Steadies as Dollar Weakens Ahead of US Inflation Data",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/gold-steadies-as-dollar-weakens-ahead-of-us-inflation-data-11797827109137.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "macro",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "Gold prices stayed steady as the dollar weakened ahead of US inflation data.",
-   "why": "The move doesn’t affect Indian stocks, so it’s safe to skip.",
-   "check": "",
-   "original": "Gold was steady — after a weekly loss — as a rally in the dollar moderated ahead of US inflation data due this week.",
-   "latency": 200.7,
-   "lane": "fast"
-  },
-  {
-   "id": "e3181cd01b6bf29d",
-   "time": "2026-12-21T09:54:42+05:30",
-   "headline": "Yes Bank among 5 stocks showing RSI trending up. Do you own any?",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/yes-bank-among-5-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/136910445.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "YESBANK",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Banking"
-   ],
-   "impact": 10,
-   "confidence": 20,
-   "category": "technical_scan",
-   "action": "Ignore this routine technical scan; it describes past price movement rather than new fundamental news.",
-   "reason": [
-    "RSI trending up is a retrospective technical indicator, not a new catalyst.",
-    "No specific company news or fundamental change is mentioned."
-   ],
-   "risks": [
-    "Technical signals can reverse quickly without underlying news support."
-   ],
-   "plain": "A computer scan found that this bank's stock price recently went up and its momentum score crossed a certain line.",
-   "why": "This is just a math formula looking at past prices. It does not tell you if the company is doing better or worse.",
-   "check": "Look at the company's latest earnings report to see if the price rise matches real business growth.",
-   "original": "On 21 December, the RSI Trending Up scan flagged five Nifty500 stocks that gained over 3.5%, based on StockEdge data. Each saw its RSI cross above 50 from below, a sign of strengthening price momentum.",
-   "latency": 1127.1,
-   "lane": "fast"
-  },
-  {
-   "id": "4467e06f204bf979",
-   "time": "2026-12-21T09:52:30+05:30",
-   "headline": "LMW: CO. COMMENCES COMMERCIAL OPERATIONS AT MACHINE TOOL DIVISION UNIT III IN COIMBATORE",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/11915",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "operational",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "The company started commercial production at its new machine tool plant in Coimbatore.",
-   "why": "It’s a routine operational update with no immediate effect on listed stocks.",
-   "check": "",
-   "original": "LMW: CO. COMMENCES COMMERCIAL OPERATIONS AT MACHINE TOOL DIVISION UNIT III IN COIMBATORE",
-   "latency": 57.8,
    "lane": "fast"
   }
  ]
