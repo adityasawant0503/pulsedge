@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-21T18:36:16+05:30",
+ "updated": "2026-12-21T18:36:45+05:30",
  "items": [
   {
    "id": "e9a458b7e6ac9adf",
@@ -27,6 +27,42 @@
    "check": "",
    "original": "Platinum Industries Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results. |SUBJECT: Shareholders meeting",
    "latency": 48.5,
+   "lane": "fast"
+  },
+  {
+   "id": "9fa9f673a7f16313",
+   "time": "2026-12-21T18:34:44+05:30",
+   "headline": "Nifty Bank plunges 1,000 points in its biggest 1-day fall in a month; PSU banks lead losses. What triggered the crash?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/nifty-bank-plunges-1-000-points-in-its-biggest-1-day-fall-in-a-month-psu-banks-lead-losses-what-triggered-the-crash-11797855187102.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BANKINDIA",
+     "direction": "up"
+    },
+    {
+     "symbol": "MAHABANK",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Banking shares fell sharply on Monday, with the Nifty Bank down 1.57% to 62,906, its steepest daily drop in a month. Investor concerns followed reports of a proposed increase in foreign investment limits for state-owned banks and a cybersecurity breach disclosed by Bank of Maharashtra.",
+   "latency": 121.4,
    "lane": "fast"
   },
   {
@@ -2330,35 +2366,6 @@
    "check": "",
    "original": "BSL Limited has informed the Exchange about Re-lodgement of Transfer Requests of Physical Shares |SUBJECT: General Updates",
    "latency": 48.9,
-   "lane": "fast"
-  },
-  {
-   "id": "645071f95014d19a",
-   "time": "2026-12-21T16:56:35+05:30",
-   "headline": "Rupee falls 4 paise to close at 92.42 against US dollar",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar/articleshow/136920432.cms",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Macro"
-   ],
-   "impact": 20,
-   "confidence": 80,
-   "category": "Currency",
-   "action": "",
-   "reason": [
-    "Routine currency fluctuation with minimal direct impact on the candidate stock."
-   ],
-   "risks": [],
-   "plain": "The Indian rupee fell slightly against the US dollar amid global market pressures.",
-   "why": "Currency movements affect importers and exporters, but minor daily changes rarely alter a company's fundamental value.",
-   "check": "",
-   "original": "The rupee slipped four paise to close at 92.42, extending its losses to a fourth straight session. A stronger dollar, crude oil pressures and weak equities weighed on the currency, though inflows offered some support. It moved between 92.24 and 92.45, after Friday’s 11-paise fall. Brent futures ease",
-   "latency": 1420.3,
    "lane": "fast"
   }
  ]
