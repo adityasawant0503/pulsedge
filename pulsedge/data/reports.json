@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-21T15:46+05:30",
+ "updated": "2026-12-21T16:01+05:30",
  "nifty50": {
   "updated": "2026-12-21",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged a mix of major company developments today, including a massive potential tax penalty for IIFL Finance and new business wins for ABB India and Alembic Pharma. Meanwhile, regulatory searches at Zee Entertainment and a paused buyback at Patanjali Foods added uncertainty for investors. Sector movements showed strength in PSU Banks while Realty lagged behind.",
+  "summary": "PulsEdge flagged a major risk for IIFL Finance, which faces a potential tax penalty equal to nearly half its market value. On the positive side, ABB India won a large railway contract, and Lupin received US approval for a new drug. Adani Enterprises shares fell sharply after reports of a large private sale, while HAL shares rose on a key military contract.",
   "themes": [
-   "Large contract wins and corporate expansions boosting growth prospects",
-   "Regulatory actions and potential tax penalties creating financial uncertainty",
-   "Acquisitions and new product approvals shaping individual stock movements"
+   "Regulatory actions and legal risks are hitting specific companies hard.",
+   "Pharmaceutical firms are gaining from new US market approvals.",
+   "Defense and infrastructure companies are seeing growth from government contracts."
   ],
   "watch": [
-   "Execution progress on new orders by companies like ABB India and Azad Engineering",
-   "Further updates regarding regulatory investigations and tax penalty developments",
-   "Foreign funds' index-futures positioning and broader market sector shifts"
+   "Whether IIFL Finance can manage the financial strain from the potential tax penalty.",
+   "If the reported stake reduction in Adani Enterprises is confirmed.",
+   "The outcome of the enforcement directorate search at Zee Entertainment."
   ],
   "date": "2026-12-21",
-  "basis": "07d74c2b7e1c",
-  "updated": "2026-12-21T13:46+05:30",
-  "model": "gemini-flash-lite-latest",
-  "items": 134
+  "basis": "374ce20fa21a",
+  "updated": "2026-12-21T16:01+05:30",
+  "model": "qwen/qwen3.8-27b",
+  "items": 175
  },
  "stocks": {
   "IIFL": {
@@ -106,6 +106,22 @@
    "items": 3,
    "updated": "2026-12-21T11:16+05:30",
    "model": "qwen/qwen3.8-27b"
+  },
+  "LUPIN": {
+   "summary": "PulsEdge flagged that Lupin Ltd. has received US FDA approval for Vortioxetine tablets in multiple strengths and is eligible for a 180‑day shared generic exclusivity period. This approval could open a new revenue stream in the United States. The company is listed in the Nifty 500 and operates in the healthcare sector.",
+   "why": "PulsEdge flagged that the FDA approval may increase Lupin’s overseas sales and strengthen its market position, which matters to shareholders as it can impact the company’s earnings.",
+   "upside": "Potential growth from US sales of the newly approved antidepressant.",
+   "downside": "Risk of price erosion or intense generic competition in the US market.",
+   "watch": [
+    "FDA approval details and exclusivity period",
+    "US market sales performance of Vortioxetine",
+    "Generic competition developments in the US"
+   ],
+   "about": "Lupin Ltd. is a pharmaceutical company that develops and sells medicines.",
+   "basis": "fc8e3fe21b21",
+   "items": 5,
+   "updated": "2026-12-21T16:01+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "BPCL": {
    "summary": "Bharat Petroleum is facing delays in signing next year's oil supply contracts with Middle East producers. It also received a show‑cause notice from regulators. These events add uncertainty to its operations.",
@@ -727,21 +743,6 @@
    "updated": "2026-12-18T18:01+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "ENGINERSIN": {
-   "summary": "Engineers India Ltd. is part of the Nifty 500 index of large Indian companies. Recent exchange filings mention announcements related to other engineering firms, but do not provide specific company news for Engineers India Ltd.",
-   "why": "For current shareholders, tracking company-specific updates is important to understand how business is progressing. Broad market indices like the Nifty 500 help investors see how larger Indian stocks move together.",
-   "upside": "",
-   "downside": "",
-   "watch": [
-    "Official exchange announcements from Engineers India Ltd.",
-    "General updates in the construction sector"
-   ],
-   "about": "Engineers India Ltd. operates in the construction sector.",
-   "basis": "a372b94bcdea",
-   "items": 2,
-   "updated": "2026-12-21T14:31+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "GRSE": {
    "summary": "Garden Reach Shipbuilders & Engineers Ltd. recently won a new order worth Rs 1029 crore. This update comes from recent company announcements.",
    "why": "Large new orders bring in business and can affect how the company performs. This is important for anyone who owns shares in the company.",
@@ -836,22 +837,6 @@
    "items": 1,
    "updated": "2026-12-18T23:58+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "LUPIN": {
-   "summary": "Lupin Ltd. recently informed the stock exchange about the sale or disposal of a unit, division, or subsidiary. The company has also been listed in several recent 'stocks to watch' reports, indicating heightened market attention.",
-   "why": "News about selling parts of a business can change how investors view the company's future focus and financial structure. Being frequently mentioned in market watchlists suggests that traders are actively monitoring the stock for potential price moves.",
-   "upside": "The healthcare sector has shown strong recent momentum, rising 4.8% over the last five sessions, which could support the stock price.",
-   "downside": "The specific details of the asset sale are not yet clear, creating uncertainty about how the transaction will affect the company's operations or finances.",
-   "watch": [
-    "Official details on which unit or subsidiary is being sold.",
-    "How the broader healthcare sector performs in the coming days.",
-    "Any further announcements from Lupin regarding the disposal process."
-   ],
-   "about": "",
-   "basis": "8e8a530690b6",
-   "items": 4,
-   "updated": "2026-12-21T15:46+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "TITAGARH": {
    "summary": "Titagarh Rail Systems achieved back-to-back milestones by delivering a new rail system to the Indian Navy. It also signed an agreement for the transfer of technology to make defense equipment.",
@@ -992,21 +977,6 @@
    "about": "Adani Ports and Special Economic Zone Ltd. is a port operator and one of India's 50 largest listed companies.",
    "basis": "4c4a1973ed76",
    "items": 2,
-   "updated": "2026-12-18T21:00+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "INDHOTEL": {
-   "summary": "PulsEdge flagged that Indian Hotels Co. Ltd. has informed the stock exchange about ongoing legal disputes and litigation. The company is part of the Nifty 500 index of India's largest listed companies.",
-   "why": "Legal disputes can affect future profits, making this an important update for anyone who owns shares in the company.",
-   "upside": "",
-   "downside": "An unfavorable court outcome from the ongoing legal disputes could negatively impact the company.",
-   "watch": [
-    "Updates on the ongoing legal disputes",
-    "Any impact of the litigation on company profits"
-   ],
-   "about": "The company operates as a hotel chain in the consumer services sector.",
-   "basis": "671c9bce8c1f",
-   "items": 4,
    "updated": "2026-12-18T21:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
@@ -1183,67 +1153,6 @@
    "basis": "7cd1b149e8b4",
    "items": 2,
    "updated": "2026-12-18T21:26+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "PCBL": {
-   "summary": "PCBL Chemical Ltd. recently informed the stock exchange about receiving an adjusted Environmental, Social and Governance (ESG) score of 68.3 from SES ESG Research Private Limited. This update reflects the company's latest evaluation on sustainability and corporate governance practices.",
-   "why": "For someone who owns shares, ESG scores are important because many investors and funds look at how companies handle environmental and social responsibilities before deciding to invest.",
-   "upside": "A solid ESG score could attract more responsible investors who focus on sustainability.",
-   "downside": "If future ESG scores drop, it could raise concerns for investors who care about these practices.",
-   "watch": [
-    "Future ESG score updates",
-    "Company announcements regarding sustainability"
-   ],
-   "about": "",
-   "basis": "48c6e5cddaff",
-   "items": 2,
-   "updated": "2026-12-18T16:30+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "ITCHOTELS": {
-   "summary": "ITC Hotels Ltd. has informed the stock exchange about the allotment of securities. This update comes directly from recent exchange announcements.",
-   "why": "Allotments of securities can change the number of shares in the company, which is an important event for anyone who owns them.",
-   "upside": "",
-   "downside": "",
-   "watch": [
-    "Further updates on the securities allotment",
-    "Official company filings with the exchange"
-   ],
-   "about": "ITC Hotels Ltd. operates in the consumer services sector and is part of the Nifty 500 index.",
-   "basis": "80df735bc0ca",
-   "items": 2,
-   "updated": "2026-12-21T13:46+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "ITC": {
-   "summary": "ITC Hotels Limited has informed the stock exchange regarding the allotment of securities. This follows recent updates from the company regarding ITC Hotels.",
-   "why": "Corporate actions like the allotment of securities are important for share owners because they can change how the company and its businesses are structured.",
-   "upside": "The ongoing developments with ITC Hotels could create value for shareholders as the process moves forward.",
-   "downside": "Details on how this allotment of securities will directly impact shareholders are not yet clear.",
-   "watch": [
-    "Further announcements regarding ITC Hotels",
-    "Updates on the newly allotted securities",
-    "Movement in the FMCG sector index"
-   ],
-   "about": "ITC Ltd. is a fast-moving consumer goods company and one of India's 50 largest listed companies in the Nifty 50 index.",
-   "basis": "80df735bc0ca",
-   "items": 2,
-   "updated": "2026-12-21T13:46+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "RHIM": {
-   "summary": "RHI MAGNESITA INDIA LTD. recently informed the stock exchange about a change in its directors. This is an official update regarding the leadership team of the company.",
-   "why": "Changes in leadership can sometimes bring new direction or strategy to a business, which is important for people who own its shares to follow.",
-   "upside": "",
-   "downside": "",
-   "watch": [
-    "Further announcements about who the new directors are",
-    "Any updates on company strategy from the leadership change"
-   ],
-   "about": "",
-   "basis": "b96326087664",
-   "items": 2,
-   "updated": "2026-12-18T16:30+05:30",
    "model": "gemini-flash-lite-latest"
   }
  }
