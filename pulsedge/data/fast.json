@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-21T12:48:51+05:30",
+ "updated": "2026-12-21T12:49:19+05:30",
  "items": [
   {
    "id": "4ecc059dcae00012",
@@ -81,6 +81,33 @@
    "check": "",
    "original": "Sun Pharma Advanced Research Company Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 68.5,
+   "lane": "fast"
+  },
+  {
+   "id": "b5f02dfe4daa9873",
+   "time": "2026-12-21T12:45:30+05:30",
+   "headline": "PVR set for an action-packed H2 with strong content visibility",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/mark-to-market/pvr-inox-share-price-box-office-collection-entertainment-industry-india-ott-11797834505766.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "No listed-stock impact",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "No listed company is clearly affected.",
+   "check": "",
+   "original": "While balance sheet strength has improved and the aggression from OTT platforms has reduced, slowdown in consumer discretionary spends and poor content remain potential downside risks for PVR&nbsp;",
+   "latency": 229.9,
    "lane": "fast"
   },
   {
@@ -274,6 +301,47 @@
    "original": "TWAMEV CONSTRUCTION AND INFRASTRUCTURE LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 85.9,
    "lane": "fast"
+  },
+  {
+   "id": "ccb3273282321e05",
+   "time": "2026-12-21T12:33:23+05:30",
+   "headline": "India bonds tread water; oil rally keeps traders wary",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "OIL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Indian government bonds remained range-bound on Monday as elevated oil prices and central bank policy minutes kept investors cautious. Brent crude held above $90 after regional attacks, stoking worries over import costs, the rupee and inflation. November retail inflation rose to 6.17%, above the tar",
+   "latency": 956.9,
+   "lane": "fast",
+   "quotes": {
+    "OIL": {
+     "px": 425.2,
+     "prev": 431.5,
+     "move": -1.46,
+     "at": "2026-12-21T12:49:19+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "d40dfb31025bde7d",
@@ -2540,68 +2608,6 @@
    "why": "A routine notice that companies must file. It rarely affects the share price.",
    "check": "",
    "original": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI-Sensex Exchange Traded Fund as on December 18, 2026 is Rs. 928.5298. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "93211ce10fa3a472",
-   "time": "2026-12-21T10:46:00+05:30",
-   "headline": "UTI Mutual Fund - UTI Gold Exchange Traded Fund",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "UTIAMC",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "GOLDBETA : UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI Gold Exchange Traded Fund as on December 18, 2026 is Rs. 104.2877. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "b2cd0fcf9e5a5d68",
-   "time": "2026-12-21T10:46:00+05:30",
-   "headline": "UTI Mutual Fund - UTI NIfty Next 50 Exchange Traded Fund - UTI NIFTY N",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "UTIAMC",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI NIfty Next 50 Exchange Traded Fund - UTI NIFTY N as on December 18, 2026 is Rs. 79.0425. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
