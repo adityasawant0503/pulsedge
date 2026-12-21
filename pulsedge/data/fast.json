@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-21T09:53:27+05:30",
+ "updated": "2026-12-21T09:54:58+05:30",
  "items": [
   {
    "id": "4467e06f204bf979",
@@ -201,6 +201,36 @@
    "lane": "fast"
   },
   {
+   "id": "4f282e55ae4b2e56",
+   "time": "2026-12-21T09:46:20+05:30",
+   "headline": "DRL falls 4% as USFDA issues CRL for Abatacept; Emkay sees 'minor setback'",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/drl-falls-4-as-usfda-issues-crl-for-abatacept-emkay-sees-minor-setback-126122100136_1.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Pharma"
+   ],
+   "impact": 0,
+   "confidence": 0,
+   "category": "regulatory",
+   "action": "No action required as no listed candidate stocks are affected.",
+   "reason": [
+    "DRL is not in the candidate list.",
+    "News is specific to a non-candidate entity."
+   ],
+   "risks": [],
+   "plain": "A pharmaceutical company received a rejection letter from US regulators for a drug application.",
+   "why": "This news does not affect the specific stocks you are tracking, so it is safe to skip.",
+   "check": "",
+   "original": "Over the weekend, the company received a USFDA Complete Response Letter for its Abatacept biosimilar (DRL_AB) BLA application, covering the intravenous infusion formulation.",
+   "latency": 518.8,
+   "lane": "fast"
+  },
+  {
    "id": "48d27735acf9e53c",
    "time": "2026-12-21T09:44:46+05:30",
    "headline": "PTC INDUSTRIES: CO. RECEIVES HAL ORDER FOR AEROSPACE-GRADE TITANIUM ALLOY MATERIALS",
@@ -244,6 +274,53 @@
      "prev": 5561.5,
      "move": 6.83,
      "at": "2026-12-21T09:45:28+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "483c34fb9ba03241",
+   "time": "2026-12-21T09:43:18+05:30",
+   "headline": "HAL shares jump 7% to fresh high amid reports of Tejas Mk1A's IAF induction",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/hal-shares-jump-7-to-fresh-high-amid-reports-of-tejas-mk1a-s-iaf-induction-126122100132_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "HAL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Defence"
+   ],
+   "impact": 60,
+   "confidence": 70,
+   "category": "product-milestone",
+   "action": "Watch for sustained buying interest after the initial jump to confirm the trend.",
+   "reason": [
+    "Tejas Mk1A induction is a major positive for HAL.",
+    "Share price has already jumped 7%, so immediate buy signal is not appropriate."
+   ],
+   "risks": [
+    "Profit-taking could lead to a pullback.",
+    "Market sentiment may shift if broader market weakens."
+   ],
+   "plain": "A defence company's fighter jet is being adopted by the air force, boosting its stock price.",
+   "why": "This is a strong positive for the company's future orders, but the stock has already risen sharply.",
+   "check": "Check if the stock holds its new high in the next few trading sessions.",
+   "original": "Analysts see this development as a major positive for HAL shares, with Emkay Global raising the target on the defence stock.",
+   "latency": 700.8,
+   "lane": "fast",
+   "quotes": {
+    "HAL": {
+     "px": 5904.0,
+     "prev": 5561.5,
+     "move": 6.16,
+     "at": "2026-12-21T09:54:58+05:30",
      "delay": 900
     }
    }
@@ -1527,6 +1604,35 @@
    ],
    "plain": "The overall stock market fell slightly, and one major company's shares dropped by about 6 percent.",
    "why": "This is just a report of current prices moving down, not new news about the company's business.",
+   "check": "",
+   "original": "Sensex Today | Stock Market LIVE Updates Monday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.59 per cent and 0.53 per cent, respectively",
+   "lane": "fast"
+  },
+  {
+   "id": "b9da0d746913cc20",
+   "time": "2026-12-21T07:54:24+05:30",
+   "headline": "Stock Market LIVE: Sensex falls 300 pts, Nifty around 25,600; VIX rises over 5%",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Market"
+   ],
+   "impact": 0,
+   "confidence": 0,
+   "category": "market-color",
+   "action": "No specific action for individual stocks based on this general market update.",
+   "reason": [
+    "General market movement without specific new information.",
+    "No specific listed company named."
+   ],
+   "risks": [],
+   "plain": "The overall stock market index fell slightly during the trading day.",
+   "why": "This is a general market update and does not provide specific news about any single company.",
    "check": "",
    "original": "Sensex Today | Stock Market LIVE Updates Monday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.59 per cent and 0.53 per cent, respectively",
    "lane": "fast"
