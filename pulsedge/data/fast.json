@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-21T12:38:21+05:30",
+ "updated": "2026-12-21T12:38:53+05:30",
  "items": [
   {
    "id": "6ed2f3f2ac3ae847",
@@ -27,6 +27,38 @@
    "check": "",
    "original": "INDIA FIN MIN SAYS BANKERS PANEL HAS APPROVED NEED BASED FRESH CROP LOANS IN MAHARASHTRA",
    "latency": 43.5,
+   "lane": "fast"
+  },
+  {
+   "id": "5d98c53cd00634cb",
+   "time": "2026-12-21T12:37:25+05:30",
+   "headline": "Dr. Lal Path Labs Ltd.",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/LALPATHLAB_21122026123642_newspaper_21122026.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "LALPATHLAB",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Dr. Lal Path Labs Ltd. has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
+   "latency": 88.1,
    "lane": "fast"
   },
   {
@@ -2574,46 +2606,6 @@
    "check": "",
    "original": "SILVERBND : Bandhan AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Bandhan Mutual Fund - Bandhan Silver ETF as on December 18, 2026 is Rs. 149.1273. |SUBJECT: Declaration of NAV",
    "lane": "fast"
-  },
-  {
-   "id": "795402266aa8356a",
-   "time": "2026-12-21T10:45:18+05:30",
-   "headline": "Shyam Metalics and Energy Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/SHYAMMETL_21122026104500_SMELPressRelease21122026F.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "SHYAMMETL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Shyam Metalics And Energy Limited has informed the Exchange regarding a press release dated December 21, 2026, titled \"Press Release issued titled - \"Shyam Metalics and Energy Limited Announces ₹1,800 crore Investment in 1.2MTPA ERW Pipe Facility and 0.7 MTPA CRM Complex.\"\". |SUBJECT: Press Release",
-   "lane": "fast",
-   "quotes": {
-    "SHYAMMETL": {
-     "px": 1298.1,
-     "prev": 1283.0,
-     "move": 1.18,
-     "at": "2026-12-21T12:32:20+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
