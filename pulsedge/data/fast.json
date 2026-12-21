@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-21T10:12:28+05:30",
+ "updated": "2026-12-21T10:13:29+05:30",
  "items": [
   {
    "id": "bdade29260a52ac3",
@@ -275,6 +275,43 @@
    "check": "",
    "original": "Gold was steady — after a weekly loss — as a rally in the dollar moderated ahead of US inflation data due this week.",
    "latency": 200.7,
+   "lane": "fast"
+  },
+  {
+   "id": "e3181cd01b6bf29d",
+   "time": "2026-12-21T09:54:42+05:30",
+   "headline": "Yes Bank among 5 stocks showing RSI trending up. Do you own any?",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/yes-bank-among-5-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/136910445.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "YESBANK",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 10,
+   "confidence": 20,
+   "category": "technical_scan",
+   "action": "Ignore this routine technical scan; it describes past price movement rather than new fundamental news.",
+   "reason": [
+    "RSI trending up is a retrospective technical indicator, not a new catalyst.",
+    "No specific company news or fundamental change is mentioned."
+   ],
+   "risks": [
+    "Technical signals can reverse quickly without underlying news support."
+   ],
+   "plain": "A computer scan found that this bank's stock price recently went up and its momentum score crossed a certain line.",
+   "why": "This is just a math formula looking at past prices. It does not tell you if the company is doing better or worse.",
+   "check": "Look at the company's latest earnings report to see if the price rise matches real business growth.",
+   "original": "On 21 December, the RSI Trending Up scan flagged five Nifty500 stocks that gained over 3.5%, based on StockEdge data. Each saw its RSI cross above 50 from below, a sign of strengthening price momentum.",
+   "latency": 1127.1,
    "lane": "fast"
   },
   {
@@ -2047,6 +2084,37 @@
    "why": "This is a general market update and does not provide specific news about any single company.",
    "check": "",
    "original": "Sensex Today | Stock Market LIVE Updates Monday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.59 per cent and 0.53 per cent, respectively",
+   "lane": "fast"
+  },
+  {
+   "id": "f41f785774bf1982",
+   "time": "2026-12-21T07:11:25+05:30",
+   "headline": "Stock Market Live Updates: Sensex falls over 400 pts, Nifty below 25,600; PSU bank stocks lead losses",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-indigo-share-price-21-december-2026/liveblog/136907994.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 5,
+   "confidence": 10,
+   "category": "market_colour",
+   "action": "Ignore this general market update; it describes a broad drop without naming specific companies or new causes.",
+   "reason": [
+    "General market decline with no specific new information.",
+    "No specific listed company is named as the driver of the move."
+   ],
+   "risks": [
+    "Broad market drops can affect all stocks, but this headline provides no new actionable data."
+   ],
+   "plain": "The overall stock market index went down by a few hundred points today.",
+   "why": "This is just a summary of how the market moved. It does not explain why or point to a specific company to watch.",
+   "check": "Check the news for any major economic data or global events that might have caused the market to fall.",
+   "original": "Stock Market Live Updates: Sensex falls over 400 pts, Nifty below 25,600; PSU bank stocks lead losses",
    "lane": "fast"
   },
   {
