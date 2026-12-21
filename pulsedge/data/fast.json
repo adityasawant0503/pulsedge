@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-21T13:15:19+05:30",
+ "updated": "2026-12-21T13:15:49+05:30",
  "items": [
   {
    "id": "1a1dd1189d969aad",
@@ -79,6 +79,38 @@
    "check": "",
    "original": "Record Date Updates |SUBJECT: Record Date Updates",
    "latency": 105.6,
+   "lane": "fast"
+  },
+  {
+   "id": "3bffb42122f13e44",
+   "time": "2026-12-21T13:10:59+05:30",
+   "headline": "Treasury yields hold steady as holiday-shortened week begins",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Banks",
+    "IT",
+    "Realty"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: US rates",
+   "action": "Check how these sectors open",
+   "reason": [
+    "US rates news usually moves Indian Banks, IT, Realty",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about US rates abroad often moves Indian Banks, IT, Realty shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "U.S. Treasury yields were nearly flat on Monday morning as investors looked ahead to a holiday-shortened trading week and a key inflation reading.",
+   "latency": 290.6,
    "lane": "fast"
   },
   {
@@ -2530,54 +2562,6 @@
    "original": "NO PLANS TO SELL STAKE IN COMPANY",
    "latency": 54.4,
    "lane": "fast"
-  },
-  {
-   "id": "a019faacff312c9b",
-   "time": "2026-12-21T11:12:46+05:30",
-   "headline": "COFORGE EXPANDS EVOLVEOPS.AI CAPABILITIES ON MICROSOFT AZURE TO",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/11926",
-   "section": "news",
-   "call": "buy",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "COFORGE",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Technology Services"
-   ],
-   "impact": 60,
-   "confidence": 70,
-   "category": "company",
-   "action": "Watch for client announcements and revenue guidance updates",
-   "reason": [
-    "Expanding AI services on Azure could attract enterprise customers",
-    "Strengthens partnership with Microsoft, a leading cloud provider"
-   ],
-   "risks": [
-    "Implementation delays could postpone revenue benefits",
-    "Competitive AI platform market may limit adoption"
-   ],
-   "plain": "Coforge announced it is adding new AI capabilities on Microsoft Azure to speed up autonomous IT operations.",
-   "why": "This could help the company win more enterprise contracts and boost its growth prospects.",
-   "check": "Look for any follow‑up statements on expected revenue contribution from the new services.",
-   "original": "ACCELERATE AUTONOMOUS ENTERPRISE IT OPERATIONS",
-   "latency": 42.9,
-   "lane": "fast",
-   "checked": "confirmed by a second AI check",
-   "quotes": {
-    "COFORGE": {
-     "px": 2295.7,
-     "prev": 2330.0,
-     "move": -1.47,
-     "at": "2026-12-21T11:13:29+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
