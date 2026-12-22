@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-22T12:30+05:30",
+ "updated": "2026-12-22T12:45+05:30",
  "nifty50": {
   "updated": "2026-12-21",
   "symbols": [
@@ -76,19 +76,36 @@
  },
  "stocks": {
   "IIFL": {
-   "summary": "PulsEdge flagged that IIFL Finance faces a potential 9,292 crore rupee tax penalty from the tax department over alleged illegal cash gold-loan repayments. This news caused the company's shares to plunge significantly to a six-month low. The stock exchange has also asked the company for clarification regarding the matter.",
-   "why": "Such a massive potential penalty threatens the company's financial health, can drain cash reserves, and may impact its ability to lend and grow. This directly affects the overall value of the company for anyone who owns its shares.",
-   "upside": "",
-   "downside": "Full enforcement of the massive tax demand could create a severe financial risk and liquidity strain for the company's balance sheet.",
+   "summary": "IIFL Finance faced a wave of negative news about a rumored ₹9,292‑crore tax penalty that sent its shares down more than 12%. The company has now clarified that no such penalty has been imposed, aiming to clear the misinformation.",
+   "why": "Shareholders are concerned because a real penalty of that size could drain cash reserves and hurt lending capacity, while the clarification could help restore confidence and stabilize the stock.",
+   "upside": "If the tax authorities confirm no penalty, the share price could recover as the fear fades.",
+   "downside": "If the tax demand is enforced, the company could face severe liquidity strain and profit pressure.",
    "watch": [
-    "The company's official response to the stock exchange regarding the tax department's inquiry.",
-    "Further updates on the potential 9,292 crore rupee tax penalty and show-cause notice."
+    "Official response from tax authorities on the penalty claim",
+    "Share price reaction to the clarification",
+    "Any further regulatory or legal actions affecting IIFL"
    ],
-   "about": "IIFL Finance Ltd. is a finance company operating in the financial services sector.",
-   "basis": "05e7637abb8d",
-   "items": 13,
-   "updated": "2026-12-22T12:00+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "IIFL Finance Ltd. is a financial services firm that offers loans, including gold‑loan products.",
+   "basis": "aeb49369f652",
+   "items": 14,
+   "updated": "2026-12-22T12:45+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "HAL": {
+   "summary": "HAL has received clearance to produce the Tejas Mk1A fighter jet, clearing a major hurdle for future deliveries. The Air Force induction has already pushed shares up, and the company is actively buying materials from suppliers like PTC Industries. Government discussions on incentives for local small passenger planes could further support its business.",
+   "why": "Shareholders may see increased revenue from new aircraft orders and potential government incentives, but execution and supply chain risks remain.",
+   "upside": "Clearance for Tejas Mk1A production and potential government incentives for local aircraft could boost orders.",
+   "downside": "Execution delays in manufacturing and supply chain bottlenecks could hurt delivery timelines.",
+   "watch": [
+    "Government incentive program for airlines to buy local small planes",
+    "Progress on Tejas Mk1A production and delivery schedule",
+    "Updates on supply chain or component orders from suppliers like PTC Industries"
+   ],
+   "about": "Hindustan Aeronautics Ltd. is a defense manufacturer that produces aircraft and related components.",
+   "basis": "61b955ac8a7d",
+   "items": 9,
+   "updated": "2026-12-22T12:45+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "ABB": {
    "summary": "ABB India Ltd. has won a ₹271 crore contract to supply advanced traction technology to Indian Railways. The new order is expected to boost the company’s revenue and earnings in the coming fiscal periods.",
@@ -233,22 +250,6 @@
    "items": 1,
    "updated": "2026-12-22T09:15+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "HAL": {
-   "summary": "HAL shares jumped 7% after the Indian Air Force cleared its Tejas Mk1A fighter jet for induction, and the defence sector index rose 14% in a month. The government is also considering a ₹335 billion incentive to help airlines buy locally made small passenger planes, which could benefit HAL.",
-   "why": "The induction of Tejas Mk1A signals potential future orders and earnings for HAL, while the incentive program could increase demand for its small aircraft.",
-   "upside": "The Tejas Mk1A induction and the government incentive program could boost HAL’s future earnings.",
-   "downside": "Production or certification delays for Tejas Mk1A, profit‑taking after the price jump, and uncertainty over the incentive policy could hurt the stock.",
-   "watch": [
-    "Status of Tejas Mk1A induction and any production delays",
-    "Progress of the ₹335 billion incentive program for airlines",
-    "Details of the PTC Industries order for titanium alloy materials and delivery timelines"
-   ],
-   "about": "Hindustan Aeronautics Ltd. designs, manufactures and sells aircraft and related defense equipment.",
-   "basis": "bf8c36e5836a",
-   "items": 8,
-   "updated": "2026-12-21T14:00+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "ADANIENT": {
    "summary": "Adani Enterprises saw its shares fall up to 9% after two large block deals sold by institutional investors, and the company launched a bond offering with an 8.80% annual return.",
@@ -1086,6 +1087,22 @@
    "items": 3,
    "updated": "2026-12-22T08:16+05:30",
    "model": "qwen/qwen3.8-27b"
+  },
+  "M&M": {
+   "summary": "Mahindra & Mahindra announced a new acquisition, though details are still pending. Its finance arm has hired a new chief business officer for the SME division.",
+   "why": "The acquisition and new SME leadership could impact the company’s profitability and growth prospects.",
+   "upside": "If the acquisition is priced favorably and integrates well, it could boost earnings.",
+   "downside": "High acquisition cost could pressure margins.",
+   "watch": [
+    "Details of the acquisition price and target company",
+    "Execution of the SME strategy under the new chief business officer",
+    "Movement of the auto sector index"
+   ],
+   "about": "Mahindra & Mahindra is a major player in India’s automobile and auto components sector.",
+   "basis": "c1884f0fc63e",
+   "items": 2,
+   "updated": "2026-12-22T12:45+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "SHRIRAMFIN": {
    "summary": "Shriram Finance faces a government audit action in Rajasthan that could bring a financial penalty. Its share price also slipped following changes to a major market index called the Sensex.",
