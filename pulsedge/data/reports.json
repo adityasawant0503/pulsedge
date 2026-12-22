@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-23T01:00+05:30",
+ "updated": "2026-12-23T01:33+05:30",
  "nifty50": {
   "updated": "2026-12-21",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "Vedanta Aluminium announced a large share buyback, which is when a company buys back its own shares to return cash to investors. In the defense sector, HAL received clearance to produce key aircraft, while NBCC won new government contracts. On the negative side, Maruti Suzuki expects lower production due to a supplier fire, and DPSC Limited entered insolvency proceedings.",
+  "summary": "PulsEdge flagged that US and Brent crude oil prices rose more than 3% today. The rise could lift oil companies but may increase costs for fuel‑heavy businesses. In the market, pharma and healthcare stocks were the strongest, while media and FMCG were the weakest. Foreign funds were slightly less bullish, holding 23% long positions.",
   "themes": [
-   "Defense companies like HAL and NBCC are securing new contracts and production clearances.",
-   "Major firms like Vedanta are using buybacks to return cash to shareholders.",
-   "Supply chain issues, such as fires at supplier plants, are creating risks for auto and industrial companies."
+   "Oil price surge",
+   "Sector performance – pharma & media",
+   "Foreign fund sentiment"
   ],
   "watch": [
-   "How quickly Maruti Suzuki can restore production after the supplier fire.",
-   "The extent of damage from the fire at Gabriel India's Sanand plant.",
-   "Whether DPSC Limited's insolvency process leads to a restructuring or further value decline."
+   "Oil price impact on oil companies versus fuel‑heavy businesses",
+   "Inflationary pressure from higher oil costs",
+   "Trend in foreign funds' long positions"
   ],
-  "date": "2026-12-22",
-  "basis": "70ab532d56bf",
-  "updated": "2026-12-22T21:00+05:30",
-  "model": "qwen/qwen3.8-27b",
-  "items": 252
+  "date": "2026-12-23",
+  "basis": "a13bbd1c4c03",
+  "updated": "2026-12-23T01:33+05:30",
+  "model": "openai/gpt-oss-20b",
+  "items": 2
  },
  "stocks": {
   "VEDL": {
@@ -741,6 +741,22 @@
    "updated": "2026-12-22T12:15+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "OIL": {
+   "summary": "US crude oil prices jumped over 3% to $84.34 a barrel, while the rupee slipped to about 92.5 per dollar. A court dismissed Oil India Ltd.'s claim to recover Rs 86.94 crore from an insolvent engineering firm.",
+   "why": "Higher oil prices can lift Oil India's earnings, but the lost recovery claim reduces expected cash inflow.",
+   "upside": "If oil prices stay high, the company could see stronger revenue.",
+   "downside": "The court decision means Oil India will not receive the Rs 86.94 crore it sought, hurting cash flow.",
+   "watch": [
+    "US crude oil price movements",
+    "Rupee exchange rate against the dollar",
+    "Any further legal or recovery actions involving Fabtech Projects"
+   ],
+   "about": "Oil India Ltd. explores and produces oil and gas in India.",
+   "basis": "e42bc7ae1169",
+   "items": 11,
+   "updated": "2026-12-23T01:33+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "WAAREEENER": {
    "summary": "Waaree Energies shares recently hit 52-week lows, dropping alongside other solar stocks. This decline followed a temporary halt on new government rooftop solar applications.",
    "why": "Government policy pauses can slow down sales and growth for solar panel makers, putting pressure on company earnings.",
@@ -867,22 +883,6 @@
    "items": 1,
    "updated": "2026-12-22T20:30+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "OIL": {
-   "summary": "PulsEdge flagged that a court dismissed Oil India Ltd.'s plea to recover about Rs 86.94 crore from the insolvent Fabtech Projects and Engineers Ltd., meaning the expected income is lost. At the same time, crude oil stayed near $90 a barrel and the rupee slipped, factors that can sway the company's earnings.",
-   "why": "The loss of the recovery claim reduces potential cash inflow, while oil price and currency moves directly affect Oil India's revenue and costs.",
-   "upside": "Higher crude prices could lift the company's earnings.",
-   "downside": "The legal setback and any future drop in oil prices could hurt earnings.",
-   "watch": [
-    "Legal outcome of the Fabtech recovery claim",
-    "Crude oil price trends around $90 per barrel",
-    "Rupee exchange rate movements"
-   ],
-   "about": "Oil India Ltd. is an Indian company engaged in oil and gas exploration, production and related services.",
-   "basis": "89406f1ae4a7",
-   "items": 10,
-   "updated": "2026-12-22T22:42+05:30",
-   "model": "openai/gpt-oss-120b"
   },
   "BSE": {
    "summary": "BSE shares are part of the Nifty 50 and are affected by overall market moves. Recent headlines focus on market holidays and a sharp drop in the market.",
@@ -1107,22 +1107,6 @@
    "updated": "2026-12-22T20:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "INDIANB": {
-   "summary": "Indian Bank shares fell up to 6% as the Nifty PSU Bank index dropped 4% and the bank’s stock was part of a broader sector decline. The bank has also filed a Section 7 insolvency application against GTL Infrastructure to recover unpaid dues.",
-   "why": "Shareholders should note that the recovery action could affect the bank’s asset quality and earnings, while the sector‑wide sell‑off may weigh on its market value.",
-   "upside": "Improved recovery from GTL Infrastructure could strengthen the bank’s balance sheet.",
-   "downside": "Uncertainty about how quickly the debt will be recovered could keep asset quality in doubt.",
-   "watch": [
-    "Progress of Indian Bank’s recovery against GTL Infrastructure",
-    "Performance of the Nifty PSU Bank index",
-    "Movement of the Financials sector index"
-   ],
-   "about": "Indian Bank is a financial services company that operates as a bank.",
-   "basis": "7931cf243392",
-   "items": 4,
-   "updated": "2026-12-23T01:00+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "POONAWALLA": {
    "summary": "Poonawalla Fincorp announced a plan to raise capital by issuing new securities. The board approved an issue worth up to ₹1,500 crore through a private placement.",
    "why": "Issuing new shares increases the total number of shares available, which can reduce the value of each existing share. This is known as dilution.",
@@ -1170,6 +1154,22 @@
    "updated": "2026-12-22T19:31+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "INDIANB": {
+   "summary": "Indian Bank has filed an application under Section 7 of the Insolvency and Bankruptcy Code to recover unpaid dues from GTL Infrastructure. At the same time, the banking sector has seen share price drops, with the Financials index down 0.7% in the last session.",
+   "why": "The recovery effort could affect the bank's asset quality and earnings, while sector weakness may pressure its share price.",
+   "upside": "If the insolvency case leads to a timely and favorable recovery, the bank's balance sheet could improve.",
+   "downside": "Delays or losses in the GTL Infrastructure recovery could worsen the bank's bad loan profile.",
+   "watch": [
+    "Progress and outcome of the IBC case against GTL Infrastructure",
+    "Further movements in the banking sector and the Financials index",
+    "Any new technical price signals for Indian Bank shares"
+   ],
+   "about": "Indian Bank is a commercial bank that provides banking and financial services in India.",
+   "basis": "c0616e2920c3",
+   "items": 3,
+   "updated": "2026-12-23T01:33+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "BEML": {
    "summary": "BEML recently announced that it has received new business orders. The company did not specify the value of these contracts in the initial announcements.",
    "why": "New orders can lead to higher future sales and profits, which may benefit shareholders.",
@@ -1198,22 +1198,6 @@
    ],
    "about": "",
    "basis": "f2b93fbda68a",
-   "items": 2,
-   "updated": "2026-12-22T21:00+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
-  "PNB": {
-   "summary": "PNB shares fell up to 6% as the Nifty PSU Bank index dropped 4% on Dec 21. The bank was also listed in a brokerage’s 10 stock picks for 2027.",
-   "why": "Share price moves affect the value of holdings for investors in PNB.",
-   "upside": "",
-   "downside": "The recent drop in the PSU Bank index could lead to further declines in PNB shares.",
-   "watch": [
-    "Nifty PSU Bank index performance",
-    "PNB share price trend",
-    "Brokerage’s 2027 stock pick list"
-   ],
-   "about": "Punjab National Bank is a financial services company.",
-   "basis": "27aca4ad40ec",
    "items": 2,
    "updated": "2026-12-22T21:00+05:30",
    "model": "openai/gpt-oss-20b"
@@ -1394,6 +1378,22 @@
    "updated": "2026-12-21T18:32+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "ZEEL": {
+   "summary": "Zee Entertainment completed the cancellation of shares it had previously bought back, reducing the total share count. The media sector index has been falling, which could affect the impact of this action.",
+   "why": "Fewer shares can increase each remaining share’s claim on earnings, but the broader market mood may limit any benefit.",
+   "upside": "If the lower share count boosts earnings per share, investors could see improved profitability metrics.",
+   "downside": "The move might signal cash constraints, and a weak media sector could outweigh any share‑count advantage.",
+   "watch": [
+    "Further movement in the media sector index",
+    "Zee's cash flow and any future share‑buyback plans",
+    "Overall market sentiment toward media stocks"
+   ],
+   "about": "Zee Entertainment Enterprises Ltd. is an Indian media and entertainment company.",
+   "basis": "b5f9f4064dc0",
+   "items": 2,
+   "updated": "2026-12-23T01:33+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "INTELLECT": {
    "summary": "Intellect Design Arena's software product was recently recognized as a strong performer in a digital wealth management report. This recognition highlights the company's product strength in a specific market area.",
    "why": "Industry recognition helps build trust with potential clients and supports long-term software sales, which matters for the company's growth.",
@@ -1425,37 +1425,53 @@
    "updated": "2026-12-21T19:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "PVRINOX": {
-   "summary": "PVR INOX is raising capital by issuing new shares and has opened a new five‑screen cinema in Gurugram, while reporting its highest ever weekend box office earnings from blockbuster releases.",
-   "why": "Existing shareholders may face dilution from the share issuance, but the new theatre and strong ticket sales could support the company’s revenue growth.",
-   "upside": "The new Gurugram cinema and record weekend earnings could boost ticket sales and revenue.",
-   "downside": "Issuing new shares may dilute existing shareholders and the high initial costs of the new theatre could impact profitability.",
+  "CANFINHOME": {
+   "summary": "Can Fin Homes announced an interim dividend of Rs 8.50 per share and set a record date for shareholders to qualify for the payout. The company also disclosed options to purchase securities.",
+   "why": "Dividend eligibility depends on owning the stock by the record date, and the payout could affect the share price.",
+   "upside": "If the dividend proves sustainable, it may signal ongoing profitability and support the stock.",
+   "downside": "The dividend may not be sustainable and the share price could drop by the dividend amount on the ex‑date.",
    "watch": [
-    "Details of the share issuance (price and volume)",
-    "Performance of the new Gurugram cinema in terms of ticket sales",
-    "Whether the high weekend earnings are sustained beyond a single weekend"
+    "Exact ex‑dividend date and market reaction",
+    "Sustainability of the Rs 8.50 interim dividend",
+    "Details and execution of the announced options to purchase securities"
    ],
-   "about": "PVR INOX operates cinema screens across India and Sri Lanka.",
-   "basis": "70c16bbb8a03",
-   "items": 4,
-   "updated": "2026-12-22T18:00+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "Can Fin Homes Ltd. operates in the financial services sector.",
+   "basis": "9c0def5c44bc",
+   "items": 3,
+   "updated": "2026-12-23T01:33+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "PVRINOX": {
+   "summary": "PVR INOX is raising money by issuing new shares to investors. At the same time, the company opened a new five-screen cinema in Gurugram, bringing its total to 1,816 screens across India and Sri Lanka.",
+   "why": "Issuing new shares means existing owners have a slightly smaller slice of the company, which can affect the stock price. The new theater allows the company to sell more tickets, but it also involves high setup costs.",
+   "upside": "The new cinema in Gurugram could help the company grow its business by selling more tickets.",
+   "downside": "The new shares issued to investors may lower the value of existing shares, and the new theater comes with high initial setup costs.",
+   "watch": [
+    "How the stock price reacts to the new share issuance.",
+    "Ticket sales performance at the new Gurugram cinema.",
+    "Trends in the broader Media sector index."
+   ],
+   "about": "PVR INOX operates a chain of cinemas in India and Sri Lanka.",
+   "basis": "099ced2d51e5",
+   "items": 3,
+   "updated": "2026-12-23T01:33+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "BANKINDIA": {
-   "summary": "Bank of India is facing broader market pressure as public sector banks recently led a sharp drop in the Nifty Bank index. At the same time, global factors like US inflation data are influencing currency markets, which can impact banks handling foreign exchange.",
-   "why": "Broader sector downturns and currency shifts can directly affect the overall market sentiment and business environment for the bank.",
-   "upside": "Foreign exchange transactions could bring opportunities if currency trends remain favorable.",
-   "downside": "Unexpected policy shifts or continued weakness in public sector bank stocks could create further pressure.",
+   "summary": "Bank of India shares are part of a broader drop in the banking sector, where the Nifty Bank index fell sharply in one day. The Financials sector has also declined over the last five sessions.",
+   "why": "This matters because a drop in the sector index often reflects general market stress that can affect the value of individual bank shares like Bank of India.",
+   "upside": "The US dollar has remained strong, which can be beneficial for banks that earn from foreign exchange transactions.",
+   "downside": "A sudden change in US policy could reverse the dollar's strength, potentially hurting banks with foreign exchange earnings.",
    "watch": [
-    "US inflation data and dollar trends",
-    "Performance of the Nifty Bank index",
-    "Sector-wide updates on PSU lenders"
+    "US inflation data releases",
+    "Further movements in the Nifty Bank index",
+    "Changes in US monetary policy"
    ],
-   "about": "Bank of India is a financial services company operating as a public sector bank in India.",
-   "basis": "d5f2727dac94",
-   "items": 4,
-   "updated": "2026-12-22T20:30+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "Bank of India is a financial services company listed in India's Nifty 500 index.",
+   "basis": "2558f8623a02",
+   "items": 2,
+   "updated": "2026-12-23T01:33+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "RELIANCE": {
    "summary": "Reliance Communications, a related entity, recently announced changes to its board of directors and a new auditor. Meanwhile, the broader Oil & Gas sector index has seen declines over the past few sessions.",
@@ -1488,6 +1504,22 @@
    "items": 3,
    "updated": "2026-12-22T10:30+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "SBICARD": {
+   "summary": "SBI Cards announced it is issuing new shares to raise money. This event was flagged because adding new shares can reduce the value of the shares you already own.",
+   "why": "When a company issues new shares, the ownership percentage of existing shareholders gets smaller, which is known as dilution. This can put downward pressure on the stock price.",
+   "upside": "The company may use the new funds to grow its business or strengthen its finances.",
+   "downside": "If the company does not use the raised money effectively, it could hurt its performance and share value.",
+   "watch": [
+    "How the company plans to use the new funds",
+    "The total number of new shares being issued",
+    "The overall trend of the Financials sector index"
+   ],
+   "about": "SBI Cards is a financial services company listed on the NSE.",
+   "basis": "6a268d552e14",
+   "items": 2,
+   "updated": "2026-12-23T01:33+05:30",
+   "model": "qwen/qwen3.8-27b"
   }
  }
 }
