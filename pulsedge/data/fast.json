@@ -1,7 +1,54 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-22T10:53:10+05:30",
+ "updated": "2026-12-22T10:58:47+05:30",
  "items": [
+  {
+   "id": "e317d79d2ea2cbf5",
+   "time": "2026-12-22T10:55:34+05:30",
+   "headline": "Bank stock under ₹200: City Union Bank shares recover after biggest fall since Feb 2023 | RBI gold loan rules in focus",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/bank-stock-under-rs-200-city-union-bank-shares-recover-after-biggest-fall-since-feb-2023-rbi-gold-loan-rules-in-focus-11797916023083.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "CUB",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 50,
+   "confidence": 60,
+   "category": "regulatory",
+   "action": "Watch for stabilization above recent support levels after gold loan news.",
+   "reason": [
+    "Shares recovered partially after a sharp fall driven by RBI gold loan scrutiny.",
+    "Regulatory focus on gold-backed lending remains a key factor for banking stocks."
+   ],
+   "risks": [
+    "Further strict guidelines from RBI could impact loan growth.",
+    "Volatility may persist in the near term."
+   ],
+   "plain": "This bank's shares bounced back slightly after dropping sharply due to new central bank rules on gold loans.",
+   "why": "Investors need to watch if the bank's gold loan business will face higher costs or slower growth from new regulations.",
+   "check": "Look at the bank's next quarterly update on loan growth and regulatory compliance.",
+   "original": "City Union Bank shares rose about 4% on Tuesday after plunging 7.66% in the previous session amid renewed scrutiny of gold-backed lending. RBI safeguards require notice before auctions, transparent charges and timely collateral returns.&nbsp;",
+   "latency": 193.5,
+   "lane": "fast",
+   "quotes": {
+    "CUB": {
+     "px": 194.36,
+     "prev": 193.0,
+     "move": 0.7,
+     "at": "2026-12-22T10:58:47+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "caaeb210f04a5f1d",
    "time": "2026-12-22T10:34:48+05:30",
@@ -2693,33 +2740,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "RUNWAL ENTERPRISES LIMITED has informed the Exchange about Action(s) taken or orders passed (sub-para 20) |SUBJECT: Actions initiated/taken or orders passed-XBRL",
    "latency": 72.9,
-   "lane": "fast"
-  },
-  {
-   "id": "370bb6f59b9fd537",
-   "time": "2026-12-21T19:50:42+05:30",
-   "headline": "Kaveri Seed Company Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/KSCL_21122026194949_Mr_Vamsheedhar_Reg_10_5_.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Kaveri Seed Company Limited has informed the Exchange about General Updates related to Advance intimation under Regulation 10(5) in respect of Acquisition under Reg. 10(1)(a) of SEBI (SAST) Regulations, 2011. |SUBJECT: General Updates",
-   "latency": 81.0,
    "lane": "fast"
   }
  ]
