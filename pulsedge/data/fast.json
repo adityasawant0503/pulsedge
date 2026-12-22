@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-22T16:23:37+05:30",
+ "updated": "2026-12-22T16:28:07+05:30",
  "items": [
   {
    "id": "54ca8842ad48c380",
@@ -39,6 +39,38 @@
    "latency": 27.9,
    "lane": "fast",
    "checked": "confirmed by a second AI check"
+  },
+  {
+   "id": "7c538fdc95ec4eea",
+   "time": "2026-12-22T16:22:05+05:30",
+   "headline": "Rupee logs 5th straight session of loss, slips 39 paise to 92.79 as Brent spikes, firm dollar weighs",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-5th-straight-session-of-loss-slips-39-paise-to-92-79-as-brent-spikes-firm-dollar-weighs/articleshow/136948753.cms",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "OIL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Pressure from global markets, a firmer dollar and rising oil prices pushed the rupee down 39 paise to 92.79 against the dollar on Tuesday, extending its losing streak to five sessions. After opening at 92.42, it reached 92.80 before closing provisionally at 92.79. Brent crude traded at USD 91.62, wh",
+   "latency": 363.0,
+   "lane": "fast"
   },
   {
    "id": "4da14aa2b00de551",
@@ -2446,33 +2478,6 @@
    "check": "",
    "original": "ASML says U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
    "latency": 118.3,
-   "lane": "fast"
-  },
-  {
-   "id": "f754fb0082a697a7",
-   "time": "2026-12-22T13:17:43+05:30",
-   "headline": "EMA Partners India Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/EMAIN_22122026131624_Intimation_of_Postal_Ballot_Notice.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "EMA Partners India Limited has informed the Exchange regarding Notice of Postal Ballot. |SUBJECT: Shareholders meeting",
-   "latency": 2738.7,
    "lane": "fast"
   }
  ]
