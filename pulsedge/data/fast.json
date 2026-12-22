@@ -1,7 +1,41 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-22T19:32:46+05:30",
+ "updated": "2026-12-22T19:47:10+05:30",
  "items": [
+  {
+   "id": "bac4736cccc2185a",
+   "time": "2026-12-22T19:42:55+05:30",
+   "headline": "SEBI resets SME IPO rules: ₹1 lakh minimum application, single-share trading, eligibility - What changes for investors?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/sebi-resets-sme-ipo-rules-1-lakh-minimum-application-single-share-trading-eligibility-what-changes-for-investors-11797946707000.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "SME",
+    "Regulatory"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Regulatory",
+   "action": "Monitor future SME IPO allotment results for liquidity shifts.",
+   "reason": [
+    "Broad regulatory change affecting market structure, not specific stocks.",
+    "No immediate price impact on listed large/mid-caps."
+   ],
+   "risks": [
+    "Potential liquidity drain from SME segment if retail participation drops.",
+    "Increased volatility in SME listings."
+   ],
+   "plain": "The market regulator changed the rules for buying shares in small company offerings.",
+   "why": "This affects how small investors buy new shares but does not change the value of existing large company stocks.",
+   "check": "",
+   "original": "SEBI has revised SME IPO rules to widen retail participation and improve trading flexibility. Changes include lowering the minimum application value from ₹2 lakh to ₹1 lakh, allowing one-share trading lots, and increasing the minimum number of IPO allottees from 200 to 500.",
+   "latency": 255.2,
+   "lane": "fast"
+  },
   {
    "id": "9e570c663758c4f5",
    "time": "2026-12-22T19:30:24+05:30",
@@ -2518,33 +2552,6 @@
    "check": "",
    "original": "Kriti Nutrients Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 1110.8,
-   "lane": "fast"
-  },
-  {
-   "id": "adafb60165e19967",
-   "time": "2026-12-22T13:44:15+05:30",
-   "headline": "Atlas Cycles (Haryana) Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_1554_WebXMLFile_20261222_134415144.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "ATLAS CYCLES (HARYANA) LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-   "latency": 1117.8,
    "lane": "fast"
   }
  ]
