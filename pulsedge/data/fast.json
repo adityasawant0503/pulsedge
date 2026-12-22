@@ -1,7 +1,65 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-22T11:00:31+05:30",
+ "updated": "2026-12-22T11:11:04+05:30",
  "items": [
+  {
+   "id": "7488935d6b9ea051",
+   "time": "2026-12-22T10:59:14+05:30",
+   "headline": "Cement stocks ACC, Ambuja, HeidelbergCement, India Cements hit 52-week lows",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/cement-stocks-acc-ambuja-heidelbergcement-india-cements-hit-52-week-lows-126122200241_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "ACC",
+     "direction": "down"
+    },
+    {
+     "symbol": "INDIACEM",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "CEMENT"
+   ],
+   "impact": 65,
+   "confidence": 75,
+   "category": "Sector Outlook",
+   "action": "Watch for stabilization in operating margins before considering entry.",
+   "reason": [
+    "Expected margin pressure in Q3 due to higher fuel costs.",
+    "Stocks are currently hitting 52-week lows, showing sustained selling pressure."
+   ],
+   "risks": [
+    "Costs could rise further than projected.",
+    "Demand might remain weak, limiting pricing power."
+   ],
+   "plain": "Several cement companies hit 52-week lows as analysts expect profit margins to shrink due to rising fuel costs.",
+   "why": "Higher production costs mean lower profits for these companies, which usually keeps their share prices under pressure.",
+   "check": "Look at whether companies manage to raise cement prices to offset these rising costs.",
+   "original": "Cement stocks in focus: Analysts expect margin pressure to persist in Q3FY27E, with operating cost projected to increase by around ₹100/t, driven by higher fuel, freight and packaging expenses.",
+   "latency": 710.1,
+   "lane": "fast",
+   "quotes": {
+    "ACC": {
+     "px": 1038.7,
+     "prev": 1050.4,
+     "move": -1.11,
+     "at": "2026-12-22T11:11:04+05:30",
+     "delay": 900
+    },
+    "INDIACEM": {
+     "px": 256.5,
+     "prev": 261.05,
+     "move": -1.74,
+     "at": "2026-12-22T11:11:04+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "e317d79d2ea2cbf5",
    "time": "2026-12-22T10:55:34+05:30",
@@ -2716,33 +2774,6 @@
    "check": "",
    "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
    "latency": 146.3,
-   "lane": "fast"
-  },
-  {
-   "id": "c0fe2a5d556a6675",
-   "time": "2026-12-21T20:02:11+05:30",
-   "headline": "TECIL Chemicals and Hydro Power Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/TECILCHEM_21122026200124_codeofconductviolationsebipit21122026signed.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "TECIL Chemicals and Hydro Power Limited has informed the Exchange about suspected violation of the Code of Conduct under SEBI (Prohibition of Insider Trading) Regulations, 2015 by Mr. Shaji Kalladayil Mathew, Whole-time Director of the Company |SUBJECT: General Updates",
-   "latency": 1822.4,
    "lane": "fast"
   }
  ]
