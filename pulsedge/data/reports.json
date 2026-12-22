@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-22T13:45+05:30",
+ "updated": "2026-12-22T14:00+05:30",
  "nifty50": {
   "updated": "2026-12-21",
   "symbols": [
@@ -267,22 +267,6 @@
    "updated": "2026-12-22T08:16+05:30",
    "model": "openai/gpt-oss-120b"
   },
-  "PATANJALI": {
-   "summary": "Patanjali Foods shares fell to a 52‑week low, dropping 24% in a month. The ₹965‑crore share buyback plan has been put on hold, and a board meeting is scheduled for 4 January 2027 to consider the buyback.",
-   "why": "Shareholders may see a change in demand for the stock because a buyback can support the price, while its pause could reduce that support.",
-   "upside": "If the board approves the buyback, it could help lift the share price.",
-   "downside": "If the buyback is not approved or market sentiment stays weak, the share price could fall further.",
-   "watch": [
-    "Date and outcome of the 4 January 2027 board meeting on the buyback",
-    "Any announcement about resuming or canceling the ₹965‑crore buyback",
-    "Movement of the FMCG sector index, which is down 1.1% in the last session"
-   ],
-   "about": "Patanjali Foods Ltd. is a fast‑moving consumer goods company.",
-   "basis": "86bf2013e363",
-   "items": 6,
-   "updated": "2026-12-21T18:01+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "AZAD": {
    "summary": "Azad Engineering extended its supply agreement with GE Vernova until 2032 and secured new business worth ₹1,481 crore. The company also announced changes to some existing contracts, which may affect future earnings.",
    "why": "These contract updates provide a clearer picture of the company's future income stream, which directly impacts the value of its shares.",
@@ -298,6 +282,22 @@
    "items": 6,
    "updated": "2026-12-21T16:30+05:30",
    "model": "qwen/qwen3.8-27b"
+  },
+  "PATANJALI": {
+   "summary": "Patanjali Foods' shares have fallen to a fresh 52‑week low after the company paused its ₹965 crore share buyback. The stock slipped up to 24% in a month amid a weak market session.",
+   "why": "The buyback pause removes a source of demand that could support the share price, affecting shareholders' value.",
+   "upside": "If the board approves the buyback at the upcoming meeting, it could boost demand and support the stock.",
+   "downside": "If the buyback is not approved, selling pressure may continue and the price could fall further.",
+   "watch": [
+    "Outcome of the board meeting on 04‑Jan‑2027 regarding the buyback",
+    "Any new announcement on the ₹965 crore buyback terms",
+    "Movement of the FMCG sector index and broader market trends"
+   ],
+   "about": "Patanjali Foods Ltd. is an Indian fast moving consumer goods (FMCG) company.",
+   "basis": "8c930ef3d09e",
+   "items": 5,
+   "updated": "2026-12-22T14:00+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "SOLARINDS": {
    "summary": "Solar Industries India Ltd. (SOLARINDS) is a chemicals company listed in the Nifty 500.",
@@ -502,22 +502,6 @@
    "items": 1,
    "updated": "2026-12-21T18:32+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "VEDL": {
-   "summary": "Vedanta Ltd. has faced a regulatory order and is preparing a board meeting to discuss a share buyback and potential FTSE inclusion. Its sector index has been down recently, and its oil and gas unit saw a 6% drop.",
-   "why": "These events can affect the company's costs and investor sentiment, impacting the value of its shares.",
-   "upside": "If the share buyback is approved, it could support the share price.",
-   "downside": "Regulatory penalties could increase costs or restrict operations.",
-   "watch": [
-    "Details of the regulatory order and any penalties",
-    "Outcome of the board meeting on the share buyback",
-    "Recent performance of the Metals & Mining sector index"
-   ],
-   "about": "Vedanta Ltd. is a metals and mining company.",
-   "basis": "904fae81c3b0",
-   "items": 4,
-   "updated": "2026-12-22T13:45+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "INFY": {
    "summary": "PulsEdge flagged that India's Finance Minister named Infosys among top companies involved in tax irregularities. At the same time, Infosys shares fell alongside other Indian IT stocks as broader market weakness and worries about global tech demand hit sentiment.",
@@ -897,6 +881,22 @@
    "updated": "2026-12-21T17:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "VEDL": {
+   "summary": "PulsEdge flagged that Vedanta Iron and Steel Limited faced a regulatory order, and the broader metals sector fell 1.6% in the last session.",
+   "why": "Regulatory action could bring penalties or operational hurdles, affecting shareholder value, while sector weakness adds pressure.",
+   "upside": "If the regulatory issue is resolved without heavy penalties, the impact on earnings could be limited.",
+   "downside": "Potential financial penalties or operational hurdles from the regulatory order could hurt profits.",
+   "watch": [
+    "Outcome of the regulatory order on Vedanta Iron and Steel",
+    "Vedanta Oil and Gas share price movements",
+    "Metals sector index performance"
+   ],
+   "about": "Vedanta Ltd. operates in the metals and mining sector in India.",
+   "basis": "cd9329efbc54",
+   "items": 3,
+   "updated": "2026-12-22T14:00+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "ITI": {
    "summary": "ITI Ltd. has signed a Memorandum of Understanding with the Telangana government and IIT Hyderabad for an ITI cluster adoption under the PM-SETU scheme, with a total expenditure of ₹241 crore over five years. Trading volume in ITI shares spiked, prompting an exchange inquiry.",
    "why": "The MoU could open new business opportunities for ITI, while the volume spike shows heightened market interest that may affect share price stability.",
@@ -1088,6 +1088,21 @@
    "updated": "2026-12-21T17:30+05:30",
    "model": "qwen/qwen3.8-27b"
   },
+  "INDIGO": {
+   "summary": "InterGlobe Aviation Ltd., the company behind Indigo, received a notice or order from a government regulator recently. Meanwhile, Adani Enterprises clarified that it has no material engagement in discussions with Indigo co-founder Rakesh Gangwal for an airline venture.",
+   "why": "Regulatory actions can affect how the company operates, so investors need to stay informed. News involving major business figures and companies can also draw attention to the stock.",
+   "upside": "",
+   "downside": "Regulatory actions from government authorities can sometimes lead to fines or changes in how the business operates.",
+   "watch": [
+    "Details regarding the government regulator's notice or order",
+    "Any further updates on the airline venture rumors"
+   ],
+   "about": "InterGlobe Aviation Ltd. operates the Indigo airline and is one of India's 50 largest listed companies.",
+   "basis": "4f80e72f88cd",
+   "items": 3,
+   "updated": "2026-12-22T14:00+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "HYUNDAI": {
    "summary": "Hyundai Motor India's Indian subsidiary received final allotment of 16.5 lakh sq m of land in Telangana at a tentative cost of ₹61.16 cr, and the stock fell for a fourth straight day.",
    "why": "The land could enable new facilities that may boost long‑term value, while the recent price decline shows market concern.",
@@ -1230,22 +1245,6 @@
    "items": 2,
    "updated": "2026-12-21T18:32+05:30",
    "model": "gemini-flash-lite-latest"
-  },
-  "INDIGO": {
-   "summary": "InterGlobe Aviation (INDIGO) is in the news because Adani Enterprises said it had no material engagement with INDIGO co‑founder Rakesh Gangwal over an airline venture. The company has clarified that it is not involved in any such discussions.",
-   "why": "The clarification matters to shareholders because it removes uncertainty about potential business ties that could influence the company’s operations or regulatory scrutiny.",
-   "upside": "",
-   "downside": "",
-   "watch": [
-    "Any future disclosures from Adani Enterprises about potential engagement with INDIGO.",
-    "Updates on the airline venture that was discussed with Rakesh Gangwal.",
-    "Market reaction to the clarification in the days following the announcement."
-   ],
-   "about": "",
-   "basis": "d2bc3a27dc3f",
-   "items": 2,
-   "updated": "2026-12-21T15:08+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "GROWW": {
    "summary": "Billionbrains Garage Ventures Ltd., known as Groww, was recently named as a top stock pick for 2027 by a foreign investment firm. Its shares also showed a strong buying pattern on the chart, signaling recent buyer interest.",
