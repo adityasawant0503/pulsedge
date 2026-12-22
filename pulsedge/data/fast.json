@@ -1,7 +1,54 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-22T09:58:29+05:30",
+ "updated": "2026-12-22T10:06:08+05:30",
  "items": [
+  {
+   "id": "84a3d3949e9bd25e",
+   "time": "2026-12-22T10:03:00+05:30",
+   "headline": "Laurus Labs shares jump 5% as Jefferies upgrades pharma stock to Buy, calls it ‘The Capex King’; check target price",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/laurus-labs-shares-jump-5-as-jefferies-upgrades-pharma-stock-to-buy-calls-it-the-capex-king-check-target-price-11797912596603.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "LAURUSLABS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Pharma"
+   ],
+   "impact": 30,
+   "confidence": 55,
+   "category": "company",
+   "action": "Watch for follow‑through above the first 15‑min high",
+   "reason": [
+    "Jefferies upgraded Laurus Labs to Buy, indicating analyst confidence.",
+    "Target price raised, could attract additional buyers."
+   ],
+   "risks": [
+    "Analyst upgrades can be reversed quickly.",
+    "The market may have already priced in the news."
+   ],
+   "plain": "Jefferies upgraded Laurus Labs to Buy and raised its target price, sending the shares up over 5%.",
+   "why": "The upgrade suggests a better earnings outlook, which may lift the stock, but the move may already be reflected.",
+   "check": "Look at the next day's trading volume and any further analyst commentary.",
+   "original": "Laurus Labs share price target 2027: Laurus Labs shares jumped over 5% after Jefferies upgraded the stock to Buy and raised its target price by nearly 60%. The brokerage sees significant growth potential in the company's CDMO and peptide businesses over the next few years",
+   "latency": 188.6,
+   "lane": "fast",
+   "quotes": {
+    "LAURUSLABS": {
+     "px": 2778.1,
+     "prev": 2690.6,
+     "move": 3.25,
+     "at": "2026-12-22T10:06:08+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "b97ea78c9015942f",
    "time": "2026-12-22T09:58:09+05:30",
@@ -2556,33 +2603,6 @@
    "check": "",
    "original": "Corporate bond issuances are expected to gather pace in the fourth quarter of FY27, with monthly fundraising likely to exceed ₹1 trillion between December and March",
    "latency": 606.9,
-   "lane": "fast"
-  },
-  {
-   "id": "67e8abe69b6dc7e9",
-   "time": "2026-12-21T19:10:52+05:30",
-   "headline": "Southern Petrochemicals Industries Corporation Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/SPIC_21122026190703_Intimation_to_NSE_Notice_of_Postal_Ballot_final.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Southern Petrochemicals Industries Corporation Limited has informed the Exchange regarding Notice of Postal Ballot |SUBJECT: Shareholders meeting",
-   "latency": 53.4,
    "lane": "fast"
   }
  ]
