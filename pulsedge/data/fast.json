@@ -1,7 +1,45 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-22T08:51:27+05:30",
+ "updated": "2026-12-22T08:54:34+05:30",
  "items": [
+  {
+   "id": "27c36dc9aa9b992b",
+   "time": "2026-12-22T08:53:29+05:30",
+   "headline": "NSE shares rise 47% against IPO price, HDFC Securities sees 15% more gains | Check target price, returns",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/nse-shares-rise-47-against-ipo-price-hdfc-securities-sees-15-more-gains-check-target-price-returns-11797908027568.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "BSE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "impact": 10,
+   "confidence": 20,
+   "category": "Brokerage View",
+   "action": "Note that broker opinions do not guarantee future price movements.",
+   "reason": [
+    "Headline is a brokerage rating/price target for NSE, which is explicitly excluded from buy/sell calls.",
+    "Mentions BSE only as a comparison point, not as the primary subject of the news."
+   ],
+   "risks": [
+    "Valuation premium claims may not materialize.",
+    "Market sentiment can shift rapidly against broker targets."
+   ],
+   "plain": "A brokerage firm said the stock exchange company NSE is worth more than its current price.",
+   "why": "This is just one expert's opinion, not a fact, so it does not change the company's actual business performance.",
+   "check": "Read the full report to see what specific reasons the expert gave for their view.",
+   "original": "NSE shares: The brokerage believes NSE deserves a valuation premium over BSE, supported by its dominant market position, diversified revenue streams, superior margins and strong balance sheet.",
+   "latency": 65.1,
+   "lane": "fast"
+  },
   {
    "id": "34cba230bc8cf45f",
    "time": "2026-12-22T08:49:22+05:30",
@@ -2342,34 +2380,6 @@
    "check": "",
    "original": "DiGiSPICE Technologies Limited has informed the Exchange about sanction of scheme by Hon'ble National Company Law Tribunal |SUBJECT: Scheme of Arrangement",
    "latency": 34.9,
-   "lane": "fast"
-  },
-  {
-   "id": "f1ad2dc317444d7a",
-   "time": "2026-12-21T18:16:24+05:30",
-   "headline": "Snowman Logistics Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/SNOWMAN8_21122026181525_Combined_File_for_Submission_Signed_.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 5,
-   "confidence": 95,
-   "category": "Corporate Governance",
-   "action": "",
-   "reason": [
-    "Routine postal ballot results submission.",
-    "Standard compliance filing."
-   ],
-   "risks": [],
-   "plain": "A logistics company submitted the final voting results from its recent postal ballot.",
-   "why": "Voting results are routine compliance updates required after shareholder meetings.",
-   "check": "",
-   "original": "Snowman Logistics Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results. |SUBJECT: Shareholders meeting",
-   "latency": 54.9,
    "lane": "fast"
   }
  ]
