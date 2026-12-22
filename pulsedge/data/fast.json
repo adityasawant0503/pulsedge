@@ -1,7 +1,38 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-22T13:33:43+05:30",
+ "updated": "2026-12-22T13:35:46+05:30",
  "items": [
+  {
+   "id": "a3d2cfdb653cdf37",
+   "time": "2026-12-22T13:34:29+05:30",
+   "headline": "SHALIMAR PAINTS: CO. DENIES SOCIAL MEDIA RUMOURS OF ED RAID; SAYS NO ENFORCEMENT ACTION AT COMPANY OR GROUP ENTITIES",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/12050",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Paints"
+   ],
+   "impact": 20,
+   "confidence": 70,
+   "category": "Clarification",
+   "action": "",
+   "reason": [
+    "Company has officially denied social media rumors regarding enforcement action."
+   ],
+   "risks": [
+    "Initial rumor impact might cause temporary volatility."
+   ],
+   "plain": "A paint company clarified that social media rumors about an enforcement agency raid are completely false.",
+   "why": "False rumors can cause panic selling, but official denials usually help the stock recover once investors realize there is no truth to them.",
+   "check": "",
+   "original": "SHALIMAR PAINTS: CO. DENIES SOCIAL MEDIA RUMOURS OF ED RAID; SAYS NO ENFORCEMENT ACTION AT COMPANY OR GROUP ENTITIES",
+   "latency": 77.8,
+   "lane": "fast"
+  },
   {
    "id": "ebfda7ad640fb926",
    "time": "2026-12-22T13:33:08+05:30",
@@ -108,6 +139,42 @@
    "check": "",
    "original": "MOS FINANCE SAYS NO PROPOSAL UNDER CONSIDERATION TO DISINVEST, MERGE PSU BANKS",
    "latency": 49.2,
+   "lane": "fast"
+  },
+  {
+   "id": "eb44ca42a7bd1e2c",
+   "time": "2026-12-22T13:27:04+05:30",
+   "headline": "Why market is down today: Sensex tanks 1100 points, Nifty 50 near 25,300 | Top 3 reasons for stock market crash",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/why-market-is-down-today-sensex-crashes-1100-points-nifty-50-near-25-300-top-3-reasons-for-stock-market-crash-11797923028293.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "BSE",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Broad Market"
+   ],
+   "impact": 50,
+   "confidence": 90,
+   "category": "Market Crash",
+   "action": "",
+   "reason": [
+    "Broader market decline impacts exchange business volumes and sentiment."
+   ],
+   "risks": [
+    "Persistent selling pressure across indices."
+   ],
+   "plain": "The stock market dropped sharply today with major indices falling over a thousand points due to various economic factors.",
+   "why": "A falling market pulls down most stocks and dampens investor mood, though exchanges like this one see higher trading volumes during panics.",
+   "check": "",
+   "original": "Stock market today: The BSE Sensex today opened with a downside gap at 83,191 and soon touched an intraday low of 82,256, logging over 1,000 points loss on Tuesday",
+   "latency": 522.8,
    "lane": "fast"
   },
   {
@@ -2961,73 +3028,6 @@
    "check": "Look for the detailed demerger filing and any updates on the timeline for the split.",
    "original": "Demerger News: The Mumbai bench of NCLT has approved the demerger plan of Delta Corp. Delta Corp demerger plan involves separating its existing business into two different entities and merge one of its subsidiaries into the parent.",
    "latency": 233.5,
-   "lane": "fast"
-  },
-  {
-   "id": "4e6cb09b4b5d1c57",
-   "time": "2026-12-22T09:12:42+05:30",
-   "headline": "GOVT ROLLS OUT NATIONAL ELECTRICITY DATA SHARING FRAMEWORK TO BOOST AI-LED POWER SECTOR INNOVATION",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/12010",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "positional",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Power",
-    "Technology"
-   ],
-   "impact": 10,
-   "confidence": 20,
-   "category": "Regulatory",
-   "action": "No immediate action required for specific stocks.",
-   "reason": [
-    "Broad policy framework with no specific company named.",
-    "Long-term sectoral benefit but no direct short-term catalyst."
-   ],
-   "risks": [
-    "Implementation delays.",
-    "Unclear immediate financial impact on specific players."
-   ],
-   "plain": "The government launched a new plan to share electricity data to help AI improve the power sector.",
-   "why": "This is a long-term policy change that does not immediately affect specific stock prices.",
-   "check": "",
-   "original": "GOVT ROLLS OUT NATIONAL ELECTRICITY DATA SHARING FRAMEWORK TO BOOST AI-LED POWER SECTOR INNOVATION",
-   "latency": 61.5,
-   "lane": "fast"
-  },
-  {
-   "id": "cc8a5b7dfbfaffde",
-   "time": "2026-12-22T09:11:32+05:30",
-   "headline": "SKIPPER: CO PLANS RS 700-CRORE PLANT IN WESTERN INDIA, EYES UK GRID CONTRACT",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/12009",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "positional",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Infrastructure",
-    "Renewable Energy"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Corporate Announcement",
-   "action": "No specific listed stock to monitor from this headline.",
-   "reason": [
-    "No listed company named in the headline.",
-    "No candidate symbols provided to map the news to."
-   ],
-   "risks": [
-    "Information may be preliminary or unverified."
-   ],
-   "plain": "A company called RedBox Global India plans to build a plant in western India and wants a UK contract.",
-   "why": "This news does not directly affect any specific stock you might own, so it is safe to skip.",
-   "check": "",
-   "original": "SKIPPER: CO PLANS RS 700-CRORE PLANT IN WESTERN INDIA, EYES UK GRID CONTRACT",
-   "latency": 67.3,
    "lane": "fast"
   }
  ]
