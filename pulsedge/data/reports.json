@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-22T10:30+05:30",
+ "updated": "2026-12-22T10:45+05:30",
  "nifty50": {
   "updated": "2026-12-21",
   "symbols": [
@@ -552,20 +552,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "BSE": {
-   "summary": "BSE Ltd., a Nifty‑50 constituent, is seeing its shares move in line with the broader financial sector, which fell 0.9% in the last session and 1.9% over five sessions. No company‑specific news was flagged in the recent watch list.",
-   "why": "Sector‑wide weakness can pressure BSE’s stock, while any boost to exchange activity could lift its earnings.",
-   "upside": "New listings such as the Carlsberg India IPO could increase trading volume on the BSE platform.",
-   "downside": "A continued decline in the financials index may weigh on BSE’s share price.",
+   "summary": "PulsEdge flagged no recent news about BSE Ltd. The company remains listed in the Nifty 50 and its shares are part of the broader financial services sector.",
+   "why": "It matters because the company's performance is tied to the overall health of the financial services sector and the Nifty 50 index.",
+   "upside": "",
+   "downside": "",
    "watch": [
-    "Sector index movement for Financials",
-    "Carlsberg India IPO and its listing on BSE",
-    "Migration of companies like Supreme Power Equipment to the BSE main board"
+    "Sector index movement (Financials down 0.9% last session, 1.9% over five sessions)",
+    "Overall Nifty 50 performance",
+    "Any future company announcements or regulatory changes"
    ],
-   "about": "BSE Ltd. operates India’s oldest stock exchange, providing trading and related financial services.",
-   "basis": "3c719cce8239",
-   "items": 10,
-   "updated": "2026-12-22T10:30+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "BSE Ltd. is a financial services company listed in the Nifty 50.",
+   "basis": "2792f492f9eb",
+   "items": 11,
+   "updated": "2026-12-22T10:45+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "ZYDUSLIFE": {
    "summary": "Zydus Lifesciences has announced it will acquire the remaining 50% stake in Zydus Hospira Oncology, turning the unit into a wholly owned subsidiary. It also said it is buying another business, though details are not yet disclosed.",
@@ -725,6 +725,22 @@
    "items": 4,
    "updated": "2026-12-21T17:30+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "LAURUSLABS": {
+   "summary": "Laurus Labs shares rose about 5% after Jefferies upgraded the stock to BUY. The move came in a weak overall market and was highlighted by analysts calling the company a ‘Capex King’. The rally reflects the upgrade’s positive sentiment.",
+   "why": "The upgrade suggests a better earnings outlook, which could influence the company’s valuation for shareholders.",
+   "upside": "A stronger earnings outlook could support higher share prices.",
+   "downside": "Analyst upgrades can be reversed quickly, which may hurt the stock.",
+   "watch": [
+    "Any future earnings report or guidance from Laurus Labs",
+    "Jefferies’ next review or potential downgrade",
+    "Sector performance in the Healthcare index"
+   ],
+   "about": "",
+   "basis": "310fae5fe970",
+   "items": 2,
+   "updated": "2026-12-22T10:45+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "IOC": {
    "summary": "Indian Oil Corporation is planning to buy large oil tankers to improve its shipping control following the Hormuz crisis. At the same time, the company is taking longer than usual to sign supply contracts for next year's oil with Middle East producers.",
@@ -931,6 +947,38 @@
    "items": 3,
    "updated": "2026-12-22T08:16+05:30",
    "model": "qwen/qwen3.8-27b"
+  },
+  "TRENT": {
+   "summary": "Trent shares jumped 3% after the Sensex rejig, and a market analyst highlighted its strong chart patterns and support levels. The move has attracted short‑term trader interest.",
+   "why": "Shareholders should note that analyst attention and chart strength can drive short‑term price swings, affecting liquidity and trading volume.",
+   "upside": "Strong chart patterns and support levels may support continued price gains if market sentiment stays positive.",
+   "downside": "Technical views can fail if broader market sentiment turns negative, potentially reversing the recent gains.",
+   "watch": [
+    "Impact of the Sensex rejig on Trent’s price action",
+    "Key support levels identified in the technical chart",
+    "Overall market sentiment and its effect on short‑term trading"
+   ],
+   "about": "Trent Ltd. operates in the consumer services sector.",
+   "basis": "dfcd6f566586",
+   "items": 2,
+   "updated": "2026-12-22T10:45+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "INDHOTEL": {
+   "summary": "Indian Hotels Co. Ltd. has attracted recent analyst attention. A market expert highlighted strong chart patterns and support levels for the stock. Motilal Oswal also expressed a bullish view on the hospitality sector, favoring Indian Hotels.",
+   "why": "These comments can influence short‑term trader interest and may affect the stock’s trading activity for shareholders.",
+   "upside": "If the hospitality sector performs well due to upcoming events and limited new competition, the company could benefit.",
+   "downside": "Technical chart support could fail if broader market sentiment turns negative.",
+   "watch": [
+    "Technical support levels identified by the market expert",
+    "Motilal Oswal’s bullish stance on hospitality",
+    "Overall market sentiment that could impact the stock"
+   ],
+   "about": "Indian Hotels Co. Ltd. operates in the hospitality sector, managing hotels and resorts.",
+   "basis": "17cde88cf0d9",
+   "items": 2,
+   "updated": "2026-12-22T10:45+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "MCX": {
    "summary": "MCX has revived its bullion index futures, giving traders a way to bet on gold and silver prices. The broader financial sector index has been falling, down 0.9% in the last session and 1.9% over five sessions.",
