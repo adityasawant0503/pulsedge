@@ -1,7 +1,50 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-22T08:54:34+05:30",
+ "updated": "2026-12-22T08:55:08+05:30",
  "items": [
+  {
+   "id": "89b0861683046fcc",
+   "time": "2026-12-22T08:53:52+05:30",
+   "headline": "NCLAT HAS DISMISSED A PLEA BY PUBLIC SECTOR UNDERTAKING OIL INDIA LTD, SEEKING RECOVERY OF RS 86.94 CRORE AS COST OVERRUN FROM INSOLVENT FABTECH PROJECTS AND ENGINEERS LTD.",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/12005",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "ENGINERSIN",
+     "direction": "up"
+    },
+    {
+     "symbol": "OIL",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Engineering",
+    "Oil & Gas"
+   ],
+   "impact": 35,
+   "confidence": 60,
+   "category": "Legal/Regulatory",
+   "action": "Monitor ENGINERSIN for potential relief in insolvency proceedings and OIL for any revised cost estimates.",
+   "reason": [
+    "NCLAT dismissal favors the insolvent company (ENGINERSIN) by blocking the creditor's (OIL) claim for cost overruns.",
+    "OIL loses a potential recovery of ~87 Cr, which is minor relative to its size but negative for specific project margins."
+   ],
+   "risks": [
+    "ENGINERSIN remains in insolvency, so operational recovery is still uncertain.",
+    "OIL may appeal the decision, prolonging legal uncertainty."
+   ],
+   "plain": "A court rejected an oil company's request to recover money from an engineering firm in financial trouble.",
+   "why": "The engineering firm avoids a large debt claim, which is good for its recovery, while the oil company loses a small expected income.",
+   "check": "Check if the engineering firm announces any new funding or operational updates.",
+   "original": "NCLAT HAS DISMISSED A PLEA BY PUBLIC SECTOR UNDERTAKING OIL INDIA LTD, SEEKING RECOVERY OF RS 86.94 CRORE AS COST OVERRUN FROM INSOLVENT FABTECH PROJECTS AND ENGINEERS LTD.",
+   "latency": 76.4,
+   "lane": "fast"
+  },
   {
    "id": "27c36dc9aa9b992b",
    "time": "2026-12-22T08:53:29+05:30",
@@ -2352,34 +2395,6 @@
    "check": "",
    "original": "Hitachi Energy India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 80.3,
-   "lane": "fast"
-  },
-  {
-   "id": "03a1813228a9aaef",
-   "time": "2026-12-21T18:16:44+05:30",
-   "headline": "DiGiSPICE Technologies Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/DIGISPICE_21122026181554_STX_Intimationoforder.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 10,
-   "confidence": 90,
-   "category": "Corporate Action",
-   "action": "",
-   "reason": [
-    "Routine NCLT scheme sanction filing.",
-    "No immediate price-sensitive data provided."
-   ],
-   "risks": [],
-   "plain": "A company received court approval for a business restructuring scheme.",
-   "why": "Restructuring filings are routine procedural updates that rarely change the immediate share value.",
-   "check": "",
-   "original": "DiGiSPICE Technologies Limited has informed the Exchange about sanction of scheme by Hon'ble National Company Law Tribunal |SUBJECT: Scheme of Arrangement",
-   "latency": 34.9,
    "lane": "fast"
   }
  ]
