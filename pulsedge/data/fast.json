@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-22T13:38:20+05:30",
+ "updated": "2026-12-22T13:39:22+05:30",
  "items": [
   {
    "id": "5cf2db62aa92f8cd",
@@ -42,6 +42,33 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "663557267031dd0f",
+   "time": "2026-12-22T13:34:57+05:30",
+   "headline": "This small-cap defense share skyrockets 15% after 38% rise in a month | Should you buy, sell or hold? Target, stop-loss",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/smallcap-defense-share-tonbo-imaging-india-skyrockets-15-after-38-rise-in-a-month-check-target-price-stoploss-11797923403416.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "No listed-stock impact",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "No listed company is clearly affected.",
+   "check": "",
+   "original": "Small-cap defense stock opened at ₹1,746 apiece on NSE today, as compared to previous close of ₹1,727 on Monday and touched an intraday high of ₹2,047 on December 22.",
+   "latency": 265.8,
+   "lane": "fast"
   },
   {
    "id": "a3d2cfdb653cdf37",
@@ -181,6 +208,47 @@
    "original": "MOS FINANCE SAYS NO PROPOSAL UNDER CONSIDERATION TO DISINVEST, MERGE PSU BANKS",
    "latency": 49.2,
    "lane": "fast"
+  },
+  {
+   "id": "c4c6b11a22aefd20",
+   "time": "2026-12-22T13:27:04+05:30",
+   "headline": "Why is market down today? Sensex crashes 1100 points, Nifty 50 nears 25,300 | 3 reasons for big fall in share bazaar",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/why-market-is-down-today-sensex-crashes-1100-points-nifty-50-near-25-300-top-3-reasons-for-stock-market-crash-11797923028293.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BSE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Stock market today: The BSE Sensex today opened with a downside gap at 83,191 and soon touched an intraday low of 82,256, logging over 1,000 points loss on Tuesday",
+   "latency": 738.8,
+   "lane": "fast",
+   "quotes": {
+    "BSE": {
+     "px": 4290.4,
+     "prev": 4288.0,
+     "move": 0.06,
+     "at": "2026-12-22T13:39:22+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "eb44ca42a7bd1e2c",
@@ -2961,85 +3029,6 @@
    "original": "Dec 22 (Reuters) - Indian insurer Acko Technology & Services has filed draft papers for an initial public offering ​to raise up to 2.5 billion rupees ($135.33 ​million) through a fresh issue of shares, as it ‌seeks to expand in India's growing insurance market.",
    "latency": 1031.3,
    "lane": "fast"
-  },
-  {
-   "id": "651311b63a24a9f1",
-   "time": "2026-12-22T09:19:19+05:30",
-   "headline": "PARK MEDI WORLD: CO. APPROVES FUNDRAISING OF UP TO ₹1,500 CRORE THROUGH QIP; SEEKS SHAREHOLDER APPROVAL",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/12012",
-   "section": "news",
-   "call": "sell",
-   "horizon": "swing",
-   "direction": "down",
-   "tickers": [],
-   "sectors": [],
-   "impact": 60,
-   "confidence": 70,
-   "category": "company",
-   "action": "Watch for share price reaction after the QIP filing is approved",
-   "reason": [
-    "Large equity raise may dilute existing shareholders",
-    "Funds could support expansion if deployed effectively"
-   ],
-   "risks": [
-    "Execution risk on using the capital",
-    "Market may view dilution negatively"
-   ],
-   "plain": "The company plans to raise up to 1,500 crore rupees through a qualified institutional placement.",
-   "why": "This could dilute existing shares, affecting value, unless the funds are used for growth.",
-   "check": "Look for the final QIP approval and details on fund utilization.",
-   "original": "PARK MEDI WORLD: CO. APPROVES FUNDRAISING OF UP TO ₹1,500 CRORE THROUGH QIP; SEEKS SHAREHOLDER APPROVAL",
-   "latency": 33.8,
-   "lane": "fast",
-   "checked": "confirmed by a second AI check"
-  },
-  {
-   "id": "5ab204afa7c9b517",
-   "time": "2026-12-22T09:15:00+05:30",
-   "headline": "HYUNDAI MOTOR INDIA: SUBSIDIARY RECEIVES FINAL ALLOTMENT FOR 16.5 LAKH SQ METRES LAND IN TELANGANA; TENTATIVE COST ₹61.16 CR",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/12011",
-   "section": "news",
-   "call": "watch",
-   "horizon": "positional",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "HYUNDAI",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Automotive"
-   ],
-   "impact": 40,
-   "confidence": 60,
-   "category": "Expansion",
-   "action": "Monitor for official announcements regarding the specific use of the land and long-term capacity plans.",
-   "reason": [
-    "Final land allotment signals concrete expansion plans in Telangana.",
-    "Cost is material but likely part of long-term capex, not immediate earnings impact."
-   ],
-   "risks": [
-    "Development timelines may be longer than expected.",
-    "Market may have already priced in expansion rumors."
-   ],
-   "plain": "Hyundai's Indian subsidiary has secured a large piece of land in Telangana for future use.",
-   "why": "This suggests the company is planning to grow its operations, which is generally a positive sign for long-term value.",
-   "check": "Look for official company statements explaining what the new land will be used for.",
-   "original": "HYUNDAI MOTOR INDIA: SUBSIDIARY RECEIVES FINAL ALLOTMENT FOR 16.5 LAKH SQ METRES LAND IN TELANGANA; TENTATIVE COST ₹61.16 CR",
-   "latency": 45.2,
-   "lane": "fast",
-   "quotes": {
-    "HYUNDAI": {
-     "px": 1867.2,
-     "prev": 1876.0,
-     "move": -0.47,
-     "at": "2026-12-22T09:15:45+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
