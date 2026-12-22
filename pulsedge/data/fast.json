@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-22T13:28:36+05:30",
+ "updated": "2026-12-22T13:29:09+05:30",
  "items": [
   {
    "id": "c21fe09c045e8254",
@@ -28,6 +28,47 @@
    "original": "MOS FINANCE SAYS NO PROPOSAL UNDER CONSIDERATION TO DISINVEST, MERGE PSU BANKS",
    "latency": 49.2,
    "lane": "fast"
+  },
+  {
+   "id": "620972a9cbdb8a21",
+   "time": "2026-12-22T13:27:04+05:30",
+   "headline": "Why market is down today: Sensex crashes 1100 points, Nifty 50 near 25,300 | Top 3 reasons for stock market crash",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/why-market-is-down-today-sensex-crashes-1100-points-nifty-50-near-25-300-top-3-reasons-for-stock-market-crash-11797923028293.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BSE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Stock market today: The BSE Sensex today opened with a downside gap at 83,191 and soon touched an intraday low of 82,256, logging over 1,000 points loss on Tuesday",
+   "latency": 125.8,
+   "lane": "fast",
+   "quotes": {
+    "BSE": {
+     "px": 4268.8,
+     "prev": 4288.0,
+     "move": -0.45,
+     "at": "2026-12-22T13:29:09+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "ff4f7ab3bf7d82ed",
@@ -3017,39 +3058,6 @@
    "latency": 40.2,
    "lane": "fast",
    "checked": "confirmed by a second AI check"
-  },
-  {
-   "id": "ad310f4bbfbe0d36",
-   "time": "2026-12-22T08:59:09+05:30",
-   "headline": "BLUE CLOUD SOFTECH: CO. PARTNERS WITH QUANTUM AI GLOBAL TO LAUNCH 5,000 SQ FT QUANTUM TECHNOLOGY LABORATORY IN AMARAVATI",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/12006",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "IT Services"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Corporate Announcement",
-   "action": "No immediate action required for listed investors.",
-   "reason": [
-    "No listed company is named in the headline.",
-    "Partnership details are too vague to assess material impact on any specific stock."
-   ],
-   "risks": [
-    "Potential confusion with other IT stocks if misread.",
-    "Lack of financial specifics makes valuation impact unclear."
-   ],
-   "plain": "A software company announced a partnership to build a technology lab in India.",
-   "why": "Since no specific listed company is named, this news does not directly affect any stock price.",
-   "check": "",
-   "original": "BLUE CLOUD SOFTECH: CO. PARTNERS WITH QUANTUM AI GLOBAL TO LAUNCH 5,000 SQ FT QUANTUM TECHNOLOGY LABORATORY IN AMARAVATI",
-   "latency": 63.4,
-   "lane": "fast"
   }
  ]
 }
