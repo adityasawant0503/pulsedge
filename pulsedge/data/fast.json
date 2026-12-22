@@ -1,7 +1,46 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-22T17:43:10+05:30",
+ "updated": "2026-12-22T17:55:16+05:30",
  "items": [
+  {
+   "id": "9435dae61de950d3",
+   "time": "2026-12-22T17:54:17+05:30",
+   "headline": "MARUTI SUZUKI INDIA: CO ESTIMATES FY27 PRODUCTION LOSS OF UP TO 35,000 UNITS FOLLOWING FIRE AT SUPPLIER'S PREMISES",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/12079",
+   "section": "news",
+   "call": "sell",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "MARUTI",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Automobile"
+   ],
+   "impact": 70,
+   "confidence": 85,
+   "category": "Supply Chain",
+   "action": "Watch for volume recovery once the supplier restores operations.",
+   "reason": [
+    "Production loss of up to 35,000 units can temporarily impact sales volume.",
+    "Supplier disruptions directly affect manufacturing timelines."
+   ],
+   "risks": [
+    "Delay in restoring supplier operations could increase the production loss.",
+    "Inability to meet festive or peak demand."
+   ],
+   "plain": "A major carmaker expects to produce fewer vehicles due to a fire at a key parts supplier.",
+   "why": "Fewer cars available for sale can hurt the company's revenue and profits for that period.",
+   "check": "Read updates on how quickly the supplier is able to restart manufacturing.",
+   "original": "MARUTI SUZUKI INDIA: CO ESTIMATES FY27 PRODUCTION LOSS OF UP TO 35,000 UNITS FOLLOWING FIRE AT SUPPLIER'S PREMISES",
+   "latency": 59.7,
+   "lane": "fast",
+   "checked": "confirmed by a second AI check"
+  },
   {
    "id": "2399573bc394be96",
    "time": "2026-12-22T17:32:20+05:30",
@@ -2475,47 +2514,6 @@
    "original": "Talbros Automotive Components Limited has informed the Exchange regarding Outcome of Board Meeting held on December 22, 2026. |SUBJECT: Outcome of Board Meeting",
    "latency": 1436.8,
    "lane": "fast"
-  },
-  {
-   "id": "5cf2db62aa92f8cd",
-   "time": "2026-12-22T13:37:51+05:30",
-   "headline": "INDIA FIN MIN SAYS INFOSYS, NHAI AMONG TOP COS INVOLVED IN TAX IRREGULARITIES",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/12051",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "INFY",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "INDIA FIN MIN SAYS INFOSYS, NHAI AMONG TOP COS INVOLVED IN TAX IRREGULARITIES",
-   "latency": 29.9,
-   "lane": "fast",
-   "quotes": {
-    "INFY": {
-     "px": 1107.1,
-     "prev": 1115.0,
-     "move": -0.71,
-     "at": "2026-12-22T13:38:20+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
