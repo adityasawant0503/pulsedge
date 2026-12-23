@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-23T12:20:51+05:30",
+ "updated": "2026-12-23T12:21:24+05:30",
  "items": [
+  {
+   "id": "a77c93dbd9c1ad2d",
+   "time": "2026-12-23T12:20:05+05:30",
+   "headline": "EV stock JBM Auto share price rockets 19% following Delhi govt's 6,130 electric bus expansion sparks buying frenzy",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/ev-stock-jbm-auto-share-price-rockets-19-following-delhi-govts-6-130-electric-bus-expansion-sparks-buying-frenzy-11798007925646.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "JBMA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "JBM Auto shares rose as much as 19% after Delhi announced plans to add more than 6,130 electric buses over two years. The company has a 10,000-bus order book and annual production capacity of 20,000 buses, though execution will determine how much it benefits.",
+   "latency": 79.1,
+   "lane": "fast",
+   "quotes": {
+    "JBMA": {
+     "px": 480.5,
+     "prev": 410.4,
+     "move": 17.08,
+     "at": "2026-12-23T12:21:24+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "d2a2cb1c09fac0d9",
    "time": "2026-12-23T12:16:29+05:30",
@@ -2446,33 +2487,6 @@
    "why": "Routine update of fund values with no new fundamental triggers.",
    "check": "",
    "original": "LIC Mutual Fund Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of LIC Mutual Fund - LIC MF EXCHANGE TRADED FUND - SENSEX as on December 22, 2026 is Rs. 937.3618. |SUBJECT: Declaration of NAV",
-   "latency": 112.8,
-   "lane": "fast"
-  },
-  {
-   "id": "114b671d8be04c4d",
-   "time": "2026-12-23T10:47:00+05:30",
-   "headline": "LIC MF - LIC MF EXCHANGE TRADED FUND - NIFTY 50",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "NAV Update",
-   "action": "",
-   "reason": [
-    "Routine NAV disclosure for a Nifty 50 ETF."
-   ],
-   "risks": [],
-   "plain": "The mutual fund released the daily net asset value for its Nifty 50 exchange-traded fund.",
-   "why": "Standard regulatory update that offers no new insights for stock traders.",
-   "check": "",
-   "original": "LIC Mutual Fund Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of LIC MF - LIC MF EXCHANGE TRADED FUND - NIFTY 50 as on December 22, 2026 is Rs. 286.1935. |SUBJECT: Declaration of NAV",
    "latency": 112.8,
    "lane": "fast"
   }
