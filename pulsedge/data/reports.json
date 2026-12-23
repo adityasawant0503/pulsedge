@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-23T08:15+05:30",
+ "updated": "2026-12-23T08:30+05:30",
  "nifty50": {
   "updated": "2026-12-21",
   "symbols": [
@@ -755,6 +755,22 @@
    "updated": "2026-12-22T19:20+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "IOC": {
+   "summary": "Indian Oil Corporation is holding a board meeting today to announce its 2026 dividend. The company also plans to acquire VLCCs and VLGCS to strengthen shipping after the Hormuz crisis.",
+   "why": "The dividend decision directly affects shareholder returns, while the tanker acquisition could impact operating costs and shipping control.",
+   "upside": "If the dividend exceeds expectations or the tanker acquisition reduces transport costs, shareholders could benefit.",
+   "downside": "If the dividend matches expectations or the tanker acquisition faces delays or cost overruns, shareholders may see limited benefit.",
+   "watch": [
+    "Dividend announcement amount and record date",
+    "Progress on VLCC/VLGC acquisition and cost",
+    "Sector index movement"
+   ],
+   "about": "Indian Oil Corporation is a major oil and gas company in India.",
+   "basis": "e45abbb3ceaa",
+   "items": 2,
+   "updated": "2026-12-23T08:30+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "CUB": {
    "summary": "City Union Bank has disclosed a new agreement and its shares have bounced back after a sharp fall triggered by new RBI rules on gold loans. The bank’s stock is reacting while the broader financial sector has been under pressure.",
    "why": "The agreement could reshape the bank’s earnings outlook, and the RBI’s gold‑loan guidelines may affect loan growth and profitability for shareholders.",
@@ -867,19 +883,19 @@
    "model": "openai/gpt-oss-20b"
   },
   "BSE": {
-   "summary": "BSE shares are part of the Nifty 50 and are affected by overall market moves. Recent headlines focus on market holidays and a sharp drop in the market.",
-   "why": "As a Nifty 50 company, BSE’s performance reflects broader market sentiment, which can influence its share price.",
+   "summary": "BSE Ltd. is a major Indian company in the Financial Services sector and part of the Nifty 50 index. Recent PulsEdge alerts mention ETFs that include BSE and upcoming market holidays that could affect trading activity.",
+   "why": "Shareholders may see price moves linked to broader market events such as ETF flows or trading closures.",
    "upside": "",
    "downside": "",
    "watch": [
-    "Upcoming trading holidays in 2027 that could affect trading volume",
-    "Market downturns that have caused the Sensex to drop 1100 points",
-    "Sector index Financials fell 0.7% in the last session and 2.1% over five sessions"
+    "Upcoming BSE and NSE trading holidays in 2027",
+    "Aditya Birla Sun Life BSE Top 10 Banks ETF and BSE Total Market ETF references",
+    "General market downturns affecting the Nifty 50 and Financials sector"
    ],
-   "about": "BSE Ltd. operates in the financial services sector.",
-   "basis": "d257a1380b18",
-   "items": 9,
-   "updated": "2026-12-22T22:42+05:30",
+   "about": "BSE Ltd. is a financial services company listed on the NSE.",
+   "basis": "f93b442b2062",
+   "items": 10,
+   "updated": "2026-12-23T08:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "RVNL": {
@@ -1057,22 +1073,6 @@
    "updated": "2026-12-22T18:31+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "IOC": {
-   "summary": "Indian Oil Corporation is planning to buy large oil tankers to improve its shipping capabilities following the Hormuz crisis. Meanwhile, its wider sector index saw a decline over the last few sessions.",
-   "why": "This move to strengthen shipping control directly impacts how the company transports its energy supplies and manages related costs. Investors need to watch how these major asset purchases unfold.",
-   "upside": "If the purchase lowers transport costs, shareholders could benefit.",
-   "downside": "The investment carries execution and price-risk uncertainties, including potential delays or cost overruns.",
-   "watch": [
-    "Updates on the vessel procurement plans",
-    "Changes in transport costs",
-    "Movement in the Oil and Gas sector index"
-   ],
-   "about": "Indian Oil Corporation Ltd. operates in the oil, gas, and consumable fuels sector and is part of India's Nifty 500 index.",
-   "basis": "9eef29b3011b",
-   "items": 1,
-   "updated": "2026-12-22T15:32+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "HDFCBANK": {
    "summary": "HDFC Bank is preparing to release its Q3 earnings on January 16. The Financials sector index has slipped 0.7% in the last session and 2.1% over the past five sessions.",
    "why": "The upcoming earnings report could influence the bank’s performance outlook and affect shareholder sentiment.",
@@ -1088,22 +1088,6 @@
    "items": 1,
    "updated": "2026-12-22T22:42+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "POONAWALLA": {
-   "summary": "Poonawalla Fincorp announced a plan to raise capital by issuing new securities. The board approved an issue worth up to ₹1,500 crore through a private placement.",
-   "why": "Issuing new shares increases the total number of shares available, which can reduce the value of each existing share. This is known as dilution.",
-   "upside": "The company may use the raised money for profitable projects that help it grow.",
-   "downside": "The new shares could dilute existing owners' stakes and put pressure on the share price.",
-   "watch": [
-    "How much of the ₹1,500 crore limit the company actually raises",
-    "What the company says it will spend the money on",
-    "How the share price reacts to the announcement"
-   ],
-   "about": "Poonawalla Fincorp is a company in the Financial Services sector.",
-   "basis": "dbfc1c1985cf",
-   "items": 4,
-   "updated": "2026-12-21T17:30+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "M&M": {
    "summary": "Mahindra & Mahindra Ltd. (M&M) announced a new acquisition and a key appointment in its finance arm, while a brokerage highlighted it as a top pick for 2027.",
@@ -1343,6 +1327,22 @@
    "items": 2,
    "updated": "2026-12-21T18:32+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "POONAWALLA": {
+   "summary": "Poonawalla Fincorp Ltd. announced a new issuance of secured NCDs worth up to ₹1,500 crore via private placement, with a base issue of ₹500 crore and a ₹1,000 crore greenshoe option. The company has informed the Exchange about this capital raising.",
+   "why": "The capital raise could dilute existing shareholders and may put downward pressure on the share price.",
+   "upside": "",
+   "downside": "If the raise is large, the share price may fall due to dilution.",
+   "watch": [
+    "Size of the issue and the greenshoe option",
+    "Immediate share price reaction to the announcement",
+    "Sector index trend in financials"
+   ],
+   "about": "Poonawalla Fincorp Ltd. operates in the financial services sector.",
+   "basis": "d4ccd1c4aefa",
+   "items": 2,
+   "updated": "2026-12-23T08:30+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "ZEEL": {
    "summary": "Zee Entertainment completed the cancellation of shares it had previously bought back, reducing the total share count. The media sector index has been falling, which could affect the impact of this action.",
