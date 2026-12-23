@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-24T01:00+05:30",
+ "updated": "2026-12-24T01:13+05:30",
  "nifty50": {
   "updated": "2026-12-21",
   "symbols": [
@@ -137,22 +137,6 @@
    "updated": "2026-12-23T08:15+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "MARUTI": {
-   "summary": "Maruti Suzuki flagged a fire at a key parts supplier that could cut production by up to 35,000 units, causing a dip in its shares and a disruption of normal operations.",
-   "why": "Lower production can reduce revenue and profit for the current fiscal year.",
-   "upside": "If the supplier restores operations quickly, the production shortfall may be limited.",
-   "downside": "Extended disruption could delay vehicle deliveries and cut earnings.",
-   "watch": [
-    "Supplier fire recovery timeline",
-    "Actual FY27 production figures",
-    "Vehicle delivery delays and sales impact"
-   ],
-   "about": "Maruti Suzuki India Ltd. manufactures and sells passenger cars in India.",
-   "basis": "9d5a3acd162e",
-   "items": 4,
-   "updated": "2026-12-24T01:00+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
   "AIIL": {
    "summary": "Authum Investment & Infrastructure Ltd. received an administrative warning letter from SEBI on December 23, 2026. This warning was issued for a violation under Regulation 9(1) of the SEBI PIT Regulations 2015.",
    "why": "This matters to shareholders because regulatory warnings can signal possible penalties or the suspension of activities, which might hurt the company's stock value.",
@@ -199,6 +183,22 @@
    "items": 6,
    "updated": "2026-12-23T19:32+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "MARUTI": {
+   "summary": "Maruti Suzuki reported a disruption in its operations after a fire at a supplier's factory. This incident may reduce car production by 35,000 units.",
+   "why": "If the company cannot make cars, it sells fewer vehicles, which can lower its profits for a while.",
+   "upside": "",
+   "downside": "Production losses could last longer if the supplier takes time to recover, delaying vehicle deliveries.",
+   "watch": [
+    "Updates on the supplier's factory recovery",
+    "Official statements on the duration of the production halt",
+    "Impact on vehicle delivery schedules"
+   ],
+   "about": "Maruti Suzuki is an automobile company that manufactures cars.",
+   "basis": "fde1c7c67c85",
+   "items": 3,
+   "updated": "2026-12-24T01:13+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "THERMAX": {
    "summary": "Thermax Ltd. announced an acquisition agreement to expand its business.",
@@ -505,19 +505,19 @@
    "model": "gemini-flash-lite-latest"
   },
   "OIL": {
-   "summary": "Oil India Ltd. reported a board meeting outcome and a change in its directors and key personnel. The broader oil sector saw modest gains, while global oil transport issues and US drilling activity were highlighted.",
-   "why": "These developments can affect the company’s strategy and investor sentiment, influencing its share performance.",
-   "upside": "Higher oil prices from transport disruptions could boost Oil India’s revenues.",
-   "downside": "Regulatory actions in the sector and geopolitical tensions could weigh on the stock.",
+   "summary": "Oil India Ltd. is seeing mixed signals as global crude prices fell sharply, while its sector index rose modestly. The company also disclosed board meeting outcomes, director changes and a regulatory action.",
+   "why": "These events can influence the company’s earnings and how investors feel about the stock.",
+   "upside": "If crude prices recover or the board announces new growth projects, the share could benefit.",
+   "downside": "Lower crude prices and regulatory scrutiny could weigh on earnings.",
    "watch": [
-    "Details of the board meeting decisions",
-    "Changes in directors or key management personnel",
-    "Oil price trends from Iraq tanker attacks and US rig count changes"
+    "global oil price movements",
+    "any further regulatory actions",
+    "details from the recent board meeting"
    ],
-   "about": "Oil India Ltd. explores, produces and markets crude oil and natural gas in India.",
-   "basis": "9297ecc456a4",
-   "items": 17,
-   "updated": "2026-12-24T01:00+05:30",
+   "about": "Oil India Ltd. explores and produces oil and gas in India.",
+   "basis": "6dcf76e99f43",
+   "items": 18,
+   "updated": "2026-12-24T01:13+05:30",
    "model": "openai/gpt-oss-120b"
   },
   "COFORGE": {
@@ -1458,20 +1458,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "BLS": {
-   "summary": "BLS International Services Limited has informed the stock exchange about a plan to raise up to ₹975 crore. Its board approved this fundraise along with a warrant subscription by the promoter.",
-   "why": "Large capital raising events matter to shareholders because they can change the value of existing shares and impact future company growth.",
-   "upside": "Raising these funds could help finance future growth for the company.",
-   "downside": "The capital raising may dilute existing shareholders.",
+   "summary": "BLS International Services announced on Dec 23 that it will issue new securities, a move that often influences share prices.",
+   "why": "Shareholders should watch because issuing securities can change the number of shares they own and affect the company’s capital structure.",
+   "upside": "If the proceeds are used for growth projects, the company could expand its business.",
+   "downside": "The new issue could dilute existing shareholders' ownership.",
    "watch": [
-    "Updates on the fundraise of up to ₹975 crore",
-    "Details on the promoter warrant subscription",
-    "Further announcements from the NSE"
+    "Details of the securities being issued",
+    "Purpose of the raised capital",
+    "Share price reaction after the announcement"
    ],
-   "about": "BLS International Services Ltd. is a listed company in the consumer services sector and part of the Nifty 500 index.",
-   "basis": "577c16d5daa4",
-   "items": 3,
-   "updated": "2026-12-23T19:32+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "",
+   "basis": "4a13f11b9c3d",
+   "items": 2,
+   "updated": "2026-12-24T01:13+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "JSL": {
    "summary": "Jindal Stainless Ltd. informed the stock exchange about a press release stating that its Hisar unit achieved a Platinum+ Zero Waste to Landfill certification for the second consecutive year. Meanwhile, the broader metals sector index saw declines of 0.3% in the last session and 1.9% over five sessions.",
