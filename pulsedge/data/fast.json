@@ -1,7 +1,43 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-23T18:54:56+05:30",
+ "updated": "2026-12-23T18:55:25+05:30",
  "items": [
+  {
+   "id": "f8f395ddcbb7719c",
+   "time": "2026-12-23T18:54:10+05:30",
+   "headline": "Union Bank of India",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_2025_WebXMLFile_20261223_185409540.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BANKINDIA",
+     "direction": "up"
+    },
+    {
+     "symbol": "UNIONBANK",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Union Bank of India has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+   "latency": 75.8,
+   "lane": "fast"
+  },
   {
    "id": "746667bd26ec4825",
    "time": "2026-12-23T18:51:03+05:30",
@@ -2294,33 +2330,6 @@
    "check": "Look at the size of the investment compared to the company's overall cash reserves.",
    "original": "Eicher Motors Limited has informed the Exchange about Eicher Motors expands Electric-Mobility presence with Investment in Wickedride Adventure Services Private Limited |SUBJECT: General Updates",
    "latency": 80.1,
-   "lane": "fast"
-  },
-  {
-   "id": "d392be459c598f0d",
-   "time": "2026-12-23T17:41:09+05:30",
-   "headline": "IBL Finance Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_22371_WebXMLFile_20261223_174109104.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 10,
-   "confidence": 90,
-   "category": "Corporate Action",
-   "action": "",
-   "reason": [
-    "Routine board meeting intimation for fundraising."
-   ],
-   "risks": [],
-   "plain": "A company announced an upcoming board meeting to discuss raising funds.",
-   "why": "This is a routine administrative notice; no decisions or details have been finalized yet.",
-   "check": "",
-   "original": "IBL Finance Limited has informed the Exchange about Board Meeting to be held on 29-Dec-2026 to consider and approve Fund raising/Other business. |SUBJECT: Board Meeting Intimation",
-   "latency": 87.1,
    "lane": "fast"
   }
  ]
