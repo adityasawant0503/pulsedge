@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-23T12:05:55+05:30",
+ "updated": "2026-12-23T12:06:21+05:30",
  "items": [
   {
    "id": "b5046a3f3c540dcf",
@@ -150,6 +150,36 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "8a5b1e725f547a25",
+   "time": "2026-12-23T12:00:00+05:30",
+   "headline": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 23, 2026",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64244",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 10,
+   "confidence": 90,
+   "category": "Monetary Policy",
+   "action": "",
+   "reason": [
+    "Routine liquidity management operation by the RBI.",
+    "Low bid participation indicates adequate banking system liquidity."
+   ],
+   "risks": [],
+   "plain": "The Reserve Bank of India conducted a routine daily auction to manage money supply in the banking system.",
+   "why": "This is a regular central bank operation that does not directly impact the fundamental value of individual company shares.",
+   "check": "",
+   "original": "Tenor 1-day Notified Amount (in ₹ crore) 50,000 Total amount of bids received (in ₹ crore) 14,615 Amount allotted (in ₹ crore) 14,615 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.01 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad Deputy General Manager (Communic",
+   "latency": 381.7,
+   "lane": "fast"
   },
   {
    "id": "78353ef800202a15",
@@ -2460,33 +2490,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "637095c573f6a4b8",
-   "time": "2026-12-23T10:40:17+05:30",
-   "headline": "Z-Tech (India) Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/ZTECH_23122026103426_Trading_Window_Closure.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Z-Tech (India) Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 31.4,
-   "lane": "fast"
   }
  ]
 }
