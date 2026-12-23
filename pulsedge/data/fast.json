@@ -1,7 +1,55 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-23T13:23:13+05:30",
+ "updated": "2026-12-23T13:23:37+05:30",
  "items": [
+  {
+   "id": "d8df8b1e86d84f43",
+   "time": "2026-12-23T13:22:45+05:30",
+   "headline": "India gold price December 23: MCX gold rate in ₹1.23 lakh to ₹1.27 lakh range; should you buy as rupee tumbles?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/commodities/india-gold-price-december-23-mcx-gold-rate-in-rs-1-23-lakh-to-rs-1-27-lakh-range-should-you-buy-as-rupee-tumbles-11798008143351.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "MCX",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Commodities",
+    "Exchanges"
+   ],
+   "impact": 50,
+   "confidence": 70,
+   "category": "Market Update",
+   "action": "Watch for sustained trading volumes on the exchange platform.",
+   "reason": [
+    "Gold trading higher on MCX increases retail participation and transaction volumes.",
+    "A weakening rupee supports domestic gold price strength."
+   ],
+   "risks": [
+    "Global gold price volatility could reverse gains quickly.",
+    "Regulatory margin changes might impact trading volume."
+   ],
+   "plain": "Gold prices on the domestic commodity exchange opened higher as the Indian rupee weakened against the US dollar.",
+   "why": "Higher gold trading activity can boost transaction volumes and revenue for the exchange operator.",
+   "check": "See if daily trading turnover on the commodity exchange remains elevated throughout the session.",
+   "original": "India gold price December 23: The MCX gold rate today opened with an upside gap at ₹1,24,356 per 10 gm, despite a strong US dollar and elevated US bond yields",
+   "latency": 52.7,
+   "lane": "fast",
+   "quotes": {
+    "MCX": {
+     "px": 4001.7,
+     "prev": 4000.0,
+     "move": 0.04,
+     "at": "2026-12-23T13:23:37+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "6b90108532a53810",
    "time": "2026-12-23T13:21:42+05:30",
@@ -2329,33 +2377,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "41461ec8aa891ca7",
-   "time": "2026-12-23T12:21:11+05:30",
-   "headline": "Master Capital Services Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/content/debt/WDM/MCSLDEBT_23122026122043_CLOSURE_OF_TRADING_WINDOW.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Trading Window |SUBJECT: Trading Window",
-   "latency": 129.3,
-   "lane": "fast"
   }
  ]
 }
