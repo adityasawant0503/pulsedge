@@ -1,7 +1,61 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-23T11:48:48+05:30",
+ "updated": "2026-12-23T11:49:20+05:30",
  "items": [
+  {
+   "id": "6764eb3558cd512f",
+   "time": "2026-12-23T11:48:57+05:30",
+   "headline": "Tilaknagar Industries Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/NOTICE_OF_SHAREHOLDERS_MEETINGS_3349_WebXMLFile_20261223_114856171.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "TILAKNAGAR INDUSTRIES LIMITED has informed the Exchange about Notice of Shareholders Meeting for Postal Ballot |SUBJECT: Notice Of Shareholders Meetings-XBRL",
+   "latency": 23.5,
+   "lane": "fast"
+  },
+  {
+   "id": "ec2bf52c561a0c9c",
+   "time": "2026-12-23T11:48:30+05:30",
+   "headline": "Kalpataru Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/ravi_sah_23122026114810_Reg_30_Disclosure_Order_Ananta_Landmarks.zip",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Kalpataru Limited has informed the Exchange about receipt of Order from GST Department by the wholly owned subsidiary Ananta Landmarks Private Limited |SUBJECT: Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+   "latency": 50.5,
+   "lane": "fast"
+  },
   {
    "id": "7ce3ac1c33350dd2",
    "time": "2026-12-23T11:47:58+05:30",
@@ -2484,84 +2538,6 @@
    "check": "",
    "original": "Bcl Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 56.6,
-   "lane": "fast"
-  },
-  {
-   "id": "1b9c7b4674aa6d31",
-   "time": "2026-12-23T10:20:58+05:30",
-   "headline": "LTM LTD: LAUNCHES BLUEVERSE ™ QUANTUMASSURE ™ TO ADDRESS CRYPTOGRAPHIC RISK IN THE AI AND QUANTUM ERA; OFFERING PROVIDES IMMEDIATE PROTECTION FOR HIGH-RISK DATA IN TRANSIT; AIMS FOR PHASED MIGRATION TO POST-QUANTUM STAND",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/12120",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "LTM",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "IT",
-    "Technology"
-   ],
-   "impact": 50,
-   "confidence": 60,
-   "category": "Product Launch",
-   "action": "Watch for client adoption announcements and revenue impact in upcoming quarters.",
-   "reason": [
-    "Launched a new cybersecurity solution targeting quantum and AI risks.",
-    "Aims to secure high-risk data in transit with phased post-quantum migration."
-   ],
-   "risks": [
-    "Adoption rates for new quantum security solutions can be slow.",
-    "Execution risk in phased migrations."
-   ],
-   "plain": "The company launched a new cybersecurity product to protect data against future quantum computer threats.",
-   "why": "It shows the company is innovating in advanced technology fields, which could attract new enterprise clients over time.",
-   "check": "Look for updates on enterprise adoption and client wins for this new product.",
-   "original": "LTM LTD: LAUNCHES BLUEVERSE ™ QUANTUMASSURE ™ TO ADDRESS CRYPTOGRAPHIC RISK IN THE AI AND QUANTUM ERA; OFFERING PROVIDES IMMEDIATE PROTECTION FOR HIGH-RISK DATA IN TRANSIT; AIMS FOR PHASED MIGRATION TO POST-QUANTUM STAND",
-   "latency": 54.8,
-   "lane": "fast",
-   "quotes": {
-    "LTM": {
-     "px": 4159.0,
-     "prev": 4193.1,
-     "move": -0.81,
-     "at": "2026-12-23T10:21:52+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "e423d96b76492990",
-   "time": "2026-12-23T10:20:00+05:30",
-   "headline": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 23, 2026",
-   "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64241",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Banking"
-   ],
-   "impact": 10,
-   "confidence": 90,
-   "category": "Central Bank",
-   "action": "",
-   "reason": [
-    "Routine central bank liquidity operation.",
-    "No specific stock impact."
-   ],
-   "risks": [],
-   "plain": "The central bank published the outcome of its regular two-week cash management auction.",
-   "why": "This is routine banking system data that does not change the value of individual company shares.",
-   "check": "",
-   "original": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 23, 2026",
-   "latency": 379.0,
    "lane": "fast"
   }
  ]
