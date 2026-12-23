@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-23T19:11:26+05:30",
+ "updated": "2026-12-23T19:11:54+05:30",
  "items": [
   {
    "id": "800644e5510ec8d2",
@@ -86,6 +86,38 @@
    "check": "",
    "original": "Blue Water Logistics Limited has informed the Exchange about Credit Rating |SUBJECT: Credit Rating",
    "latency": 54.7,
+   "lane": "fast"
+  },
+  {
+   "id": "c6fa95e4f299b4ee",
+   "time": "2026-12-23T19:07:35+05:30",
+   "headline": "Fed's preferred inflation gauge was 3.8% in November, higher than expected, adding to pressure on Fed",
+   "source": "CNBC Economy",
+   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Banks",
+    "IT",
+    "Realty"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: US rates",
+   "action": "Check how these sectors open",
+   "reason": [
+    "US rates news usually moves Indian Banks, IT, Realty",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about US rates abroad often moves Indian Banks, IT, Realty shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+   "latency": 259.2,
    "lane": "fast"
   },
   {
@@ -2292,33 +2324,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "EICHER MOTORS: CO TO INVEST UP TO ₹43 CRORE IN BOUNCE OPERATOR WICKEDRIDE FOR UP TO 4.8% STAKE, EXPANDING ELECTRIC TWO-WHEELER MOBILITY PRESENCE",
    "latency": 57.5,
-   "lane": "fast"
-  },
-  {
-   "id": "4507998c195970ad",
-   "time": "2026-12-23T17:52:06+05:30",
-   "headline": "Zenith Exports Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/ZENITHEXPO_23122026175141_intimationpdf.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Zenith Exports Limited has informed the Exchange regarding 'Sub: - Intimation - Report under Regulation 10(7) of SEBI (Substantial Acquisition ofShares and Takeovers) Regulations, 2011 ( SEBI SAST Regulations ) - Acquisition ofequity shares pursuant to inter-se Promoter Transfer Pursuant to relevant",
-   "latency": 55.2,
    "lane": "fast"
   }
  ]
