@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-23T15:47+05:30",
+ "updated": "2026-12-23T16:01+05:30",
  "nifty50": {
   "updated": "2026-12-21",
   "symbols": [
@@ -233,22 +233,6 @@
    "updated": "2026-12-22T20:01+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "IIFL": {
-   "summary": "IIFL Finance recently clarified that reports of a massive tax penalty against it are completely false. Meanwhile, its shares bounced back after a dip following the Finance Minister's comments on gold auctions. The broader financial sector has seen slight declines over the past few sessions.",
-   "why": "This matters because sudden tax rumors and policy comments can cause sharp swings in the company's stock value and market sentiment.",
-   "upside": "Clearing up the false tax penalty removes a major fear that was weighing on the company.",
-   "downside": "Volatility can persist after regulatory comments and stock downgrades.",
-   "watch": [
-    "Further updates on tax or regulatory matters",
-    "Movements in gold loan company shares",
-    "Overall trends in the financial sector"
-   ],
-   "about": "IIFL Finance Ltd. is a financial services company operating in India.",
-   "basis": "14a3c4470f5e",
-   "items": 4,
-   "updated": "2026-12-23T14:34+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "SYRMA": {
    "summary": "PulsEdge flagged several large share trades for Syrma SGS Technology on December 22, 2026. SBI Mutual Fund bought shares worth ₹711 crore, while four other investors sold shares worth a combined ₹610 crore.",
    "why": "These moves show that large investors are actively reshuffling their positions in the company. While one side is adding to its stake, the other side is reducing theirs, which can create short-term uncertainty for existing shareholders.",
@@ -438,6 +422,22 @@
    "items": 4,
    "updated": "2026-12-23T14:34+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "IIFL": {
+   "summary": "IIFL Finance shares recently recovered after a dip caused by comments on gold auctions. The company also clarified that a reported large tax penalty against it is false.",
+   "why": "This matters because the false penalty news created unnecessary fear, while the recovery shows how quickly sentiment can change based on official updates.",
+   "upside": "The stock may continue to stabilize as investors adjust to the fact that no tax penalty exists.",
+   "downside": "Volatility could persist due to ongoing regulatory scrutiny and recent downgrades.",
+   "watch": [
+    "Future comments from government officials on lending policies",
+    "Any further regulatory actions or inquiries",
+    "How quickly the stock price recovers from recent dips"
+   ],
+   "about": "IIFL Finance is a financial services company listed in India's Nifty 500 index.",
+   "basis": "5d27dfb5b021",
+   "items": 3,
+   "updated": "2026-12-23T16:01+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "IDEA": {
    "summary": "PulsEdge flagged that Vodafone Idea has been down for the fourth month and recently raised its unlimited 5G entry cost from ₹299 to ₹349.",
@@ -738,36 +738,20 @@
    "updated": "2026-12-22T12:00+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "OBEROIRLTY": {
-   "summary": "Oberoi Realty Ltd. announced it will acquire another business or property. The deal could help the company grow, but the price paid matters. The company’s sector index has slipped 0.5% in the last session and 3.1% over five sessions.",
-   "why": "Shareholders should note that the acquisition could influence the company’s future growth and earnings, but the outcome depends on the purchase price and integration success.",
-   "upside": "If the acquisition is priced well and integrated smoothly, it could boost the company’s growth prospects.",
-   "downside": "Integration challenges could pose risks to the expected benefits of the acquisition.",
-   "watch": [
-    "Details of the acquisition price and terms",
-    "How the company plans to integrate the new assets",
-    "Sector index performance and its impact on the company"
-   ],
-   "about": "Oberoi Realty Ltd. is a real estate company listed on the National Stock Exchange of India.",
-   "basis": "73ef34a7c002",
-   "items": 1,
-   "updated": "2026-12-23T13:00+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "OIL": {
-   "summary": "Oil India Ltd. (OIL) announced the outcome of its board meeting held on 23 December 2026. The company is listed in the Nifty 500 and its sector index showed no change in the last session but a 1.1% decline over five sessions.",
-   "why": "Board decisions can influence the company’s strategy, operations and future performance, which matters to shareholders.",
+   "summary": "Oil India Ltd. (OIL) announced the outcome of its board meeting held on 23 December 2026. The announcement was flagged by PulsEdge as it could involve strategic or routine decisions that affect the company’s operations. Global oil prices fell after a political statement, which may influence the company’s cost environment.",
+   "why": "The board meeting outcome could signal changes in strategy or operations that impact the company’s performance, which matters to shareholders who want to understand potential shifts in the business.",
    "upside": "",
    "downside": "",
    "watch": [
     "Details of the board meeting outcome",
-    "Sector index trend over the past five sessions",
-    "Any subsequent announcements from OIL"
+    "Movement of global oil prices",
+    "Performance of the Oil & Gas sector index"
    ],
-   "about": "Oil India Ltd. is an Indian oil company listed on the NSE.",
-   "basis": "acc18c454663",
-   "items": 16,
-   "updated": "2026-12-23T15:16+05:30",
+   "about": "",
+   "basis": "2a2eda10fb4d",
+   "items": 15,
+   "updated": "2026-12-23T16:01+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "TATAELXSI": {
@@ -1296,6 +1280,22 @@
    "updated": "2026-12-23T15:01+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "M&M": {
+   "summary": "Mahindra & Mahindra’s financial services arm announced a fresh NCD issuance of up to ₹700 cr, with a base issue of ₹250 cr and a green‑shoe option of ₹450 cr at an 8.80% coupon. The company also disclosed plans to acquire another business, though details are pending. A brokerage firm listed M&M among its top picks for 2027, drawing additional attention.",
+   "why": "The capital raise could affect the company’s financial structure and lending capacity, while the acquisition may influence future profitability and margins.",
+   "upside": "If the acquisition adds value or the NCD terms are favorable, it could support growth and strengthen the balance sheet.",
+   "downside": "Equity dilution from the NCD issuance, interest‑rate risk, and a high acquisition cost could pressure margins and shareholder value.",
+   "watch": [
+    "Details of the acquisition (price, target, synergies)",
+    "Final terms of the NCD issuance (coupon, maturity, green‑shoe exercise)",
+    "Market reaction to broker picks and analyst coverage"
+   ],
+   "about": "Mahindra & Mahindra Ltd. is a major player in India’s automobile and auto components sector.",
+   "basis": "31136cf4e52d",
+   "items": 6,
+   "updated": "2026-12-23T16:01+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "CANFINHOME": {
    "summary": "Can Fin Homes has declared a second interim dividend of Rs 8.50 per equity share for its shareholders. The company also announced a record date to determine who is eligible for this payout. Meanwhile, the broader financial sector index has seen declines over the past few sessions.",
    "why": "Dividends give shareholders a direct cash payout, which can signal that the company is confident in its earnings. However, the wider sector is experiencing downward movement.",
@@ -1310,6 +1310,22 @@
    "basis": "0d74d50b33e3",
    "items": 4,
    "updated": "2026-12-23T09:00+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "M&MFIN": {
+   "summary": "Mahindra & Mahindra Financial Services has announced plans to raise funds by issuing securities and non-convertible debentures. These moves come as the wider financial sector index saw declines over the past session and five-day period.",
+   "why": "Raising funds impacts the company's financial structure, borrowing costs, and future lending capacity. This is important for shareholders to monitor as the firm manages its capital.",
+   "upside": "Fundraising could support the company's lending activities and business operations.",
+   "downside": "Interest rate fluctuations could raise borrowing costs, and certain instruments might lead to equity dilution.",
+   "watch": [
+    "Details on the securities and debentures issuance",
+    "Changes in borrowing costs and interest rates",
+    "Overall movement of the financial sector index"
+   ],
+   "about": "Mahindra & Mahindra Financial Services Ltd. is a financial services firm included in the Nifty 500 index.",
+   "basis": "0b49381101b8",
+   "items": 3,
+   "updated": "2026-12-23T16:01+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "JIOFIN": {
@@ -1375,22 +1391,6 @@
    "updated": "2026-12-23T10:15+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "M&M": {
-   "summary": "Mahindra & Mahindra has announced an upcoming acquisition, though full details are not yet clear. Meanwhile, the broader auto sector has seen its index decline over the past few sessions.",
-   "why": "Acquisitions can impact shareholder value depending on the cost and how well the new business fits. Also, broader sector drops can influence market sentiment.",
-   "upside": "A brokerage has listed the company as a top pick for 2027, which may attract short-term buyer attention.",
-   "downside": "High acquisition costs could pressure profit margins.",
-   "watch": [
-    "Further details regarding the company acquisition",
-    "Changes in the auto sector index",
-    "Company profit margins"
-   ],
-   "about": "Mahindra & Mahindra Ltd. is an automotive and auto components company that is part of India's Nifty 50 index.",
-   "basis": "10b11161709d",
-   "items": 2,
-   "updated": "2026-12-23T15:16+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "ADANIPOWER": {
    "summary": "Adani Power Limited recently confirmed a new service order from ION Exchange. Meanwhile, the wider energy sector saw a small dip over the past few sessions.",
    "why": "Service orders show that the company is actively operating and buying necessary business services. However, order sizes can sometimes be small compared to total revenue.",
@@ -1455,22 +1455,6 @@
    "updated": "2026-12-23T01:33+05:30",
    "model": "openai/gpt-oss-120b"
   },
-  "INTELLECT": {
-   "summary": "Intellect Design Arena's software product was recently recognized as a strong performer in a digital wealth management report. This recognition highlights the company's product strength in a specific market area.",
-   "why": "Industry recognition helps build trust with potential clients and supports long-term software sales, which matters for the company's growth.",
-   "upside": "Positive analyst recognition could help the company attract new clients and support future business growth.",
-   "downside": "Such recognition does not guarantee immediate revenue growth for the company.",
-   "watch": [
-    "Future software sales announcements",
-    "Updates on client adoption",
-    "Sector index performance"
-   ],
-   "about": "Intellect Design Arena Ltd. is an information technology company that provides software products for the financial sector.",
-   "basis": "08df7a933f93",
-   "items": 2,
-   "updated": "2026-12-22T12:00+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "PVRINOX": {
    "summary": "PVR INOX is expanding its footprint with two new cinemas in Kerala and a five‑screen cinema in Gurugram, while also raising capital through a share issuance. These moves could boost future earnings but also add costs and dilute existing shareholders.",
    "why": "Shareholders should note that new theaters may increase revenue, but the share issuance could reduce their ownership stake.",
@@ -1502,22 +1486,6 @@
    "items": 2,
    "updated": "2026-12-23T15:47+05:30",
    "model": "gemini-flash-lite-latest"
-  },
-  "BHARTIARTL": {
-   "summary": "Bharti Airtel has launched a virtual IPTV service that does not require a set‑top box and is currently testing a 100‑day EMA on its stock chart.",
-   "why": "Shareholders should note that the new service could boost revenue, while the EMA test may signal upcoming price movement.",
-   "upside": "If customers adopt the IPTV service, it could add new revenue streams.",
-   "downside": "Competition from other telecom providers could limit the service’s success.",
-   "watch": [
-    "Adoption rate of the virtual IPTV service",
-    "Behavior of the 100‑day EMA on the stock chart",
-    "Competitive actions by other telecom operators"
-   ],
-   "about": "Bharti Airtel is a telecommunications company that provides mobile and broadband services.",
-   "basis": "6086512ce9db",
-   "items": 2,
-   "updated": "2026-12-23T13:47+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "HCLTECH": {
    "summary": "HCL Technologies launched a new AI Factory Hub in Chennai in partnership with AMD. This hub gives businesses a hands-on environment to test artificial intelligence solutions and optimize their workloads.",
