@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-23T15:37:27+05:30",
+ "updated": "2026-12-23T15:37:56+05:30",
  "items": [
+  {
+   "id": "e16c09634d6548a7",
+   "time": "2026-12-23T15:37:02+05:30",
+   "headline": "Anand Rathi Wealth Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/ANANDRATHI_23122026153628_TradingwindowclosureDec26Sd.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "ANANDRATHI",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Anand Rathi Wealth Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+   "latency": 55.0,
+   "lane": "fast"
+  },
   {
    "id": "86442a2d7821809b",
    "time": "2026-12-23T15:36:07+05:30",
@@ -32,6 +64,38 @@
    "check": "Open the source and read what the company actually said.",
    "original": "City Union Bank Limited has informed the Exchange about Grant of Stock options under CUB ESOS Scheme to MD & CEO ,Executive Director and former MD & CEO |SUBJECT: General Updates",
    "latency": 52.2,
+   "lane": "fast"
+  },
+  {
+   "id": "e4554bf2a5de793f",
+   "time": "2026-12-23T15:36:04+05:30",
+   "headline": "Treasury yields are little changed ahead of PCE inflation data",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Banks",
+    "IT",
+    "Realty"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: US rates",
+   "action": "Check how these sectors open",
+   "reason": [
+    "US rates news usually moves Indian Banks, IT, Realty",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about US rates abroad often moves Indian Banks, IT, Realty shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "Treasury yields were little changed, as investors look to inflation data that could shape expectations for further Federal Reserve interest rate hikes in 2027.",
+   "latency": 113.0,
    "lane": "fast"
   },
   {
@@ -2432,74 +2496,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "678b7de008578bec",
-   "time": "2026-12-23T14:01:29+05:30",
-   "headline": "Indian Oil dividend 2026: Good news for IOC shareholders! PSU stock declares ₹3/share payout | Check record date",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-2026-good-news-for-ioc-shareholders-psu-stock-declares-rs-3-share-payout-check-record-date-11798013616827.html",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "IOC",
-     "direction": "up"
-    },
-    {
-     "symbol": "OIL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Indian Oil Corporation has declared an interim dividend of ₹3 per share for FY27, equal to 30% of its ₹10 face value. December 30, 2026, is the record date. Eligible shareholders will receive payment within the timelines prescribed under the Companies Act, though no exact payment date was announced.",
-   "latency": 88.2,
-   "lane": "fast"
-  },
-  {
-   "id": "bb9a447becb74809",
-   "time": "2026-12-23T13:59:13+05:30",
-   "headline": "UltraTech Cement Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/content/debt/WDM/ULTRACEMCO_23122026135838_SEinti.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "ULTRACEMCO",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Record Date Updates |SUBJECT: Record Date Updates",
-   "latency": 152.2,
-   "lane": "fast"
   }
  ]
 }
