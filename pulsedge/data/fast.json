@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-23T14:02:28+05:30",
+ "updated": "2026-12-23T14:02:57+05:30",
  "items": [
   {
    "id": "cf20f04affe97519",
@@ -42,6 +42,42 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "678b7de008578bec",
+   "time": "2026-12-23T14:01:29+05:30",
+   "headline": "Indian Oil dividend 2026: Good news for IOC shareholders! PSU stock declares ₹3/share payout | Check record date",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-2026-good-news-for-ioc-shareholders-psu-stock-declares-rs-3-share-payout-check-record-date-11798013616827.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "IOC",
+     "direction": "up"
+    },
+    {
+     "symbol": "OIL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Indian Oil Corporation has declared an interim dividend of ₹3 per share for FY27, equal to 30% of its ₹10 face value. December 30, 2026, is the record date. Eligible shareholders will receive payment within the timelines prescribed under the Companies Act, though no exact payment date was announced.",
+   "latency": 88.2,
+   "lane": "fast"
   },
   {
    "id": "bb9a447becb74809",
@@ -2434,33 +2470,6 @@
    "why": "Routine reporting of fund prices does not affect listed stocks.",
    "check": "",
    "original": "MSCIINDIA : Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund - Kotak MSCI India ETF as on December 22, 2026 is Rs. 30.754. |SUBJECT: Declaration of NAV",
-   "latency": 108.2,
-   "lane": "fast"
-  },
-  {
-   "id": "f868b696220fe4c8",
-   "time": "2026-12-23T12:48:00+05:30",
-   "headline": "Kotak Nifty India Consumption ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Mutual Fund",
-   "action": "",
-   "reason": [
-    "Routine NAV declaration."
-   ],
-   "risks": [],
-   "plain": "A mutual fund published its daily net asset value update.",
-   "why": "Routine reporting of fund prices does not affect listed stocks.",
-   "check": "",
-   "original": "CONS : Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Nifty India Consumption ETF as on December 22, 2026 is Rs. 12.6606. |SUBJECT: Declaration of NAV",
    "latency": 108.2,
    "lane": "fast"
   }
