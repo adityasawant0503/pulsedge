@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-23T11:44:24+05:30",
+ "updated": "2026-12-23T11:44:51+05:30",
  "items": [
+  {
+   "id": "00657b92078040ba",
+   "time": "2026-12-23T11:44:21+05:30",
+   "headline": "ICICI Life Insurance Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/ICICIPRULI_23122026114345_SE_Intimation_Pre_dispatch_Dec_2026_Final.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "ICICILIFE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "ICICI Life Insurance Limited has informed the Exchange about a copy of Pre-dispatch Newspaper Publication for Postal Ballot. |SUBJECT: Copy of Newspaper Publication",
+   "latency": 30.5,
+   "lane": "fast"
+  },
   {
    "id": "63fff0a3b77d101c",
    "time": "2026-12-23T11:43:19+05:30",
@@ -2544,35 +2576,6 @@
    "why": "Routine daily administrative disclosure with no direct impact on listed stock prices.",
    "check": "",
    "original": "ESG : Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Mirae Asset Mutual Fund -Mirae Asset ESG Sector Leaders ETF as on December 22, 2026 is Rs. 42.6007. |SUBJECT: Declaration of NAV",
-   "latency": 143.8,
-   "lane": "fast"
-  },
-  {
-   "id": "d85daacb8f6096f7",
-   "time": "2026-12-23T10:17:00+05:30",
-   "headline": "Mirae Asset Mutual Fund - Mirae Asset BSE 500 Dividend Leaders 50 ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Mutual Funds"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "NAV Disclosure",
-   "action": "",
-   "reason": [
-    "Routine disclosure of mutual fund net asset values. Note: BSE ticker in candidate list is a false positive match on the index name."
-   ],
-   "risks": [],
-   "plain": "A mutual fund has published its daily net asset value for investors.",
-   "why": "Routine daily administrative disclosure with no direct impact on listed stock prices.",
-   "check": "",
-   "original": "DIVIDEND : Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Mirae Asset Mutual Fund - Mirae Asset BSE 500 Dividend Leaders 50 ETF as on December 22, 2026 is Rs. 34.8239. |SUBJECT: Declaration of NAV",
    "latency": 143.8,
    "lane": "fast"
   }
