@@ -1,7 +1,61 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-23T15:22:58+05:30",
+ "updated": "2026-12-23T15:23:29+05:30",
  "items": [
+  {
+   "id": "78bfdebd9d84c641",
+   "time": "2026-12-23T15:22:30+05:30",
+   "headline": "Vinyl Chemicals (India) Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_2771_WebXMLFile_20261223_152229314.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "VINYL CHEMICALS (INDIA) LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+   "latency": 59.6,
+   "lane": "fast"
+  },
+  {
+   "id": "4b34700345f0f5a6",
+   "time": "2026-12-23T15:21:42+05:30",
+   "headline": "Nuclear Power Corporation of India Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/NPCIL185_23122026152114_NSE_Interest_Payment_231226R.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
+   "latency": 107.6,
+   "lane": "fast"
+  },
   {
    "id": "e420ee862606046b",
    "time": "2026-12-23T15:21:34+05:30",
@@ -28,6 +82,47 @@
    "original": "AION-TECH SOLUTIONS LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 53.3,
    "lane": "fast"
+  },
+  {
+   "id": "da48d08d46e20504",
+   "time": "2026-12-23T15:21:10+05:30",
+   "headline": "Solar Energy Corporation Of India Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/SECINCD_23122026151936_Intimation_s.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "SOLARINDS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Cessation |SUBJECT: Cessation",
+   "latency": 139.6,
+   "lane": "fast",
+   "quotes": {
+    "SOLARINDS": {
+     "px": 19510.0,
+     "prev": 19770.0,
+     "move": -1.32,
+     "at": "2026-12-23T15:23:29+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "092c96a825350f69",
@@ -2452,108 +2547,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "b660e888b1b0ea0d",
-   "time": "2026-12-23T13:38:31+05:30",
-   "headline": "GULF OIL: DEMAND WAS VERY STRONG IN H1FY27, WITH CO GAINING MARKET SHARE; DEMAND REMAINS GOOD IN H2FY27, ALTHOUGH AGRICULTURAL DEMAND HAS SEEN SOME SOFTNESS",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/12145",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "OIL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Oil & Gas"
-   ],
-   "impact": 55,
-   "confidence": 60,
-   "category": "Business Update",
-   "action": "Watch for volume growth confirmation in upcoming quarterly results.",
-   "reason": [
-    "Strong demand in H1FY27 and market share gains indicate healthy core business performance.",
-    "Agricultural demand softness poses a minor headwind."
-   ],
-   "risks": [
-    "Broader rural slowdown could impact volume growth further."
-   ],
-   "plain": "Gulf Oil reported strong customer demand and market share gains during the first half of the financial year.",
-   "why": "Growing market share and strong demand usually lead to better sales and profits, which is positive for shareholders.",
-   "check": "Look at the upcoming quarterly financial results for actual revenue and profit growth.",
-   "original": "GULF OIL: DEMAND WAS VERY STRONG IN H1FY27, WITH CO GAINING MARKET SHARE; DEMAND REMAINS GOOD IN H2FY27, ALTHOUGH AGRICULTURAL DEMAND HAS SEEN SOME SOFTNESS",
-   "latency": 38.2,
-   "lane": "fast",
-   "quotes": {
-    "OIL": {
-     "px": 417.85,
-     "prev": 415.5,
-     "move": 0.57,
-     "at": "2026-12-23T13:39:09+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "22f33d4911210cf6",
-   "time": "2026-12-23T13:38:27+05:30",
-   "headline": "Jubilant Foodworks Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/JUBLFOOD_23122026133750_STXTW12.pdf",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Consumer Services"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Compliance",
-   "action": "",
-   "reason": [
-    "Routine regulatory filing regarding trading window closure."
-   ],
-   "risks": [],
-   "plain": "The company announced a temporary closure of its trading window for insiders as per routine rules.",
-   "why": "This is a standard administrative procedure and has no direct impact on the company's business value.",
-   "check": "",
-   "original": "Jubilant Foodworks Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 42.2,
-   "lane": "fast"
-  },
-  {
-   "id": "cf1eb8b1b8650118",
-   "time": "2026-12-23T13:38:13+05:30",
-   "headline": "Sambhv Steel Tubes Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/SAMBHAV2024_23122026133718_OutcomeofBM.pdf",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Corporate Announcement",
-   "action": "",
-   "reason": [
-    "Routine board meeting outcome intimation without immediate material business details provided in the headline."
-   ],
-   "risks": [],
-   "plain": "The company submitted an official update regarding its recent board meeting decisions to the stock exchange.",
-   "why": "Routine meeting outcomes without headline details do not provide enough information to change investment views.",
-   "check": "",
-   "original": "Sambhv Steel Tubes Limited has informed the Exchange regarding Outcome of Board Meeting held on December 23, 2026. |SUBJECT: Outcome of Board Meeting",
-   "latency": 56.2,
-   "lane": "fast"
   }
  ]
 }
