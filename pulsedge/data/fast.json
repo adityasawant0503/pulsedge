@@ -1,7 +1,34 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-23T13:50:32+05:30",
+ "updated": "2026-12-23T13:52:28+05:30",
  "items": [
+  {
+   "id": "7ac3b6859717ce65",
+   "time": "2026-12-23T13:51:39+05:30",
+   "headline": "Asian Hotels (North) Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/ASIANHOTNR_23122026134936_IntimationofclosureofTradingWindow31122026.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Asian Hotels (North) Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+   "latency": 49.0,
+   "lane": "fast"
+  },
   {
    "id": "196f012dc0d6f2b2",
    "time": "2026-12-23T13:50:11+05:30",
@@ -55,6 +82,58 @@
    "original": "Rushabh Precision Bearings Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 28.2,
    "lane": "fast"
+  },
+  {
+   "id": "db2bea7023bbdedf",
+   "time": "2026-12-23T13:48:19+05:30",
+   "headline": "Bank of Maharashtra shares recover 6% after cyber-attack scare. Can the PSU bank stock extend its 6-year winning streak?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/bank-of-maharashtra-shares-recover-6-after-cyber-attack-scare-can-the-psu-bank-stock-extend-its-6-year-winning-streak-11798013169264.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BANKINDIA",
+     "direction": "up"
+    },
+    {
+     "symbol": "MAHABANK",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Bank of Maharashtra shares rose 6% on December 23, rebounding after recent losses. The stock has faced scrutiny following a reported cyberattack involving 1,113 unauthorised transactions across 57 banks, including accounts linked to the BCCI and a Maharashtra government scheme.",
+   "latency": 249.0,
+   "lane": "fast",
+   "quotes": {
+    "BANKINDIA": {
+     "px": 164.24,
+     "prev": 162.79,
+     "move": 0.89,
+     "at": "2026-12-23T13:52:28+05:30",
+     "delay": 900
+    },
+    "MAHABANK": {
+     "px": 89.09,
+     "prev": 84.36,
+     "move": 5.61,
+     "at": "2026-12-23T13:52:28+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "8fc6bc4da25c0fde",
@@ -2373,60 +2452,6 @@
    "check": "",
    "original": "GAYATRI PROJECTS LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 86.8,
-   "lane": "fast"
-  },
-  {
-   "id": "8c10eea2949edfcb",
-   "time": "2026-12-23T12:43:44+05:30",
-   "headline": "NIIT Learning Systems Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/NLSL_23122026124336_NLSLNewspaperAd23122026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Corporate Action",
-   "action": "",
-   "reason": [
-    "Routine newspaper publication for postal ballot notice."
-   ],
-   "risks": [],
-   "plain": "A company published a routine notice in the newspaper regarding a postal ballot for its members.",
-   "why": "This is a standard administrative procedure required by law and has no impact on the company's business value.",
-   "check": "",
-   "original": "Copy of newspaper publication prior to dispatch of the Postal Ballot Notice to the members of the Company. |SUBJECT: Copy of Newspaper Publication",
-   "latency": 37.7,
-   "lane": "fast"
-  },
-  {
-   "id": "36216c1bbacbd37b",
-   "time": "2026-12-23T12:43:11+05:30",
-   "headline": "Digicontent Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/DGCONTENT_23122026124031_DCLTradingWindow.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Trading Window",
-   "action": "",
-   "reason": [
-    "Routine trading window closure intimation under insider trading regulations."
-   ],
-   "risks": [],
-   "plain": "The company announced the temporary closure of its trading window for insiders.",
-   "why": "This is a routine compliance procedure ahead of financial results and contains no new business information.",
-   "check": "",
-   "original": "Digicontent Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 70.7,
    "lane": "fast"
   }
  ]
