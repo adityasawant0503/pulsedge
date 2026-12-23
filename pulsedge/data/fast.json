@@ -1,7 +1,84 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-23T12:45:22+05:30",
+ "updated": "2026-12-23T12:47:15+05:30",
  "items": [
+  {
+   "id": "5618da4e62076252",
+   "time": "2026-12-23T12:45:14+05:30",
+   "headline": "Network18 Media & Investments Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2517_WebXMLFile_20261223_124513836.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Media"
+   ],
+   "impact": 0,
+   "confidence": 80,
+   "category": "Corporate Action",
+   "action": "",
+   "reason": [
+    "Routine disclosure about sale or disposal of a unit or subsidiary.",
+    "No specific financial impact or material details provided in the filing summary."
+   ],
+   "risks": [],
+   "plain": "The media company reported selling or closing down one of its business units or subsidiaries.",
+   "why": "Such corporate restructuring can change company earnings, but this routine filing lacks enough detail to act on.",
+   "check": "",
+   "original": "NETWORK18 MEDIA & INVESTMENTS LIMITED has informed the Exchange regarding Sale or disposal of unit(s)/division(s)/subsidiary |SUBJECT: Sale or disposal-XBRL",
+   "latency": 121.3,
+   "lane": "fast"
+  },
+  {
+   "id": "5f85ca4748143d30",
+   "time": "2026-12-23T12:45:01+05:30",
+   "headline": "Bharat Coking Coal Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/BCCL_23122026124423_Moonidihmine.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "COALINDIA",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Mining"
+   ],
+   "impact": 40,
+   "confidence": 70,
+   "category": "Operational Update",
+   "action": "Watch for any official updates regarding safety measures or production halts at the mine.",
+   "reason": [
+    "Clarification sought on an incident at the Moonidih Mine.",
+    "Safety incidents can sometimes lead to temporary operational pauses or regulatory scrutiny."
+   ],
+   "risks": [
+    "Potential impact on local coal production volumes.",
+    "Risk of safety audits slowing down operations."
+   ],
+   "plain": "The coal producer issued a clarification regarding a reported operational incident at one of its mines.",
+   "why": "Mine incidents can cause temporary production delays or lead to safety investigations that affect output.",
+   "check": "Check official company statements regarding mine operations and safety status.",
+   "original": "Bharat Coking Coal Limited has informed the Exchange regarding 'Clarification regarding reported incident dated22.12.2026 at Moonidih Mine of WJ Area'. |SUBJECT: Updates",
+   "latency": 134.3,
+   "lane": "fast",
+   "quotes": {
+    "COALINDIA": {
+     "px": 382.25,
+     "prev": 388.55,
+     "move": -1.62,
+     "at": "2026-12-23T12:47:15+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "c3c0decca17be488",
    "time": "2026-12-23T12:43:56+05:30",
@@ -2347,60 +2424,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "613ba4ec15abe7e5",
-   "time": "2026-12-23T11:24:32+05:30",
-   "headline": "MAHINDRA LOGISTICS LIMITED: CO. RECEIVES ₹90,000 PENALTY FROM BIHAR STATE TAX OFFICE FOR EXCESS INPUT TAX CREDIT CLAIM; ORDER RELATES TO GST ASSESSMENT FOR FY 2022-2023; NO MATERIAL IMPACT ON FINANCIALS OR OPERATIONS",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/12131",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "MAHINDRA LOGISTICS LIMITED: CO. RECEIVES ₹90,000 PENALTY FROM BIHAR STATE TAX OFFICE FOR EXCESS INPUT TAX CREDIT CLAIM; ORDER RELATES TO GST ASSESSMENT FOR FY 2022-2023; NO MATERIAL IMPACT ON FINANCIALS OR OPERATIONS",
-   "latency": 75.3,
-   "lane": "fast"
-  },
-  {
-   "id": "fb0dcdcd7fe4b96a",
-   "time": "2026-12-23T11:24:12+05:30",
-   "headline": "Madhya Bharat Agro Products Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/MBAPL_23122026112001_MBAPL.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Madhya Bharat Agro Products Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 65.1,
-   "lane": "fast"
   }
  ]
 }
