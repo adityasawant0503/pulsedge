@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-23T12:23:20+05:30",
+ "updated": "2026-12-23T12:23:52+05:30",
  "items": [
+  {
+   "id": "f5e5a666648354a8",
+   "time": "2026-12-23T12:23:06+05:30",
+   "headline": "INDIAN BANK: COS INTERNET BANKING OUTAGE ENTERS FOURTH DAY, AFFECTING 1.2 CR CUSTOMERS|| ISSUE NOT RESOLVED YET: ET",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/12137",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "INDIANB",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "INDIAN BANK: COS INTERNET BANKING OUTAGE ENTERS FOURTH DAY, AFFECTING 1.2 CR CUSTOMERS|| ISSUE NOT RESOLVED YET: ET",
+   "latency": 46.6,
+   "lane": "fast",
+   "quotes": {
+    "INDIANB": {
+     "px": 879.1,
+     "prev": 882.75,
+     "move": -0.41,
+     "at": "2026-12-23T12:23:52+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "41461ec8aa891ca7",
    "time": "2026-12-23T12:21:11+05:30",
@@ -2465,33 +2506,6 @@
    "why": "This is a regular daily disclosure required for funds and contains no new business surprises.",
    "check": "",
    "original": "LICMFGOLD : LIC Mutual Fund Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of LIC MF Gold EXCHANGE TRADED FUND as on December 22, 2026 is Rs. 110.746. |SUBJECT: Declaration of NAV",
-   "latency": 112.8,
-   "lane": "fast"
-  },
-  {
-   "id": "7c4da597de1d82de",
-   "time": "2026-12-23T10:47:00+05:30",
-   "headline": "LIC MF - LIC MF G-sec LT ETF - GO",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "NAV Update",
-   "action": "",
-   "reason": [
-    "Routine NAV disclosure for a G-sec ETF."
-   ],
-   "risks": [],
-   "plain": "The fund manager shared the latest net asset value for the government security exchange-traded fund.",
-   "why": "Standard administrative reporting with no impact on market prices.",
-   "check": "",
-   "original": "LIC Mutual Fund Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of LIC MF - LIC MF G-sec LT ETF - GO as on December 22, 2026 is Rs. 29.3569. |SUBJECT: Declaration of NAV",
    "latency": 112.8,
    "lane": "fast"
   }
