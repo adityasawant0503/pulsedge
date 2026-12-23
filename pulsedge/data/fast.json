@@ -1,7 +1,34 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-23T11:45:51+05:30",
+ "updated": "2026-12-23T11:48:18+05:30",
  "items": [
+  {
+   "id": "7ce3ac1c33350dd2",
+   "time": "2026-12-23T11:47:58+05:30",
+   "headline": "Master Trust Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/MASTERTRUSTNSE_23122026114735_TWC.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Master Trust Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+   "latency": 20.5,
+   "lane": "fast"
+  },
   {
    "id": "d3805f8c856fd326",
    "time": "2026-12-23T11:44:24+05:30",
@@ -88,6 +115,47 @@
    "original": "Bombay Metrics Supply Chain Limited has informed the Exchange regarding 'Intimation of revision in Industry Classification of the Company'. |SUBJECT: Updates",
    "latency": 65.2,
    "lane": "fast"
+  },
+  {
+   "id": "c01b570863c3a29b",
+   "time": "2026-12-23T11:41:32+05:30",
+   "headline": "Waaree Energies Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/WAAREE_23122026114121_PressRelease_Signed.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "WAAREEENER",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Waaree Energies Limited has informed the Exchange regarding press release. |SUBJECT: Press Release",
+   "latency": 406.5,
+   "lane": "fast",
+   "quotes": {
+    "WAAREEENER": {
+     "px": 1957.7,
+     "prev": 1923.5,
+     "move": 1.78,
+     "at": "2026-12-23T11:48:18+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "db7ed9222be37aa0",
@@ -2513,69 +2581,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "b0839b3562bbc4aa",
-   "time": "2026-12-23T10:18:16+05:30",
-   "headline": "INFOSYS: BOARD APPROVES INTERNAL REORGANIZATION OF STEP-DOWN SUBSIDIARIES; MERGER OF OPTIMUM CAN HOLDINGS, LLC, OPTIMUMTECH SERVICES, LLC, AND TSC COMPANIES, LLC INTO OPTIMUM HEALTHCARE IT, LLC; NO CASH CONSIDERATION INV",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/12119",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "INFY",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Information Technology"
-   ],
-   "impact": 15,
-   "confidence": 80,
-   "category": "Corporate Restructuring",
-   "action": "",
-   "reason": [
-    "Routine internal merger of step-down foreign subsidiaries with no cash outflow."
-   ],
-   "risks": [],
-   "plain": "The tech giant is simplifying its corporate structure by merging some minor overseas step-down subsidiaries.",
-   "why": "Internal restructuring of small subsidiaries rarely impacts the main stock price directly.",
-   "check": "",
-   "original": "INFOSYS: BOARD APPROVES INTERNAL REORGANIZATION OF STEP-DOWN SUBSIDIARIES; MERGER OF OPTIMUM CAN HOLDINGS, LLC, OPTIMUMTECH SERVICES, LLC, AND TSC COMPANIES, LLC INTO OPTIMUM HEALTHCARE IT, LLC; NO CASH CONSIDERATION INV",
-   "latency": 67.8,
-   "lane": "fast"
-  },
-  {
-   "id": "baf3f914e50d126f",
-   "time": "2026-12-23T10:17:00+05:30",
-   "headline": "Mirae Asset Mutual Fund - Mirae Asset Nifty 100 Low Volatility 30 ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Mutual Funds"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "NAV Disclosure",
-   "action": "",
-   "reason": [
-    "Routine disclosure of mutual fund net asset values."
-   ],
-   "risks": [],
-   "plain": "A mutual fund has published its daily net asset value for investors.",
-   "why": "Routine daily administrative disclosure with no direct impact on listed stock prices.",
-   "check": "",
-   "original": "LOWVOL : Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Mirae Asset Mutual Fund - Mirae Asset Nifty 100 Low Volatility 30 ETF as on December 22, 2026 is Rs. 211.9881. |SUBJECT: Declaration of NAV",
-   "latency": 143.8,
-   "lane": "fast"
   }
  ]
 }
