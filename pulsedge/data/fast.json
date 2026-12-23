@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-23T14:17:28+05:30",
+ "updated": "2026-12-23T14:17:58+05:30",
  "items": [
   {
    "id": "df9b1b6a1d4ab807",
@@ -85,6 +85,47 @@
    "original": "KPI Green Energy Limited has informed the Exchange regarding 'Corrigendum to the notice of Extraordinary General Meeting ('EGM') of the Company scheduled to be held on Monday, January 04, 2027. Corrigendum to the Notice of EGM is attached herewith.'. |SUBJECT: Updates",
    "latency": 43.2,
    "lane": "fast"
+  },
+  {
+   "id": "bd74346dac7df2c4",
+   "time": "2026-12-23T14:10:12+05:30",
+   "headline": "BLS International Services Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_13904_WebXMLFile_20261223_141011103.xml",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BLS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "BLS International Services Limited has informed the Exchange regarding Issuance of securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
+   "latency": 466.2,
+   "lane": "fast",
+   "quotes": {
+    "BLS": {
+     "px": 287.95,
+     "prev": 277.44,
+     "move": 3.79,
+     "at": "2026-12-23T14:17:58+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "bf630e589cbc1c4a",
@@ -2482,33 +2523,6 @@
    "why": "Routine reporting of fund prices does not affect listed stocks.",
    "check": "",
    "original": "GOLD1 : Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Mutual Fund - Gold Exchange Traded Fund as on December 22, 2026 is Rs. 102.4589. |SUBJECT: Declaration of NAV",
-   "latency": 108.2,
-   "lane": "fast"
-  },
-  {
-   "id": "6950e93c54cc32a1",
-   "time": "2026-12-23T12:48:00+05:30",
-   "headline": "Kotak Nifty 50 ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Mutual Fund",
-   "action": "",
-   "reason": [
-    "Routine NAV declaration."
-   ],
-   "risks": [],
-   "plain": "A mutual fund published its daily net asset value update.",
-   "why": "Routine reporting of fund prices does not affect listed stocks.",
-   "check": "",
-   "original": "NIFTY1 : Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund-Kotak Nifty ETF as on December 22, 2026 is Rs. 283.1467. |SUBJECT: Declaration of NAV",
    "latency": 108.2,
    "lane": "fast"
   }
