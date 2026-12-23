@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-23T11:00+05:30",
+ "updated": "2026-12-23T11:15+05:30",
  "nifty50": {
   "updated": "2026-12-21",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged that the government imposed anti-dumping duties on Chinese refrigerant imports, which may help local chemical makers face less cheap competition. Vedanta announced a large share buyback, but its stock price dropped from the day's high as traders reacted to the news. Daikin India plans significant investment to expand its manufacturing and research in India, increasing competition for existing air conditioner brands. Foreign fund positions remained mostly long, though slightly lower than the previous session.",
+  "summary": "PulsEdge flagged that the government imposed an anti‑dumping duty on Chinese R‑125 refrigerant imports, which could help local chemical makers but may be offset by higher raw‑material costs. The exchange asked Agi Infra to explain media reports of enforcement raids, adding uncertainty for the stock. Several companies announced actions that could affect cash flow, such as Indian Oil’s interim cash payout, Vedanta Aluminium’s share buyback, and Vodafone Idea’s higher 5G entry price. Sector moves showed pharma and healthcare gaining, while media and financials lagged, and foreign funds stayed slightly less long than before.",
   "themes": [
-   "Government policies like anti-dumping duties are reshaping competition for local chemical producers.",
-   "Major companies are expanding capacity or launching new products to boost future sales and market share.",
-   "Investors are watching how large investments and new launches affect profits, while noting risks like execution delays."
+   "Regulatory and policy moves influencing specific sectors",
+   "Companies pursuing expansion, financing and shareholder returns",
+   "Mixed sector performance with foreign fund positioning"
   ],
   "watch": [
-   "Whether Vedanta's share buyback leads to stable prices or further short-term swings.",
-   "If Daikin's expansion pressures pricing and market share for other listed air conditioner brands.",
-   "The impact of Tamil Nadu drought on banks with high agricultural loan exposure in the state."
+   "Outcome of the Agi Infra regulatory inquiry and its impact on the stock",
+   "Krishca Strapping’s ability to meet its revenue and margin targets from the new plant",
+   "Subscriber response to Vodafone Idea’s higher 5G pricing across the ten circles"
   ],
   "date": "2026-12-23",
-  "basis": "8b567c36b885",
-  "updated": "2026-12-23T10:30+05:30",
-  "model": "qwen/qwen3.8-27b",
-  "items": 40
+  "basis": "1e62e8c7a9c6",
+  "updated": "2026-12-23T11:15+05:30",
+  "model": "openai/gpt-oss-120b",
+  "items": 56
  },
  "stocks": {
   "VEDL": {
@@ -345,6 +345,22 @@
    "updated": "2026-12-22T21:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "IOC": {
+   "summary": "Indian Oil Corporation Ltd. has declared an interim dividend of 3 rupees per share for its stockholders. The company also plans to buy large oil tankers to improve its shipping capabilities following the Hormuz crisis.",
+   "why": "This matters because receiving a cash payout directly benefits shareholders. Additionally, new shipping investments could impact transport costs and operational control.",
+   "upside": "Buying large oil tankers could lower transport costs and strengthen the company's shipping control.",
+   "downside": "There are risks of potential delays or cost overruns in vessel procurement, and the stock price typically adjusts downward after a dividend payout.",
+   "watch": [
+    "The payment of the interim dividend of 3 rupees per share.",
+    "Progress on the acquisition of large oil tankers.",
+    "Overall sector performance in the oil and gas industry."
+   ],
+   "about": "Indian Oil Corporation Ltd. operates in the oil, gas, and consumable fuels sector and is part of the Nifty 500 index.",
+   "basis": "ca4970738293",
+   "items": 5,
+   "updated": "2026-12-23T11:15+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "SJVN": {
    "summary": "SJVN Ltd., a state‑owned power firm, saw its shares jump sharply after winning a large solar order and reporting progress on projects, while also issuing a clarification on media reports about a 700 MW Tamil Nadu renewable procurement and battery storage projects. The stock’s recent surge has been accompanied by concerns about possible profit‑booking and volatility.",
    "why": "New renewable orders improve the company’s future revenue outlook, but the rapid price rise could lead to short‑term pullbacks that affect shareholders.",
@@ -393,6 +409,22 @@
    "updated": "2026-12-22T19:20+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "LT": {
+   "summary": "Larsen & Toubro Ltd. has recently informed the stock exchange about making an acquisition. This means the construction company has agreed to buy another business.",
+   "why": "Buying a new business can change how the company grows, reshape its business focus, and impact its future earnings.",
+   "upside": "The acquisition could help the company grow and earn more money in the future.",
+   "downside": "The deal could be expensive, face regulatory hurdles, or bring integration risks that affect profit margins.",
+   "watch": [
+    "Details about the business being acquired",
+    "Updates on regulatory approvals for the deal",
+    "Signs of how smoothly the new business is integrated"
+   ],
+   "about": "Larsen & Toubro Ltd. is a major construction company and one of India's 50 largest listed companies.",
+   "basis": "4534c9925011",
+   "items": 2,
+   "updated": "2026-12-23T11:15+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "INDIACEM": {
    "summary": "India Cements Ltd. hit a 52-week low. Cement stocks are dropping because analysts expect profit margins to shrink due to rising fuel costs.",
    "why": "Higher production costs mean lower profits for the company, which usually keeps its share price under pressure.",
@@ -425,20 +457,20 @@
    "updated": "2026-12-22T17:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "LT": {
-   "summary": "Larsen & Toubro Ltd. has informed the stock exchange about a new acquisition. This corporate move involves buying another business.",
-   "why": "This matters because company acquisitions can change business focus and affect earnings for shareholders.",
-   "upside": "",
-   "downside": "Integration risks from bringing the new business in could affect profit margins.",
+  "IDEA": {
+   "summary": "Vodafone Idea has raised the starting price for its unlimited 5G services from Rs 299 to Rs 349 across ten telecom regions. This change affects how much new and existing customers pay to access high-speed mobile data in those areas.",
+   "why": "Higher plan prices can boost revenue per user, which is important for the company's long-term financial health. However, it also creates a risk that customers might leave for competing providers.",
+   "upside": "Raising plan prices could help increase the company's revenue per user over time.",
+   "downside": "There is a risk that higher prices could cause customers to leave for competing telecom operators.",
    "watch": [
-    "Details of the acquisition",
-    "Updates on business integration",
-    "Impact on profit margins"
+    "Changes in subscriber numbers across the ten affected regions",
+    "Reactions and pricing strategies from competing telecom operators",
+    "Overall impact on the company's revenue per user"
    ],
-   "about": "Larsen & Toubro Ltd. is an Indian company operating in the construction sector.",
-   "basis": "536197d3a465",
+   "about": "Vodafone Idea Ltd. is a telecommunication company included in India's Nifty 500 index.",
+   "basis": "5f13c7306581",
    "items": 1,
-   "updated": "2026-12-22T21:30+05:30",
+   "updated": "2026-12-23T11:15+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "CGCL": {
@@ -772,36 +804,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "OIL": {
-   "summary": "Oil India Ltd. has been in the news as global crude oil prices experience sharp shifts due to changing political situations in the Middle East. Oil prices recently rose and then fell after leaders signaled no immediate plans for military strikes.",
-   "why": "Global oil price movements can directly affect the earnings of oil producers, making it important for shareholders to monitor these changes.",
-   "upside": "Ongoing tensions in oil-producing regions could keep crude prices higher, which generally benefits oil companies.",
-   "downside": "Rapid shifts in politics and sudden drops in global oil prices could negatively impact earnings.",
+   "summary": "Oil India Ltd. is seeing mixed market conditions as global oil prices fluctuate due to changing Middle East tensions and statements about Iran. Meanwhile, broader industry news includes regulatory disclosures and dividend announcements from sector peers.",
+   "why": "Global oil price movements and regulatory updates directly influence the business environment and potential earnings for energy companies.",
+   "upside": "Tension in oil-producing regions could push crude oil prices higher, which generally benefits oil companies.",
+   "downside": "Political developments could cause oil prices to fall rapidly, affecting earnings.",
    "watch": [
-    "Updates on Middle East politics and security",
-    "Movements in global crude oil prices",
-    "Changes in the broader oil and gas sector index"
+    "Global crude oil price movements",
+    "Regulatory updates and announcements",
+    "Broader sector index trends"
    ],
-   "about": "Oil India Ltd. operates in the oil, gas, and consumable fuels sector.",
-   "basis": "b5fe585e3dc3",
-   "items": 13,
-   "updated": "2026-12-23T09:45+05:30",
+   "about": "Oil India Ltd. is an oil and gas company that is part of the Nifty 500 index of India's largest listed companies.",
+   "basis": "4fa5fe5ed36e",
+   "items": 15,
+   "updated": "2026-12-23T11:15+05:30",
    "model": "gemini-flash-lite-latest"
-  },
-  "IOC": {
-   "summary": "Indian Oil announced a 3 rupee per share interim dividend. It also plans to acquire VLCCs and VLGCS to improve shipping after the Hormuz crisis.",
-   "why": "Shareholders will receive cash payouts and may benefit from lower transport costs if the tanker acquisition succeeds.",
-   "upside": "The tanker acquisition could reduce shipping costs, benefiting profitability.",
-   "downside": "Delays or cost overruns in vessel procurement could hurt the company.",
-   "watch": [
-    "Dividend announcement date and amount",
-    "Completion of tanker acquisition",
-    "Sector index movement"
-   ],
-   "about": "Indian Oil Corporation is a leading Indian oil and gas company.",
-   "basis": "9570be548a2e",
-   "items": 3,
-   "updated": "2026-12-23T11:00+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "LTM": {
    "summary": "LTM Ltd. has launched a new cybersecurity product called BlueVerse QuantumAssure, aimed at protecting data against future quantum computer threats. The launch was announced on December 23, 2026, and the company has highlighted its potential to attract enterprise clients.",
@@ -961,22 +977,6 @@
    "items": 1,
    "updated": "2026-12-22T12:00+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "ZYDUSLIFE": {
-   "summary": "Zydus Lifesciences Limited has informed the stock exchange about an acquisition, meaning it has agreed to buy another business. Buying another company can help the business grow.",
-   "why": "This matters to shareholders because corporate acquisitions can impact the company's future growth and bring new challenges.",
-   "upside": "Buying another business can help the company grow.",
-   "downside": "The company could face integration challenges.",
-   "watch": [
-    "Updates on the acquisition agreement",
-    "How the company handles integration challenges",
-    "Movement in the healthcare sector"
-   ],
-   "about": "Zydus Lifesciences Ltd. is a healthcare company that is part of the Nifty 500 index.",
-   "basis": "9e7613f1545d",
-   "items": 1,
-   "updated": "2026-12-22T15:46+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "BSE": {
    "summary": "BSE Ltd. is a major Indian company in the Financial Services sector and part of the Nifty 50 index. Recent PulsEdge alerts mention ETFs that include BSE and upcoming market holidays that could affect trading activity.",
@@ -1231,22 +1231,6 @@
    "items": 3,
    "updated": "2026-12-23T01:33+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "BEML": {
-   "summary": "BEML recently announced that it has received new business orders. The company did not specify the value of these contracts in the initial announcements.",
-   "why": "New orders can lead to higher future sales and profits, which may benefit shareholders.",
-   "upside": "If the new orders are large, they could significantly boost the company's future revenue.",
-   "downside": "The value of the orders is not yet known, so they might be too small to make a big difference to the company's overall income.",
-   "watch": [
-    "Official details on the value of the new orders",
-    "General market news that might affect the stock price",
-    "Future announcements about additional contracts"
-   ],
-   "about": "BEML is a company in the Capital Goods sector.",
-   "basis": "d21ab7ca2d00",
-   "items": 3,
-   "updated": "2026-12-22T08:16+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "BPCL": {
    "summary": "BPCL has clarified that a large tax penalty proposed by the Tamil Nadu Commercial Taxes Department is not final and will be contested legally. The company stated that the tax collected was fully deposited. Investors should watch the legal outcome for any cash outflows.",
