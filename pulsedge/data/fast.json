@@ -1,7 +1,53 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-23T10:50:49+05:30",
+ "updated": "2026-12-23T10:51:21+05:30",
  "items": [
+  {
+   "id": "1df73af577d1f515",
+   "time": "2026-12-23T10:50:10+05:30",
+   "headline": "INDIAN OIL CORP: CO APPROVED INTERIM DIVIDEND OF 3 RUPEES PER SHR",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/12125",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "IOC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Oil & Gas"
+   ],
+   "impact": 50,
+   "confidence": 80,
+   "category": "Corporate Action",
+   "action": "Watch for reaction to dividend announcement during market hours.",
+   "reason": [
+    "Interim dividend announced of 3 rupees per share.",
+    "May attract income-focused short-term buyers."
+   ],
+   "risks": [
+    "Dividend amount may already be priced in."
+   ],
+   "plain": "Indian Oil Corporation announced a cash reward of three rupees per share for its stockholders.",
+   "why": "Getting a cash payout is good for shareholders, though the stock price usually adjusts downward by the same amount on the ex-date.",
+   "check": "Check the official record date to see if you qualify for the payout.",
+   "original": "INDIAN OIL CORP: CO APPROVED INTERIM DIVIDEND OF 3 RUPEES PER SHR",
+   "latency": 71.0,
+   "lane": "fast",
+   "quotes": {
+    "IOC": {
+     "px": 145.25,
+     "prev": 145.09,
+     "move": 0.11,
+     "at": "2026-12-23T10:51:21+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "7c2a99e67e2f9dd1",
    "time": "2026-12-23T10:50:10+05:30",
@@ -2397,35 +2443,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "5e736b4d55d1f8e1",
-   "time": "2026-12-23T10:09:10+05:30",
-   "headline": "Infosys Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/Infosys_23122026100625_Reg30Disclosure_Optimum_V4.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "IT"
-   ],
-   "impact": 10,
-   "confidence": 90,
-   "category": "General Updates",
-   "action": "",
-   "reason": [
-    "Routine exchange filing with no specific material information."
-   ],
-   "risks": [],
-   "plain": "The company submitted a general update to the stock exchange without specific details.",
-   "why": "Routine administrative filings do not contain new financial or operational information that affects the share price.",
-   "check": "",
-   "original": "Infosys Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
-   "latency": 39.3,
-   "lane": "fast"
   }
  ]
 }
