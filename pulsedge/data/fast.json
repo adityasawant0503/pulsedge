@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-23T15:34:58+05:30",
+ "updated": "2026-12-23T15:35:27+05:30",
  "items": [
   {
    "id": "be4b16e2ae57c79a",
@@ -59,6 +59,42 @@
    "check": "",
    "original": "Rama Phosphates Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 84.3,
+   "lane": "fast"
+  },
+  {
+   "id": "54d2c7b4acdf9902",
+   "time": "2026-12-23T15:31:00+05:30",
+   "headline": "ITC Hotels shares up 45% from 52-week low; Nomura hikes target price by 17% on valuation comfort, expansion plan",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/itc-hotels-shares-up-45-from-52-week-low-nomura-hikes-target-price-by-17-on-valuation-comfort-expansion-plan-11798019636338.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "ITCHOTELS",
+     "direction": "up"
+    },
+    {
+     "symbol": "ITC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "ITC Hotels share price target: Nomura has hiked its tagret on ITC Hotels stock to ₹240, saying it sees valuation comfort. Notably, ITC Hotels was demerged as a separated listed entity from ITC Limited in January 2025.",
+   "latency": 267.3,
    "lane": "fast"
   },
   {
@@ -2499,34 +2535,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "541c803f2022012c",
-   "time": "2026-12-23T13:56:02+05:30",
-   "headline": "Shanthala FMCG Products Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_23122026124223_Intimation.pdf",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 90,
-   "category": "Corporate Governance",
-   "action": "",
-   "reason": [
-    "Routine regulatory disclosure regarding share acquisition.",
-    "No direct impact on listed stock prices."
-   ],
-   "risks": [],
-   "plain": "A company insider filed a routine regulatory form about a planned change in share ownership.",
-   "why": "This is standard paperwork required by the regulator and does not change the underlying business value.",
-   "check": "",
-   "original": "Sneha V. Kudva has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011. |SUBJECT: Disclosure under SEBI Takeover Regulations",
-   "latency": 57.5,
-   "lane": "fast"
   }
  ]
 }
