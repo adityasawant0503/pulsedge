@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-23T19:20:25+05:30",
+ "updated": "2026-12-23T19:20:55+05:30",
  "items": [
+  {
+   "id": "18d128e07ffed496",
+   "time": "2026-12-23T19:20:24+05:30",
+   "headline": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Banks",
+    "IT",
+    "Realty"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: US rates",
+   "action": "Check how these sectors open",
+   "reason": [
+    "US rates news usually moves Indian Banks, IT, Realty",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about US rates abroad often moves Indian Banks, IT, Realty shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+   "latency": 31.5,
+   "lane": "fast"
+  },
   {
    "id": "02eafc82e213e4b1",
    "time": "2026-12-23T19:19:18+05:30",
@@ -2296,33 +2328,6 @@
    "check": "",
    "original": "TCI Express Limited has informed the Exchange regarding 'change in the Company's trading symbol from TCIEXP to TCIEXG '. |SUBJECT: Updates",
    "latency": 115.3,
-   "lane": "fast"
-  },
-  {
-   "id": "6cce93cfddc6ef9d",
-   "time": "2026-12-23T17:55:53+05:30",
-   "headline": "Rossari Biotech Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/ROSSARI_23122026175428_20261223_Intimation_for_Closure_of_Trading_Window_31122026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Rossari Biotech Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 65.5,
    "lane": "fast"
   }
  ]
