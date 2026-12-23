@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-23T14:08:30+05:30",
+ "updated": "2026-12-23T14:08:59+05:30",
  "items": [
   {
    "id": "bf630e589cbc1c4a",
@@ -234,6 +234,64 @@
      "prev": 701.85,
      "move": 0.28,
      "at": "2026-12-23T13:57:59+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "6404722509c71c82",
+   "time": "2026-12-23T13:56:34+05:30",
+   "headline": "JBM Auto, Olectra shares rally up to 19% in a weak market on high volumes",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/jbm-auto-olectra-shares-rally-up-to-19-in-a-weak-market-on-high-volumes-126122300528_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "JBMA",
+     "direction": "up"
+    },
+    {
+     "symbol": "OLECTRA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Automobile"
+   ],
+   "impact": 50,
+   "confidence": 60,
+   "category": "Market Action",
+   "action": "Watch for follow-through momentum in subsequent sessions.",
+   "reason": [
+    "Sharp rally on high volumes indicates strong buyer interest.",
+    "Outperformed a weak broader market."
+   ],
+   "risks": [
+    "Price movement driven by past reports rather than a fresh fundamental trigger.",
+    "High volatility can lead to sharp profit booking."
+   ],
+   "plain": "Electric vehicle component and bus maker stocks surged significantly amidst high trading volumes despite a weak market.",
+   "why": "Heavy buying and volume spikes show strong short-term interest from market participants, though chasing rapidly rising prices carries risk.",
+   "check": "Check if the trading volume remains high in the next session.",
+   "original": "JBM Auto and Olectra Greentech shares rallied sharply on Wednesday amid high-volume trades.",
+   "latency": 745.9,
+   "lane": "fast",
+   "quotes": {
+    "JBMA": {
+     "px": 492.45,
+     "prev": 410.4,
+     "move": 19.99,
+     "at": "2026-12-23T14:08:59+05:30",
+     "delay": 900
+    },
+    "OLECTRA": {
+     "px": 1037.25,
+     "prev": 896.7,
+     "move": 15.67,
+     "at": "2026-12-23T14:08:59+05:30",
      "delay": 900
     }
    }
@@ -2448,33 +2506,6 @@
    "why": "Routine reporting of fund prices does not affect listed stocks.",
    "check": "",
    "original": "Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund - Kotak Nifty 200 Momentum 30 ETF as on December 22, 2026 is Rs. 30.274. |SUBJECT: Declaration of NAV",
-   "latency": 108.2,
-   "lane": "fast"
-  },
-  {
-   "id": "3c6e9956c3e9d131",
-   "time": "2026-12-23T12:48:00+05:30",
-   "headline": "Kotak Mahindra Mutual Fund - Kotak Nifty 100 Equal Weight ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Mutual Fund",
-   "action": "",
-   "reason": [
-    "Routine NAV declaration."
-   ],
-   "risks": [],
-   "plain": "A mutual fund published its daily net asset value update.",
-   "why": "Routine reporting of fund prices does not affect listed stocks.",
-   "check": "",
-   "original": "Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund - Kotak Nifty 100 Equal Weight ETF as on December 22, 2026 is Rs. 35.152. |SUBJECT: Declaration of NAV",
    "latency": 108.2,
    "lane": "fast"
   }
