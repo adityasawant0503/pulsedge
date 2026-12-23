@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-23T10:00+05:30",
+ "updated": "2026-12-23T10:15+05:30",
  "nifty50": {
   "updated": "2026-12-21",
   "symbols": [
@@ -76,20 +76,20 @@
  },
  "stocks": {
   "VEDL": {
-   "summary": "Vedanta Ltd. announced a plan to buy back up to 8 crore shares for a total of ₹3,400 crore. The company set December 29, 2026, as the record date to determine which shareholders are eligible for this repurchase.",
-   "why": "This matters because buying back shares reduces the total number of shares in circulation, which can make the remaining shares more valuable. It also signals that the company has enough cash to return money to its owners.",
-   "upside": "The buyback price of ₹425 per share is higher than recent trading levels, which may support the stock price.",
-   "downside": "The market may have already priced in this news, or the use of cash for the buyback could limit funds available for future business expansion.",
+   "summary": "Vedanta Ltd announced a Rs 3,400 crore share buyback at ₹425 per share, with a record date of Dec 29, and the stock fell about 3% from its recent high.",
+   "why": "The buyback could affect share value and uses cash that might otherwise fund growth, so it matters to shareholders.",
+   "upside": "If the tender offer is well‑received, the reduced share count could lift the remaining shares' value.",
+   "downside": "If the market has already priced in the premium or the buyback faces low acceptance, the stock could face further pressure.",
    "watch": [
-    "The December 29, 2026 record date for eligibility.",
-    "Regulatory approvals for the buyback plan.",
-    "General market volatility in the Metals sector."
+    "Tender offer acceptance ratio",
+    "Share price movement after the buyback announcement",
+    "Regulatory or procedural updates before the Dec 29 record date"
    ],
-   "about": "Vedanta Ltd. is a company in the Metals & Mining sector that produces aluminum.",
-   "basis": "54cdfaf226d8",
-   "items": 10,
-   "updated": "2026-12-23T01:00+05:30",
-   "model": "qwen/qwen3.8-27b"
+   "about": "Vedanta Ltd is a metals and mining company that produces aluminium.",
+   "basis": "f18a48a6bd1a",
+   "items": 11,
+   "updated": "2026-12-23T10:15+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "VAML": {
    "summary": "Vedanta Aluminium Metal Ltd. announced a Rs 3,400 crore share buyback program with a record date of December 29, following a board meeting that approved the first buyback after its demerger.",
@@ -1201,22 +1201,6 @@
    "updated": "2026-12-22T18:31+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "HDFCBANK": {
-   "summary": "HDFC Bank is preparing to release its Q3 earnings on January 16. The Financials sector index has slipped 0.7% in the last session and 2.1% over the past five sessions.",
-   "why": "The upcoming earnings report could influence the bank’s performance outlook and affect shareholder sentiment.",
-   "upside": "",
-   "downside": "",
-   "watch": [
-    "Q3 earnings release on Jan 16",
-    "Sector index decline in recent sessions",
-    "PulsEdge flagged the earnings event"
-   ],
-   "about": "",
-   "basis": "c2233bd69a91",
-   "items": 1,
-   "updated": "2026-12-22T22:42+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "CANFINHOME": {
    "summary": "Can Fin Homes has declared a second interim dividend of Rs 8.50 per equity share for its shareholders. The company also announced a record date to determine who is eligible for this payout. Meanwhile, the broader financial sector index has seen declines over the past few sessions.",
    "why": "Dividends give shareholders a direct cash payout, which can signal that the company is confident in its earnings. However, the wider sector is experiencing downward movement.",
@@ -1295,6 +1279,22 @@
    "items": 3,
    "updated": "2026-12-22T08:16+05:30",
    "model": "qwen/qwen3.8-27b"
+  },
+  "BPCL": {
+   "summary": "BPCL has clarified that a large tax penalty proposed by the Tamil Nadu Commercial Taxes Department is not final and will be contested legally. The company stated that the tax collected was fully deposited. Investors should watch the legal outcome for any cash outflows.",
+   "why": "This matters because a confirmed penalty could reduce profits and affect quarterly earnings.",
+   "upside": "If the penalty is dismissed, there will be no additional cash outflow.",
+   "downside": "If the penalty is upheld, it could impact quarterly earnings.",
+   "watch": [
+    "Legal outcome of penalty dispute",
+    "Updates from Tamil Nadu tax department",
+    "Quarterly earnings impact"
+   ],
+   "about": "",
+   "basis": "5e49a2397bc4",
+   "items": 2,
+   "updated": "2026-12-23T10:15+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "ADANIPOWER": {
    "summary": "Adani Power Limited recently confirmed a new service order from ION Exchange. Meanwhile, the wider energy sector saw a small dip over the past few sessions.",
