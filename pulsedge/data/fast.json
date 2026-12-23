@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-23T14:24:05+05:30",
+ "updated": "2026-12-23T14:24:32+05:30",
  "items": [
   {
    "id": "e119f8d5bc3ba3b7",
@@ -82,6 +82,73 @@
    "original": "STL Networks Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
    "latency": 53.2,
    "lane": "fast"
+  },
+  {
+   "id": "86768c4d953b4e16",
+   "time": "2026-12-23T14:21:56+05:30",
+   "headline": "Muthoot, Manappuram, IIFL Finance: Gold loan shares rally post yesterday's dip post FM Sitharaman's gold auction remarks",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/muthoot-manappuram-iifl-finance-gold-loan-shares-rally-post-yesterdays-dip-post-fm-sitharamans-gold-auction-remarks-11798012684404.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "MUTHOOTFIN",
+     "direction": "up"
+    },
+    {
+     "symbol": "MANAPPURAM",
+     "direction": "up"
+    },
+    {
+     "symbol": "IIFL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "impact": 50,
+   "confidence": 60,
+   "category": "Market Recovery",
+   "action": "Watch for follow-through buying after yesterday's dip.",
+   "reason": [
+    "Gold loan shares rebounded following supportive remarks from the Finance Minister."
+   ],
+   "risks": [
+    "Volatility can persist after regulatory or policy-related comments."
+   ],
+   "plain": "Gold loan company shares bounced back after a dip following recent comments from the Finance Minister.",
+   "why": "It shows how quickly market sentiment can shift when officials clarify policies affecting lending businesses.",
+   "check": "See if trading volumes remain high as the price recovers.",
+   "original": "Shares of Muthoot Finance, Manappuram Finance and IIFL Finance rebounded Wednesday after Finance Minister Nirmala Sitharaman urged lenders to give gold-loan borrowers time to repay before auctioning jewellery.&nbsp;",
+   "latency": 156.8,
+   "lane": "fast",
+   "quotes": {
+    "MUTHOOTFIN": {
+     "px": 2442.9,
+     "prev": 2425.3,
+     "move": 0.73,
+     "at": "2026-12-23T14:24:32+05:30",
+     "delay": 900
+    },
+    "MANAPPURAM": {
+     "px": 250.4,
+     "prev": 239.0,
+     "move": 4.77,
+     "at": "2026-12-23T14:24:32+05:30",
+     "delay": 900
+    },
+    "IIFL": {
+     "px": 462.2,
+     "prev": 444.1,
+     "move": 4.08,
+     "at": "2026-12-23T14:24:32+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "521293bb14140322",
@@ -2521,33 +2588,6 @@
    "why": "Routine reporting of fund prices does not affect listed stocks.",
    "check": "",
    "original": "PVTBANK : Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund - Kotak Nifty Private Bank ETF as on December 22, 2026 is Rs. 31.299. |SUBJECT: Declaration of NAV",
-   "latency": 108.2,
-   "lane": "fast"
-  },
-  {
-   "id": "94a04219a63c461a",
-   "time": "2026-12-23T12:48:00+05:30",
-   "headline": "Kotak Nifty Midcap 50 ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Mutual Fund",
-   "action": "",
-   "reason": [
-    "Routine NAV declaration."
-   ],
-   "risks": [],
-   "plain": "A mutual fund published its daily net asset value update.",
-   "why": "Routine reporting of fund prices does not affect listed stocks.",
-   "check": "",
-   "original": "MIDCAP : Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund - Kotak Midcap 50 ETF - Kotak Midcap 50 ETF as on December 22, 2026 is Rs. 18.181. |SUBJECT: Declaration of NAV",
    "latency": 108.2,
    "lane": "fast"
   }
