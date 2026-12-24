@@ -1,7 +1,36 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-24T15:18:53+05:30",
+ "updated": "2026-12-24T15:20:45+05:30",
  "items": [
+  {
+   "id": "6cff629ff82b2a0f",
+   "time": "2026-12-24T15:19:06+05:30",
+   "headline": "Windlas Biotech Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_19453_WebXMLFile_20261224_151905278.xml",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Healthcare"
+   ],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Corporate Governance",
+   "action": "",
+   "reason": [
+    "Routine trading window closure intimation for insiders."
+   ],
+   "risks": [],
+   "plain": "The company has temporarily closed trading for its insiders as per routine rules.",
+   "why": "This is a standard compliance procedure and has no impact on the stock's price.",
+   "check": "",
+   "original": "WINDLAS BIOTECH LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+   "latency": 99.6,
+   "lane": "fast"
+  },
   {
    "id": "77ecce324d506f3a",
    "time": "2026-12-24T15:16:21+05:30",
@@ -425,6 +454,52 @@
    "original": "Advani Hotels & Resorts (India) Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 44.0,
    "lane": "fast"
+  },
+  {
+   "id": "beab229e71afc77f",
+   "time": "2026-12-24T15:06:02+05:30",
+   "headline": "IndusInd Bank stock gains 4% in weak market, hits four-month high",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/indusind-bank-stock-gains-4-in-weak-market-hits-four-month-high-126122400558_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "INDUSINDBK",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 50,
+   "confidence": 80,
+   "category": "Market Action",
+   "action": "Watch for follow-through above recent swing highs.",
+   "reason": [
+    "Stock gained 4% reaching a four-month high.",
+    "Shows strong momentum defying a weak broader market."
+   ],
+   "risks": [
+    "Price has already moved significantly, risking profit booking."
+   ],
+   "plain": "A major bank's shares rose sharply to a four-month high despite a weak overall market.",
+   "why": "Strong price momentum can attract more buyers, but chasing a stock after a big jump carries risks.",
+   "check": "Look at trading volumes to see if large investors are participating in the rally.",
+   "original": "The stock price of IndusInd Bank hit a four-month high of ₹1,029.90. It has surged 24% from its November low of ₹827.70 on the BSE.",
+   "latency": 883.6,
+   "lane": "fast",
+   "quotes": {
+    "INDUSINDBK": {
+     "px": 1014.75,
+     "prev": 993.35,
+     "move": 2.15,
+     "at": "2026-12-24T15:20:45+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "ff00f77dea339aed",
@@ -2323,74 +2398,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "8a90bb1770c4f392",
-   "time": "2026-12-24T13:51:16+05:30",
-   "headline": "Bosch share price slips 11% on huge volume after 34% rally in past 1 month",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/bosch-share-price-slips-11-on-huge-volume-after-34-rally-in-past-1-month-126122400477_1.html",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "BOSCHLTD",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Bosch turned ex-stock split and bonus on December 23, 2026, after the company undertook a 1:5 stock split, followed by a 3:1 bonus issue.",
-   "latency": 165.6,
-   "lane": "fast",
-   "quotes": {
-    "BOSCHLTD": {
-     "px": 2920.0,
-     "prev": 3270.0,
-     "move": -10.7,
-     "at": "2026-12-24T13:54:01+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "6d348266fc1fee09",
-   "time": "2026-12-24T13:49:47+05:30",
-   "headline": "Kernex Microsystems (India) Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/KERNEX_24122026134935_IntimationArbitration.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Kernex Microsystems (India) Limited has informed the Exchange regarding 'Final Arbitration Award'. |SUBJECT: Updates",
-   "latency": 63.0,
-   "lane": "fast"
   }
  ]
 }
