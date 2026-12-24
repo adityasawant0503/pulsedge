@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-24T20:54:45+05:30",
+ "updated": "2026-12-24T20:55:14+05:30",
  "items": [
   {
    "id": "f462d1b4a9704d2f",
@@ -32,6 +32,33 @@
    "check": "Open the source and read what the company actually said.",
    "original": "SBI Life Insurance Company Limited has informed the Exchange about suspected security event affecting one of our internet facing applications. |SUBJECT: General Updates",
    "latency": 36.3,
+   "lane": "fast"
+  },
+  {
+   "id": "a15c2d9eb51030ac",
+   "time": "2026-12-24T20:38:14+05:30",
+   "headline": "SEBI proposes wider automatic trading curbs to prevent insider trading",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "The Securities and Exchange Board of India (SEBI) has proposed expanding automatic trading restrictions on designated persons of listed companies and their immediate relatives to cover all unpublished price-sensitive information, including mergers, acquisitions, dividend announcements and fundraisin",
+   "latency": 1020.4,
    "lane": "fast"
   },
   {
@@ -1207,6 +1234,32 @@
    "lane": "fast"
   },
   {
+   "id": "84c000448927577e",
+   "time": "2026-12-24T19:10:23+05:30",
+   "headline": "US Stock Market live: Wall Street trades higher as US-China trade truce extension lifts sentiment",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-market-futures-us-china-trade-truce-santa-claus-rally-nvidia-micron-intel-ai-stocks-treasury-yields-inflation-news-24th-december-2026/liveblog/137018010.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "No listed-stock impact",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "No listed company is clearly affected.",
+   "check": "",
+   "original": "US Stock Market live: Wall Street trades higher as US-China trade truce extension lifts sentiment",
+   "lane": "fast"
+  },
+  {
    "id": "17325a6c03153c92",
    "time": "2026-12-24T19:10:23+05:30",
    "headline": "US Stock Market live: Wall Street opens higher as US-China trade truce extension lifts sentiment",
@@ -2194,61 +2247,6 @@
    "check": "",
    "original": "CAPITAL SMALL FINANCE BANK LIMITED has informed the Exchange about Change in Directors/KMP/SMP/Auditor/RTA |SUBJECT: Change in Directors/KMP/SMP/Auditor/RTA",
    "latency": 57.1,
-   "lane": "fast"
-  },
-  {
-   "id": "161a7cff3c6c79a9",
-   "time": "2026-12-24T18:32:42+05:30",
-   "headline": "Sammaan Finserve Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/content/debt/WDM/IBCCL_24122026183055_SFL_Exchange_Intimation_57_Retail_23122026_150.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
-   "latency": 84.1,
-   "lane": "fast"
-  },
-  {
-   "id": "c4dc87c7c249d900",
-   "time": "2026-12-24T18:31:50+05:30",
-   "headline": "KIOCL Limited",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 10,
-   "confidence": 50,
-   "category": "Volume Clarification",
-   "action": "",
-   "reason": [
-    "Standard exchange query for unusual volume movement.",
-    "No fundamental news or disclosures attached."
-   ],
-   "risks": [],
-   "plain": "The stock exchange has asked the company to explain a sudden surge in its trading volume.",
-   "why": "It is a routine check for unusual market activity and does not mean any official business news has occurred yet.",
-   "check": "",
-   "original": "Significant increase in volume has been observed in KIOCL Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written to the company. The response from the",
-   "latency": 51.9,
    "lane": "fast"
   }
  ]
