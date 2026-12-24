@@ -1,7 +1,44 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-24T08:34:18+05:30",
+ "updated": "2026-12-24T08:39:18+05:30",
  "items": [
+  {
+   "id": "c1f6b28563074ed4",
+   "time": "2026-12-24T08:38:15+05:30",
+   "headline": "Bosch Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/BOSCHLTD2024_24122026083757_Letter2SEintimationofallotment.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BOSCHLTD",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Auto Components"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Corporate Action",
+   "action": "Monitor for any unusual volume spikes, but no immediate trade is required.",
+   "reason": [
+    "Bonus share allotment is a routine corporate action that increases share count without changing total market value.",
+    "Such announcements typically do not trigger significant price movement on the day of the announcement."
+   ],
+   "risks": [
+    "Short-term technical support levels may shift due to the change in share price and count."
+   ],
+   "plain": "The company announced it is giving extra shares to existing owners for free.",
+   "why": "This does not change the company's total value, so it is usually safe to ignore for trading.",
+   "check": "",
+   "original": "Bosch Limited has informed the Exchange about General Updates - Allotment of Bonus Equity Shares |SUBJECT: General Updates",
+   "latency": 63.5,
+   "lane": "fast"
+  },
   {
    "id": "edc43b3fa2ee1127",
    "time": "2026-12-24T08:29:11+05:30",
@@ -2336,33 +2373,6 @@
    "check": "",
    "original": "Kapston Services Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 85.1,
-   "lane": "fast"
-  },
-  {
-   "id": "95630162833065c9",
-   "time": "2026-12-23T18:45:19+05:30",
-   "headline": "Bikewo Green Tech Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/BIKEWO2016_23122026184408_Proceedings.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Bikewo Green Tech Limited has informed the Exchange regarding Proceedings of Extraordinary General Meeting held on December 23, 2026. Further, the company has submitted the Exchange a copy of Srutinizers report along with voting results. |SUBJECT: Shareholders meeting",
-   "latency": 67.5,
    "lane": "fast"
   }
  ]
