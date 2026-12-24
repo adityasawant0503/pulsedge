@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-24T21:22:14+05:30",
+ "updated": "2026-12-24T21:22:49+05:30",
  "items": [
+  {
+   "id": "17f14b9be7c0fa38",
+   "time": "2026-12-24T21:21:17+05:30",
+   "headline": "Max Estates Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_22709_WebXMLFile_20261224_212116503.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Realty"
+   ],
+   "impact": 10,
+   "confidence": 90,
+   "category": "Corporate Action",
+   "action": "Ignore routine acquisition filing with no immediate price impact.",
+   "reason": [
+    "Routine disclosure regarding an acquisition agreement.",
+    "No immediate financial details or impact provided."
+   ],
+   "risks": [
+    "Deal terms might change."
+   ],
+   "plain": "Max Estates shared a routine update about an acquisition agreement with the stock exchange.",
+   "why": "This is standard regulatory paperwork that does not immediately change the company's financial health or share value.",
+   "check": "",
+   "original": "Max Estates Limited has informed the Exchange regarding Acquisition (including agreement to acquire) |SUBJECT: Acquisition (including agreement to acquire)-XBRL",
+   "latency": 92.5,
+   "lane": "fast"
+  },
   {
    "id": "eef0159f35f742bf",
    "time": "2026-12-24T21:18:32+05:30",
@@ -2220,33 +2252,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 |SUBJECT: Change in Management",
    "latency": 51.4,
-   "lane": "fast"
-  },
-  {
-   "id": "b98cd4aa2647c997",
-   "time": "2026-12-24T18:35:47+05:30",
-   "headline": "Deepak Fertilizers and Petrochemicals Corporation Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/DEEPAKFERT_24122026183454_Intimation_to_Stock_Exchange.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Deepak Fertilizers And Petrochemicals Corporation Limited has informed the Exchange about Action(s) taken or orders passed |SUBJECT: Action(s) taken or orders passed",
-   "latency": 49.6,
    "lane": "fast"
   }
  ]
