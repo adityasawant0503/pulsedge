@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-24T10:15:48+05:30",
+ "updated": "2026-12-24T10:16:47+05:30",
  "items": [
   {
    "id": "f3acfe446d9d7926",
@@ -39,6 +39,58 @@
      "prev": 280.45,
      "move": -0.21,
      "at": "2026-12-24T10:15:48+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "8f27212ba572f989",
+   "time": "2026-12-24T10:12:52+05:30",
+   "headline": "UPI MDR rollout decision deferred: Paytm, Pine Labs, MobiKwik shares crash up to 6%; what experts flagged",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/upi-mdr-rollout-decision-deferred-paytm-pine-labs-mobikwik-shares-crash-up-to-6-what-experts-flagged-11798087066412.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "PAYTM",
+     "direction": "up"
+    },
+    {
+     "symbol": "PINELABS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "UPI MDR deferred: Stock market experts said that the decision on MDR rollout is a disappointment for companies like Paytm, Pine Labs, and Mibikwik. However, they believe this is a temporary impact, as the MDR implementation cannot be postponed indefinitely.",
+   "latency": 235.1,
+   "lane": "fast",
+   "quotes": {
+    "PAYTM": {
+     "px": 1624.3,
+     "prev": 1676.5,
+     "move": -3.11,
+     "at": "2026-12-24T10:16:47+05:30",
+     "delay": 900
+    },
+    "PINELABS": {
+     "px": 158.91,
+     "prev": 163.43,
+     "move": -2.77,
+     "at": "2026-12-24T10:16:47+05:30",
      "delay": 900
     }
    }
@@ -2562,33 +2614,6 @@
    "check": "",
    "original": "PANAMA PETROCHEM LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 54.3,
-   "lane": "fast"
-  },
-  {
-   "id": "ac6c1e8af63f91d4",
-   "time": "2026-12-23T20:21:25+05:30",
-   "headline": "Team India Guaranty Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_2018_WebXMLFile_20261223_202124456.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "TEAM INDIA GUARANTY LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-   "latency": 61.3,
    "lane": "fast"
   }
  ]
