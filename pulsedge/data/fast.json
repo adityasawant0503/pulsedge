@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-24T07:52:13+05:30",
+ "updated": "2026-12-24T08:06:44+05:30",
  "items": [
   {
    "id": "8747856eb3a1a7f5",
@@ -97,6 +97,45 @@
    "check": "Observe the stocks’ price movement over the next few trading days.",
    "original": "Jatin Gedia recommends buying ITC, Exide Industries and Hindustan Unilever with defined targets and stop-losses.",
    "latency": 356.7,
+   "lane": "fast"
+  },
+  {
+   "id": "dacb8bdd5b641708",
+   "time": "2026-12-24T07:41:31+05:30",
+   "headline": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action/articleshow/137000775.cms",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "OIL",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Energy",
+    "Oil & Gas"
+   ],
+   "impact": 40,
+   "confidence": 60,
+   "category": "Commodity Price Movement",
+   "action": "Monitor intraday price action for confirmation of the downward trend.",
+   "reason": [
+    "Global oil prices fell due to reduced geopolitical risk.",
+    "Lower crude prices typically pressure oil marketing and refining margins."
+   ],
+   "risks": [
+    "Geopolitical tensions could resurge, causing a sharp price reversal.",
+    "Domestic fuel price adjustments may lag global crude movements."
+   ],
+   "plain": "Global oil prices fell because the US leader said he would not attack Iran right away.",
+   "why": "Lower oil costs can hurt profits for companies that buy and sell fuel, so their shares might drop.",
+   "check": "Check if the stock price is falling along with global oil prices.",
+   "original": "Oil prices retreated after Trump ruled out action against Iran, easing immediate supply fears: Brent fell 31 cents to $90.34 a barrel and WTI slipped 11 cents to $81.18. Both had shed over 3% Wednesday. However, Houthi-reported attacks in Saudi Arabia and drone strikes on three tankers near Basra ke",
+   "latency": 1513.9,
    "lane": "fast"
   },
   {
@@ -2299,33 +2338,6 @@
    "check": "",
    "original": "Zydus Lifesciences Limited has informed the Exchange about Copy of Newspaper Publication |SUBJECT: Copy of Newspaper Publication",
    "latency": 47.3,
-   "lane": "fast"
-  },
-  {
-   "id": "24dc2bf48850e1d0",
-   "time": "2026-12-23T18:29:25+05:30",
-   "headline": "Delta Corp Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/DELTACORP_23122026182755_DCL.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Delta Corp Limited has informed the Exchange regarding Proceedings of Extraordinary General Meeting held on December 23, 2026 |SUBJECT: Shareholders meeting",
-   "latency": 74.0,
    "lane": "fast"
   }
  ]
