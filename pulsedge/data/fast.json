@@ -1,7 +1,35 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-24T11:26:18+05:30",
+ "updated": "2026-12-24T11:26:51+05:30",
  "items": [
+  {
+   "id": "e05c0d425cb90ac2",
+   "time": "2026-12-24T11:25:39+05:30",
+   "headline": "Indo-National Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/NIPPOBATRY_24122026112512_Trading_window_closuresd.pdf",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Corporate Governance",
+   "action": "",
+   "reason": [
+    "Routine trading window closure filing.",
+    "No material price-sensitive information."
+   ],
+   "risks": [],
+   "plain": "A company announced a temporary pause in share trading for its insiders.",
+   "why": "This is a routine administrative update that happens before financial results and does not affect regular investors.",
+   "check": "",
+   "original": "Indo-National Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+   "latency": 72.9,
+   "lane": "fast"
+  },
   {
    "id": "8974a1968f499653",
    "time": "2026-12-24T11:23:22+05:30",
@@ -2599,43 +2627,6 @@
    "check": "",
    "original": "TELEVISION ADVERTISING VOLUMES DECLINE 4% AMID RATINGS BLACKOUT, FORCING ADVERTISERS TO FOCUS ON CRICKET AND NON-FICTION SHOWS AMID UNCERTAINTY OVER VIEWERSHIP TRENDS - NEWSPAPER",
    "latency": 75.1,
-   "lane": "fast"
-  },
-  {
-   "id": "9185be97d4ca09db",
-   "time": "2026-12-24T09:12:41+05:30",
-   "headline": "JBM Auto among 4 stocks flashing RSI Trending Up signal",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/jbm-auto-among-4-stocks-flashing-rsi-trending-up-signal/slideshow/137001931.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "JBMA",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Auto Components"
-   ],
-   "impact": 10,
-   "confidence": 20,
-   "category": "technical_signal",
-   "action": "No immediate action; technical indicators alone do not confirm fundamental value.",
-   "reason": [
-    "RSI trending up is a lagging technical indicator, not a fundamental news event.",
-    "No new company-specific information provided."
-   ],
-   "risks": [
-    "Technical signals can fail in volatile markets."
-   ],
-   "plain": "A technical chart tool shows the stock's recent buying momentum is increasing.",
-   "why": "This is just a math calculation on past prices, not new news about the company's business.",
-   "check": "Look at the company's latest quarterly earnings report for real business updates.",
-   "original": "“RSI trending up” means that the Relative Strength Index (RSI) values are increasing, indicating strengthening momentum in the stock's price. The RSI is a technical indicator commonly used by traders to assess price momentum and trend strength.",
-   "latency": 519.7,
    "lane": "fast"
   }
  ]
