@@ -1,7 +1,40 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-24T07:23:44+05:30",
+ "updated": "2026-12-24T07:46:43+05:30",
  "items": [
+  {
+   "id": "f4b1cd6ec5846fd4",
+   "time": "2026-12-24T07:39:37+05:30",
+   "headline": "Gold subdued as US inflation data fuels Fed rate hike bets",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-subdued-as-us-inflation-data-fuels-fed-rate-hike-bets/articleshow/137000720.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Metals",
+    "Macro"
+   ],
+   "impact": 10,
+   "confidence": 20,
+   "category": "Commodity/Macro",
+   "action": "Monitor global macro sentiment for broader market correlation.",
+   "reason": [
+    "Global gold price movement is a macro signal, not specific to Indian listed equities.",
+    "No direct operational or financial impact on the candidate company."
+   ],
+   "risks": [
+    "Misinterpreting macro commodity moves as direct stock signals."
+   ],
+   "plain": "Gold prices fell slightly because high inflation in the US makes people think interest rates will rise.",
+   "why": "This is a global economic trend that does not directly change the business or value of the specific Indian company mentioned.",
+   "check": "",
+   "original": "Gold edged lower as persistent inflation strengthened expectations that the Federal Reserve may raise interest rates again next year. Spot prices slipped 0.2% to $3,615.88 an ounce, although February US futures gained 0.4% to $3,630.90. November PCE inflation eased to 3.8% from 3.9%, but stayed abov",
+   "latency": 426.3,
+   "lane": "fast"
+  },
   {
    "id": "31fb51afa57ea017",
    "time": "2026-12-24T07:21:10+05:30",
@@ -2279,35 +2312,6 @@
    "check": "",
    "original": "Thomas Scott (India) Limited has informed the Exchange regarding Outcome of Board Meeting held on December 23, 2026. |SUBJECT: Outcome of Board Meeting",
    "latency": 90.8,
-   "lane": "fast"
-  },
-  {
-   "id": "b138777da084e177",
-   "time": "2026-12-23T18:25:02+05:30",
-   "headline": "Pratham EPC Projects Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/PRATHAM_23122026182401_Reg_30icl__2_.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [],
-   "sectors": [],
-   "impact": 40,
-   "confidence": 60,
-   "category": "Corporate Announcement",
-   "action": "Watch for details on how the agreement impacts consolidated revenues.",
-   "reason": [
-    "Disclosure of a material agreement between holding company and subsidiary."
-   ],
-   "risks": [
-    "Lack of immediate financial scale details in the headline."
-   ],
-   "plain": "The company announced an important business agreement between its parent organization and a subsidiary.",
-   "why": "Internal corporate agreements can sometimes shift how profits and resources are managed within a corporate group.",
-   "check": "Read the official exchange filing to see the financial size of the agreement.",
-   "original": "Pratham EPC Projects Limited has informed regarding Disclosure of material issue-Agreement between holding and WOS |SUBJECT: Disclosure of material issue",
-   "latency": 103.8,
    "lane": "fast"
   }
  ]
