@@ -1,7 +1,75 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-24T14:18:39+05:30",
+ "updated": "2026-12-24T14:18:55+05:30",
  "items": [
+  {
+   "id": "77ec7e56c8ae9227",
+   "time": "2026-12-24T14:17:59+05:30",
+   "headline": "Sigma Solve Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_17648_WebXMLFile_20261224_141758231.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "SIGMA SOLVE LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+   "latency": 56.9,
+   "lane": "fast"
+  },
+  {
+   "id": "8f6a5a7d04b55bf8",
+   "time": "2026-12-24T14:17:57+05:30",
+   "headline": "Gujarat Mineral Development Corporation Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/GMDCLTD_24122026141737_stock_exchange_letter_esg_rating_2.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "GMDCLTD",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Gujarat Mineral Development Corporation Limited has informed the Exchange regarding a press release dated December 24, 2026, titled \"GMDC Secures CareEdge s Highest ESG Rating, Score Rises to 80.1\". |SUBJECT: Press Release",
+   "latency": 58.9,
+   "lane": "fast",
+   "quotes": {
+    "GMDCLTD": {
+     "px": 471.8,
+     "prev": 429.8,
+     "move": 9.77,
+     "at": "2026-12-24T14:18:55+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "4dfa50c788f0148b",
    "time": "2026-12-24T14:15:28+05:30",
@@ -2372,60 +2440,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "Pace Digitek Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
    "latency": 104.0,
-   "lane": "fast"
-  },
-  {
-   "id": "9d5849e9c062ff27",
-   "time": "2026-12-24T12:45:57+05:30",
-   "headline": "Torrent Investments Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/content/debt/WDM/TORRENTINV_24122026124522_Closure_of_Trading_Window.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Trading Window |SUBJECT: Trading Window",
-   "latency": 131.0,
-   "lane": "fast"
-  },
-  {
-   "id": "7f15658164a576b7",
-   "time": "2026-12-24T12:45:14+05:30",
-   "headline": "PACE DIGITEK: CO WINS ORDER WORTH 367 CR RUPEES",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/12246",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "PACE DIGITEK: CO WINS ORDER WORTH 367 CR RUPEES",
-   "latency": 52.8,
    "lane": "fast"
   }
  ]
