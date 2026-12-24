@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-24T17:10:37+05:30",
+ "updated": "2026-12-24T17:11:10+05:30",
  "items": [
   {
    "id": "c4cd86fdd0226065",
@@ -243,6 +243,33 @@
    "check": "",
    "original": "Fedbank Financial Services Limited has informed the Exchange about Credit Rating |SUBJECT: Credit Rating",
    "latency": 71.0,
+   "lane": "fast"
+  },
+  {
+   "id": "d7d7b259ea1d4c2f",
+   "time": "2026-12-24T17:05:00+05:30",
+   "headline": "Reserve Money and Money Supply for the fortnight ended on December 15, 2026",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "No listed-stock impact",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "No listed company is clearly affected.",
+   "check": "",
+   "original": "The Reserve Bank has today released data on Reserve Money and Money Supply for the fortnight ended on December 15, 2026. Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1774",
+   "latency": 370.2,
    "lane": "fast"
   },
   {
@@ -2248,38 +2275,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "CEAT: CO TO CONSIDER Q3 RESULT ON JAN 14",
    "latency": 45.5,
-   "lane": "fast"
-  },
-  {
-   "id": "e5fe13adcb35eb3e",
-   "time": "2026-12-24T16:01:22+05:30",
-   "headline": "Emami Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/EMAMILTD2_24122026160044_Intimation_Closure_of_Trading_Window_Q3.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "EMAMILTD",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Emami Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 19.6,
    "lane": "fast"
   }
  ]
