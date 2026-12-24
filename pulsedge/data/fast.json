@@ -1,7 +1,40 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-24T08:32:47+05:30",
+ "updated": "2026-12-24T08:34:18+05:30",
  "items": [
+  {
+   "id": "edc43b3fa2ee1127",
+   "time": "2026-12-24T08:29:11+05:30",
+   "headline": "US markets today: Nvidia to Meta - How did Magnificent Seven stocks performed amid Santa rally?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-to-meta-how-magnificent-seven-stocks-performed-amid-santa-rally-11798079276784.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "US Tech"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Market Colour",
+   "action": "Monitor Nifty IT opening sentiment for any spillover from US tech gains.",
+   "reason": [
+    "US market performance is background noise for Indian intraday trading.",
+    "No specific Indian company or sector is directly impacted by this US close."
+   ],
+   "risks": [
+    "Overreacting to overnight US moves without Indian context.",
+    "Ignoring domestic cues that may override global trends."
+   ],
+   "plain": "US stock markets went up slightly, with tech stocks leading the gains.",
+   "why": "This is general global news that does not directly change the value of specific Indian companies.",
+   "check": "",
+   "original": "US markets today: The S&amp;P 500 climbed 0.8% to close at 7,378.44, while the Dow Jones Industrial Average advanced 0.7% to 50,106.46. The tech-heavy Nasdaq Composite outperformed, rising 1.1% to settle at 25,028.96.",
+   "latency": 307.5,
+   "lane": "fast"
+  },
   {
    "id": "b8c86397e6634b76",
    "time": "2026-12-24T08:29:11+05:30",
@@ -2330,33 +2363,6 @@
    "check": "",
    "original": "Bikewo Green Tech Limited has informed the Exchange regarding Proceedings of Extraordinary General Meeting held on December 23, 2026. Further, the company has submitted the Exchange a copy of Srutinizers report along with voting results. |SUBJECT: Shareholders meeting",
    "latency": 67.5,
-   "lane": "fast"
-  },
-  {
-   "id": "4be6d6c333af7399",
-   "time": "2026-12-23T18:43:03+05:30",
-   "headline": "Tarsons Products Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/TARSONS_23122026184248_TradingWindow_Intimation_Q3_FY27.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Tarsons Products Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 53.5,
    "lane": "fast"
   }
  ]
