@@ -1,7 +1,99 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-24T12:33:24+05:30",
+ "updated": "2026-12-24T12:34:53+05:30",
  "items": [
+  {
+   "id": "fabe5818f3f1edc7",
+   "time": "2026-12-24T12:32:48+05:30",
+   "headline": "Bank of India",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/BANKINDIA5_24122026123200_TWC.pdf",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Regulatory",
+   "action": "",
+   "reason": [
+    "Routine trading window closure intimation.",
+    "No price-sensitive business information."
+   ],
+   "risks": [],
+   "plain": "The bank announced a routine temporary closure of its trading window for insiders.",
+   "why": "This is a standard regulatory compliance filing that has no impact on the company's business or share price.",
+   "check": "",
+   "original": "Bank Of India has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+   "latency": 125.4,
+   "lane": "fast"
+  },
+  {
+   "id": "218b825d094e94ec",
+   "time": "2026-12-24T12:32:18+05:30",
+   "headline": "Barclays Investments & Loans (India) Private Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/BILIPL_24122026123116_Confirmationofpayment24122026.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Financial Services"
+   ],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Corporate Action",
+   "action": "",
+   "reason": [
+    "Routine confirmation of debt payment.",
+    "No direct impact on listed equities."
+   ],
+   "risks": [],
+   "plain": "A private financial firm confirmed the payment of interest and principal on its debt.",
+   "why": "This is a routine administrative update for debt holders and does not affect regular stock investors.",
+   "check": "",
+   "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
+   "latency": 155.4,
+   "lane": "fast"
+  },
+  {
+   "id": "e0f5ab6833381f7f",
+   "time": "2026-12-24T12:30:22+05:30",
+   "headline": "Sudarshan Chemical buyback: Board approves ₹210 crore share repurchase; check price, other key details",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/sudarshan-chemical-buyback-board-approves-rs-210-crore-share-repurchase-check-price-other-key-details-11798094511652.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "Chemicals"
+   ],
+   "impact": 65,
+   "confidence": 80,
+   "category": "Corporate Action",
+   "action": "Watch for the record date announcement and response in the stock price.",
+   "reason": [
+    "Board approved a share buyback worth ₹210 crore.",
+    "Buybacks at a premium often support stock prices short-term."
+   ],
+   "risks": [
+    "The stock may already have factored in the news if leaked beforehand."
+   ],
+   "plain": "A chemical company's board approved a plan to buy back its own shares worth a significant amount.",
+   "why": "Share buybacks can support the stock price as the company is willing to buy shares back at a premium.",
+   "check": "Look up the official record date set by the company for the buyback.",
+   "original": "Sudarshan Chemical buyback: The board of the specialty chemicals company has announced a ₹210 crore share buyback at a premium to the current market price. The stock has rallied 29% in six months. Check key details",
+   "latency": 271.4,
+   "lane": "fast"
+  },
   {
    "id": "b98fed437bc89bad",
    "time": "2026-12-24T12:30:16+05:30",
@@ -885,6 +977,38 @@
    "check": "Open the source and read what the company actually said.",
    "original": "INDIA FINANCE MINISTER INTRODUCES BANKING REFORMS BILL IN PARLIAMENT; BILL SEEKS TO RAISE FOREIGN STAKE IN GOVT BANKS TO 49%",
    "latency": 13.9,
+   "lane": "fast"
+  },
+  {
+   "id": "9a863eaf06c31403",
+   "time": "2026-12-24T12:12:52+05:30",
+   "headline": "Carlsberg India shares extend gains after listing at a bumper 20% premium against IPO price",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/carlsberg-india-shares-extend-gain-after-listing-at-a-bumper-20-premium-against-ipo-price-buy-sell-or-hold-11798092740919.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Consumer Goods"
+   ],
+   "impact": 30,
+   "confidence": 70,
+   "category": "Market Update",
+   "action": "",
+   "reason": [
+    "Post-listing price movement report.",
+    "No new fundamental catalysts provided."
+   ],
+   "risks": [
+    "High volatility is common immediately following a strong initial public offering."
+   ],
+   "plain": "A newly listed beverage company saw its share price continue to rise following a strong market debut.",
+   "why": "While positive for early investors, reports on stocks that have already moved significantly offer no actionable edge.",
+   "check": "",
+   "original": "With established regional positions, broad distribution and a growing premium portfolio, Carlsberg India has opportunities to expand its presence and capacity",
+   "latency": 1321.4,
    "lane": "fast"
   },
   {
@@ -2248,119 +2372,6 @@
    "check": "",
    "original": "Syngene International Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 36.3,
-   "lane": "fast"
-  },
-  {
-   "id": "b1549753a6600081",
-   "time": "2026-12-24T11:21:18+05:30",
-   "headline": "Jain Irrigation Systems Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/JISLDVREQS_24122026112053_SE_LETTER_WINDOW_CLOSURE__24_December_2026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Jain Irrigation Systems Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 59.3,
-   "lane": "fast"
-  },
-  {
-   "id": "8195246434a72c2c",
-   "time": "2026-12-24T11:19:53+05:30",
-   "headline": "IG Petrochemicals Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/IGPL_24122026111926_IGPL_CTW_Dec2026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "IG Petrochemicals Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 54.3,
-   "lane": "fast"
-  },
-  {
-   "id": "2c0232e1c2d67240",
-   "time": "2026-12-24T11:18:52+05:30",
-   "headline": "Emami Realty Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_3373_WebXMLFile_20261224_111851724.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "EMAMILTD",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "EMAMI REALTY LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-   "latency": 55.9,
-   "lane": "fast"
-  },
-  {
-   "id": "c8a55255471cdaa6",
-   "time": "2026-12-24T11:18:23+05:30",
-   "headline": "ZAGGLE PREPAID OCEAN SERVICES: CO ENTERS INTO AGREEMENT WITH GUJARAT ENERGY LIMITED; AGREEMENT TO PROVIDE ZAGGLE FLEET PROGRAMME; EXECUTION PERIOD OF 5 YEARS; REVENUE DEPENDENT ON TRANSACTIONS AND USERS ONBOARDED",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/12238",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "ZAGGLE PREPAID OCEAN SERVICES: CO ENTERS INTO AGREEMENT WITH GUJARAT ENERGY LIMITED; AGREEMENT TO PROVIDE ZAGGLE FLEET PROGRAMME; EXECUTION PERIOD OF 5 YEARS; REVENUE DEPENDENT ON TRANSACTIONS AND USERS ONBOARDED",
-   "latency": 25.2,
    "lane": "fast"
   }
  ]
