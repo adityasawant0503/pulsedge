@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-24T14:01+05:30",
+ "updated": "2026-12-24T14:16+05:30",
  "nifty50": {
   "updated": "2026-12-21",
   "symbols": [
@@ -298,19 +298,20 @@
    "model": "openai/gpt-oss-120b"
   },
   "BOSCHLTD": {
-   "summary": "Bosch Ltd. shares experienced sharp price swings, dropping significantly after reaching recent 52-week highs and hitting the record date for a bonus issue and stock split. These sudden movements followed a strong rally over the past month.",
-   "why": "Corporate actions like stock splits and bonus issues change the number of shares and share price, which can create confusion and volatility for shareholders.",
-   "upside": "The stock recently saw strong momentum, hitting 52-week highs following its bonus issue and stock split.",
-   "downside": "Further profit booking by investors could extend the recent share price correction.",
+   "summary": "Bosch shares have been volatile recently. After a 34% rally in a month, the stock slipped 11% on heavy volume. It also fell 6% following the record date for a bonus issue and stock split, yet reached a 52‑week high after the split.",
+   "why": "Shareholders see price swings because corporate actions like bonus issues and splits can trigger large trades and affect the stock’s value.",
+   "upside": "",
+   "downside": "The price drop after the bonus issue and split could continue if more investors book profits.",
    "watch": [
-    "Whether the share price stabilizes after recent volatility",
-    "Trading volume and market trends in the auto sector"
+    "Price reaction to the bonus issue and split record date",
+    "Movement of the stock relative to its VWAP",
+    "Sector index trend (+1.0% last session)"
    ],
-   "about": "Bosch Ltd. operates in the automobile and auto components sector and is part of the Nifty 500 index.",
-   "basis": "238f2801c577",
-   "items": 6,
-   "updated": "2026-12-24T14:01+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "Bosch Ltd. operates in the automobile and auto components sector.",
+   "basis": "e7770a65367d",
+   "items": 7,
+   "updated": "2026-12-24T14:16+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "COALINDIA": {
    "summary": "Coal India Ltd. has no company‑specific news recently, but its sector index (Oil & Gas) rose modestly, up 0.3% in the last session and 0.8% over five sessions.",
@@ -375,22 +376,6 @@
    "updated": "2026-12-24T12:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "HFCL": {
-   "summary": "HFCL Ltd. is undergoing a demerger, with its promoter group buying additional shares ahead of the split. The promoter group’s recent purchase increased their stake to 28.88%.",
-   "why": "Shareholding changes and a planned demerger can affect the company’s structure and potential value for existing shareholders.",
-   "upside": "The demerger could unlock value if the split creates more focused, potentially higher‑valued entities.",
-   "downside": "The market may have already priced in the demerger, limiting immediate upside.",
-   "watch": [
-    "Promoter group’s shareholding percentage after the latest purchase",
-    "Details and timeline of the planned demerger",
-    "Market reaction to the demerger announcement"
-   ],
-   "about": "HFCL Ltd. operates in the telecommunications sector.",
-   "basis": "d7b94731c844",
-   "items": 2,
-   "updated": "2026-12-24T14:01+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "BEL": {
    "summary": "Bharat Electronics Ltd. announced it won a new government contract worth 1,035 crore rupees. This is a recent development for the company, which is one of India's 50 largest listed firms.",
    "why": "Winning new contracts means the company has more work to do, which can lead to higher future profits for shareholders.",
@@ -423,21 +408,21 @@
    "updated": "2026-12-23T13:00+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "VOLTAS": {
-   "summary": "Voltas Ltd. showed a strong upward momentum on technical indicators, while a major rival, Daikin India, announced large investments to expand its R&D and manufacturing in the country. The mix of positive price signals and rising competition is shaping the current market view on the stock.",
-   "why": "Shareholders should watch because the technical rally could boost short‑term price, but expanding competition may squeeze Voltas' market share and pricing power.",
-   "upside": "If the RSI‑based upward momentum persists, Voltas could enjoy further price appreciation.",
-   "downside": "Aggressive capacity expansion by rivals like Daikon could pressure Voltas' market share and pricing.",
+  "HFCL": {
+   "summary": "Promoter group entities of HFCL Ltd. have bought more shares in the company. This comes ahead of a planned demerger, which is a spin-off that splits the business into two parts.",
+   "why": "When company owners buy more shares, it can show confidence in the business. However, the market may have already reacted to the news of the upcoming split.",
+   "upside": "",
+   "downside": "The market may already have priced in the demerger news.",
    "watch": [
-    "Daikin India's $4 billion revenue target and capacity expansion impact on Voltas",
-    "Sustainability of Voltas' RSI trending up signal",
-    "Performance of the Consumer Durables index and sector sentiment"
+    "Updates on the company demerger",
+    "Changes in promoter shareholding",
+    "Market reaction to the spin-off"
    ],
-   "about": "Voltas Ltd. is a consumer appliances maker known for air conditioners and related cooling solutions.",
-   "basis": "ca7a712a254c",
-   "items": 2,
-   "updated": "2026-12-24T12:30+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "HFCL Ltd. is a telecommunications company included in the Nifty 500 index of India's largest listed firms.",
+   "basis": "5e69e3ec0e23",
+   "items": 1,
+   "updated": "2026-12-24T14:16+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "LT": {
    "summary": "Larsen & Toubro Ltd. (LT) has announced it will acquire another business.",
@@ -453,6 +438,22 @@
    "basis": "ba20e88e3030",
    "items": 1,
    "updated": "2026-12-23T20:30+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "VOLTAS": {
+   "summary": "Voltas Ltd. (VOLTAS) is a consumer durables company listed on the NSE and part of the Nifty 500. The consumer durables sector index fell 0.2% in the last session and 0.8% over five sessions. A headline about Daikin India’s large investment in R&D and manufacturing in India highlights rising competition in the air‑conditioner market.",
+   "why": "The increased investment by a major competitor could affect Voltas’ sales and pricing power in the domestic and export markets.",
+   "upside": "",
+   "downside": "Higher competition from Daikin could pressure Voltas’ market share and pricing.",
+   "watch": [
+    "Daikin India’s expansion plans and any impact on the air‑conditioner market.",
+    "The trend in the consumer durables sector index.",
+    "Any new announcements or earnings releases from Voltas."
+   ],
+   "about": "Voltas is a consumer durables company listed on the NSE.",
+   "basis": "4d2e4e7e41fa",
+   "items": 1,
+   "updated": "2026-12-24T14:16+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "BLUESTARCO": {
@@ -804,22 +805,6 @@
    "updated": "2026-12-23T09:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "TMCV": {
-   "summary": "Tata Motors Ltd. is a Nifty 500 company in the capital goods sector. JSW has proposed a Rs 25,000‑cr investment in West Bengal that would reuse Tata Motors’ former site for an electric vehicle plant. The project could bring new activity to the site, but execution and regulatory approvals are uncertain.",
-   "why": "Shareholders should note that the redevelopment of the former site could affect the company’s assets and future earnings.",
-   "upside": "The revitalization of the former site could create new revenue opportunities.",
-   "downside": "Execution delays and regulatory hurdles could stall the project.",
-   "watch": [
-    "JSW investment progress",
-    "Regulatory approvals for the project",
-    "Impact on Tata Motors’ asset value"
-   ],
-   "about": "",
-   "basis": "299e06cb7a8a",
-   "items": 1,
-   "updated": "2026-12-23T09:00+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "M&M": {
    "summary": "Mahindra & Mahindra’s financial services arm announced a fresh NCD issuance of up to ₹700 crore, with a base issue of ₹250 crore and a green‑shoe option. An analyst, Ajit Mishra, has expressed a bullish stance on two stocks and a bearish stance on one, though the specific stocks are not disclosed.",
    "why": "The NCD issuance could affect the company’s capital structure and future lending capacity, while the analyst’s view may influence investor sentiment.",
@@ -899,6 +884,22 @@
    "items": 3,
    "updated": "2026-12-23T21:00+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "HINDALCO": {
+   "summary": "Hindalco Industries Ltd. has signed an MOU with the Gujarat government to build a new copper smelter and refinery, and it plans to set up an e‑waste and copper recycling facility. An analyst, Ajit Mishra, has expressed mixed views on stocks, but it is unclear which ones he favoured or penalised. The Metals sector index has shown a slight gain of 0.1% in the last session but a decline of 1.8% over five sessions.",
+   "why": "The new copper smelter and recycling facility could influence Hindalco’s production capacity and cost structure, directly affecting the company’s earnings and shareholder value.",
+   "upside": "If the copper smelter and recycling facility are completed on time and operate efficiently, they could improve margins and create new revenue streams.",
+   "downside": "Delays or cost overruns in the new projects, or a continued downturn in the metals sector, could negatively impact the company’s performance.",
+   "watch": [
+    "Progress and timeline of the copper smelter and refinery project in Gujarat",
+    "Development and operational readiness of the e‑waste and copper recycling facility",
+    "Performance of the Metals sector index and any related market sentiment"
+   ],
+   "about": "Hindalco Industries Ltd. is a metals and mining company listed on the NSE.",
+   "basis": "8c08409dc05d",
+   "items": 2,
+   "updated": "2026-12-24T14:16+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "INFY": {
    "summary": "Infosys is in the news for a subsidiary merger and a Q3 results preview amid rupee changes. The IT sector index fell last session and over five sessions.",
@@ -1056,22 +1057,6 @@
    "items": 1,
    "updated": "2026-12-24T10:30+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "HINDALCO": {
-   "summary": "Hindalco is part of the Metals sector, which has seen a slight recent dip. An analyst recently shared mixed views on a group of stocks, including Hindalco, but did not specify which ones were favored or penalized.",
-   "why": "Because the analyst's specific opinion on Hindalco is unclear, investors should monitor the stock for potential movement based on his broader market views.",
-   "upside": "",
-   "downside": "",
-   "watch": [
-    "Clarification on which specific stocks the analyst favors or dislikes",
-    "Further movement in the Metals sector index",
-    "General market reaction to the analyst's report"
-   ],
-   "about": "Hindalco is a large Indian company in the Metals and Mining sector.",
-   "basis": "4bb97bfaf5f9",
-   "items": 1,
-   "updated": "2026-12-24T08:30+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "TATATECH": {
    "summary": "Tata Technologies Ltd. has been flagged by PulsEdge following a recent NSE announcement. The IT sector index fell 1.3% in the last session and 1.8% over five sessions.",
@@ -1335,6 +1320,22 @@
    "basis": "5e49a2397bc4",
    "items": 2,
    "updated": "2026-12-23T10:15+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "ABDL": {
+   "summary": "Allied Blenders and Distillers Ltd. (ABDL) is currently dealing with a pending litigation update and has seen its shares rise after a ₹9 crore investment in a subsidiary. The company is listed in the Nifty 500 and operates in the FMCG sector. The sector index moved +0.6% in the last session and -0.2% over five sessions.",
+   "why": "Shareholders should note that legal disputes can create financial liabilities or reputational risks, while a new investment could boost future earnings.",
+   "upside": "A favorable resolution of the litigation or successful performance of the subsidiary investment could benefit the company.",
+   "downside": "An adverse legal outcome or penalties could hurt finances.",
+   "watch": [
+    "Outcome of the pending litigation",
+    "Performance of the subsidiary after the ₹9 crore investment",
+    "FMCG sector index trend"
+   ],
+   "about": "",
+   "basis": "4834c8673d3b",
+   "items": 2,
+   "updated": "2026-12-24T14:16+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "ADANIENSOL": {
