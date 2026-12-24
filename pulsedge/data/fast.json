@@ -1,7 +1,80 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-24T12:44:11+05:30",
+ "updated": "2026-12-24T12:45:22+05:30",
  "items": [
+  {
+   "id": "9846a5f70d355ce5",
+   "time": "2026-12-24T12:44:10+05:30",
+   "headline": "SWAN CORP LIMITED",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/SWANENERGY_24122026124358_SE_LETTER.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "SWANCORP",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "SWAN CORP LIMITED has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+   "latency": 72.1,
+   "lane": "fast"
+  },
+  {
+   "id": "6b4ac38b3a64ee27",
+   "time": "2026-12-24T12:43:55+05:30",
+   "headline": "HDFC Bank Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_24122026124024_SELetterESOP24122026.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "HDFCBANK",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "HDFC Bank Limited has informed the Exchange regarding Allotment of 242242 Shares. |SUBJECT: ESOP/ESOS/ESPS",
+   "latency": 87.1,
+   "lane": "fast",
+   "quotes": {
+    "HDFCBANK": {
+     "px": 860.0,
+     "prev": 865.0,
+     "move": -0.58,
+     "at": "2026-12-24T12:45:22+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "fd899b0e9542b73d",
    "time": "2026-12-24T12:41:58+05:30",
@@ -2337,61 +2410,6 @@
    "check": "See how these sectors open in the morning.",
    "original": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
    "latency": 315.6,
-   "lane": "fast"
-  },
-  {
-   "id": "59d7370e98146774",
-   "time": "2026-12-24T11:26:59+05:30",
-   "headline": "Hariom Pipe Industries Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/hariompipes_24122026112330_TWC_31122026.pdf",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Compliance",
-   "action": "No action needed for routine compliance filings.",
-   "reason": [
-    "Routine trading window closure intimation.",
-    "No new fundamental information."
-   ],
-   "risks": [],
-   "plain": "The company reported a routine closure of its trading window for insiders.",
-   "why": "This is a standard regulatory compliance filing that carries no impact on business operations or share price.",
-   "check": "",
-   "original": "Hariom Pipe Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 50.3,
-   "lane": "fast"
-  },
-  {
-   "id": "13151c69494531f4",
-   "time": "2026-12-24T11:26:36+05:30",
-   "headline": "Swara Baby Products shares rally nearly 10% after Q2 profit rises 35% YoY",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/swara-baby-products-shares-rally-nearly-10-after-q2-profit-rises-35-yoy-126122400277_1.html",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Swara Baby Products shares rise nearly 10 per cent after Q2 FY27 net profit jumps 35 per cent YoY to Rs 21.8 crore, while revenue climbs 46.3 per cent to Rs 407.2 crore.",
-   "latency": 821.0,
    "lane": "fast"
   }
  ]
