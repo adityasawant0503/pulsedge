@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-24T08:15+05:30",
+ "updated": "2026-12-24T08:30+05:30",
  "nifty50": {
   "updated": "2026-12-21",
   "symbols": [
@@ -75,6 +75,22 @@
   "items": 6
  },
  "stocks": {
+  "JUBLINGREA": {
+   "summary": "Jubilant Ingrevia Ltd. signed a 15‑year exclusive manufacturing agreement for a specialty personal‑care molecule targeting over ₹7,000 crore revenue, received SEBI clearance to issue non‑convertible securities, and redeemed existing debt securities.",
+   "why": "These moves could lift earnings and provide fresh capital while reducing leverage, which matters to shareholders.",
+   "upside": "If the company can scale production under the new deal, it could generate significant earnings growth.",
+   "downside": "Execution challenges, unfavorable pricing of the new securities, or liquidity strain from debt repayments could hurt performance.",
+   "watch": [
+    "Progress on scaling production for the 15‑year personal‑care molecule deal",
+    "Details and market pricing of the upcoming non‑convertible securities issuance",
+    "Company's liquidity position after recent debt redemption"
+   ],
+   "about": "Jubilant Ingrevia Ltd. is a chemicals company that manufactures specialty molecules for personal‑care and other applications.",
+   "basis": "44a775d55f2c",
+   "items": 3,
+   "updated": "2026-12-24T08:30+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "WAAREEENER": {
    "summary": "Waaree Energies received 38.35 million US dollars from tax credits in the US, which boosts its cash flow. At the same time, reports suggest the company is facing challenges related to a changing solar subsidy scheme in India.",
    "why": "The new cash helps the company pay its bills and grow without taking on debt, which can make the business more stable. However, if the Indian subsidy changes hurt demand, it could affect the company's future earnings.",
@@ -537,19 +553,19 @@
    "model": "gemini-flash-lite-latest"
   },
   "ITC": {
-   "summary": "ITC Hotels, a separate entity from ITC Ltd., has seen its share price rise significantly after a corporate split. Analysts have noted that the current valuation looks attractive following this change.",
-   "why": "This matters to ITC Ltd. shareholders because the performance of ITC Hotels can influence how investors view the overall value of the ITC group.",
-   "upside": "If ITC Hotels continues to perform well, it may boost confidence in the broader ITC group.",
-   "downside": "If earnings do not meet expectations, the recent positive sentiment could fade quickly.",
+   "summary": "ITC is one of India's largest companies in the fast-moving consumer goods sector. Recent news highlights analyst interest in the stock and its separate hotel business, which has seen a significant rise from its recent low.",
+   "why": "These reports suggest that some experts see value in the company, which may influence how the market perceives its worth. However, these are just opinions and do not guarantee future performance.",
+   "upside": "The hotel division's strong recovery from its low point and analyst confidence could support the overall company value.",
+   "downside": "If the hotel business fails to meet earnings expectations, the recent gains could disappear.",
    "watch": [
-    "Future earnings reports from ITC Hotels",
-    "General trends in the FMCG sector index",
-    "Further analyst updates on ITC Hotels valuation"
+    "Future earnings reports from the hotel division",
+    "Changes in analyst opinions or price targets",
+    "Overall performance of the FMCG sector index"
    ],
-   "about": "ITC Ltd. is a major Indian company in the Fast Moving Consumer Goods sector.",
-   "basis": "66ba743d6459",
-   "items": 2,
-   "updated": "2026-12-23T21:00+05:30",
+   "about": "ITC is a major Indian company in the fast-moving consumer goods sector.",
+   "basis": "f2aebf9122fc",
+   "items": 3,
+   "updated": "2026-12-24T08:30+05:30",
    "model": "qwen/qwen3.8-27b"
   },
   "INOXINDIA": {
@@ -790,6 +806,38 @@
    "updated": "2026-12-23T09:00+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "M&M": {
+   "summary": "Mahindra & Mahindra's financial services arm is raising funds by issuing non-convertible debentures, which are fixed-income debt instruments. Meanwhile, analysts and brokerages have shared mixed or positive views on the stock for the coming year. Its sector index saw slight gains in the last session but fell over five sessions.",
+   "why": "Funding activities and expert opinions can sway investor sentiment and affect share prices in the short term. Knowing these updates helps you understand what is drawing attention to the company.",
+   "upside": "Brokerage picks and positive analyst views could attract more buyers to the stock.",
+   "downside": "Interest rate changes could impact borrowing costs for its financial arm, and broker targets are subjective.",
+   "watch": [
+    "The progress and impact of the fund raise through NCDs",
+    "Broader movements in the automobile sector index",
+    "Any further clarity on analyst stock picks"
+   ],
+   "about": "Mahindra & Mahindra Ltd. is an Indian company operating in the automobile and auto components sector.",
+   "basis": "3e94ff85e7dd",
+   "items": 6,
+   "updated": "2026-12-24T08:30+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "BSE": {
+   "summary": "BSE Ltd. is one of India's 50 largest listed companies in the financial services sector. Recent news includes an analyst's mixed view on a group of stocks and the release of the 2027 market holiday calendar.",
+   "why": "As a major exchange, BSE's share price can be influenced by analyst opinions and market activity levels, which may fluctuate based on these reports.",
+   "upside": "The financial sector index rose 0.5% in the last session, suggesting some recent positive momentum for the group.",
+   "downside": "The sector index fell 0.7% over the last five sessions, indicating recent weakness that could affect BSE shares.",
+   "watch": [
+    "Clarification on which specific stocks the analyst favors or dislikes.",
+    "The official 2027 trading calendar for planned market closures.",
+    "Performance of BSE-related ETFs like the Top 10 Banks and Total Market funds."
+   ],
+   "about": "BSE Ltd. operates in the financial services sector and is a constituent of the Nifty 50 index.",
+   "basis": "ae6ccc6559cf",
+   "items": 4,
+   "updated": "2026-12-24T08:30+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "NHPC": {
    "summary": "NHPC Ltd. announced that the first 50 MW of its 600 MW solar PV station at Khavda, Gujarat has entered commercial operation. The company also filed a notice about a commencement or postponement under Sub‑para 1‑Para B.",
    "why": "The start of generation begins revenue flow, but most of the project is still pending, which affects future earnings.",
@@ -948,6 +996,22 @@
    "updated": "2026-12-23T16:31+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "HINDALCO": {
+   "summary": "Hindalco is part of the Metals sector, which has seen a slight recent dip. An analyst recently shared mixed views on a group of stocks, including Hindalco, but did not specify which ones were favored or penalized.",
+   "why": "Because the analyst's specific opinion on Hindalco is unclear, investors should monitor the stock for potential movement based on his broader market views.",
+   "upside": "",
+   "downside": "",
+   "watch": [
+    "Clarification on which specific stocks the analyst favors or dislikes",
+    "Further movement in the Metals sector index",
+    "General market reaction to the analyst's report"
+   ],
+   "about": "Hindalco is a large Indian company in the Metals and Mining sector.",
+   "basis": "4bb97bfaf5f9",
+   "items": 1,
+   "updated": "2026-12-24T08:30+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "CEATLTD": {
    "summary": "Ceat Ltd. (CEATLTD) has been flagged by PulsEdge and its sector index (Auto) is down 0.5% in the last session and 2.8% over five sessions.",
    "why": "The company’s shares may be influenced by the overall performance of the automobile sector.",
@@ -1025,22 +1089,6 @@
    "basis": "81e02e28edf4",
    "items": 1,
    "updated": "2026-12-23T21:30+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "M&M": {
-   "summary": "Mahindra & Mahindra's financial services arm plans to raise funds by issuing non-convertible debentures. This includes a base issue of ₹250 crore with a green shoe option of up to ₹450 crore.",
-   "why": "Raising debt affects the company's financial structure and its future ability to lend money. These funding activities are a normal part of operations for financial institutions.",
-   "upside": "Brokerage reports listing the stock as a top pick could attract short-term buyer attention.",
-   "downside": "Fluctuating interest rates could affect borrowing costs for the company.",
-   "watch": [
-    "The final outcome of the NCD fundraising plan",
-    "Changes in borrowing costs due to interest rate fluctuations",
-    "Overall movement in the automobile sector index"
-   ],
-   "about": "Mahindra & Mahindra Ltd. is an automobile and auto components company that is one of India's 50 largest listed companies.",
-   "basis": "4867aa6cdf36",
-   "items": 5,
-   "updated": "2026-12-23T18:01+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "CLEAN": {
@@ -1218,22 +1266,6 @@
    "updated": "2026-12-23T01:00+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "JUBLINGREA": {
-   "summary": "Jubilant Ingrevia has received SEBI clearance to issue non‑convertible securities. It also confirmed redemption and payment of interest on its debt securities.",
-   "why": "The clearance allows new capital raising, while debt repayment reduces leverage.",
-   "upside": "The ability to raise new capital could support growth.",
-   "downside": "Market may price the securities unfavorably, and cash outflow from debt repayment could affect liquidity.",
-   "watch": [
-    "SEBI clearance for non‑convertible securities issuance",
-    "Redemption of debt securities",
-    "Impact on liquidity after cash outflow"
-   ],
-   "about": "Jubilant Ingrevia is a chemicals company.",
-   "basis": "5108b85b4f2e",
-   "items": 2,
-   "updated": "2026-12-23T22:21+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "ZEEL": {
    "summary": "Zee Entertainment completed the cancellation of shares it had previously bought back, reducing the total share count. The media sector index has been falling, which could affect the impact of this action.",
    "why": "Fewer shares can increase each remaining share’s claim on earnings, but the broader market mood may limit any benefit.",
@@ -1361,22 +1393,6 @@
    "items": 4,
    "updated": "2026-12-24T01:00+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "BSE": {
-   "summary": "BSE Ltd. is part of the Financial Services sector, which recently moved up 0.5% in the last session but down 0.7% over the past five days. Recent news mentions include the release of the 2027 stock market holiday calendar and updates on exchange-traded funds (ETFs) that track BSE indices.",
-   "why": "As a key player in India's stock market infrastructure, BSE's performance is linked to overall market activity and the health of the financial sector. Changes in trading volumes or regulatory news can affect its business directly.",
-   "upside": "The sector index showed a slight gain in the most recent session, suggesting some short-term stability.",
-   "downside": "The sector index declined over the last five sessions, indicating a recent downward trend that could impact BSE's share price.",
-   "watch": [
-    "Future movements in the Financial Services sector index",
-    "Any new regulatory updates affecting stock exchanges",
-    "Changes in trading volumes on BSE"
-   ],
-   "about": "BSE Ltd. is one of India's largest listed companies and operates in the Financial Services sector.",
-   "basis": "9bdb6f9e6298",
-   "items": 3,
-   "updated": "2026-12-24T08:15+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "CRISIL": {
    "summary": "PulsEdge noted that Aditya Birla Sun Life Mutual Fund recently launched several exchange-traded funds (ETFs) using CRISIL's name. These funds track specific gilt or liquid overnight portfolios. Meanwhile, the financial sector index dropped over the last session and five sessions.",
