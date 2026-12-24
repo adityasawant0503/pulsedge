@@ -1,7 +1,34 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-24T10:55:18+05:30",
+ "updated": "2026-12-24T10:56:19+05:30",
  "items": [
+  {
+   "id": "6afbb38eaa501e0d",
+   "time": "2026-12-24T10:55:06+05:30",
+   "headline": "Birla Corporation Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/BIRLACORP1_24122026105418_SE_Intimation_credit_rating_24122026.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Birla Corporation Limited has informed the Exchange about Credit Rating |SUBJECT: Credit Rating",
+   "latency": 73.5,
+   "lane": "fast"
+  },
   {
    "id": "c63c5797a2d22af8",
    "time": "2026-12-24T10:50:18+05:30",
@@ -88,6 +115,47 @@
    "original": "PRABHA ENERGY LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 32.3,
    "lane": "fast"
+  },
+  {
+   "id": "5c8c5e117af712f5",
+   "time": "2026-12-24T10:48:37+05:30",
+   "headline": "India bonds hemmed in by debt supply, oil-led caution",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "OIL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Indian government bonds held steady Thursday but faced a weekly loss as traders awaited supply. New Delhi planned an auction of 330 billion rupees, with demand watched amid banking liquidity deficit. Benchmark 2036 bond yields held near Wednesday's close, up about 2.5 basis points this week. Brent c",
+   "latency": 462.5,
+   "lane": "fast",
+   "quotes": {
+    "OIL": {
+     "px": 413.2,
+     "prev": 418.5,
+     "move": -1.27,
+     "at": "2026-12-24T10:56:19+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "bff1b5e51928f1b0",
@@ -559,6 +627,33 @@
    "check": "",
    "original": "Zodiac Clothing Company Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 39.3,
+   "lane": "fast"
+  },
+  {
+   "id": "fe08f09c9c171815",
+   "time": "2026-12-24T10:31:03+05:30",
+   "headline": "Nissan shares surge 15% on Toyota tie-up talks: 5 things to know",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/nissan-shares-surge-15-on-toyota-tie-up-talks-5-things-to-know/slideshow/137003572.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "No listed-stock impact",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "No listed company is clearly affected.",
+   "check": "",
+   "original": "Nissan shares surged nearly 15% following reports of potential cooperation with Toyota on engine procurement and hybrid technology. The discussions could strengthen Nissan’s product portfolio, reduce costs and support its restructuring efforts.",
+   "latency": 1516.5,
    "lane": "fast"
   },
   {
@@ -2552,86 +2647,6 @@
    ],
    "plain": "The stock market went down today as several major sectors experienced selling pressure.",
    "why": "This is a live news update summarizing general market movement rather than news about a specific company.",
-   "check": "",
-   "original": "Sensex Today | Stock Market LIVE Updates Thursday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.08 per cent and 0.06 per cent, respectively",
-   "lane": "fast"
-  },
-  {
-   "id": "a278670cb8ce1cc1",
-   "time": "2026-12-24T07:48:38+05:30",
-   "headline": "Stock Market LIVE: Sensex falls 200 pts, Nifty below 25,500; FMCG shares underperform",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Sensex Today | Stock Market LIVE Updates Thursday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.08 per cent and 0.06 per cent, respectively",
-   "lane": "fast"
-  },
-  {
-   "id": "f4d87541c346564f",
-   "time": "2026-12-24T07:48:31+05:30",
-   "headline": "Stock Market LIVE: Sensex falls 400 pts, Nifty below 25,400; Nifty FMCG declines over 1%",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [],
-   "sectors": [
-    "Broad Market"
-   ],
-   "impact": 30,
-   "confidence": 90,
-   "category": "market update",
-   "action": "",
-   "reason": [
-    "Live blog update reporting general market decline with no specific company action."
-   ],
-   "risks": [],
-   "plain": "The stock market fell in morning trade with the main indexes moving lower.",
-   "why": "General market drops happen daily and do not require action unless you are changing your overall investment plan.",
-   "check": "",
-   "original": "Sensex Today | Stock Market LIVE Updates Thursday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.08 per cent and 0.06 per cent, respectively",
-   "lane": "fast"
-  },
-  {
-   "id": "3771fca8c312b56e",
-   "time": "2026-12-24T07:48:30+05:30",
-   "headline": "Stock Market LIVE: Sensex drops 500 pts, Nifty below 25,400; Nifty FMCG declines over 1%",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
    "check": "",
    "original": "Sensex Today | Stock Market LIVE Updates Thursday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.08 per cent and 0.06 per cent, respectively",
    "lane": "fast"
