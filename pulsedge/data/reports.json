@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-24T01:13+05:30",
+ "updated": "2026-12-24T06:30+05:30",
  "nifty50": {
   "updated": "2026-12-21",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged that US 10‑year Treasury yields rose above 5.03% as inflation stayed high, which could make Indian equities less appealing to overseas investors and lift borrowing costs in India. Domestic sector moves showed realty and auto indices gaining about 1% while IT slipped 1.3%. Foreign investors increased their futures exposure, with long positions rising to 26% from 23%.",
+  "summary": "Global oil prices fell sharply, with US crude dropping over 3%, which may pressure earnings for Indian oil companies. At the same time, US government bond rates rose above 5% due to persistent inflation, which can make Indian stocks less attractive to foreign investors. In the Indian market, realty and auto stocks led gains, while IT stocks saw the biggest drop. Foreign investors slightly increased their long positions in index futures.",
   "themes": [
-   "Rising US rates pressure Indian market",
-   "Realty and auto lead gains, IT lags",
-   "Foreign fund futures net‑long position climbs"
+   "Falling global oil prices and rising US bond yields",
+   "Mixed sector performance with realty leading and IT lagging",
+   "Slight increase in foreign investor long positions"
   ],
   "watch": [
-   "US inflation and Treasury yields for further moves",
-   "Continuation of foreign fund net‑long stance",
-   "IT sector performance amid global rate concerns"
+   "Whether oil prices rebound due to geopolitical tensions",
+   "Impact of higher US rates on Indian borrowing costs",
+   "Continued movement in foreign fund positions"
   ],
   "date": "2026-12-24",
-  "basis": "93747f0c133a",
-  "updated": "2026-12-24T01:00+05:30",
-  "model": "openai/gpt-oss-120b",
-  "items": 1
+  "basis": "b9d9b03891cc",
+  "updated": "2026-12-24T06:30+05:30",
+  "model": "qwen/qwen3.8-27b",
+  "items": 4
  },
  "stocks": {
   "WAAREEENER": {
@@ -505,20 +505,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "OIL": {
-   "summary": "Oil India Ltd. is seeing mixed signals as global crude prices fell sharply, while its sector index rose modestly. The company also disclosed board meeting outcomes, director changes and a regulatory action.",
-   "why": "These events can influence the company’s earnings and how investors feel about the stock.",
-   "upside": "If crude prices recover or the board announces new growth projects, the share could benefit.",
-   "downside": "Lower crude prices and regulatory scrutiny could weigh on earnings.",
+   "summary": "Oil India Ltd. is navigating a mixed environment where global oil prices recently dropped, but geopolitical tensions in the Middle East remain high. The company also announced a change in its directors or key management personnel.",
+   "why": "Changes in oil prices directly affect how much money the company earns, while management changes can influence how the business is run in the future.",
+   "upside": "If geopolitical tensions disrupt oil shipments, prices could rise, which would increase the company's revenue.",
+   "downside": "Recent drops in global oil prices may reduce the company's earnings, and increased US drilling could keep prices from rising.",
    "watch": [
-    "global oil price movements",
-    "any further regulatory actions",
-    "details from the recent board meeting"
+    "Global oil price movements",
+    "Geopolitical developments in the Middle East",
+    "Details of the management changes"
    ],
-   "about": "Oil India Ltd. explores and produces oil and gas in India.",
-   "basis": "6dcf76e99f43",
-   "items": 18,
-   "updated": "2026-12-24T01:13+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "Oil India Ltd. is an Indian company in the oil and gas sector that is part of the Nifty 500 index.",
+   "basis": "a1e4bbfb382b",
+   "items": 20,
+   "updated": "2026-12-24T06:30+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "COFORGE": {
    "summary": "Coforge Ltd. has announced a strategic partnership with Vobis ARC to advance enterprise identity security. The company also launched Coforge Lexicon, a new tool designed to help financial institutions adopt artificial intelligence with trusted domain intelligence.",
@@ -1266,22 +1266,6 @@
    "updated": "2026-12-23T22:21+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "PVRINOX": {
-   "summary": "PulsEdge flagged that PVR INOX is expanding its cinema network in Kerala by opening two new theaters with Lulu Group. The company also recently issued new shares to raise money, which slightly reduces the ownership percentage of existing shareholders.",
-   "why": "New theaters may bring in more future revenue, but the cost of expansion and the addition of new shares can pressure the stock price in the short term.",
-   "upside": "The new cinemas in key markets could increase future earnings by attracting more moviegoers.",
-   "downside": "Expansion costs may lower short-term profits, and issuing new shares means existing owners hold a smaller slice of the company.",
-   "watch": [
-    "How quickly the new Kerala cinemas start generating revenue.",
-    "The total amount of money raised through the new share issuance.",
-    "Changes in the company's profit margins due to expansion costs."
-   ],
-   "about": "PVR INOX operates a chain of movie theaters in India.",
-   "basis": "cfd4b39978f6",
-   "items": 3,
-   "updated": "2026-12-23T22:21+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
   "VAML": {
    "summary": "Vedanta Aluminium Metal Ltd. announced the outcome of its board meeting on 22-Dec-2026 regarding a share buyback. The company is listed in the Nifty 500 and operates in the metals & mining sector.",
    "why": "Share buybacks can affect earnings per share and may influence investor sentiment.",
@@ -1330,6 +1314,22 @@
    "updated": "2026-12-24T01:00+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "PVRINOX": {
+   "summary": "PulsEdge flagged that PVR INOX is expanding its cinema network in Kerala by opening two new theaters with Lulu Group. These new locations are in Calicut and Kottayam, aiming to offer a premium movie-going experience.",
+   "why": "For shareholders, this expansion adds more screens where the company can earn ticket and snack sales. However, the costs of building and setting up these new theaters may impact profits in the near term.",
+   "upside": "The new theaters could increase future earnings by bringing high-quality cinema options to more audiences in key markets.",
+   "downside": "The expenses associated with opening these new locations might reduce the company's profit margins in the short run.",
+   "watch": [
+    "How quickly the new Kerala theaters start generating revenue",
+    "The impact of expansion costs on the company's overall profit margins",
+    "General trends in the Media sector index"
+   ],
+   "about": "PVR INOX is a media and entertainment company that operates cinema chains in India.",
+   "basis": "fb8006a5c50c",
+   "items": 2,
+   "updated": "2026-12-24T06:30+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "ABSLAMC": {
    "summary": "PulsEdge noted recent announcements from Aditya Birla Sun Life AMC Ltd. involving various exchange-traded funds and mutual fund schemes. Meanwhile, its sector index for financials dropped slightly in recent sessions.",
    "why": "This matters to shareholders because company announcements and overall financial sector trends can influence market interest.",
@@ -1346,22 +1346,6 @@
    "updated": "2026-12-23T08:15+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "BSE": {
-   "summary": "PulsEdge flagged BSE Ltd. after several announcements about 2027 trading holidays and its inclusion in new Aditya Birla Sun Life ETFs. The financials sector index rose 0.5% in the last session but fell 0.7% over the past five sessions.",
-   "why": "Trading holidays can affect share liquidity and price movement, while ETF inclusion may influence demand for BSE shares.",
-   "upside": "ETF listings could attract new investors and support the share price.",
-   "downside": "Reduced trading days from holidays may limit liquidity and add volatility.",
-   "watch": [
-    "2027 NSE and BSE trading holiday schedule",
-    "Performance of Aditya Birla Sun Life BSE Top 10 Banks ETF",
-    "Sector index trend over the next sessions"
-   ],
-   "about": "BSE Ltd. operates India’s primary stock exchange, providing a platform for trading equities and other securities.",
-   "basis": "c1990525f288",
-   "items": 5,
-   "updated": "2026-12-24T01:00+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
   "RELIANCE": {
    "summary": "PulsEdge flagged several NSE announcements related to Reliance’s mutual fund series and a general watch on the company. The oil and gas sector index, which includes Reliance, posted modest gains recently.",
    "why": "These filings can move the share price, and the sector’s recent rise may affect investor sentiment.",
@@ -1377,6 +1361,22 @@
    "items": 4,
    "updated": "2026-12-24T01:00+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "BSE": {
+   "summary": "PulsEdge flagged routine market updates, including the 2027 holiday calendar and new ETF listings that track BSE indices. The Financials sector, which includes BSE, moved slightly up in the last session but down over the past five sessions.",
+   "why": "These updates help investors plan around market closures and understand how new investment products might affect trading activity on the exchange.",
+   "upside": "New ETFs tracking BSE indices could increase interest in the exchange's data and services.",
+   "downside": "The Financials sector has seen a slight decline over the last five sessions, which may reflect broader market caution.",
+   "watch": [
+    "The official 2027 trading calendar for planning around holidays",
+    "Launch details of the new Aditya Birla Sun Life BSE ETFs",
+    "Overall performance of the Financials sector index"
+   ],
+   "about": "BSE Ltd. is a financial services company and one of India's 50 largest listed companies.",
+   "basis": "975b4061e653",
+   "items": 4,
+   "updated": "2026-12-24T06:30+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "CRISIL": {
    "summary": "PulsEdge noted that Aditya Birla Sun Life Mutual Fund recently launched several exchange-traded funds (ETFs) using CRISIL's name. These funds track specific gilt or liquid overnight portfolios. Meanwhile, the financial sector index dropped over the last session and five sessions.",
