@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-24T09:19:17+05:30",
+ "updated": "2026-12-24T09:21:20+05:30",
  "items": [
   {
    "id": "85f47fd28a6c8e46",
@@ -152,6 +152,43 @@
    "check": "",
    "original": "TELEVISION ADVERTISING VOLUMES DECLINE 4% AMID RATINGS BLACKOUT, FORCING ADVERTISERS TO FOCUS ON CRICKET AND NON-FICTION SHOWS AMID UNCERTAINTY OVER VIEWERSHIP TRENDS - NEWSPAPER",
    "latency": 75.1,
+   "lane": "fast"
+  },
+  {
+   "id": "9185be97d4ca09db",
+   "time": "2026-12-24T09:12:41+05:30",
+   "headline": "JBM Auto among 4 stocks flashing RSI Trending Up signal",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/jbm-auto-among-4-stocks-flashing-rsi-trending-up-signal/slideshow/137001931.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "JBMA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Auto Components"
+   ],
+   "impact": 10,
+   "confidence": 20,
+   "category": "technical_signal",
+   "action": "No immediate action; technical indicators alone do not confirm fundamental value.",
+   "reason": [
+    "RSI trending up is a lagging technical indicator, not a fundamental news event.",
+    "No new company-specific information provided."
+   ],
+   "risks": [
+    "Technical signals can fail in volatile markets."
+   ],
+   "plain": "A technical chart tool shows the stock's recent buying momentum is increasing.",
+   "why": "This is just a math calculation on past prices, not new news about the company's business.",
+   "check": "Look at the company's latest quarterly earnings report for real business updates.",
+   "original": "“RSI trending up” means that the Relative Strength Index (RSI) values are increasing, indicating strengthening momentum in the stock's price. The RSI is a technical indicator commonly used by traders to assess price momentum and trend strength.",
+   "latency": 519.7,
    "lane": "fast"
   },
   {
@@ -1007,6 +1044,47 @@
    "why": "It's a routine NAV disclosure with no new information for investors.",
    "check": "",
    "original": "Aditya Birla Sun Life AMC Limited has informed the Exchange that the Net Asset Value (per unit) of ABSL MF - Aditya Birla Sun Life Crisil Liquid Overnight ETF - Growth as on December 23, 2026 is Rs. 1002.3405. |SUBJECT: Declaration of NAV",
+   "lane": "fast"
+  },
+  {
+   "id": "40a5ab511f6ce1f4",
+   "time": "2026-12-24T06:57:02+05:30",
+   "headline": "Stock Market Live Updates | Opening Bell: Sensex falls over 150 pts, Nifty below 25,500; ICICI Bank, M&M among top drags",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "ICICIBANK",
+     "direction": "down"
+    },
+    {
+     "symbol": "M&M",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Banking",
+    "Capital Goods"
+   ],
+   "impact": 15,
+   "confidence": 30,
+   "category": "market_open",
+   "action": "Monitor broader market sentiment; no specific company news to act on.",
+   "reason": [
+    "General market opening summary with no specific fundamental news.",
+    "Price movement is already reflected in the 'opening bell' status."
+   ],
+   "risks": [
+    "Market sentiment can shift rapidly during the day."
+   ],
+   "plain": "The stock market started the day lower, with some big companies pulling the index down.",
+   "why": "This is just a snapshot of the morning's price action, not a new event affecting the companies.",
+   "check": "Check if there is any specific news about these companies later in the day.",
+   "original": "Stock Market Live Updates | Opening Bell: Sensex falls over 150 pts, Nifty below 25,500; ICICI Bank, M&M among top drags",
    "lane": "fast"
   },
   {
@@ -2322,65 +2400,6 @@
    "check": "",
    "original": "US 3Q GDP RISES ANNUALIZED 4.3% Q/Q; EST. +4.3%",
    "latency": 39.6,
-   "lane": "fast"
-  },
-  {
-   "id": "488eb88b243575c7",
-   "time": "2026-12-23T19:00:46+05:30",
-   "headline": "India bonds climb as oil slide sparks bargain buying",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-climb-as-oil-slide-sparks-bargain-buying/articleshow/136985770.cms",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "OIL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Indian government bonds advanced Wednesday as cheaper crude encouraged buying and pushed benchmark yields lower. The 2036 bond yield declined four basis points, while longer-dated debt rebounded after nearing technical resistance. Brent fell after Donald Trump ruled out immediate military action aga",
-   "latency": 1059.3,
-   "lane": "fast"
-  },
-  {
-   "id": "160a8c13345c6d67",
-   "time": "2026-12-23T18:57:10+05:30",
-   "headline": "Uma Converter Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/UMACONVERTER_23122026185657_UMA122026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Uma Converter Limited has informed the Exchange about Credit Rating- Others |SUBJECT: Credit Rating- Others",
-   "latency": 46.9,
    "lane": "fast"
   }
  ]
