@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-24T09:09:17+05:30",
+ "updated": "2026-12-24T09:10:18+05:30",
  "items": [
   {
    "id": "e4110205f40a0439",
@@ -72,6 +72,45 @@
    "check": "Look for news on how global chip prices or metal costs are changing.",
    "original": "CHINA WEIGHS BROADER RARE EARTH EXPORT CURBS, INCLUDING POSSIBLE BAN ON FOREIGN-MADE CHIPMAKING EQUIPMENT CONTAINING CHINESE RARE EARTHS, IN RETALIATION FOR US LEGISLATION TIGHTENING RESTRICTIONS ON BEIJING'S ACCESS TO A",
    "latency": 65.5,
+   "lane": "fast"
+  },
+  {
+   "id": "f6637237371b3cca",
+   "time": "2026-12-24T09:05:45+05:30",
+   "headline": "Oil prices fall over 3% as Trump rules out immediate action against Iran",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/commodities/oil-prices-fall-over-3-as-trump-rules-out-immediate-action-against-iran-126122400042_1.html",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "OIL",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Energy",
+    "Oil & Gas"
+   ],
+   "impact": 45,
+   "confidence": 75,
+   "category": "Commodity Price Movement",
+   "action": "Monitor opening price action for Oil India to see if the global drop translates to local selling pressure.",
+   "reason": [
+    "Global crude prices fell over 3% due to de-escalation of geopolitical tensions.",
+    "Lower crude prices generally reduce revenue expectations for upstream oil producers."
+   ],
+   "risks": [
+    "Domestic crude prices may not adjust immediately to global spot prices.",
+    "Refining margins could improve, partially offsetting upstream revenue loss."
+   ],
+   "plain": "Global oil prices dropped significantly because tensions between the US and Iran eased.",
+   "why": "Lower oil prices usually mean less money for companies that sell crude, which can hurt their stock value.",
+   "check": "Check how the stock opens compared to yesterday's closing price.",
+   "original": "Brent settles at $90.65 a barrel and WTI at $81.29, as a firmer dollar and rising US crude inventories add to downward pressure in thin holiday trading",
+   "latency": 273.8,
    "lane": "fast"
   },
   {
@@ -2332,33 +2371,6 @@
    "check": "",
    "original": "US Market Live Updates: US Market Live Updates: Dow, S&P 500 futures pare gains after inflation data; Nasdaq slips",
    "latency": 2022.2,
-   "lane": "fast"
-  },
-  {
-   "id": "ea49067793e96604",
-   "time": "2026-12-23T18:51:49+05:30",
-   "headline": "US Market Live Updates: US stock futures little changed ahead of inflation data as AI jitters keep investors cautious",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-inflation-data-nvidia-news-23rd-december-2026/liveblog/136985721.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "US Market Live Updates: US stock futures little changed ahead of inflation data as AI jitters keep investors cautious",
-   "latency": 1596.3,
    "lane": "fast"
   }
  ]
