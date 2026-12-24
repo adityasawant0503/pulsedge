@@ -1,7 +1,34 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-24T08:20:18+05:30",
+ "updated": "2026-12-24T08:23:50+05:30",
  "items": [
+  {
+   "id": "8a6a0c2738f376c3",
+   "time": "2026-12-24T08:20:43+05:30",
+   "headline": "Indian shares may open lower as US inflation data reinforces Fed rate hike bets",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/indian-shares-may-open-lower-as-us-inflation-data-reinforces-fed-rate-hike-bets-11798080552518.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 10,
+   "confidence": 20,
+   "category": "macro",
+   "action": "",
+   "reason": [
+    "Broad market signal, no company-specific news."
+   ],
+   "risks": [],
+   "plain": "US inflation data suggested the Fed may raise rates, so Indian markets could start lower.",
+   "why": "It’s a broad market signal, not about any specific stock, so it likely won’t affect individual holdings.",
+   "check": "",
+   "original": "The GIFT Nifty futures traded at 25,472.5 points at 7:51&nbsp;a.m. IST, indicating a negative start for the benchmark Nifty 50, which closed at 25,526 on Wednesday.",
+   "latency": 187.3,
+   "lane": "fast"
+  },
   {
    "id": "4e3a6d6199a8b46f",
    "time": "2026-12-24T08:19:32+05:30",
@@ -38,6 +65,52 @@
    "check": "Check the announced dividend amount and ex‑dividend date in the next filing.",
    "original": "RVNL Dividend 2026: Rail Vikas Nigam Ltd board meeting is scheduled to take place today to announce dividend amount per share and the record date. RVNL dividend yield is nearly 1%.",
    "latency": 46.6,
+   "lane": "fast"
+  },
+  {
+   "id": "248d0db97a704354",
+   "time": "2026-12-24T08:07:10+05:30",
+   "headline": "BSE, M&M, Hindalco: Ajit Mishra bullish on 2 stocks, turns bearish on 1",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/bse-m-m-hindalco-ajit-mishra-bullish-on-2-stocks-turns-bearish-on-1-126122400091_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BSE",
+     "direction": "up"
+    },
+    {
+     "symbol": "HINDALCO",
+     "direction": "up"
+    },
+    {
+     "symbol": "M&M",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Financial Services",
+    "Metals",
+    "Automobile"
+   ],
+   "impact": 45,
+   "confidence": 30,
+   "category": "news",
+   "action": "Watch for price movement after the analyst’s note is published.",
+   "reason": [
+    "Analyst highlighted two stocks as bullish and one as bearish."
+   ],
+   "risks": [
+    "Unclear which stocks are favored or penalized."
+   ],
+   "plain": "Analyst Ajit Mishra liked two stocks and disliked one, but didn’t say which.",
+   "why": "His view could move the shares, but without knowing which, it’s best to monitor the stocks.",
+   "check": "See the broker’s report for the specific stock recommendations.",
+   "original": "Amid mixed market cues and persistent volatility, Ajit Mishra of Religare Broking identifies two bullish opportunities.",
+   "latency": 1000.3,
    "lane": "fast"
   },
   {
@@ -2281,65 +2354,6 @@
    "check": "",
    "original": "NRB Industrial Bearings Limited has informed the Exchange regarding 'Change of Name of Associate company '. |SUBJECT: Updates",
    "latency": 69.9,
-   "lane": "fast"
-  },
-  {
-   "id": "7da2674930192e49",
-   "time": "2026-12-23T18:38:04+05:30",
-   "headline": "RBL Bank Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/RBLBANK_23122026183609_IntimationofTradingwindowclosureQ3FY2026_27Signed.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "RBLBANK",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "RBL Bank Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 82.9,
-   "lane": "fast"
-  },
-  {
-   "id": "580cc370b6cbdc74",
-   "time": "2026-12-23T18:36:14+05:30",
-   "headline": "Current Infraprojects Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/CURRENTINFRA_23122026183130_BM_OUTCOME_23-12-2026_FINAL.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Current Infraprojects Limited has informed the Exchange regarding Outcome of Board Meeting held on December 23, 2026. |SUBJECT: Outcome of Board Meeting",
-   "latency": 73.5,
    "lane": "fast"
   }
  ]
