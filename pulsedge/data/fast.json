@@ -1,7 +1,54 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-24T10:09:19+05:30",
+ "updated": "2026-12-24T10:13:18+05:30",
  "items": [
+  {
+   "id": "8eb98ddfe0686d36",
+   "time": "2026-12-24T10:12:23+05:30",
+   "headline": "Bosch shares crash 6% after bonus shares, stock split record date; opportunity to buy or wait for more correction?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/bosch-shares-crash-6-after-bonus-shares-stock-split-record-date-opportunity-to-buy-or-wait-for-more-correction-11798085332663.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "BOSCHLTD",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Automobile"
+   ],
+   "impact": 60,
+   "confidence": 75,
+   "category": "Corporate Action",
+   "action": "Watch for stabilization near key psychological supports.",
+   "reason": [
+    "Stock price adjusted down following corporate actions like bonus and split record dates.",
+    "Initial selling pressure often triggers intraday volatility."
+   ],
+   "risks": [
+    "Further profit booking could extend the correction.",
+    "Broader market weakness may weigh on the stock."
+   ],
+   "plain": "Bosch shares dropped sharply following the record date set for its bonus issue and stock split.",
+   "why": "Price adjustments around corporate actions can cause sudden volatility, confusing new investors about the actual value.",
+   "check": "Check if the price stabilizes after the initial adjustment period settles.",
+   "original": "Bosch share price today opened with a downside gap at ₹3,075 and touched an intraday low of ₹2,955 per share, logging over a 9% dip against the previous day's close of ₹3,270",
+   "latency": 55.1,
+   "lane": "fast",
+   "quotes": {
+    "BOSCHLTD": {
+     "px": 3015.0,
+     "prev": 3270.0,
+     "move": -7.8,
+     "at": "2026-12-24T10:13:18+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "e0a4a5317d025614",
    "time": "2026-12-24T10:03:16+05:30",
@@ -2533,38 +2580,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "Canara Bank has informed the Exchange regarding 'Update on Issue of Tier II Bonds'. |SUBJECT: Updates",
    "latency": 31.7,
-   "lane": "fast"
-  },
-  {
-   "id": "fb0e7c3e2a15aa9e",
-   "time": "2026-12-23T20:12:11+05:30",
-   "headline": "India's rooftop solar sector: Could subsidy and billing changes trigger a slowdown after March 2027? Bernstein explains",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/indias-rooftop-solar-sector-could-subsidy-and-billing-changes-trigger-a-slowdown-after-march-2027-bernstein-explains-11798033824073.html",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "SOLARINDS",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Bernstein warned that stricter subsidies, a shift from net metering to net billing, or battery-storage requirements could raise costs and lengthen payback periods for rooftop solar households after the PM Surya Ghar scheme ends in March 2027.",
-   "latency": 104.0,
    "lane": "fast"
   }
  ]
