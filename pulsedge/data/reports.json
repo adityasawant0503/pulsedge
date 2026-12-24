@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-24T11:15+05:30",
+ "updated": "2026-12-24T11:30+05:30",
  "nifty50": {
   "updated": "2026-12-21",
   "symbols": [
@@ -123,22 +123,6 @@
    "updated": "2026-12-24T08:15+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "SRF": {
-   "summary": "The government has imposed anti‑dumping duties on Chinese R‑125 imports, which could reduce cheap foreign competition for SRF. The company is also on a watch list for potential price movements.",
-   "why": "This change could affect SRF’s sales and profit margins, which matters to shareholders.",
-   "upside": "Reduced competition could lift sales and margins.",
-   "downside": "Raw material cost inflation might offset any benefit.",
-   "watch": [
-    "Implementation details of the anti‑dumping duty",
-    "Changes in raw material costs",
-    "Further regulatory announcements"
-   ],
-   "about": "SRF Ltd. is a chemical company.",
-   "basis": "b7890409e7a5",
-   "items": 2,
-   "updated": "2026-12-24T11:00+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "NBCC": {
    "summary": "NBCC won a huge infrastructure contract for the Great Nicobar Township worth about ₹1,867.69 crore, earning a fixed 5% project management fee.",
    "why": "The order adds to future earnings and shows NBCC’s strength in securing large government projects.",
@@ -153,6 +137,22 @@
    "basis": "9b8a58d36e6e",
    "items": 1,
    "updated": "2026-12-23T21:00+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "SRF": {
+   "summary": "SRF Ltd. is seeing a new anti‑dumping duty on Chinese R‑125 refrigerant imports, which could reduce cheap foreign competition for the company. The move may help boost its sales and profit margins, though higher raw‑material costs could offset the benefit.",
+   "why": "Shareholders care because the duty could improve profitability, but cost pressures might limit any upside.",
+   "upside": "If the duty translates into stronger domestic demand and better margins, SRF could see improved earnings.",
+   "downside": "Rising raw‑material costs could eat into any margin gains from reduced competition.",
+   "watch": [
+    "Implementation of the anti‑dumping duty and its effect on SRF's sales",
+    "Trends in raw‑material prices for refrigerants",
+    "Any further regulatory or trade policy changes affecting the chemicals sector"
+   ],
+   "about": "SRF Ltd. is a chemicals company operating in India.",
+   "basis": "a3bc500ff2a0",
+   "items": 1,
+   "updated": "2026-12-24T11:30+05:30",
    "model": "openai/gpt-oss-120b"
   },
   "FLUOROCHEM": {
@@ -216,22 +216,6 @@
    "items": 6,
    "updated": "2026-12-23T19:32+05:30",
    "model": "gemini-flash-lite-latest"
-  },
-  "MARUTI": {
-   "summary": "Maruti Suzuki reported a disruption in its operations after a fire at a supplier's factory. This incident may reduce car production by 35,000 units.",
-   "why": "If the company cannot make cars, it sells fewer vehicles, which can lower its profits for a while.",
-   "upside": "",
-   "downside": "Production losses could last longer if the supplier takes time to recover, delaying vehicle deliveries.",
-   "watch": [
-    "Updates on the supplier's factory recovery",
-    "Official statements on the duration of the production halt",
-    "Impact on vehicle delivery schedules"
-   ],
-   "about": "Maruti Suzuki is an automobile company that manufactures cars.",
-   "basis": "fde1c7c67c85",
-   "items": 3,
-   "updated": "2026-12-24T01:13+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "THERMAX": {
    "summary": "Thermax Ltd. announced an acquisition agreement to expand its business.",
@@ -569,20 +553,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "OIL": {
-   "summary": "Global oil prices recently dropped by over 3% because tensions between the US and Iran eased and fears of supply disruptions receded. At the same time, high oil export flows through the Strait of Hormuz and steady US drilling activity are influencing overall market conditions.",
-   "why": "PulsEdge flagged that lower global oil prices can mean less money for companies that sell crude, which may pressure earnings for shareholders.",
-   "upside": "Higher export flows could signal stronger demand and potentially help oil exporters like Oil India.",
-   "downside": "Geopolitical tensions could resurge or oil prices could rebound, quickly reversing the recent price decline.",
+   "summary": "Oil India shares are reacting to recent global oil price falls, with Brent and US crude futures dropping over 3%. A statement that more oil is being exported through the Strait of Hormuz could lift demand for Indian exporters.",
+   "why": "The company’s earnings are tied to oil price movements, so lower prices can squeeze profits while higher export flows may support revenue.",
+   "upside": "Higher export flows through the Strait of Hormuz could boost demand for Indian oil exporters.",
+   "downside": "Falling global oil prices could reduce the company’s earnings.",
    "watch": [
-    "Changes in global oil prices and crude spot prices",
-    "Geopolitical updates regarding the US, Iran, and shipping routes",
-    "Domestic crude price adjustments"
+    "Global Brent and US crude price movements",
+    "Export flows through the Strait of Hormuz",
+    "Geopolitical tensions affecting oil shipments"
    ],
-   "about": "",
-   "basis": "082eaaba52a3",
-   "items": 23,
-   "updated": "2026-12-24T11:00+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "Oil India Ltd. is a company in the oil and gas sector.",
+   "basis": "9a8136d72f65",
+   "items": 24,
+   "updated": "2026-12-24T11:30+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "BSE": {
    "summary": "PulsEdge noted that BSE Ltd. was recently mentioned in discussions alongside upcoming market holidays and new mutual fund ETFs. Additionally, a strong stock market debut by another company may boost trading activity on exchanges.",
@@ -820,6 +804,21 @@
    "basis": "bc3e5782a528",
    "items": 1,
    "updated": "2026-12-23T21:00+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "MARUTI": {
+   "summary": "Maruti Suzuki shares dipped after a fire at a supplier's factory. This incident may hurt the car company's production by about 35,000 units.",
+   "why": "When a car company cannot make enough cars, it may sell fewer vehicles and see lower profits for a while.",
+   "upside": "",
+   "downside": "The production loss could get worse if the supplier is slow to recover.",
+   "watch": [
+    "Updates on the supplier factory recovery",
+    "Any further news on car production numbers"
+   ],
+   "about": "Maruti Suzuki India Ltd. is an automotive company that makes and sells cars in India.",
+   "basis": "aa5c4e78371d",
+   "items": 1,
+   "updated": "2026-12-24T11:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "IOB": {
@@ -1266,6 +1265,22 @@
    "updated": "2026-12-23T18:31+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "ADANIPOWER": {
+   "summary": "Adani Power's shares recently jumped alongside other Adani Group stocks. The company also confirmed receiving an order for services from ION Exchange.",
+   "why": "This news matters because new orders and stock price jumps directly affect market activity for current shareholders.",
+   "upside": "Continued positive momentum across Adani Group stocks could keep driving interest in the company.",
+   "downside": "The new order might be small compared to the company's total revenue.",
+   "watch": [
+    "Whether Adani Power shares maintain their recent momentum",
+    "Updates on the execution of the ION Exchange order",
+    "Broader movement in the Energy sector index"
+   ],
+   "about": "Adani Power Ltd. is a power sector company included in the Nifty 500 index of India's largest listed firms.",
+   "basis": "72cea089b8bd",
+   "items": 2,
+   "updated": "2026-12-24T11:30+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "ANANTRAJ": {
    "summary": "Anant Raj Ltd. received approval from stock exchanges for a major business restructuring plan involving a composite scheme of arrangement. The company operates in the realty sector and is part of the Nifty 500 index.",
    "why": "Business restructuring deals are major corporate events that can change how a company grows or operates.",
@@ -1360,6 +1375,22 @@
    "items": 3,
    "updated": "2026-12-23T22:21+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "ADANIENSOL": {
+   "summary": "Adani Energy Solutions recently informed the stock exchange about an upcoming credit rating update. Meanwhile, broader market attention has been drawn to sudden jumps across several Adani Group stocks.",
+   "why": "Credit rating updates matter because changes in ratings can affect how much it costs the company to borrow money and how investors feel about it.",
+   "upside": "Positive rating news could support investor sentiment and keep borrowing costs stable.",
+   "downside": "A credit rating downgrade could raise the company's financing costs.",
+   "watch": [
+    "The official credit rating update",
+    "Overall movement in Adani Group stocks",
+    "Broader sector trends in the power industry"
+   ],
+   "about": "Adani Energy Solutions operates in the power sector as part of India's large listed companies.",
+   "basis": "9ee8042fe53e",
+   "items": 2,
+   "updated": "2026-12-24T11:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "TTML": {
    "summary": "Tata Teleservices (Maharashtra) Ltd. has received a regulatory action from a government regulator, as announced to the NSE. The order could impose fines or operational restrictions.",
