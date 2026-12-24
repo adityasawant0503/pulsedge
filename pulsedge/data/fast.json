@@ -1,7 +1,36 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-24T14:39:18+05:30",
+ "updated": "2026-12-24T14:39:50+05:30",
  "items": [
+  {
+   "id": "f4b5b830fe4ad1e7",
+   "time": "2026-12-24T14:39:04+05:30",
+   "headline": "FITCH EXPECTS INDIA'S GROWTH TO SLOW IN 2027",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/12258",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Macro"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Economy",
+   "action": "",
+   "reason": [
+    "Fitch forecast for 2027 is too far in the future to impact near-term stock prices."
+   ],
+   "risks": [],
+   "plain": "A global rating agency expects India's economic growth to slow down in the year 2027.",
+   "why": "Long-term macroeconomic forecasts rarely trigger immediate stock price movements for individual companies.",
+   "check": "",
+   "original": "FITCH EXPECTS INDIA'S GROWTH TO SLOW IN 2027",
+   "latency": 46.6,
+   "lane": "fast"
+  },
   {
    "id": "84d92d67aeea53dd",
    "time": "2026-12-24T14:37:05+05:30",
@@ -465,6 +494,64 @@
    "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
    "latency": 126.1,
    "lane": "fast"
+  },
+  {
+   "id": "abc83bd6e4b97516",
+   "time": "2026-12-24T14:21:58+05:30",
+   "headline": "HPCL, IOC flag 'Golden Crossover', BPCL lags; here's what analysts say",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/hpcl-ioc-flag-golden-crossover-bpcl-lags-here-s-what-analysts-say-126122400529_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "IOC",
+     "direction": "up"
+    },
+    {
+     "symbol": "BPCL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Energy",
+    "Oil & Gas"
+   ],
+   "impact": 40,
+   "confidence": 60,
+   "category": "Technical Analysis",
+   "action": "Watch for analyst confirmation before reacting to chart patterns.",
+   "reason": [
+    "HPCL and IOC show positive technical crossover patterns on daily charts.",
+    "Analyst commentary highlights differing momentum among state-owned refiners."
+   ],
+   "risks": [
+    "Technical indicators can sometimes result in false breakouts."
+   ],
+   "plain": "Certain state-owned oil companies show positive chart patterns, though analysts note mixed momentum across the sector.",
+   "why": "Technical chart patterns attract algorithmic and short-term traders, which can influence near-term price trends.",
+   "check": "Look at daily volume trends to see if buyers are genuinely supporting the move.",
+   "original": "A sharp rebound from the October lows has pushed HPCL's 50-DMA above its 200-DMA, confirming a Golden Crossover on the daily charts, says Mayank Jain of PhonePe Invest.",
+   "latency": 1072.6,
+   "lane": "fast",
+   "quotes": {
+    "IOC": {
+     "px": 146.39,
+     "prev": 146.14,
+     "move": 0.17,
+     "at": "2026-12-24T14:39:50+05:30",
+     "delay": 900
+    },
+    "BPCL": {
+     "px": 292.25,
+     "prev": 293.55,
+     "move": -0.44,
+     "at": "2026-12-24T14:39:50+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "0aa03c1a73b19c8f",
@@ -2325,74 +2412,6 @@
    "original": "Trading Window |SUBJECT: Trading Window",
    "latency": 96.4,
    "lane": "fast"
-  },
-  {
-   "id": "967a1a9d89977c02",
-   "time": "2026-12-24T12:59:29+05:30",
-   "headline": "SPML Infra Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/SPMLINFRA_24122026125917_Cover_letter_signed-output.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "SPML Infra Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 73.4,
-   "lane": "fast"
-  },
-  {
-   "id": "15d4d45aeea7193f",
-   "time": "2026-12-24T12:59:08+05:30",
-   "headline": "Merger News: Infosys subsidiary Optimum Achieve Holdings approves amalgamation of these 3 companies | Details of firms",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/merger-news-infosys-subsidiary-optimum-achieve-holdings-approves-amalgamation-of-these-3-companies-details-of-firms-11798096560212.html",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "INFY",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Merger News: Infosys said that its step-down wholly-owned subsidiary Optimum Achieve Holdings has approved the merger of Optimum CAN Holdings, OptimumTech Services and TSC Companies with Optimum Healthcare IT, LLC.",
-   "latency": 154.9,
-   "lane": "fast",
-   "quotes": {
-    "INFY": {
-     "px": 1085.5,
-     "prev": 1106.0,
-     "move": -1.85,
-     "at": "2026-12-24T13:01:42+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
