@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-24T11:34:50+05:30",
+ "updated": "2026-12-24T11:35:17+05:30",
  "items": [
   {
    "id": "1a111eb7e3fb057b",
@@ -124,6 +124,36 @@
    "check": "",
    "original": "Dolat Algotech Limited has informed the Exchange about Action(s) taken or orders passed |SUBJECT: Action(s) taken or orders passed",
    "latency": 75.4,
+   "lane": "fast"
+  },
+  {
+   "id": "f3e64bbbd7c9041c",
+   "time": "2026-12-24T11:30:02+05:30",
+   "headline": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "IT"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: AI and chips",
+   "action": "Check how these sectors open",
+   "reason": [
+    "AI and chips news usually moves Indian IT",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about AI and chips abroad often moves Indian IT shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
+   "latency": 315.6,
    "lane": "fast"
   },
   {
@@ -2587,47 +2617,6 @@
    "original": "PURAVANKARA: CO. LAUNCHES PURVA HALLMARK IN SOUTH BENGALURU WITH ₹800 CRORE GDV",
    "latency": 61.8,
    "lane": "fast"
-  },
-  {
-   "id": "1a4b1474f7a8f1bc",
-   "time": "2026-12-24T09:24:55+05:30",
-   "headline": "Eternal among 3 stocks flashing White Marubozu pattern",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/eternal-among-3-stocks-flashing-white-marubozu-pattern/slideshow/137002442.cms",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "ETERNAL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "The pattern is represented by a long white (or green) candlestick with no upper shadow and little or no lower shadow.",
-   "latency": 2242.4,
-   "lane": "fast",
-   "quotes": {
-    "ETERNAL": {
-     "px": 406.45,
-     "prev": 410.5,
-     "move": -0.99,
-     "at": "2026-12-24T10:02:17+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
