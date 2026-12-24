@@ -1,7 +1,45 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-24T09:08:18+05:30",
+ "updated": "2026-12-24T09:09:17+05:30",
  "items": [
+  {
+   "id": "e4110205f40a0439",
+   "time": "2026-12-24T09:08:08+05:30",
+   "headline": "Tata Group stock to buy: Why are Nuvama, JM Financial bullish on Tata Capital? Brokerages see up to 30% rally",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/tata-group-stock-to-buy-why-are-nuvama-jm-financial-bullish-on-tata-capital-brokerages-see-up-to-30-rally-11798082480600.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "TATACAP",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Financials"
+   ],
+   "impact": 10,
+   "confidence": 20,
+   "category": "Broker Rating",
+   "action": "No immediate trade; broker opinions are not price signals.",
+   "reason": [
+    "Headline is a summary of broker ratings.",
+    "Explicitly excluded from buy/sell calls per rules."
+   ],
+   "risks": [
+    "Ratings do not guarantee price movement.",
+    "Market sentiment may differ from analyst views."
+   ],
+   "plain": "Two investment firms said a specific company's stock might rise in the long term.",
+   "why": "Opinions from analysts do not change the company's actual business or immediate price.",
+   "check": "",
+   "original": "Tata stock to buy: Nuvama and JM Financial have said that Tata Capital could be a good Tata stock to invest for long term. The brokerages said that Tata Capital shares have potential to deliver a return of up 30%. Tata Capital is a subsidiary of Tata Sons Private Limited.&nbsp;",
+   "latency": 69.9,
+   "lane": "fast"
+  },
   {
    "id": "65ca5c982942956e",
    "time": "2026-12-24T09:07:13+05:30",
@@ -2321,38 +2359,6 @@
    "check": "",
    "original": "US Market Live Updates: US stock futures little changed ahead of inflation data as AI jitters keep investors cautious",
    "latency": 1596.3,
-   "lane": "fast"
-  },
-  {
-   "id": "746667bd26ec4825",
-   "time": "2026-12-23T18:51:03+05:30",
-   "headline": "Grasim Industries Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/GRASIM_23122026185019_SEIntimationNewspaperAdv.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "GRASIM",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Newspaper Advertisement - Public Notice Regarding Loss of Share Certificate |SUBJECT: Copy of Newspaper Publication",
-   "latency": 53.8,
    "lane": "fast"
   }
  ]
