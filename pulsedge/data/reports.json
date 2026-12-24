@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-24T18:01+05:30",
+ "updated": "2026-12-24T18:30+05:30",
  "nifty50": {
   "updated": "2026-12-21",
   "symbols": [
@@ -250,20 +250,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "IIFL": {
-   "summary": "IIFL Finance and other gold loan companies have seen their stock prices swing recently. The shares dropped as gold prices fell, but later bounced back after comments from the Finance Minister about gold auctions.",
-   "why": "For someone who owns shares, these swift price changes show how sensitive the company is to gold prices and government policy updates.",
-   "upside": "Share prices can rally quickly when officials clarify policies affecting lending businesses.",
-   "downside": "Lenders' profits can be hurt if gold prices continue to fall and reduce the value of loan collateral.",
+   "summary": "IIFL Finance shares have fallen along with other gold-loan lenders as gold prices drop. This decline reduces the value of the gold pledged as security for loans.",
+   "why": "If the value of the gold backing loans drops, it can make it harder for the company to recover money if borrowers do not repay, which may affect profits.",
+   "upside": "",
+   "downside": "If gold prices keep falling, the company faces higher risk of loan losses and further pressure on its share price.",
    "watch": [
-    "Future movements in gold prices",
-    "Further policy comments from government officials",
-    "Stock price volatility"
+    "Changes in gold prices",
+    "New announcements from IIFL Capital Services",
+    "Performance of the Financials sector index"
    ],
-   "about": "IIFL Finance Ltd. is a financial services company that lends money against gold.",
-   "basis": "f6206883da97",
-   "items": 3,
-   "updated": "2026-12-24T17:02+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "IIFL Finance is a financial services company that lends money against gold.",
+   "basis": "4aa730ca1472",
+   "items": 2,
+   "updated": "2026-12-24T18:30+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "TATASTEEL": {
    "summary": "Tata Steel has received a court order approving its plan to merge with another entity. The company is now providing the stock exchange with more details about this business combination.",
@@ -344,21 +344,53 @@
    "updated": "2026-12-24T14:16+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "RELIANCE": {
-   "summary": "Reliance Industries Ltd. was flagged by PulsEdge on 23 December 2026, suggesting a possible event that could move its share price. The Oil & Gas sector slipped 0.4% in the last session but gained 0.1% over five sessions.",
-   "why": "Reliance is a Nifty 50 company, so any event can influence its overall performance.",
-   "upside": "",
-   "downside": "",
+  "VEDL": {
+   "summary": "Vedanta Ltd announced a share buyback plan, signalling management confidence. Its metals sector index fell modestly, down 0.2% in the last session and 1.6% over five sessions.",
+   "why": "A buyback can reduce the share count, potentially raising earnings per share, while sector weakness may influence the stock’s performance.",
+   "upside": "If the buyback receives regulatory approval, it could boost earnings per share and support the share price.",
+   "downside": "Delay or denial of the buyback approval could limit the expected benefits and the sector’s recent decline adds pressure.",
    "watch": [
-    "Event flagged on 23 Dec 2026",
-    "Sector index movement",
-    "Mutual fund transactions involving Reliance"
+    "Regulatory approval status of the share buyback",
+    "Further movements in the Metals sector index",
+    "Any additional corporate announcements from Vedanta Aluminium Metal Limited"
    ],
-   "about": "Reliance Industries Ltd. operates in the oil, gas and consumer goods sectors.",
-   "basis": "7df3bb38fa42",
-   "items": 7,
-   "updated": "2026-12-24T17:30+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "Vedanta Ltd is a diversified metals and mining company that extracts and processes minerals such as copper, zinc and aluminum.",
+   "basis": "58e7ac54d07e",
+   "items": 1,
+   "updated": "2026-12-24T18:30+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "VAML": {
+   "summary": "Vedanta Aluminium Metal Ltd. announced a share buyback plan, which is awaiting regulatory approval.",
+   "why": "A buyback can affect the number of shares and may signal management confidence, influencing shareholders.",
+   "upside": "If the buyback receives approval, it could reduce shares outstanding and potentially improve earnings per share.",
+   "downside": "If regulatory approval is delayed or denied, the buyback may not proceed, limiting any potential benefit.",
+   "watch": [
+    "Regulatory approval of the buyback",
+    "Further company announcements",
+    "Performance of the Metals sector index"
+   ],
+   "about": "Vedanta Aluminium Metal Ltd. operates in the metals and mining sector.",
+   "basis": "58e7ac54d07e",
+   "items": 1,
+   "updated": "2026-12-24T18:30+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "RELIANCE": {
+   "summary": "Reliance Industries plans to acquire a large number of shares in Hathway Cable through an internal transfer. PulsEdge flagged this as a shifting of ownership stakes within related groups. This move does not change the company's core business operations.",
+   "why": "Tracking internal stake movements helps shareholders understand group structuring. However, internal share transfers often have limited immediate impact on the market.",
+   "upside": "",
+   "downside": "Internal share transfers may not reflect open market sentiment and often have limited immediate impact.",
+   "watch": [
+    "Further disclosures on the Hathway Cable share transfer",
+    "Updates on internal group structuring",
+    "Sector index movements in Oil & Gas"
+   ],
+   "about": "",
+   "basis": "68de4f53366d",
+   "items": 10,
+   "updated": "2026-12-24T18:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "BSE": {
    "summary": "BSE is facing a Christmas market holiday and its financial sector index has slipped modestly, while analyst Ajit Mishra gave mixed signals about stocks including BSE.",
@@ -440,36 +472,36 @@
    "model": "gemini-flash-lite-latest"
   },
   "OIL": {
-   "summary": "Oil India shares are being watched as global oil prices fell over 3% after the US said it would not act immediately against Iran, and the sector index dipped 0.4% in the last session.",
-   "why": "Shareholders may see earnings pressure if lower oil prices persist, affecting the company’s profitability.",
-   "upside": "Higher export flows through the Strait of Hormuz could lift demand for Indian oil exporters.",
-   "downside": "A sustained drop in oil prices could reduce Oil India’s earnings.",
+   "summary": "Oil India Ltd. has been in the news as global oil prices fluctuate following political updates regarding Iran and export flows. Brent crude futures recently fell to $90.65 per barrel.",
+   "why": "Changes in global oil prices can directly pressure or impact the earnings of companies that produce and sell crude oil.",
+   "upside": "Higher export flows from regions like the Strait of Hormuz could signal strong demand that might benefit Indian oil exporters.",
+   "downside": "A drop in global oil prices can reduce money earned from selling crude, though domestic prices may not adjust immediately.",
    "watch": [
-    "Global oil price movements",
-    "Geopolitical tensions in the Middle East",
-    "Sector index performance"
+    "Global oil price movements and US-Iran tensions",
+    "Export flows through the Strait of Hormuz",
+    "Movements in the Oil & Gas sector index"
    ],
-   "about": "",
-   "basis": "ae3cae7e10d4",
-   "items": 14,
-   "updated": "2026-12-24T17:30+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "Oil India Ltd. operates in the oil, gas, and consumable fuels sector and is part of the Nifty 500 index.",
+   "basis": "baaa8492e69d",
+   "items": 15,
+   "updated": "2026-12-24T18:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "SOLARINDS": {
-   "summary": "Solar Industries India Ltd. (SOLARINDS) is a chemicals company listed in the Nifty 500. No company‑specific announcements were flagged in the recent headlines.",
-   "why": "Shareholders may note that there are currently no new developments that could affect the company’s performance.",
+   "summary": "PulsEdge noted recent market watch items involving Solar Industries India Ltd. and the broader solar and renewable energy sector. These updates highlight ongoing developments and announcements tracked by exchanges.",
+   "why": "General sector news and exchange announcements help investors stay informed about broader market activity affecting chemical and energy companies.",
    "upside": "",
    "downside": "",
    "watch": [
-    "Rooftop solar subsidy changes after March 2027",
-    "Solar energy sector news",
-    "Announcements from other solar companies"
+    "Further exchange announcements from Solar Industries India Ltd.",
+    "Updates on the broader solar and renewable energy sector",
+    "Any shifts in policy or subsidies affecting the industry"
    ],
-   "about": "Solar Industries India Ltd. operates in the chemicals sector.",
-   "basis": "15951c323a18",
-   "items": 7,
-   "updated": "2026-12-24T17:30+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "Solar Industries India Ltd. operates in the chemicals sector and is part of the Nifty 500 index.",
+   "basis": "37d274a25a6b",
+   "items": 6,
+   "updated": "2026-12-24T18:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "HYUNDAI": {
    "summary": "Hyundai Motor India Ltd. announced the acquisition of newly formed companies and a series of senior leadership changes, including a new CFO and several resignations. The board also met recently, making decisions that could affect the company’s strategy and finances.",
@@ -488,20 +520,19 @@
    "model": "openai/gpt-oss-120b"
   },
   "RVNL": {
-   "summary": "Rail Vikas Nigam Ltd. (RVNL) has announced an interim dividend of ₹1 per share for FY 2026-27. The board approved the dividend on December 24, 2026, and the record date is set for 31‑Dec‑2026.",
-   "why": "Shareholders will receive a cash payout, which directly affects their returns on the investment.",
-   "upside": "",
-   "downside": "The share price may drop by the dividend amount on the ex‑dividend date.",
+   "summary": "Rail Vikas Nigam Ltd. has announced an interim dividend of one rupee per share for the financial year 2026-27. The company also set December 31, 2026, as the record date to determine eligible shareholders.",
+   "why": "This matters because it provides a direct cash payout to current shareholders. Knowing the record date helps investors understand who qualifies for the upcoming payment.",
+   "upside": "Interim dividends can boost near-term investor sentiment and provide a direct cash return.",
+   "downside": "The share price typically adjusts downward by the dividend amount on the ex-date, and payout amounts can sometimes miss market expectations.",
    "watch": [
-    "Record date 31‑Dec‑2026",
-    "Ex‑dividend date",
-    "Dividend announcement details"
+    "The dividend record date on December 31, 2026.",
+    "How the share price reacts around the ex-date."
    ],
-   "about": "Rail Vikas Nigam Ltd. is a construction company listed on the NSE.",
-   "basis": "cf97d73a302f",
-   "items": 4,
-   "updated": "2026-12-24T15:32+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "Rail Vikas Nigam Ltd. is a railway infrastructure company involved in construction.",
+   "basis": "fb9c2a6a1d9c",
+   "items": 5,
+   "updated": "2026-12-24T18:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "M&M": {
    "summary": "Mahindra & Mahindra’s financial services arm announced a fresh NCD issuance of up to ₹700 crore, with a base issue of ₹250 crore and a green‑shoe option. An analyst, Ajit Mishra, has expressed a bullish stance on two stocks and a bearish stance on one, though the specific stocks are not disclosed.",
@@ -520,19 +551,19 @@
    "model": "openai/gpt-oss-20b"
   },
   "TECHM": {
-   "summary": "Tech Mahindra's share price recently dropped by three percent as the broader stock market fell. Investors are also awaiting upcoming third-quarter results and watching how a strengthening rupee might affect the company.",
-   "why": "This matters because broad market drops and currency changes can impact the value of your shares in the short term, even without new company-specific news.",
+   "summary": "Tech Mahindra's shares recently dropped along with a broader market fall. Investors are also looking ahead to the upcoming Q3 financial results.",
+   "why": "Quarterly results show how well the business is performing, while broad market drops can pull share prices down even if the company itself has not changed.",
    "upside": "",
-   "downside": "The share price could face further drops if negative macroeconomic sentiment continues.",
+   "downside": "Macro sentiment staying negative could lead to further downside for the stock.",
    "watch": [
-    "Upcoming Q3 results",
-    "Movements in the rupee",
-    "Broader stock market trends"
+    "Upcoming Q3 financial results",
+    "Growth and margin trends in the IT sector",
+    "Overall stock market sentiment and rupee appreciation"
    ],
-   "about": "Tech Mahindra is an information technology company and one of India's 50 largest listed firms.",
-   "basis": "d99edc4b41e5",
-   "items": 3,
-   "updated": "2026-12-24T16:31+05:30",
+   "about": "Tech Mahindra is an information technology company and one of India's 50 largest listed companies.",
+   "basis": "fb1fe753123a",
+   "items": 4,
+   "updated": "2026-12-24T18:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "EICHERMOT": {
@@ -599,21 +630,21 @@
    "updated": "2026-12-23T21:30+05:30",
    "model": "openai/gpt-oss-120b"
   },
-  "GODREJIND": {
-   "summary": "Godrej Industries has announced a new acquisition agreement. This follows recent disclosures by the company to the stock exchange regarding its expansion plans.",
-   "why": "Acquisitions can change a company's growth path. However, investors need to look closely at how much the company is paying and how well it manages the new addition.",
-   "upside": "The new acquisition could improve the company's future growth prospects.",
-   "downside": "The company faces risks related to integrating the new business and dealing with cash outflows.",
+  "COALINDIA": {
+   "summary": "PulsEdge flagged that a related coal company, Bharat Coking Coal, clarified a minor electrical incident at one of its mines that did not hurt production. The broader Oil & Gas sector has seen slight gains recently, moving up 0.8% over the last five sessions.",
+   "why": "Shareholders of major coal companies often see their stock prices react to safety news or operational issues in the wider industry, even if the specific incident happened at a different firm.",
+   "upside": "The sector index has shown a small upward trend over the last week, which may support general market sentiment for fuel stocks.",
+   "downside": "Mine incidents can sometimes lead to safety investigations or production delays, which might temporarily worry investors about the industry's reliability.",
    "watch": [
-    "Details of the acquisition agreement",
-    "Integration progress",
-    "Any impact on company cash flow"
+    "Any official statements from Coal India regarding its own mine safety or production.",
+    "Further details on the Bharat Coking Coal incident to confirm no long-term impact.",
+    "Continued performance of the Oil & Gas sector index."
    ],
-   "about": "Godrej Industries is a diversified company part of India's Nifty 500 index.",
-   "basis": "db182a1543b0",
-   "items": 3,
-   "updated": "2026-12-23T21:00+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "Coal India Ltd. is one of India's 50 largest listed companies and operates in the Oil Gas & Consumable Fuels sector.",
+   "basis": "fc820d9b3af6",
+   "items": 4,
+   "updated": "2026-12-24T15:32+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "HCLTECH": {
    "summary": "PulsEdge noted that upcoming third-quarter results are approaching for HCL Technologies and other major IT firms. Analysts are watching how rupee appreciation, or a stronger Indian currency, might affect these companies.",
@@ -629,21 +660,6 @@
    "basis": "6a31af6dba7a",
    "items": 1,
    "updated": "2026-12-24T13:00+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "CEATLTD": {
-   "summary": "Ceat Ltd. has announced that it will consider its third-quarter financial results on January 14, 2026. The company is part of the Nifty 500 index of India's largest listed companies.",
-   "why": "Upcoming financial results give share owners a look at how the company performed recently. Knowing these dates helps investors stay prepared for news that often moves share prices.",
-   "upside": "",
-   "downside": "",
-   "watch": [
-    "The upcoming Q3 results announcement on January 14, 2026.",
-    "Overall movement in the automobile sector index."
-   ],
-   "about": "Ceat Ltd. is an automobile and auto components company.",
-   "basis": "629ff92b08ef",
-   "items": 2,
-   "updated": "2026-12-24T16:31+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "ADANIENT": {
@@ -773,6 +789,21 @@
    "updated": "2026-12-23T17:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "CEATLTD": {
+   "summary": "Ceat Ltd. has announced that it will consider its third-quarter financial results on January 14, 2026. The company is part of the Nifty 500 index of India's largest listed companies.",
+   "why": "Upcoming financial results give share owners a look at how the company performed recently. Knowing these dates helps investors stay prepared for news that often moves share prices.",
+   "upside": "",
+   "downside": "",
+   "watch": [
+    "The upcoming Q3 results announcement on January 14, 2026.",
+    "Overall movement in the automobile sector index."
+   ],
+   "about": "Ceat Ltd. is an automobile and auto components company.",
+   "basis": "629ff92b08ef",
+   "items": 2,
+   "updated": "2026-12-24T16:31+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "ENGINERSIN": {
    "summary": "Engineers India Ltd. is part of the Nifty 500 index. Recent exchange announcements mention events related to Aesthetik Engineers Limited and DEE Development Engineers Limited winning new contracts.",
    "why": "News about other companies in the sector or exchange filings can sometimes influence market sentiment and draw attention to construction stocks like Engineers India Ltd.",
@@ -803,22 +834,6 @@
    "items": 1,
    "updated": "2026-12-24T14:45+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "COALINDIA": {
-   "summary": "PulsEdge flagged that a related coal company, Bharat Coking Coal, clarified a minor electrical incident at one of its mines that did not hurt production. The broader Oil & Gas sector has seen slight gains recently, moving up 0.8% over the last five sessions.",
-   "why": "Shareholders of major coal companies often see their stock prices react to safety news or operational issues in the wider industry, even if the specific incident happened at a different firm.",
-   "upside": "The sector index has shown a small upward trend over the last week, which may support general market sentiment for fuel stocks.",
-   "downside": "Mine incidents can sometimes lead to safety investigations or production delays, which might temporarily worry investors about the industry's reliability.",
-   "watch": [
-    "Any official statements from Coal India regarding its own mine safety or production.",
-    "Further details on the Bharat Coking Coal incident to confirm no long-term impact.",
-    "Continued performance of the Oil & Gas sector index."
-   ],
-   "about": "Coal India Ltd. is one of India's 50 largest listed companies and operates in the Oil Gas & Consumable Fuels sector.",
-   "basis": "fc820d9b3af6",
-   "items": 4,
-   "updated": "2026-12-24T15:32+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "UNITDSPR": {
    "summary": "United Spirits recently sold its subsidiary RCSPL. Following this sale, the company's share price fell sharply and is now trading near its 52-week low.",
