@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-24T13:01:12+05:30",
+ "updated": "2026-12-24T13:01:42+05:30",
  "items": [
   {
    "id": "967a1a9d89977c02",
@@ -28,6 +28,47 @@
    "original": "SPML Infra Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 73.4,
    "lane": "fast"
+  },
+  {
+   "id": "15d4d45aeea7193f",
+   "time": "2026-12-24T12:59:08+05:30",
+   "headline": "Merger News: Infosys subsidiary Optimum Achieve Holdings approves amalgamation of these 3 companies | Details of firms",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/merger-news-infosys-subsidiary-optimum-achieve-holdings-approves-amalgamation-of-these-3-companies-details-of-firms-11798096560212.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "INFY",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Merger News: Infosys said that its step-down wholly-owned subsidiary Optimum Achieve Holdings has approved the merger of Optimum CAN Holdings, OptimumTech Services and TSC Companies with Optimum Healthcare IT, LLC.",
+   "latency": 154.9,
+   "lane": "fast",
+   "quotes": {
+    "INFY": {
+     "px": 1085.5,
+     "prev": 1106.0,
+     "move": -1.85,
+     "at": "2026-12-24T13:01:42+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "97e541de1248f624",
@@ -2376,33 +2417,6 @@
    "check": "",
    "original": "Insecticides (India) Limited has informed the Exchange regarding Notice of Postal Ballot for appointment of Independent Director of the Company |SUBJECT: Shareholders meeting",
    "latency": 90.3,
-   "lane": "fast"
-  },
-  {
-   "id": "ef6f20b6e389e212",
-   "time": "2026-12-24T11:54:05+05:30",
-   "headline": "Aequs Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_24122026115336_Trading_Window_Closure_Q3.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Aequs Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 105.6,
    "lane": "fast"
   }
  ]
