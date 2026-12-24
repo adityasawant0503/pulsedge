@@ -1,7 +1,92 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-24T11:15:46+05:30",
+ "updated": "2026-12-24T11:16:46+05:30",
  "items": [
+  {
+   "id": "c07c588d0fa5c638",
+   "time": "2026-12-24T11:15:14+05:30",
+   "headline": "Adani Group stocks on fire! Why have Adani Enterprises, Adani Ports and Adani Power jumped today? Expert shares top pick",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/adani-group-stocks-on-fire-why-have-adani-enterprises-adani-ports-and-adani-power-jumped-today-expert-shares-top-pick-11798090489265.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "ADANIENSOL",
+     "direction": "up"
+    },
+    {
+     "symbol": "ADANIENT",
+     "direction": "up"
+    },
+    {
+     "symbol": "ADANIGREEN",
+     "direction": "up"
+    },
+    {
+     "symbol": "ADANIPOWER",
+     "direction": "up"
+    },
+    {
+     "symbol": "ATGL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Adani Group stocks defied the market weakness to gain up to 7% in trade on Thursday. Adani Total Gas, Adani Energy Solutions and Adani Green Energy were leading the gains, with a rally of 7%.",
+   "latency": 92.5,
+   "lane": "fast",
+   "quotes": {
+    "ADANIENSOL": {
+     "px": 1245.9,
+     "prev": 1230.4,
+     "move": 1.26,
+     "at": "2026-12-24T11:16:46+05:30",
+     "delay": 900
+    },
+    "ADANIENT": {
+     "px": 2273.9,
+     "prev": 2260.0,
+     "move": 0.62,
+     "at": "2026-12-24T11:16:46+05:30",
+     "delay": 900
+    },
+    "ADANIGREEN": {
+     "px": 1056.2,
+     "prev": 1054.5,
+     "move": 0.16,
+     "at": "2026-12-24T11:16:46+05:30",
+     "delay": 900
+    },
+    "ADANIPOWER": {
+     "px": 192.1,
+     "prev": 189.26,
+     "move": 1.5,
+     "at": "2026-12-24T11:16:46+05:30",
+     "delay": 900
+    },
+    "ATGL": {
+     "px": 492.3,
+     "prev": 492.5,
+     "move": -0.04,
+     "at": "2026-12-24T11:16:46+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "57900abe43373ce7",
    "time": "2026-12-24T11:12:35+05:30",
@@ -2598,33 +2683,6 @@
    "latency": 55.1,
    "lane": "fast",
    "checked": "confirmed by a second AI check"
-  },
-  {
-   "id": "8a6a0c2738f376c3",
-   "time": "2026-12-24T08:20:43+05:30",
-   "headline": "Indian shares may open lower as US inflation data reinforces Fed rate hike bets",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/indian-shares-may-open-lower-as-us-inflation-data-reinforces-fed-rate-hike-bets-11798080552518.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 10,
-   "confidence": 20,
-   "category": "macro",
-   "action": "",
-   "reason": [
-    "Broad market signal, no company-specific news."
-   ],
-   "risks": [],
-   "plain": "US inflation data suggested the Fed may raise rates, so Indian markets could start lower.",
-   "why": "It’s a broad market signal, not about any specific stock, so it likely won’t affect individual holdings.",
-   "check": "",
-   "original": "The GIFT Nifty futures traded at 25,472.5 points at 7:51&nbsp;a.m. IST, indicating a negative start for the benchmark Nifty 50, which closed at 25,526 on Wednesday.",
-   "latency": 187.3,
-   "lane": "fast"
   }
  ]
 }
