@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-25T01:00+05:30",
+ "updated": "2026-12-25T06:30+05:30",
  "nifty50": {
   "updated": "2026-12-21",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "Indian stocks ended the session with mixed results, where banking and metal sectors held steady while technology and consumer goods fell. Foreign investors slightly reduced their bullish bets, lowering their long positions from 26% to 23%. Global news about oil incentives in Cuba may influence how investors view Indian energy companies. The market showed no clear direction, with some sectors gaining and others losing ground.",
+  "summary": "PulsEdge flagged that US moves on coal tariffs and oil price outlook dominated headlines. Higher coal tariffs could lift Indian coal prices but also raise import costs. Oil prices stayed steady after no disruption in Hormuz, while the President’s comment on falling oil prices added uncertainty. Domestic markets saw IT and FMCG lagging, while banks were flat and foreign fund long positions slipped.",
   "themes": [
-   "Banking and metal stocks remained stable while IT and FMCG sectors declined.",
-   "Foreign investors trimmed their long positions, signaling a slight shift in sentiment.",
-   "Global geopolitical news regarding oil could impact expectations for Indian energy firms."
+   "US policy on coal and oil may affect Indian commodity prices",
+   "Oil market steadiness contrasts with expectations of further price declines",
+   "IT and FMCG underperformed while banks held steady"
   ],
   "watch": [
-   "How Indian oil companies react to changing global oil demand expectations.",
-   "Whether foreign fund positions continue to decrease or stabilize.",
-   "If the weakness in IT and FMCG sectors continues or reverses."
+   "Potential impact on Indian coal firms if global coal prices rise",
+   "Whether oil prices move lower after US comments despite current stability",
+   "Changes in foreign fund positioning that could influence market direction"
   ],
   "date": "2026-12-25",
-  "basis": "09743dd6ee1a",
-  "updated": "2026-12-25T01:00+05:30",
-  "model": "qwen/qwen3.8-27b",
-  "items": 1
+  "basis": "7d42716d8a5b",
+  "updated": "2026-12-25T06:30+05:30",
+  "model": "openai/gpt-oss-120b",
+  "items": 4
  },
  "stocks": {
   "NYKAA": {
@@ -280,20 +280,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "BOSCHLTD": {
-   "summary": "Bosch Ltd. shares fell 11% on high trading volume after rising 34% in the previous month. This drop occurred around the record date for a bonus issue and stock split.",
-   "why": "The sharp price change can confuse new investors about the company's true value, especially when corporate actions like splits adjust the share price.",
-   "upside": "The stock recently hit 52-week highs, showing strong recent momentum before the recent dip.",
-   "downside": "Further profit booking could extend the correction, leading to more price declines.",
+   "summary": "Bosch shares fell sharply, slipping 11% on high volume after a 34% rally in a month, and earlier dropped 6% following the record date for a bonus issue and stock split.",
+   "why": "The volatility signals profit‑booking risk and could affect the value of existing holdings.",
+   "upside": "If profit‑booking eases, the share price could stabilise or recover.",
+   "downside": "Further profit‑booking could push the correction deeper.",
    "watch": [
-    "How the share price reacts after the bonus issue and stock split are completed.",
-    "Whether the high trading volume continues or settles down.",
-    "The performance of the broader Auto sector index."
+    "Impact of the bonus issue and stock split on price",
+    "Whether the stock stays above its VWAP (technical support)",
+    "Auto sector index trends"
    ],
-   "about": "Bosch Ltd. operates in the Automobile and Auto Components sector.",
-   "basis": "500e7be863ad",
-   "items": 6,
-   "updated": "2026-12-24T16:31+05:30",
-   "model": "qwen/qwen3.8-27b"
+   "about": "Bosch Ltd. manufactures automotive and auto component products.",
+   "basis": "d45fb54e22a2",
+   "items": 5,
+   "updated": "2026-12-25T06:30+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "IIFL": {
    "summary": "IIFL Finance shares have fallen along with other gold-loan lenders as gold prices drop. This decline reduces the value of the gold pledged as security for loans.",
@@ -502,36 +502,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "OIL": {
-   "summary": "Oil India Ltd. shares are facing pressure as global oil prices dropped over 3% after US-Iran tensions eased. Indian markets also fell about 2% this week due to sour global sentiment and oil price volatility.",
-   "why": "Since the company sells crude oil, lower global prices can reduce its revenue and profits, which may lead to a drop in its share price.",
-   "upside": "If geopolitical tensions resurge, oil prices could rise again, potentially boosting the company's earnings.",
-   "downside": "Sustained low oil prices or continued weak market sentiment could further hurt the stock's value.",
+   "summary": "Oil India Ltd. is in a market where oil prices are falling or steady, as highlighted by recent headlines. The company’s earnings are linked to global oil price movements. The sector index dipped slightly last session.",
+   "why": "Shareholders should note that changes in oil prices directly affect the company’s revenue and profitability.",
+   "upside": "If oil prices stabilize or rise, the company could see improved earnings.",
+   "downside": "A decline in oil prices could reduce the company’s revenue.",
    "watch": [
-    "Global oil price movements",
-    "US-Iran geopolitical developments",
-    "Overall Indian market sentiment"
+    "Oil price trends in the coming days",
+    "Global market sentiment and rupee movement",
+    "Any new geopolitical developments affecting oil supply"
    ],
-   "about": "Oil India Ltd. is an Indian oil and gas company listed on the NSE.",
-   "basis": "38ec98f31f2a",
-   "items": 14,
-   "updated": "2026-12-25T01:00+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
-  "SOLARINDS": {
-   "summary": "There is no direct news on Solar Industries India Ltd (SOLARINDS) today. PulsEdge flagged several other solar‑related companies and a sector article, indicating broader activity in the solar space.",
-   "why": "Sector developments may influence investor sentiment toward SOLARINDS even though the company itself isn’t mentioned.",
-   "upside": "If the broader solar industry remains active, interest in related stocks like SOLARINDS could increase.",
-   "downside": "Potential subsidy and billing changes for rooftop solar after March 2027 could weigh on the sector and affect SOLARINDS indirectly.",
-   "watch": [
-    "Mayur Uniquoters Ltd PPA deal for captive solar power",
-    "Alpex Solar Limited announcement",
-    "India's rooftop solar subsidy and billing changes article"
-   ],
-   "about": "",
-   "basis": "34303e096d20",
-   "items": 6,
-   "updated": "2026-12-24T22:20+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "Oil India Ltd. operates in the oil and gas sector.",
+   "basis": "fa700ab795f9",
+   "items": 16,
+   "updated": "2026-12-25T06:30+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "RVNL": {
    "summary": "Rail Vikas Nigam Ltd. announced an interim dividend of 1 rupee per share for the financial year 2026-27. The company also set December 31, 2026, as the record date to determine eligible shareholders. Additionally, the board addressed a financial fine levied by the stock exchanges.",
@@ -549,6 +533,22 @@
    "updated": "2026-12-24T19:21+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "SOLARINDS": {
+   "summary": "PulsEdge has not flagged any specific news for Solar Industries India Ltd. Recent watch alerts focus on other solar‑related companies and sector‑wide discussions about rooftop solar subsidies.",
+   "why": "Shareholders should watch sector trends because broader solar policy changes could influence market sentiment toward related chemical firms.",
+   "upside": "",
+   "downside": "",
+   "watch": [
+    "Any new announcements or filings by Solar Industries India Ltd",
+    "Potential impact of rooftop solar subsidy and billing changes after March 2027",
+    "Developments in peer solar companies such as Mayur Uniquoters and Alpex Solar"
+   ],
+   "about": "Solar Industries India Ltd manufactures chemicals.",
+   "basis": "13b0cfa2ef4a",
+   "items": 5,
+   "updated": "2026-12-25T06:30+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "TECHM": {
    "summary": "Tech Mahindra's shares recently dropped along with a broader market fall. Investors are also looking ahead to the upcoming Q3 financial results.",
    "why": "Quarterly results show how well the business is performing, while broad market drops can pull share prices down even if the company itself has not changed.",
@@ -564,6 +564,22 @@
    "items": 4,
    "updated": "2026-12-24T18:30+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "COALINDIA": {
+   "summary": "The US has imposed a 100% tax on imported anthracite coal, which could raise global coal prices. Meanwhile, a related company, GMDC, saw its shares rise after signing a deal to explore turning coal into chemicals.",
+   "why": "Higher global coal prices might help Coal India sell its product for more, but since India also buys coal from abroad, it could face higher costs for its own operations.",
+   "upside": "Global coal prices may rise, potentially increasing revenue for Indian producers.",
+   "downside": "As a net importer, Coal India could face higher input costs if global prices stay elevated.",
+   "watch": [
+    "Changes in global coal prices following the US tariff.",
+    "News on coal-to-chemicals projects in India.",
+    "Dividend announcements from major mining companies."
+   ],
+   "about": "",
+   "basis": "0bedc05bab13",
+   "items": 3,
+   "updated": "2026-12-25T06:30+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "INFY": {
    "summary": "Infosys announced it is acquiring another business, its subsidiary Optimum Achieve Holdings approved the amalgamation of three companies, and analysts are previewing its upcoming Q3 results amid a stronger rupee. The broader IT sector has been falling, down 2.4% in the last session and 2.1% over five sessions.",
@@ -643,21 +659,6 @@
    "items": 3,
    "updated": "2026-12-23T21:30+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "COALINDIA": {
-   "summary": "Coal India Ltd. is part of the Nifty 50 index, making it one of India's 50 largest listed companies. Recent news highlights its standing as one of the dividend-paying metal and mining stocks in 2026.",
-   "why": "This matters because payout discussions and sector performance can draw attention from investors who track large companies.",
-   "upside": "Being recognized as a major dividend payer highlights its strong cash return history to shareholders.",
-   "downside": "The broader Oil and Gas sector index recently saw minor dips in the last session.",
-   "watch": [
-    "Future dividend announcements and payouts",
-    "Sector index movements in Oil Gas and Consumable Fuels"
-   ],
-   "about": "",
-   "basis": "07ced9fbb053",
-   "items": 2,
-   "updated": "2026-12-24T19:01+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "ANGELONE": {
    "summary": "Angel One Limited has scheduled a board meeting for January 14, 2027. At this meeting, the board will consider and approve the company's un-audited financial results for the quarter ending December 2026.",
