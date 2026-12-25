@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-25T13:00+05:30",
+ "updated": "2026-12-25T13:30+05:30",
  "nifty50": {
   "updated": "2026-12-21",
   "symbols": [
@@ -295,22 +295,6 @@
    "updated": "2026-12-25T06:30+05:30",
    "model": "openai/gpt-oss-120b"
   },
-  "IIFL": {
-   "summary": "IIFL Finance shares have fallen along with other gold-loan lenders as gold prices drop. This decline reduces the value of the gold pledged as security for loans.",
-   "why": "If the value of the gold backing loans drops, it can make it harder for the company to recover money if borrowers do not repay, which may affect profits.",
-   "upside": "",
-   "downside": "If gold prices keep falling, the company faces higher risk of loan losses and further pressure on its share price.",
-   "watch": [
-    "Changes in gold prices",
-    "New announcements from IIFL Capital Services",
-    "Performance of the Financials sector index"
-   ],
-   "about": "IIFL Finance is a financial services company that lends money against gold.",
-   "basis": "4aa730ca1472",
-   "items": 2,
-   "updated": "2026-12-24T18:30+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
   "TATASTEEL": {
    "summary": "Tata Steel has received a court order approving its plan to merge with another entity. The company is now providing the stock exchange with more details about this business combination.",
    "why": "Corporate mergers change a company's size, financial health, and risk level, which can affect the value of your shares over time.",
@@ -325,6 +309,22 @@
    "items": 2,
    "updated": "2026-12-24T12:00+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "IIFL": {
+   "summary": "IIFL Finance shares have dropped sharply, falling up to 35% as gold prices have slipped. The broader financial sector index also slipped 0.4% in the last session.",
+   "why": "The decline matters to shareholders because lower gold prices reduce the value of the collateral behind IIFL’s gold loans, potentially hurting earnings.",
+   "upside": "If gold prices recover, the collateral value improves and loan profitability could rise.",
+   "downside": "A continued fall in gold prices could further erode loan collateral and pressure earnings.",
+   "watch": [
+    "Gold price movements",
+    "IIFL’s gold loan portfolio performance",
+    "Financial sector index trends"
+   ],
+   "about": "IIFL Finance Ltd. offers loans secured by gold and other financial services.",
+   "basis": "6dfa63bdbf8f",
+   "items": 1,
+   "updated": "2026-12-25T13:30+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "MANAPPURAM": {
    "summary": "Manappuram Finance and other gold loan companies have seen their stock prices drop recently. This is happening because gold is becoming cheaper.",
@@ -455,20 +455,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "CDSL": {
-   "summary": "Central Depository Services (India) Ltd. just crossed twenty crore registered demat accounts, showing strong growth in retail investor participation. The company also launched an extended online statement tool that adds bank deposit data to an investor's holdings report.",
-   "why": "More accounts and new features can mean higher transaction volumes and a more useful service, which supports steady business growth.",
-   "upside": "The new features and growing account numbers could help the company attract more users and expand its business over time.",
-   "downside": "Adoption of the new feature may take time to impact revenue, and broker ratings do not guarantee future results.",
+   "summary": "CDSL has crossed the milestone of 20 crore demat accounts, showing strong growth in retail investor participation. The company also launched a new online tool that displays bank deposits alongside stock holdings in consolidated statements.",
+   "why": "More registered accounts generally lead to higher transaction volumes, which can support steady business growth for the company.",
+   "upside": "The new feature makes the service more useful for investors, which could help attract more users and expand the customer base.",
+   "downside": "It may take time for the new feature to impact revenue, and competitors could offer similar services.",
    "watch": [
-    "Growth in active demat accounts",
-    "User adoption of the extended eCAS feature",
-    "Overall trends in the financial services sector"
+    "How quickly investors adopt the new bank deposit display feature.",
+    "Whether competitors launch similar consolidated statement tools.",
+    "Future growth in the total number of demat accounts."
    ],
-   "about": "Central Depository Services (India) Ltd. is a major depository that holds and maintains investors' securities electronically.",
-   "basis": "d4e427b5e44f",
-   "items": 2,
-   "updated": "2026-12-24T19:01+05:30",
-   "model": "gemini-flash-lite-latest"
+   "about": "CDSL is a major depository that manages investor accounts for holding shares and other securities.",
+   "basis": "73f3b0430d28",
+   "items": 3,
+   "updated": "2026-12-25T13:30+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "INDUSINDBK": {
    "summary": "IndusInd Bank shares rose 4% to a four-month high on 24 Dec 2026, despite a weak overall market. The rise shows strong price momentum.",
@@ -518,19 +518,35 @@
    "model": "qwen/qwen3.8-27b"
   },
   "RVNL": {
-   "summary": "RVNL announced an interim dividend of ₹1 per share for FY 2026‑27 and set the record date for the payout on 31 Dec 2026. The board also disclosed a fine levied by the stock exchanges.",
-   "why": "The dividend gives shareholders a cash return, while the fine could affect market sentiment.",
-   "upside": "If the dividend meets or exceeds market expectations, it may attract income‑focused investors.",
-   "downside": "The share price could fall after the record date as the dividend is paid out, and the fine may generate negative sentiment.",
+   "summary": "Rail Vikas Nigam Ltd. declared an interim dividend of ₹1 per share for the 2026-27 financial year. The board also addressed a fine levied by stock exchanges during its recent meeting.",
+   "why": "The dividend provides a small cash return to shareholders who hold the stock before the record date. The fine highlights a compliance issue that may affect investor sentiment.",
+   "upside": "Income-focused investors may buy the stock before the record date to receive the cash payout.",
+   "downside": "The share price may drop after the record date when the dividend is paid out, and the fine could create negative sentiment.",
    "watch": [
-    "Ex‑dividend date and price adjustment after 31‑Dec‑2026",
-    "Details on the exchange‑imposed fine and any remedial actions",
-    "Any announced buyback or stock‑split plans for RVNL"
+    "The record date of December 31, 2026, for dividend eligibility.",
+    "Any further details on the exchange fine and its impact on compliance.",
+    "Short-term price movements around the ex-dividend date."
    ],
-   "about": "Rail Vikas Nigam Ltd builds and operates railway infrastructure projects in India.",
-   "basis": "41fb54d8089b",
-   "items": 7,
-   "updated": "2026-12-25T09:30+05:30",
+   "about": "Rail Vikas Nigam Ltd. is a construction company involved in railway infrastructure.",
+   "basis": "6fdc9d3929af",
+   "items": 8,
+   "updated": "2026-12-25T13:30+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "IRCON": {
+   "summary": "IRCON announced an interim dividend of Rs 2 per share and awarded a ₹234 crore railway contract to Hindustan Construction Company for slope protection work at Melli Yard, to be completed in 12 months.",
+   "why": "The dividend shows cash availability for shareholders, while the new contract signals ongoing project activity that could affect future earnings.",
+   "upside": "If the Melli Yard project is completed on schedule, it could boost IRCON’s revenue and cash flow.",
+   "downside": "Delays in executing the contract or the dividend payout could pressure the share price.",
+   "watch": [
+    "Ex‑dividend date and price adjustment",
+    "Progress and any delays on the Melli Yard contract",
+    "Any further dividend, buyback or split announcements"
+   ],
+   "about": "IRCON International Ltd. is a construction firm that builds railway infrastructure projects.",
+   "basis": "54f5b7de06c4",
+   "items": 5,
+   "updated": "2026-12-25T13:30+05:30",
    "model": "openai/gpt-oss-120b"
   },
   "SOLARINDS": {
@@ -548,22 +564,6 @@
    "items": 5,
    "updated": "2026-12-25T06:30+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "IRCON": {
-   "summary": "IRCON International awarded a ₹234 crore railway infrastructure contract to Hindustan Construction Company for work in West Bengal. The company also announced an interim dividend of ₹2 per share.",
-   "why": "The new contract indicates ongoing business activity and project awards, while the dividend provides a small cash return to shareholders.",
-   "upside": "Successful awarding of new projects suggests continued business activity and potential future revenue streams.",
-   "downside": "Execution delays in infrastructure projects could impact revenue realization, and the stock price will adjust downward when the dividend is paid.",
-   "watch": [
-    "Progress on the 12-month slope protection project at Melli Yard",
-    "The ex-dividend date for the ₹2 interim dividend",
-    "General updates on infrastructure project execution timelines"
-   ],
-   "about": "IRCON International is a construction company listed in the Nifty 500 index.",
-   "basis": "344f00d32e37",
-   "items": 4,
-   "updated": "2026-12-25T10:30+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "TECHM": {
    "summary": "Tech Mahindra's shares recently dropped along with a broader market fall. Investors are also looking ahead to the upcoming Q3 financial results.",
