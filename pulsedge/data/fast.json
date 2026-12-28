@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-28T11:21:32+05:30",
+ "updated": "2026-12-28T11:23:02+05:30",
  "items": [
   {
    "id": "baf615fc62678239",
@@ -97,6 +97,31 @@
    "check": "",
    "original": "YASHO INDUSTRIES LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 42.3,
+   "lane": "fast"
+  },
+  {
+   "id": "5a90a1b02bd7510a",
+   "time": "2026-12-28T11:17:35+05:30",
+   "headline": "IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr in pipeline for 2027",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 5,
+   "confidence": 20,
+   "category": "macro",
+   "action": "",
+   "reason": [],
+   "risks": [],
+   "plain": "India’s primary market raised Rs 1.97 trn through IPOs in 2026, a record level.",
+   "why": "No individual listed company is mentioned, so it has little direct effect on stock prices.",
+   "check": "",
+   "original": "India’s primary market set a new record in 2026, raising Rs 1.97 lakh crore through 138 IPOs. Jio Platforms and NSE accounted for Rs 52,782 crore, with domestic and foreign investors supporting activity. Fresh share issues and shareholder sales contributed roughly equal sums, while SME offerings dre",
+   "latency": 327.7,
    "lane": "fast"
   },
   {
@@ -202,6 +227,51 @@
    "original": "Oswal Pumps Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 49.4,
    "lane": "fast"
+  },
+  {
+   "id": "003f268c2bdc2214",
+   "time": "2026-12-28T11:13:58+05:30",
+   "headline": "Aluminium prices nearing bottom? AB Capital turns bullish on NALCO, VAML",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/aluminium-prices-nearing-bottom-ab-capital-sees-upside-in-nalco-vaml-126122800263_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "VAML",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Metals"
+   ],
+   "impact": 45,
+   "confidence": 60,
+   "category": "news",
+   "action": "Watch for price reaction if aluminium prices hold above recent lows.",
+   "reason": [
+    "AB Capital expects aluminium prices to firm, supporting Vedanta Aluminium earnings."
+   ],
+   "risks": [
+    "Aluminium prices could fall further if global demand weakens."
+   ],
+   "plain": "AB Capital is bullish on Vedanta Aluminium as aluminium prices may start rising.",
+   "why": "Higher aluminium prices could improve the company’s profit, affecting its share price.",
+   "check": "Track recent aluminium price movements.",
+   "original": "West Asia supply remains constrained, and the cost curve has moved up to levels that should support firmer aluminium prices, said AB Capital.",
+   "latency": 544.7,
+   "lane": "fast",
+   "quotes": {
+    "VAML": {
+     "px": 347.9,
+     "prev": 349.85,
+     "move": -0.56,
+     "at": "2026-12-28T11:23:02+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "08ba60688f941916",
@@ -413,6 +483,31 @@
    "latency": 40.9,
    "lane": "fast",
    "checked": "confirmed by a second AI check"
+  },
+  {
+   "id": "e81943788f1f5459",
+   "time": "2026-12-28T11:07:42+05:30",
+   "headline": "IPO mobilisation hits ₹1.97 trn in 2026, ₹3.56 trn in pipeline for 2027",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/ipo/ipo-mobilisation-hits-1-97-trn-in-2026-3-56-trn-in-pipeline-for-2027-126122800245_1.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 5,
+   "confidence": 20,
+   "category": "macro",
+   "action": "",
+   "reason": [],
+   "risks": [],
+   "plain": "India’s primary market raised Rs 1.97 trn through IPOs in 2026, a record level.",
+   "why": "No individual listed company is mentioned, so it has little direct effect on stock prices.",
+   "check": "",
+   "original": "India's primary market witnessed a record-breaking year in 2026, with 138 companies raising Rs 1.97 lakh crore through initial public offerings (IPOs), driven by strong domestic investor participation, deep liquidity and a series of mega listings, setting the stage for potentially robust capital mob",
+   "latency": 920.7,
+   "lane": "fast"
   },
   {
    "id": "9ecec3bc445c0fba",
@@ -2487,120 +2582,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "dfac5e9b02b8daec",
-   "time": "2026-12-28T09:55:48+05:30",
-   "headline": "Finolex Cables Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_1237_WebXMLFile_20261228_095547743.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "compliance",
-   "action": "No specific action required for this routine filing.",
-   "reason": [
-    "Routine regulatory disclosure.",
-    "No new business information."
-   ],
-   "risks": [],
-   "plain": "The company filed a standard notice that its trading window has closed.",
-   "why": "This is a routine administrative update with no impact on the business or share price.",
-   "check": "",
-   "original": "Finolex Cables Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-   "latency": 73.1,
-   "lane": "fast"
-  },
-  {
-   "id": "281db53c92692b4b",
-   "time": "2026-12-28T09:49:37+05:30",
-   "headline": "Tech picks: Eternal among 4 stocks to buy for healthy returns in short term",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-eternal-among-4-stocks-to-buy-for-healthy-returns-in-short-term/slideshow/137097054.cms",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "CIPLA",
-     "direction": "up"
-    },
-    {
-     "symbol": "ETERNAL",
-     "direction": "up"
-    },
-    {
-     "symbol": "HEGAM",
-     "direction": "up"
-    },
-    {
-     "symbol": "LICHSGFIN",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Pharma",
-    "IT",
-    "Metals",
-    "Financials"
-   ],
-   "impact": 5,
-   "confidence": 10,
-   "category": "broker_recommendation",
-   "action": "Ignore broker 'buy' lists; they are opinions, not facts about the company.",
-   "reason": [
-    "This is a round-up of analyst recommendations, not company-specific news.",
-    "Broker ratings do not guarantee price movement and are often lagging."
-   ],
-   "risks": [
-    "Following buy lists blindly can lead to buying at local highs."
-   ],
-   "plain": "Some financial advisors suggested buying four different stocks for short-term gains.",
-   "why": "This is just an opinion from experts, not a new fact about the companies that changes their value.",
-   "check": "",
-   "original": "Markets traded in a narrow range near year-end as rising crude prices and long-term bond yields fueled inflation and valuation concerns. Analysts nonetheless highlighted four short-term opportunities: HEG Advanced Materials, LIC Housing Finance, Eternal and Cipla. HEG's plan set entry at Rs 323, sto",
-   "latency": 1946.2,
-   "lane": "fast"
-  },
-  {
-   "id": "a3a67de296ada5e4",
-   "time": "2026-12-28T09:48:34+05:30",
-   "headline": "KRBL: CO EXEC SAYS THERE HAS BEEN AN IMPACT DUE TO DEFICIENT RAIN - INTERVIEW",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/12359",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "down",
-   "tickers": [],
-   "sectors": [
-    "Agri",
-    "Food & Beverage"
-   ],
-   "impact": 40,
-   "confidence": 60,
-   "category": "Operational Update",
-   "action": "Monitor weather reports and sugar price trends for further impact on agri stocks.",
-   "reason": [
-    "Deficient rain directly affects sugar cane yield.",
-    "KRBL is a major sugar producer, so lower output could hurt margins."
-   ],
-   "risks": [
-    "Weather patterns may improve, mitigating the impact.",
-    "Company may have hedged or diversified revenue streams."
-   ],
-   "plain": "A company executive said that less rain has hurt their business.",
-   "why": "Sugar companies rely on rain for crops, so bad weather can mean lower profits.",
-   "check": "Look at recent weather forecasts for the sugar belt regions.",
-   "original": "KRBL: CO EXEC SAYS THERE HAS BEEN AN IMPACT DUE TO DEFICIENT RAIN - INTERVIEW",
-   "latency": 27.5,
-   "lane": "fast"
   }
  ]
 }
