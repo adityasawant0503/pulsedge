@@ -10,74 +10,44 @@
 <meta property="og:title" content="Welcome to PulsEdge">
 <meta property="og:description" content="Your PulsEdge access and how to get started.">
 <meta property="og:url" content="https://adityasawant0503.github.io/pulsedge/welcome.html">
-<meta property="og:image" content="https://adityasawant0503.github.io/pulsedge/assets/share.jpg">
+<meta property="og:image" content="https://adityasawant0503.github.io/pulsedge/assets/share.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="PulsEdge: Indian market news sorted into Ignore, Watch and Act">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#2b10ff">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,100..800&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/doc.css">
 <style>
-/* Layout: single centred column; same tokens as the landing page */
-:root{--bg:#fff;--fg:#16151a;--mute:#6b6875;--line:#e4e2ea;--pur:#7c4dff;--pur-soft:#efe9ff;--logo-bg:#fff;--logo-lt:block;--logo-dk:none;
-  --elev:0 1px 2px rgba(22,21,26,.04),0 10px 28px -14px rgba(22,21,26,.14),inset 0 1px 0 rgba(255,255,255,.7);
-  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f0e13;--fg:#f1f0f5;--mute:#9a97a6;--line:#2a2833;--pur:#a98bff;--pur-soft:#211b36;--logo-bg:#000;--logo-lt:none;--logo-dk:block;--elev:0 1px 2px rgba(0,0,0,.35),0 14px 34px -18px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.05);color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0f0e13;--fg:#f1f0f5;--mute:#9a97a6;--line:#2a2833;--pur:#a98bff;--pur-soft:#211b36;--logo-bg:#000;--logo-lt:none;--logo-dk:block;--elev:0 1px 2px rgba(0,0,0,.35),0 14px 34px -18px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.05);color-scheme:dark}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:15.5px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
-.w{max-width:620px;margin:0 auto;padding-block:72px 48px;padding-left:max(22px,env(safe-area-inset-left,0px));padding-right:max(22px,env(safe-area-inset-right,0px))}
-.head{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.logo{width:64px;height:64px;border-radius:50%;background:var(--logo-bg);box-shadow:0 0 0 1px var(--line)}
-.logo.lt{display:var(--logo-lt)}.logo.dk{display:var(--logo-dk)}
-.kick{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--pur);margin:28px 0 8px}
-h1{font-size:clamp(28px,6vw,40px);line-height:1.1;letter-spacing:-.035em;font-weight:600;margin:0 0 14px;text-wrap:balance}
-p{margin:0 0 14px;color:var(--mute)}
-ol{margin:24px 0;padding:0;list-style:none;border-top:1px solid var(--line);counter-reset:s}
-li{display:grid;grid-template-columns:36px 1fr;gap:8px;padding-block:14px;border-bottom:1px solid var(--line);counter-increment:s}
-li::before{content:counter(s,decimal-leading-zero);color:var(--pur);font-size:13px;padding-top:2px}
-li b{display:block;font-weight:500;grid-column:2}
-li span{color:var(--mute);font-size:14px;grid-column:2}
-a{color:var(--pur)}
-.box{background:var(--pur-soft);border-radius:12px;padding:16px 18px;font-size:14px;box-shadow:var(--elev)}
-.box p{margin:0;color:var(--fg)}
-footer{margin-top:40px;font-size:12px;color:var(--mute)}
-@media (max-width:600px){
-  body{font-size:14.5px}
-  .w{padding-block:36px 32px}
-  .logo{width:48px;height:48px}
-  .kick{font-size:11px;margin-top:20px}
-  h1{font-size:26px}
-  ol{margin:16px 0}
-  li{grid-template-columns:28px 1fr;gap:0 6px;padding-block:10px}
-  li::before{font-size:12px}
-  li span{font-size:12.5px}
-  .box{padding:12px 14px;font-size:12.5px}
-}
 
-/* sun / moon theme button */
-.thm{display:inline-grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:none;color:var(--fg);cursor:pointer;flex:none}
-.thm svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.thm [hidden]{display:none}
-@media (max-width:600px){.thm{width:30px;height:30px}.thm svg{width:15px;height:15px}}
-
-/* ---- interaction polish ---- */
-html{-webkit-tap-highlight-color:transparent}
-.thm,.head a,a{transition:transform 160ms cubic-bezier(.2,.8,.2,1),border-color 160ms ease,color 160ms ease}
-.thm{will-change:transform}
-.head a{display:inline-block}
-@media (hover:hover){.thm:hover{border-color:var(--pur)}}
-.thm:active,.head a:active{transform:scale(.97)}
+.w ol{padding:0;list-style:none;border-top:2px solid var(--ink)}.w ol li{border-bottom:1px solid var(--line);padding:16px 0 14px;margin:0;font-size:18px}.w ol li b{display:block;font-size:20px;font-weight:600}.w ol li span{color:var(--ink2)}
 </style>
 </head>
 <body>
+<header class="top">
+  <div class="in bar">
+    <a class="logo" href="index.html" aria-label="PulsEdge home"><svg viewBox="160 114 368 472" aria-hidden="true"><path d="M313 150 333 142V134L370 124 387 133V152L403 166V190L385 200 400 212V250L381 268V304L404 320 419 309V300L452 285 468 293V305L484 302 500 310V335L518 342 514 390 484 399 466 391V382L411 356V418L428 430V450L444 458V478L462 490V565L426 575 389 558V535L372 527V478L355 466V396L336 392V464L313 471V508L279 519 238 502V478L218 466 222 412 245 402V390L262 386V374L282 371V360L303 352 285 338V312L313 304 190 263V238L170 228V205L205 190 222 196 250 186 288 206V232L306 240V262L328 276V232L311 218Z"/></svg>PulsEdge</a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html#how">How it works</a>
+      <a href="track.html">Track record</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="business.html">For firms</a>
+      <a href="index.html#faq">Questions</a>
+      <a href="terminal.html">Open the terminal</a>
+    </nav>
+    <div class="tools">
+      <button class="thm" id="thm" type="button" aria-label="Switch to dark mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" hidden><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
+      <a class="btn sm" href="terminal.html#trial">Start free trial</a>
+      <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><i></i></button>
+    </div>
+  </div>
+</header>
 <main class="w">
-  <div class="head"><a href="index.html" aria-label="PulsEdge home"><img class="logo lt" src="assets/icon.png" alt="PulsEdge" width="64" height="64"><img class="logo dk" src="assets/icon-dark.png" alt="PulsEdge" width="64" height="64"></a><button class="thm" id="thm" type="button" aria-label="Switch to dark mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" hidden><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button></div>
-  <p class="kick">Payment received</p>
   <h1>Welcome to PulsEdge.</h1>
   <p>Thank you for subscribing. We're matching your UPI transaction ID with the payment.</p>
   <ol>
@@ -88,8 +58,20 @@ html{-webkit-tap-highlight-color:transparent}
     <li><b>Tell us how it's going</b><span>After your first week, <a href="review.html">leave a review</a>. It helps other investors decide.</span></li>
   </ol>
   <div class="box"><p>Nothing within a day? WhatsApp <a href="https://wa.me/918073708940" target="_blank" rel="noopener">+91 80737 08940</a> or email <a href="mailto:asawant.work@gmail.com">asawant.work@gmail.com</a> with your UPI transaction ID.</p></div>
-  <footer>Educational information only. Not investment advice. <a href="index.html">Back to PulsEdge</a><br><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="refund.html">Refunds</a> · <a href="disclosures.html">Disclosures</a> · <a href="contact.html">Contact</a></footer>
 </main>
+
+<footer class="foot">
+  <div class="in">
+    <div class="fg">
+      <div><a class="logo" href="index.html"><svg viewBox="160 114 368 472" aria-hidden="true"><path d="M313 150 333 142V134L370 124 387 133V152L403 166V190L385 200 400 212V250L381 268V304L404 320 419 309V300L452 285 468 293V305L484 302 500 310V335L518 342 514 390 484 399 466 391V382L411 356V418L428 430V450L444 458V478L462 490V565L426 575 389 558V535L372 527V478L355 466V396L336 392V464L313 471V508L279 519 238 502V478L218 466 222 412 245 402V390L262 386V374L282 371V360L303 352 285 338V312L313 304 190 263V238L170 228V205L205 190 222 196 250 186 288 206V232L306 240V262L328 276V232L311 218Z"/></svg>PulsEdge</a><p>Indian stock market news, filtered for the shares you own.</p></div>
+      <div><h4>Product</h4><ul><li><a href="terminal.html">Terminal</a></li><li><a href="calendar.html">News calendar</a></li><li><a href="track.html">Track record</a></li><li><a href="index.html#pricing">Pricing</a></li><li><a href="report.html">Monthly report</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="business.html">For firms</a></li><li><a href="sell.html">Partners</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://t.me/pulsedgein" target="_blank" rel="noopener">Telegram</a></li><li><a href="https://www.instagram.com/pulsedge.in/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="terms.html">Terms</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="refund.html">Refunds and delivery</a></li><li><a href="disclosures.html">Disclosures</a></li></ul></div>
+    </div>
+    <div class="law"><p>Educational information only. PulsEdge is not registered with SEBI as an investment adviser or research analyst. Trading involves substantial risk of loss. Past performance doesn't predict future results.</p><p>&copy; 2026 Aditya Sawant (PulsEdge), Bengaluru, India. <a href="contact.html#biz">Business details</a></p></div>
+  </div>
+</footer>
+<script src="assets/nav.js"></script>
 <script>
 // Theme: follows the phone/computer setting; the sun/moon button overrides it and the choice is shared by all PulsEdge pages.
 // Switching back to the system's own theme returns to following the system.

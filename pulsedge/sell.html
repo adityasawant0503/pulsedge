@@ -10,58 +10,78 @@
 <meta property="og:title" content="Earn with PulsEdge: the partner programme">
 <meta property="og:description" content="Introduce PulsEdge to people you know and earn a fixed bonus of up to ₹1,800 for every new customer. Students welcome. Paid monthly.">
 <meta property="og:url" content="https://adityasawant0503.github.io/pulsedge/sell.html">
-<meta property="og:image" content="https://adityasawant0503.github.io/pulsedge/assets/share.jpg">
+<meta property="og:image" content="https://adityasawant0503.github.io/pulsedge/assets/share.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="PulsEdge: Indian market news sorted into Ignore, Watch and Act">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="The PulsEdge partner programme: a fixed one-time bonus for every new customer you bring, 10% off for them, monthly payouts. Students welcome.">
+<meta name="theme-color" content="#2b10ff">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,100..800&display=swap">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/doc.css">
 <style>
 /* The partner programme: what you earn (table + calculator), how it works, the rules, the terms, and the application.
    Bonus amounts come from data/prices.json ("partner"); offers.py check confirms this page shows them. */
-.w.wide{max-width:900px}
-.tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--card);box-shadow:var(--elev);margin:12px 0}
-table{border-collapse:collapse;width:100%;min-width:520px;font-size:14.5px}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--card);margin:12px 0}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:16.5px}
 th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line)}
-th{font:600 11.5px/1.2 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+th{font:600 16px/1.2 var(--font);color:var(--mute)}
 tr:last-child td{border-bottom:0}
-td.n{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
 td.n b{color:var(--pur)}
-.calc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.3fr);gap:10px;align-items:end;border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--card);box-shadow:var(--elev)}
-.calc label{display:flex;flex-direction:column;gap:6px;font-size:13.5px;color:var(--mute)}
-.calc input{font-family:var(--mono);text-align:right}
+.calc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.3fr);gap:10px;align-items:end;border:1px solid var(--line);border-radius:8px;padding:16px;background:var(--card);}
+.calc label{display:flex;flex-direction:column;gap:6px;font-size:16px;color:var(--mute)}
+.calc input{text-align:right}
 .calc .res{display:flex;flex-direction:column;gap:2px;padding:4px 0 0 6px}
-.calc .res b{font:600 30px/1.1 var(--mono);letter-spacing:-.03em;color:var(--pur);font-variant-numeric:tabular-nums}
-.calc .res span{font-size:13px;color:var(--mute)}
+.calc .res b{font:600 30px/1.1 var(--font);color:var(--pur);font-variant-numeric:tabular-nums}
+.calc .res span{font-size:16px;color:var(--mute)}
 .steps{padding-left:22px}.steps li{margin-bottom:8px}
 .rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.rules>div{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--card)}
-.rules h3{margin:0 0 6px;font-size:15px}
+.rules>div{border:1px solid var(--line);border-radius:8px;padding:14px 16px;background:var(--card)}
+.rules h3{margin:0 0 6px;font-size:17px}
 .rules ul{margin:0;padding-left:18px}
-.rules li{font-size:14.5px}
+.rules li{font-size:16.5px}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.chk{display:flex;gap:10px;align-items:flex-start;font-size:14.5px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:16.5px}
 .chk input{width:auto;margin-top:5px;accent-color:var(--pur)}
-.q{font-size:14.5px;margin:4px 0 -4px}
-.stop{border-left:3px solid #c8323c;padding:8px 12px;font-size:14px;background:var(--card);border-radius:0 8px 8px 0}
+.q{font-size:16.5px;margin:4px 0 -4px}
+.stop{border-left:3px solid #c8323c;padding:8px 12px;font-size:16.5px;background:var(--card);border-radius:0 8px 8px 0}
 @media (max-width:760px){.calc,.rules,.two{grid-template-columns:1fr}.calc .res{padding:6px 0 0}}
+
+.tw{border:0;border-top:2px solid var(--ink);border-radius:0;background:none}
+.w table{font-size:17.5px}th{color:var(--mute);font-weight:400;font-size:16.5px}th,td{padding:13px 24px 11px 0}td.n b{color:var(--ink)}
+.calc{background:var(--blue);color:#fff;border:0;border-radius:8px;padding:28px;gap:20px}.calc label,.calc .res span{color:var(--on-blue2);font-size:17px}.calc input{border-color:#fff!important;background:#fff!important;color:#000!important;text-align:left}
+.calc .res b{color:#fff;font-size:44px;font-weight:700}
+.rules{gap:16px 48px}.rules>div{border:0;border-top:2px solid var(--ink);border-radius:0;padding:14px 0 0}.rules h3{font-size:19px}.rules li{font-size:17px}
+.stop{border:0;background:var(--soft);border-radius:6px;padding:14px 18px 12px;font-size:17px}
 </style>
 </head>
 <body>
-<main class="w wide">
-  <div class="head">
-    <a href="index.html" aria-label="PulsEdge home"><img class="logo lt" src="assets/icon.png" alt="PulsEdge" width="44" height="44"><img class="logo dk" src="assets/icon-dark.png" alt="PulsEdge" width="44" height="44"></a>
-    <div class="r"><a href="index.html">Home</a><a href="partner-kit.html">Seller's kit</a>
-      <button class="thm" id="thm" type="button" aria-label="Switch to dark mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" hidden><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button></div>
+<header class="top">
+  <div class="in bar">
+    <a class="logo" href="index.html" aria-label="PulsEdge home"><svg viewBox="160 114 368 472" aria-hidden="true"><path d="M313 150 333 142V134L370 124 387 133V152L403 166V190L385 200 400 212V250L381 268V304L404 320 419 309V300L452 285 468 293V305L484 302 500 310V335L518 342 514 390 484 399 466 391V382L411 356V418L428 430V450L444 458V478L462 490V565L426 575 389 558V535L372 527V478L355 466V396L336 392V464L313 471V508L279 519 238 502V478L218 466 222 412 245 402V390L262 386V374L282 371V360L303 352 285 338V312L313 304 190 263V238L170 228V205L205 190 222 196 250 186 288 206V232L306 240V262L328 276V232L311 218Z"/></svg>PulsEdge</a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html#how">How it works</a>
+      <a href="track.html">Track record</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="business.html">For firms</a>
+      <a href="index.html#faq">Questions</a>
+      <a href="terminal.html">Open the terminal</a>
+    </nav>
+    <div class="tools">
+      <button class="thm" id="thm" type="button" aria-label="Switch to dark mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" hidden><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
+      <a class="btn sm" href="terminal.html#trial">Start free trial</a>
+      <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><i></i></button>
+    </div>
   </div>
-  <p class="kick">Partner programme</p>
+</header>
+<main class="w wide">
   <h1>Earn with PulsEdge</h1>
-  <p class="upd">A fixed bonus for every new customer · up to ₹1,800 a sale · paid monthly</p>
+  <p class="upd">A fixed bonus for every new customer, up to ₹1,800 a sale, paid monthly</p>
 
   <div class="box"><p><b>In short.</b> PulsEdge reads Indian market news as it breaks and tells investors which of it touches the stocks they own. You introduce it to people you know with your own code: they save 10%, and you earn a fixed bonus, once, for every new customer you bring. No targets, no fees to join, and you choose your hours. Students and freshers are welcome.</p></div>
 
@@ -151,13 +171,20 @@ td.n b{color:var(--pur)}
     <button class="btn" type="submit">Apply to be a partner</button>
     <p class="note" id="sf-note" aria-live="polite"></p>
   </form>
-
-  <footer>
-    <p>Educational information only. Not SEBI-registered investment advice. Trading involves substantial risk of loss.</p>
-    <p><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="refund.html">Refunds &amp; delivery</a> · <a href="disclosures.html">Disclosures</a> · <a href="contact.html">Contact</a> · <a href="https://t.me/pulsedgein" target="_blank" rel="noopener">Telegram</a></p>
-    <p>&copy; 2026 Aditya Sawant (PulsEdge) · Bengaluru, India</p>
-  </footer>
 </main>
+
+<footer class="foot">
+  <div class="in">
+    <div class="fg">
+      <div><a class="logo" href="index.html"><svg viewBox="160 114 368 472" aria-hidden="true"><path d="M313 150 333 142V134L370 124 387 133V152L403 166V190L385 200 400 212V250L381 268V304L404 320 419 309V300L452 285 468 293V305L484 302 500 310V335L518 342 514 390 484 399 466 391V382L411 356V418L428 430V450L444 458V478L462 490V565L426 575 389 558V535L372 527V478L355 466V396L336 392V464L313 471V508L279 519 238 502V478L218 466 222 412 245 402V390L262 386V374L282 371V360L303 352 285 338V312L313 304 190 263V238L170 228V205L205 190 222 196 250 186 288 206V232L306 240V262L328 276V232L311 218Z"/></svg>PulsEdge</a><p>Indian stock market news, filtered for the shares you own.</p></div>
+      <div><h4>Product</h4><ul><li><a href="terminal.html">Terminal</a></li><li><a href="calendar.html">News calendar</a></li><li><a href="track.html">Track record</a></li><li><a href="index.html#pricing">Pricing</a></li><li><a href="report.html">Monthly report</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="business.html">For firms</a></li><li><a href="sell.html">Partners</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://t.me/pulsedgein" target="_blank" rel="noopener">Telegram</a></li><li><a href="https://www.instagram.com/pulsedge.in/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="terms.html">Terms</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="refund.html">Refunds and delivery</a></li><li><a href="disclosures.html">Disclosures</a></li></ul></div>
+    </div>
+    <div class="law"><p>Educational information only. PulsEdge is not registered with SEBI as an investment adviser or research analyst. Trading involves substantial risk of loss. Past performance doesn't predict future results.</p><p>&copy; 2026 Aditya Sawant (PulsEdge), Bengaluru, India. <a href="contact.html#biz">Business details</a></p></div>
+  </div>
+</footer>
+<script src="assets/nav.js"></script>
 <script src="assets/theme.js"></script>
 <script>
 (function(){

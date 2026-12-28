@@ -10,67 +10,47 @@
 <meta property="og:title" content="PulsEdge track record">
 <meta property="og:description" content="Every PulsEdge verdict on a named stock, with the NSE closing price 1 and 5 sessions later.">
 <meta property="og:url" content="https://adityasawant0503.github.io/pulsedge/track.html">
-<meta property="og:image" content="https://adityasawant0503.github.io/pulsedge/assets/share.jpg">
+<meta property="og:image" content="https://adityasawant0503.github.io/pulsedge/assets/share.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="PulsEdge: Indian market news sorted into Ignore, Watch and Act">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Every PulsEdge verdict on a named stock, with the NSE closing price 1 and 5 sessions later.">
+<meta name="theme-color" content="#2b10ff">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,100..800&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/doc.css">
 <style>
-/* Same tokens as the landing and welcome pages */
-:root{--bg:#fff;--fg:#16151a;--mute:#6b6875;--line:#e4e2ea;--pur:#7c4dff;--pur-soft:#efe9ff;--card:#fff;--up:#0f8a4b;--dn:#c8323c;--logo-bg:#fff;--logo-lt:block;--logo-dk:none;
-  --elev:0 1px 2px rgba(22,21,26,.04),0 10px 28px -14px rgba(22,21,26,.14),inset 0 1px 0 rgba(255,255,255,.7);
-  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f0e13;--fg:#f1f0f5;--mute:#9a97a6;--line:#2a2833;--pur:#a98bff;--pur-soft:#211b36;--card:#16151c;--up:#3ddc84;--dn:#ff6b74;--logo-bg:#000;--logo-lt:none;--logo-dk:block;--elev:0 1px 2px rgba(0,0,0,.35),0 14px 34px -18px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.05);color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0f0e13;--fg:#f1f0f5;--mute:#9a97a6;--line:#2a2833;--pur:#a98bff;--pur-soft:#211b36;--card:#16151c;--up:#3ddc84;--dn:#ff6b74;--logo-bg:#000;--logo-lt:none;--logo-dk:block;--elev:0 1px 2px rgba(0,0,0,.35),0 14px 34px -18px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.05);color-scheme:dark}
-*{box-sizing:border-box}
-html{-webkit-tap-highlight-color:transparent}
-body{margin:0;background:var(--bg);color:var(--fg);font:15.5px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
-.w{max-width:1040px;margin:0 auto;padding-block:max(40px,env(safe-area-inset-top,0px)) max(48px,env(safe-area-inset-bottom,0px));padding-left:max(22px,env(safe-area-inset-left,0px));padding-right:max(22px,env(safe-area-inset-right,0px))}
-.head{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.head .r{display:flex;align-items:center;gap:14px;font-size:13px}
-.logo{width:44px;height:44px;border-radius:50%;background:var(--logo-bg);box-shadow:0 0 0 1px var(--line)}
-.logo.lt{display:var(--logo-lt)}.logo.dk{display:var(--logo-dk)}
-a{color:var(--pur)}
-.kick{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--pur);margin:32px 0 8px}
-h1{font-size:clamp(26px,5vw,38px);line-height:1.1;letter-spacing:-.035em;font-weight:600;margin:0 0 12px;text-wrap:balance}
+
 .lede{color:var(--mute);margin:0 0 24px;max-width:680px}
 .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:14px}
-.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--elev)}
-.tile b{display:block;font-family:var(--mono);font-size:26px;font-weight:500;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-.tile span{font-size:12px;color:var(--mute)}
-.note{font-size:12.5px;color:var(--mute);background:var(--pur-soft);border-radius:10px;padding:10px 14px;margin:0 0 22px}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px;flex-wrap:wrap}
-.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px}
-.seg button{font:inherit;font-size:12.5px;border:0;background:none;color:var(--mute);padding:6px 14px;border-radius:999px;cursor:pointer;transition:background-color 160ms ease,color 160ms ease,transform 160ms cubic-bezier(.2,.8,.2,1)}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;}
+.tile b{display:block;font-size:26px;font-weight:500;font-variant-numeric:tabular-nums}
+.tile span{font-size:16px;color:var(--mute)}
+.note{font-size:16px;color:var(--mute);background:var(--pur-soft);border-radius:6px;padding:10px 14px;margin:0 0 22px}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;padding:3px}
+.seg button{font:inherit;font-size:16px;border:0;background:none;color:var(--mute);padding:6px 14px;border-radius:6px;cursor:pointer;transition:background-color 160ms ease,color 160ms ease,transform 160ms cubic-bezier(.2,.8,.2,1)}
 .seg button[aria-pressed="true"]{background:var(--pur-soft);color:var(--fg)}
 .seg button:active{transform:scale(.97)}
-.upd{font-family:var(--mono);font-size:12px;color:var(--mute)}
-table{width:100%;border-collapse:collapse;font-size:13px}
-th{font-family:var(--mono);font-weight:500;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+.upd{font-size:16px;color:var(--mute)}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th{font-weight:500;font-size:16px;color:var(--mute);text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
 td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
-td.n,th.n{font-family:var(--mono);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.sym{font-family:var(--mono);font-weight:600}
-.hl{color:var(--mute);font-size:12.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;max-width:420px}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sym{font-weight:600}
+.hl{color:var(--mute);font-size:16px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;max-width:420px}
 .hl a{color:inherit;text-decoration:none}
 @media (hover:hover){.hl a:hover{color:var(--pur)}}
 .pos{color:var(--up)}.neg{color:var(--dn)}.dim{color:var(--mute)}
-.tag{display:inline-block;font-family:var(--mono);font-size:11px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
+.tag{display:inline-block;font-size:16px;padding:1px 8px;border-radius:6px;border:1px solid var(--line);white-space:nowrap}
 .tag.hit{border-color:var(--up);color:var(--up)}.tag.miss{border-color:var(--dn);color:var(--dn)}
 .empty{padding:36px 10px;text-align:center;color:var(--mute)}
-footer{margin-top:36px;font-size:12px;color:var(--mute)}
-.thm{display:inline-grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:none;color:var(--fg);cursor:pointer;flex:none;will-change:transform;transition:transform 160ms cubic-bezier(.2,.8,.2,1),border-color 160ms ease}
-.thm svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.thm [hidden]{display:none}
-@media (hover:hover){.thm:hover{border-color:var(--pur)}}
-.thm:active{transform:scale(.97)}
 @media (max-width:720px){
-  body{font-size:14.5px}
+  body{font-size:16.5px}
   .w{padding-top:24px}
   .kick{margin-top:22px}
   .tiles{grid-template-columns:repeat(2,1fr);gap:8px}
@@ -79,9 +59,9 @@ footer{margin-top:36px;font-size:12px;color:var(--mute)}
   table,tbody,tr,td{display:block}
   tr{display:grid;grid-template-columns:auto auto 1fr;grid-template-areas:"date date res" "sym call call" "r1 r5 r5" "hl hl hl";gap:4px 14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
   td{border:0;padding:0}
-  td.c-date{grid-area:date;font-size:11.5px;color:var(--mute)}
+  td.c-date{grid-area:date;font-size:16px;color:var(--mute)}
   td.c-res{grid-area:res;justify-self:end}
-  td.sym{grid-area:sym;font-size:15px}
+  td.sym{grid-area:sym;font-size:17px}
   td.c-call{grid-area:call}
   td.c-r1{grid-area:r1;text-align:left}td.c-r5{grid-area:r5;text-align:left}
   td.c-hl{grid-area:hl}
@@ -89,20 +69,44 @@ footer{margin-top:36px;font-size:12px;color:var(--mute)}
   tr:has(td.empty){display:block}
   .hl{max-width:none}
   td.c-entry{display:none}
-  td.n::before{content:attr(data-l) " ";color:var(--mute);font-size:11px}
+  td.n::before{content:attr(data-l) " ";color:var(--mute);font-size:16px}
 }
+
+.w>*{max-width:1280px}.lede{font-size:clamp(18px,1.5vw,21px);color:var(--ink2);max-width:66ch!important;margin:0 0 40px!important}
+.tiles{gap:0 32px;border-top:2px solid var(--ink);margin:0 0 24px}.tile{border:0;background:none;padding:18px 0 14px}.tile b{font-size:clamp(34px,3.6vw,54px);font-weight:700;line-height:1;font-stretch:112%}.tile span{display:block;margin-top:8px;font-size:17px}
+.w .note{background:none;padding:0;margin:0 0 16px;max-width:80ch;font-size:16.5px}
+#cohorts{background:var(--soft);border-radius:8px;padding:24px 28px 12px;margin:32px 0}#cohorts h2{font-size:24px!important;margin:0 0 10px!important}
+.hbar{display:flex;min-height:0;margin:48px 0 16px}.seg{border:0;background:var(--soft);padding:3px}.seg button{font-size:17px;font-weight:500;padding:11px 20px 9px;border-radius:4px;color:var(--ink2)}.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.upd{margin:0;font-size:16.5px}
+.w table{font-size:17px}th{font-size:16.5px;font-weight:400;color:var(--mute);border-bottom:2px solid var(--ink)}td{padding:13px 10px 11px}th:first-child,td:first-child{padding-left:0}
+.sym{font-weight:600}.hl{font-size:16.5px}.hl a{color:inherit!important;text-decoration:none!important}
+.tag{border:0;padding:0;font-size:16.5px;font-weight:600}
+.pos{color:var(--up)}.neg{color:var(--down)}.tag.hit{color:var(--up)}.tag.miss{color:var(--down)}
+@media (max-width:720px){.tiles{gap:0 20px}td,td:first-child{padding:0}.lede{margin-bottom:28px!important}}
+.btn2{border:1.5px solid var(--ink);border-radius:6px;background:none;color:var(--ink);font:600 17px var(--font);padding:11px 18px 9px;margin-top:20px;cursor:pointer}.btn2[hidden]{display:none}
 </style>
 </head>
 <body>
-<main class="w">
-  <div class="head">
-    <a href="index.html" aria-label="PulsEdge home"><img class="logo lt" src="assets/icon.png" alt="PulsEdge" width="44" height="44"><img class="logo dk" src="assets/icon-dark.png" alt="PulsEdge" width="44" height="44"></a>
-    <div class="r"><a href="terminal.html">Terminal</a><a href="index.html">Home</a>
-      <button class="thm" id="thm" type="button" aria-label="Switch to dark mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" hidden><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button></div>
+<header class="top">
+  <div class="in bar">
+    <a class="logo" href="index.html" aria-label="PulsEdge home"><svg viewBox="160 114 368 472" aria-hidden="true"><path d="M313 150 333 142V134L370 124 387 133V152L403 166V190L385 200 400 212V250L381 268V304L404 320 419 309V300L452 285 468 293V305L484 302 500 310V335L518 342 514 390 484 399 466 391V382L411 356V418L428 430V450L444 458V478L462 490V565L426 575 389 558V535L372 527V478L355 466V396L336 392V464L313 471V508L279 519 238 502V478L218 466 222 412 245 402V390L262 386V374L282 371V360L303 352 285 338V312L313 304 190 263V238L170 228V205L205 190 222 196 250 186 288 206V232L306 240V262L328 276V232L311 218Z"/></svg>PulsEdge</a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html#how">How it works</a>
+      <a href="track.html" aria-current="page">Track record</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="business.html">For firms</a>
+      <a href="index.html#faq">Questions</a>
+      <a href="terminal.html">Open the terminal</a>
+    </nav>
+    <div class="tools">
+      <button class="thm" id="thm" type="button" aria-label="Switch to dark mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" hidden><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
+      <a class="btn sm" href="terminal.html#trial">Start free trial</a>
+      <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><i></i></button>
+    </div>
   </div>
-
-  <p class="kick">Track record</p>
-  <h1>How our verdicts did.</h1>
+</header>
+<main class="w">
+  <h1>How our Act verdicts turned out</h1>
   <p class="lede">Act is the verdict that says "act on this", so it is the one we lead with. Every Watch and Act verdict on a named stock is logged the moment it's made, then checked against NSE's official closing prices. We measure from the first close after the news reached you, the earliest price you could have traded at, not from before the news broke. Nothing is removed.</p>
 
   <div class="tiles">
@@ -119,7 +123,7 @@ footer{margin-top:36px;font-size:12px;color:var(--mute)}
   </section>
   <p class="note" id="note">A verdict is a hit when the stock closed the way the verdict said at the next NSE close after the news reached readers; the size of the move isn't counted. Act is the only verdict that says to act, so it leads; Watch means "keep an eye on it" and is counted in the line above for completeness. "Since 20 Nov" is when the stricter Act checks and today's way of measuring took effect; the all-Act figure includes the earlier, looser rules. Small samples swing a lot: read the ± as the range the true rate could plausibly sit in. Most of a news move happens before anyone can act on it, so these figures are lower than a measure from before the news would show. That is the honest version.</p>
 
-  <div class="bar">
+  <div class="hbar">
     <div class="seg" role="group" aria-label="Filter verdicts">
       <button type="button" data-f="act" aria-pressed="true">Act</button>
       <button type="button" data-f="scored" aria-pressed="false">Scored</button>
@@ -128,12 +132,26 @@ footer{margin-top:36px;font-size:12px;color:var(--mute)}
     <span class="upd" id="upd"></span>
   </div>
   <table>
-    <thead><tr><th>Date</th><th>Stock</th><th>Call</th><th class="n c-entry">Entry ₹</th><th class="n">1D</th><th class="n">5D</th><th>Result</th><th>News</th></tr></thead>
+    <thead><tr><th>Date</th><th>Stock</th><th>Expected</th><th class="n c-entry">Entry ₹</th><th class="n">Next close</th><th class="n">5 days later</th><th>Result</th><th>News</th></tr></thead>
     <tbody id="rows"><tr><td class="empty" colspan="8">Loading…</td></tr></tbody>
   </table>
-
-  <footer>Prices: NSE end-of-day bhavcopy. Entry is the first NSE close after the news reached readers (15 minutes after it came out); until 20 Nov 2026 this page measured from the close before the news, which overstated results; every verdict since 26 Oct has been re-measured the new way. Past results don't predict future ones. Educational information only, not investment advice.<br><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="disclosures.html">Disclosures</a> · <a href="contact.html">Contact</a></footer>
+  <p><button class="btn2" id="more" type="button" hidden>Show more</button></p>
+  <p class="small" style="margin-top:32px">Prices: NSE end-of-day bhavcopy. Entry is the first NSE close after the news reached readers (15 minutes after it came out); until 20 Nov 2026 this page measured from the close before the news, which overstated results; every verdict since 26 Oct has been re-measured the new way. Past results don't predict future ones. Educational information only, not investment advice.</p>
 </main>
+
+<footer class="foot">
+  <div class="in">
+    <div class="fg">
+      <div><a class="logo" href="index.html"><svg viewBox="160 114 368 472" aria-hidden="true"><path d="M313 150 333 142V134L370 124 387 133V152L403 166V190L385 200 400 212V250L381 268V304L404 320 419 309V300L452 285 468 293V305L484 302 500 310V335L518 342 514 390 484 399 466 391V382L411 356V418L428 430V450L444 458V478L462 490V565L426 575 389 558V535L372 527V478L355 466V396L336 392V464L313 471V508L279 519 238 502V478L218 466 222 412 245 402V390L262 386V374L282 371V360L303 352 285 338V312L313 304 190 263V238L170 228V205L205 190 222 196 250 186 288 206V232L306 240V262L328 276V232L311 218Z"/></svg>PulsEdge</a><p>Indian stock market news, filtered for the shares you own.</p></div>
+      <div><h4>Product</h4><ul><li><a href="terminal.html">Terminal</a></li><li><a href="calendar.html">News calendar</a></li><li><a href="track.html">Track record</a></li><li><a href="index.html#pricing">Pricing</a></li><li><a href="report.html">Monthly report</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="business.html">For firms</a></li><li><a href="sell.html">Partners</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://t.me/pulsedgein" target="_blank" rel="noopener">Telegram</a></li><li><a href="https://www.instagram.com/pulsedge.in/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="terms.html">Terms</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="refund.html">Refunds and delivery</a></li><li><a href="disclosures.html">Disclosures</a></li></ul></div>
+    </div>
+    <div class="law"><p>Educational information only. PulsEdge is not registered with SEBI as an investment adviser or research analyst. Trading involves substantial risk of loss. Past performance doesn't predict future results.</p><p>&copy; 2026 Aditya Sawant (PulsEdge), Bengaluru, India. <a href="contact.html#biz">Business details</a></p></div>
+  </div>
+</footer>
+<script src="assets/nav.js"></script>
+<script src="assets/calm.js"></script>
 <script>
 (function(){
   var data=null,filter="act",$=function(id){return document.getElementById(id)};
@@ -142,7 +160,7 @@ footer{margin-top:36px;font-size:12px;color:var(--mute)}
     h=String(h||"").split(" |SUBJECT")[0];
     var m=h.match(/^(.+?):\s+(.+)$/);
     if(m){var co=m[1],rest=m[2].replace(new RegExp("^"+co.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"\\s+has\\s+(informed the Exchange|submitted to the Exchange)\\s*(about|regarding|,)?\\s*","i"),"");h=co+": "+rest.charAt(0).toUpperCase()+rest.slice(1)}
-    return h;
+    var k={};(data&&data.calls||[]).forEach(function(c){k[c.symbol]=1});return calm(h,k);
   }
   function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
   function pct(v){if(v==null)return '<span class="dim">pending</span>';return '<span class="'+(v>0?"pos":v<0?"neg":"dim")+'">'+(v>0?"+":"")+v.toFixed(2)+'%</span>'}
@@ -150,18 +168,21 @@ footer{margin-top:36px;font-size:12px;color:var(--mute)}
   function result(c){
     if(!c.scored)return '<span class="tag">not scored</span>';
     var h=c.hit5!=null?c.hit5:c.hit1;if(h==null)return '<span class="tag">open</span>';
-    return '<span class="tag '+(h?"hit":"miss")+'">'+(h?"hit":"miss")+(c.hit5!=null?" · 5D":" · 1D")+'</span>';
+    return '<span class="tag '+(h?"hit":"miss")+'">'+(h?"Right":"Wrong")+(c.hit5!=null?", 5 days":", 1 day")+'</span>';
   }
+  var max=40;$("more").onclick=function(){max+=60;render()};
   function render(){
     var calls=(data&&data.calls||[]).filter(function(c){return filter==="all"||(filter==="scored"?c.scored:isAct(c))});
+    $("more").hidden=true;
     if(!calls.length){$("rows").innerHTML='<tr><td class="empty" colspan="8">'+(data&&data.calls&&data.calls.length?"No verdicts match this filter yet.":"Tracking has started. Calls appear here as they're made, and prices fill in after each NSE close.")+'</td></tr>';return}
-    $("rows").innerHTML=calls.slice(0,400).map(function(c){
-      var dir=c.dir?(c.dir==="up"?" ↑":" ↓"):"";
-      return '<tr><td class="c-date">'+day(c.time)+'</td><td class="sym">'+esc(c.symbol)+'</td><td><span class="tag">'+esc(c.call)+dir+'</span></td>'+
+    $("rows").innerHTML=calls.slice(0,max).map(function(c){
+      var dir=c.dir==="up"?"▲ Up":c.dir==="down"?"▼ Down":"Either way";
+      return '<tr><td class="c-date">'+day(c.time)+'</td><td class="sym">'+esc(c.symbol)+'</td><td><span class="tag">'+dir+(c.call==="watch"?", Watch":"")+'</span></td>'+
         '<td class="n c-entry">'+(c.entry?c.entry.toLocaleString("en-IN",{maximumFractionDigits:2}):'<span class="dim">–</span>')+'</td>'+
         '<td class="n c-r1" data-l="1D">'+pct(c.r1)+'</td><td class="n c-r5" data-l="5D">'+pct(c.r5)+'</td><td class="c-res">'+result(c)+'</td>'+
         '<td class="c-hl"><span class="hl">'+(c.url?'<a href="'+esc(c.url)+'" target="_blank" rel="noopener">'+esc(clean(c.headline))+'</a>':esc(clean(c.headline)))+'</span></td></tr>';
     }).join("");
+    $("more").hidden=calls.length<=max;$("more").textContent="Show 60 more of "+calls.length.toLocaleString("en-IN");
   }
   // Act verdicts lead: they are the ones that say "act". The cut-off is when the stricter checks and the current way of measuring began.
   var CUT="2026-11-20";
@@ -177,7 +198,7 @@ footer{margin-top:36px;font-size:12px;color:var(--mute)}
     var c1=stat(cur,"1"),a1=stat(act,"1"),a5=stat(act,"5"),c5=stat(cur,"5"),mv=move(cur),first=act.length?act[act.length-1].time.slice(0,10):CUT;
     var fd=function(d){return new Date(d+"T12:00:00+05:30").toLocaleDateString("en-IN",{day:"numeric",month:"short"})};
     $("t-calls").textContent=cur.length;$("t-callss").textContent="Act verdicts since 20 Nov";
-    show("t-h1",c1);$("t-h1s").textContent="next-day hit rate, Act since 20 Nov"+(c1.n?" ("+c1.hits+" of "+c1.n+", \u00b1"+c1.pm+" pts"+(c1.n<50?", early sample":"")+")":" \u00b7 none scored yet");
+    show("t-h1",c1);$("t-h1s").textContent="next-day hit rate, Act since 20 Nov"+(c1.n?" ("+c1.hits+" of "+c1.n+", \u00b1"+c1.pm+" pts"+(c1.n<50?", early sample":"")+")":", none scored yet");
     show("t-h5",a1);$("t-h5s").textContent="next-day hit rate, all "+act.length+" Act verdicts since "+fd(first)+(a1.n?" ("+a1.hits+" of "+a1.n+", \u00b1"+a1.pm+" pts)":"");
     $("t-mv").textContent=mv!=null?(mv>0?"+":"")+mv.toFixed(2)+"%":"–";$("t-mvs").textContent="avg next-day move in the called direction, Act since 20 Nov";
     var s=data.summary||{},d1=s.d1||{},d5=s.d5||{},extra=c5.n>=20?" Five days later, Act verdicts since 20 Nov: "+c5.rate+"% ("+c5.hits+" of "+c5.n+").":" Five-day results for Act verdicts since 20 Nov are still building ("+c5.n+" scored).";
@@ -192,7 +213,7 @@ footer{margin-top:36px;font-size:12px;color:var(--mute)}
         return '<div class="tile" title="'+esc(c.rule)+'"><b>'+esc(big)+'</b><span>'+esc(sub)+'</span></div>';
       }).join("");
     }
-    if(data.updated)$("upd").textContent="Updated "+day(data.updated)+" IST"+(s.since?" \u00b7 since "+s.since:"");
+    if(data.updated)$("upd").textContent="Updated "+day(data.updated)+" IST"+(s.since?", tracking since "+fd(s.since):"");
   }
   document.querySelectorAll(".seg button").forEach(function(b){b.addEventListener("click",function(){
     filter=b.dataset.f;document.querySelectorAll(".seg button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});render()})});

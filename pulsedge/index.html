@@ -4,1438 +4,490 @@
 <meta charset="utf-8">
 <script>try{var t=localStorage.getItem("th");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>PulsEdge</title>
+<title>PulsEdge: Indian stock market news, filtered for the shares you own</title>
+<meta name="description" content="PulsEdge reads every NSE filing, SEBI and RBI release and market headline, marks each one Act, Watch or Ignore, and picks out the companies you own. Free for 5 trading days.">
+<meta name="theme-color" content="#2b10ff">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PulsEdge">
-<meta property="og:title" content="PulsEdge: Indian market news, sorted for the stocks you own">
-<meta property="og:description" content="Every filing and headline about your stocks gets a verdict (Ignore, Watch or Act) and the reason, in plain English. Free 5-day trial, no card.">
+<meta property="og:title" content="Indian stock market news, filtered for the shares you own">
+<meta property="og:description" content="Indian market news marked Act, Watch or Ignore, with the reason in plain English. Free for 5 trading days, no card.">
 <meta property="og:url" content="https://adityasawant0503.github.io/pulsedge/">
-<meta property="og:image" content="https://adityasawant0503.github.io/pulsedge/assets/share.jpg">
+<meta property="og:image" content="https://adityasawant0503.github.io/pulsedge/assets/share.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="PulsEdge: Indian market news sorted into Ignore, Watch and Act">
+<meta property="og:image:alt" content="PulsEdge: Indian stock market news, filtered for the shares you own">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Indian market news, triaged for the stocks you own. Every NSE filing, SEBI and RBI release and market headline gets a verdict: ignore, watch or act.">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,100..800&display=swap">
+<link rel="stylesheet" href="assets/site.css">
 <style>
-/* Layout: a product page. Sticky header; hero copy over a wide, tilted live product shot that flattens as you scroll,
-   with a 3D scene behind it (assets/hero3d.js: headlines stream into a gate and the few that matter drop into the shot);
-   proof numbers; a sticky scroll story (steps left, one product view right); the interactive demo; track record;
-   pricing; FAQ. The product surfaces are always dark, the page follows the viewer's theme. */
-:root{
-  --bg:#fbfaff;--bg2:#f3f1fa;--panel:#ffffff;--ink:#14121b;--ink2:#3b3846;--mute:#6b6779;--faint:#9d99ab;--line:#e7e4ef;--line2:#d8d4e3;
-  --acc:#6c43f0;--acc-hi:#8b67ff;--acc-soft:#efe9ff;--acc-ink:#ffffff;
-  --btn:#14121b;--btnfg:#ffffff;--fld:#f1eff7;
-  --act:#0e8a5d;--watch:#a86500;
-  --term:#0d0c13;--term2:#15141d;--termline:#272534;--termfg:#ecebf3;--termmute:#8d8a9c;--t-acc:#a58bff;--t-act:#3ecf8e;--t-watch:#f2b24c;--t-bad:#ff7a7a;
-  --logo-lt:block;--logo-dk:none;--logo-bg:#ffffff;--dim:#8c889b;
-  /* type scale: hero > section head > step head > lead > body > small > micro; importance sets size and ink */
-  --fs-hero:clamp(44px,7.2vw,84px);--fs-h2:clamp(32px,4.4vw,54px);--fs-h3:clamp(21px,2.1vw,26px);
-  --fs-lead:clamp(18px,1.7vw,21px);--fs-body:16px;--fs-sm:14.5px;--fs-xs:13px;--fs-micro:12px;
-  --elev:0 1px 2px rgba(20,18,27,.04),0 12px 32px -16px rgba(20,18,27,.16),inset 0 1px 0 rgba(255,255,255,.7);
-  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
-  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)
+/* Homepage only. Shared parts (type, buttons, header, verdict labels, footer) are in assets/site.css. */
+/* hero: the day's news drawn as a pulse (assets/home.js) */
+.hero{padding-block:clamp(32px,3.4vw,56px) 0;overflow:hidden}
+.hero h1{max-width:14em;font-size:clamp(38px,5.5vw,92px)}
+.hero .row{display:grid;grid-template-columns:minmax(0,1.25fr) auto;gap:32px 64px;align-items:end;margin-top:clamp(24px,2vw,32px)}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.hero .small{margin-top:12px}
+.pulse{margin-top:clamp(40px,3.4vw,56px)}
+.pulse .cap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 40px}
+.pulse .cap p{font-size:17px;color:var(--on-blue2)}.pulse .cap b{color:#fff;font-weight:600}
+.pick{display:flex;flex-wrap:wrap;gap:6px}
+.pick button{min-height:40px;padding:3px 14px 1px;border:0;border-radius:var(--r);background:var(--blue-deep);color:#fff;font-size:16px;font-weight:500;white-space:nowrap}
+.pick button[aria-pressed=true]{background:#fff;color:#000}
+.plot{position:relative;margin-top:16px;height:clamp(200px,19vw,300px);cursor:crosshair;touch-action:pan-y}
+.plot svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.plot .ln{fill:none;stroke-linejoin:round;stroke-linecap:round}
+.plot .lo{stroke:#8475ff;stroke-width:1.4}.plot .hi{stroke:#fff;stroke-width:2.4}
+.plot.few .lo{stroke:#5a45ff}
+.plot .cur{stroke:#fff;stroke-width:1.5;stroke-dasharray:2 4}
+.plot .dot{fill:#fff}
+.plot text{font-family:var(--font);font-size:14px;fill:var(--on-blue2);font-stretch:88%}
+.plot text.lb{paint-order:stroke;stroke:var(--blue);stroke-width:5px;stroke-linejoin:round;fill:#fff;font-size:15px;font-weight:600}
+.plot .tk{stroke:var(--blue-line);stroke-width:1}
+.draw{animation:draw 1.5s cubic-bezier(.3,.1,.3,1) both}
+@keyframes draw{from{clip-path:inset(-40px 100% -40px 0)}to{clip-path:inset(-40px -40px -40px 0)}}
+.read{background:#000;margin-top:24px}
+.read .in{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px 32px;align-items:center;min-height:128px;padding-block:20px}
+.read .at{font-size:34px;font-weight:600;font-stretch:80%;line-height:1;letter-spacing:-.01em;min-width:2.4em}
+.read .tx b{display:block;font-size:20px;line-height:1.3;font-weight:600;text-wrap:pretty}
+.read .tx span.by{display:block;margin-top:4px;color:#b3b3b3;font-size:16px;line-height:1.4}
+.read .vd.act{background:var(--blue);color:#fff}.read .vd.watch{background:#fff;color:#000}.read .vd.ignore{color:#b3b3b3;box-shadow:inset 0 0 0 1px #555}
+.read .stp{display:flex;gap:6px}
+.read .stp button{min-height:44px;padding:3px 16px 1px;border:0;border-radius:var(--r);background:#2b2b2b;color:#fff;font-size:16px;font-weight:500}
+@media (hover:hover){.pick button:hover{background:#1500a3}.pick button[aria-pressed=true]:hover{background:#fff}.read .stp button:hover{background:#444}}
+@media (max-width:820px){
+  .hero .row{grid-template-columns:1fr}
+  .pick{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(var(--gut)*-1);padding-inline:var(--gut);scrollbar-width:none;max-width:100vw}
+  .read .in{grid-template-columns:auto 1fr;min-height:216px;align-content:start}
+  .read .tx{grid-column:1/-1;grid-row:2}.read .stp{justify-self:end}
+  .read .at{font-size:28px}.read .tx b{font-size:18px}
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#0a090f;--bg2:#100f17;--panel:#13121a;--ink:#f1f0f6;--ink2:#cbc8d6;--mute:#9a96a8;--faint:#7d798c;--dim:#726e84;--line:#22202c;--line2:#2d2a39;
-  --acc:#a58bff;--acc-hi:#c0aeff;--acc-soft:#1d1834;--acc-ink:#120f1d;--btn:#f1f0f6;--btnfg:#0a090f;--fld:#1a1922;--act:#3ecf8e;--watch:#f2b24c;
-  --term:#111018;--term2:#17161f;--termline:#2a2836;--logo-lt:none;--logo-dk:block;--logo-bg:#000000;
-  --elev:0 1px 2px rgba(0,0,0,.35),0 14px 34px -18px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.05);color-scheme:dark}}
-:root[data-theme="dark"]{
-  --bg:#0a090f;--bg2:#100f17;--panel:#13121a;--ink:#f1f0f6;--ink2:#cbc8d6;--mute:#9a96a8;--faint:#7d798c;--dim:#726e84;--line:#22202c;--line2:#2d2a39;
-  --acc:#a58bff;--acc-hi:#c0aeff;--acc-soft:#1d1834;--acc-ink:#120f1d;--btn:#f1f0f6;--btnfg:#0a090f;--fld:#1a1922;--act:#3ecf8e;--watch:#f2b24c;
-  --term:#111018;--term2:#17161f;--termline:#2a2836;--logo-lt:none;--logo-dk:block;--logo-bg:#000000;
-  --elev:0 1px 2px rgba(0,0,0,.35),0 14px 34px -18px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.05);color-scheme:dark}
-*{box-sizing:border-box}
-[hidden]{display:none!important}
-html{scroll-behavior:smooth;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:var(--fs-body)/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
-p,li,summary{text-wrap:pretty}
-.dim{color:var(--dim)}
-.sub strong,.lede strong,.step p strong{color:var(--ink);font-weight:500}
-.w{max-width:1160px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-a{color:inherit}
-button,input,textarea{font:inherit;color:inherit}
-button{cursor:pointer}
-:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-.mono{font-family:var(--mono)}
-.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
 
-/* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:11px 20px;font-weight:500;font-size:15px;text-decoration:none;border:1px solid transparent;white-space:nowrap;
-  transition:transform 160ms cubic-bezier(.2,.8,.2,1),background-color 160ms ease,border-color 160ms ease,color 160ms ease;will-change:transform}
-.btn.pri{background:var(--btn);color:var(--btnfg)}
-.btn.acc{background:var(--acc);color:var(--acc-ink)}
-.btn.ghost{border-color:var(--line2);color:var(--ink);background:color-mix(in srgb,var(--panel) 70%,transparent)}
-.btn.sm{padding:8px 14px;font-size:14px}
-.btn.lg{padding:14px 24px;font-size:16px}
-.btn:active{transform:scale(.97)}
-.btn .arr{transition:transform 160ms cubic-bezier(.2,.8,.2,1)}
+/* verdicts: three full-width bands, sized and coloured by how much they ask of you */
+.how{padding-top:var(--sec)}
+.how .lead{margin-top:24px}
+.bands{margin-top:clamp(40px,5vw,72px)}
+.band .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr) minmax(0,1.15fr);gap:16px 48px;align-items:start}
+.band .w{font-stretch:125%;font-weight:700;letter-spacing:-.04em;line-height:.86}
+.band p{font-size:18px;line-height:1.5}.band p b{display:block;font-size:21px;font-weight:600;line-height:1.25;margin-bottom:6px}
+.band .ex{font-size:17px}.band .ex a{font-weight:600;white-space:nowrap}
+.band.a{background:var(--blue);color:#fff}.band.a .in{padding-block:clamp(40px,4.4vw,64px)}.band.a .w{font-size:clamp(84px,11.5vw,176px)}
+.band.w2{background:#000;color:#fff;border-block:1px solid #2b2b2b}.band.w2 .in{padding-block:clamp(32px,3.4vw,48px)}.band.w2 .w{font-size:clamp(60px,7.2vw,108px)}
+.band.i{background:var(--soft);color:var(--mute)}.band.i .in{padding-block:clamp(24px,2.6vw,36px)}.band.i .w{font-size:clamp(40px,4.2vw,62px)}
+@media (max-width:900px){.band .in{grid-template-columns:1fr 1fr}.band .w{grid-column:1/-1}}
+@media (max-width:620px){.band .in{grid-template-columns:1fr}}
 
-/* header */
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color 200ms ease}
-header.scrolled{border-bottom-color:var(--line)}
-.bar{display:flex;align-items:center;gap:24px;padding-block:14px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:-.02em;font-size:18px;text-decoration:none;flex:none}
-.logo img{width:30px;height:30px;border-radius:50%;background:var(--logo-bg);box-shadow:0 0 0 1px var(--line)}
-.logo .lt{display:var(--logo-lt)}.logo .dk{display:var(--logo-dk)}
-.links{display:flex;gap:26px;font-size:14.5px;margin-left:12px}
-.links a{text-decoration:none;color:var(--mute);transition:color 150ms ease}
-.right{display:flex;align-items:center;gap:10px;margin-left:auto}
-.thm{display:inline-grid;place-items:center;width:36px;height:36px;padding:0;border:1px solid var(--line);border-radius:50%;background:none;color:var(--ink);flex:none;transition:transform 160ms cubic-bezier(.2,.8,.2,1),border-color 160ms ease;will-change:transform}
-.thm svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.thm:active{transform:scale(.97)}
-.menu{display:none;width:36px;height:36px;border:1px solid var(--line);border-radius:50%;background:none;place-items:center;padding:0}
-.menu i,.menu i::before,.menu i::after{display:block;width:14px;height:1.5px;background:var(--ink);border-radius:1px;position:relative;transition:transform 200ms cubic-bezier(.2,.8,.2,1),opacity 150ms ease}
-.menu i::before,.menu i::after{content:"";position:absolute;left:0}
-.menu i::before{top:-5px}.menu i::after{top:5px}
-.menu[aria-expanded="true"] i{background:transparent}
-.menu[aria-expanded="true"] i::before{transform:translateY(5px) rotate(45deg)}
-.menu[aria-expanded="true"] i::after{transform:translateY(-5px) rotate(-45deg)}
+/* try it */
+.try h2{max-width:12em}
+.try .lead{margin-top:24px}
+.desk{display:grid;grid-template-columns:minmax(280px,400px) minmax(0,1fr);gap:clamp(24px,4vw,64px);margin-top:clamp(32px,4vw,56px);align-items:start}
+.wl.drag{outline:3px dashed var(--acc);outline-offset:12px}
+.wl .two{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:16px}
+.lk{padding:6px 0;border:0;background:none;font-size:16px;font-weight:600;text-decoration:underline;text-underline-offset:.25em}
+.hold{margin-top:20px;border-top:1px solid var(--line2)}
+.hold li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.hold li>b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hold li.empty{display:block;color:var(--mute);font-size:16px}
+.hold .lk{font-size:15px;font-weight:500;color:var(--mute)}
+.wl .small{margin-top:12px}.wl .small.err{color:var(--down)}
+.news .hd{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
+.seg{display:inline-flex;background:var(--bg);border-radius:var(--r);padding:3px}
+.seg button{min-height:40px;padding:3px 16px 1px;border:0;border-radius:4px;background:none;font-size:16px;font-weight:500;color:var(--ink2);white-space:nowrap}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.fld{min-height:46px;padding:4px 14px 2px;border:1px solid var(--line);border-radius:var(--r);background:var(--fld);color:var(--ink);font-size:17px;min-width:0}
+.fld::placeholder{color:var(--mute);opacity:1}
+.fld:focus{outline:3px solid var(--acc);outline-offset:1px}
+.feed{margin-top:16px;border-top:1px solid var(--line2)}
+.feed li{border-bottom:1px solid var(--line)}
+.feed .rb{display:grid;grid-template-columns:52px 74px minmax(0,1fr);gap:4px 16px;width:100%;padding:15px 0 13px;border:0;background:none;text-align:left;align-items:baseline}
+.feed .t{font-stretch:84%;font-size:17px;color:var(--mute)}
+.feed .h{font-size:18px;line-height:1.38;font-weight:500;text-wrap:pretty}
+.feed .ig .h{color:var(--mute);font-weight:400}
+.feed .co{display:block;font-size:15.5px;font-weight:600;color:var(--acc)}
+@media (hover:hover){.feed .rb:hover .h{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}.feed .rb:hover .co{text-decoration:none}}
+.feed .det{padding:0 0 20px 158px;display:grid;gap:8px;font-size:17px;line-height:1.5;color:var(--ink2)}
+.feed .det b{color:var(--ink);font-weight:600}
+.feed .fb{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:16px;color:var(--mute)}
+.feed .fb .lk[aria-pressed=true]{color:var(--acc)}
+.feed .none{padding:32px 0;color:var(--mute)}.feed .none b{display:block;color:var(--ink);font-size:21px;font-weight:600}
+.stat{margin-top:16px}
+@media (max-width:900px){.desk{grid-template-columns:1fr}}
+@media (max-width:620px){.feed .rb{grid-template-columns:auto 1fr;gap:6px 12px}.feed .h{grid-column:1/-1;font-size:17px}.feed .rb .vd{justify-self:start}.feed .det{padding-left:0}.news .hd>*{flex:1 1 100%}.seg button{flex:1}}
+
+/* the day, by the clock */
+.day h2{max-width:12em}
+.slots{margin-top:clamp(32px,4vw,64px);border-top:2px solid var(--line2)}
+.slot{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr) minmax(0,1.35fr);gap:16px 48px;padding-block:clamp(28px,3vw,44px);border-bottom:1px solid var(--line)}
+.slot .tm{font-size:clamp(26px,2.5vw,36px);line-height:1.05;font-weight:600;font-stretch:82%;letter-spacing:-.01em}
+.slot h3{margin-bottom:8px}
+.slot p{color:var(--ink2);text-wrap:pretty}
+.slot .now{font-size:17px;line-height:1.5}
+.slot .now table{width:100%;border-collapse:collapse}
+.slot .now th,.slot .now td{padding:7px 0 5px;border-bottom:1px solid var(--line);font-weight:400;text-align:left;vertical-align:baseline}
+.slot .now td{text-align:right;font-weight:600;font-stretch:86%;padding-left:16px}
+.slot .now tr:last-child>*{border-bottom:0}
+.slot .msg{background:var(--soft);border-radius:var(--r);padding:16px 18px 14px;color:var(--ink)}
+.slot .msg p{color:inherit;margin-top:6px}.slot .msg p.small{color:var(--mute)}
+.tl2{display:inline-block;margin-top:12px;font-weight:600}
+@media (max-width:1000px){.slot{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.slot .now{grid-column:2}}
+@media (max-width:620px){.slot{grid-template-columns:1fr;gap:12px}.slot .now{grid-column:1;margin-top:8px}}
+
+/* on black: the same tokens, reversed */
+.rev{--bg:#000;--soft:#1c1c1c;--ink:#fff;--ink2:#d4d4d4;--mute:#a3a3a3;--line:#383838;--line2:#fff;--acc:#a99fff;--up:#43cf80;--down:#ff7a82;background:#000;color:#fff}
+.rec .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px clamp(40px,6vw,112px);align-items:start}
+.rec .lead{margin:24px 0 32px}
+.rec table{width:100%;border-collapse:collapse}
+.rec th{font-weight:500;font-size:16px;color:var(--mute);text-align:left;padding:0 12px 10px 0}
+.rec td{padding:14px 16px 12px 0;border-top:1px solid var(--line);vertical-align:baseline}
+.rec thead+tbody tr:first-child td{border-top-color:#fff}
+.rec td:first-child{font-weight:600}.rec tr>*:nth-child(n+3){text-align:right;white-space:nowrap}.rec tr>*:last-child{padding-right:0}
+.up{color:var(--up)}.down{color:var(--down)}
+.rec .small{margin-top:20px}
+@media (max-width:900px){.rec .in{grid-template-columns:1fr}}
+@media (max-width:480px){.rec td,.rec th{font-size:16px;padding-right:10px}}
+
+/* founder's letter */
+.why .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:32px clamp(40px,6vw,112px)}
+.why .let{font-size:clamp(20px,1.75vw,25px);line-height:1.48;display:grid;gap:1em;max-width:36em;text-wrap:pretty}
+.why .sig{font-size:18px;font-weight:600}.why .sig span{display:block;font-weight:400;color:var(--mute)}
+@media (max-width:900px){.why .in{grid-template-columns:1fr}}
+
+.rv{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px;margin-top:40px}
+.rv blockquote{font-size:20px;line-height:1.45}.rv figcaption{margin-top:12px;color:var(--mute)}
+
+/* pricing: one table, not three cards */
+.price .top2{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:24px 48px}
+.price .lead{margin-top:20px}
+.price .seg button span{font-weight:400}
+.plans{display:grid;grid-template-columns:minmax(0,1.35fr) repeat(3,minmax(0,1fr));margin-top:clamp(32px,4vw,56px)}
+.plans .say{padding:28px 32px 28px 0;align-self:end}
+.plan{padding:28px 24px;display:flex;flex-direction:column}
+.plan[data-product=complete],.cmp td:last-child{background:var(--bg)}
+.plan[data-product=complete]{border-radius:var(--r) var(--r) 0 0}
+.plan .who{min-height:3em;margin-top:4px;font-size:16.5px;line-height:1.45;color:var(--ink2)}
+.plan .wl2{margin-top:16px;font-size:17px;line-height:1.3;min-height:1.3em;color:var(--mute)}.plan .pr{white-space:nowrap}.plan .amt{font-size:clamp(34px,3.1vw,46px);line-height:1;font-weight:700;letter-spacing:-.025em}.plan .per{color:var(--mute)}
+.plan .eq{margin-top:4px;font-size:16px;color:var(--mute);min-height:3em}
+.plan .cd{font-size:15.5px;font-weight:600;color:var(--acc);margin-bottom:12px}
+.plan .go{margin-top:auto;width:100%;padding-inline:12px}
+.plan:not([data-product=complete]) .go{background:var(--ink);color:var(--bg)}
+.cmp{width:100%;border-collapse:collapse;table-layout:fixed}
+.cmp col:first-child{width:calc(1.35/4.35*100%)}
+.cmp th[scope=row]{font-weight:400;text-align:left;padding:14px 24px 12px 0;line-height:1.35}
+.cmp td{padding:14px 24px 12px}
+.cmp tr>*{border-top:1px solid var(--line)}
+.yes svg{width:22px;height:22px;fill:none;stroke:var(--acc);stroke-width:2.6;stroke-linecap:square}
+.no::before{content:"";display:block;width:14px;height:2px;margin:10px 4px;background:var(--line)}
+.rpt{display:grid;grid-template-columns:minmax(0,1.6fr) auto;gap:20px 48px;align-items:center;margin-top:56px;padding-block:32px;border-block:1px solid var(--line2)}
+.rpt p{color:var(--ink2);max-width:60ch;margin-top:6px}
+.rpt .rr{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+.rpt .amt{font-size:30px;font-weight:700;letter-spacing:-.02em}
+.pnotes{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px 64px;margin-top:40px}
+.pnotes .small+.small{margin-top:12px}
+.code label{display:block;font-weight:600;margin-bottom:8px}
+.code .f,.mail .f{display:flex;gap:8px}.code .fld,.mail .fld{flex:1}
+.code .btn{background:var(--ink);color:var(--bg)}
+.note{margin-top:10px;font-size:16px;color:var(--mute)}.note:empty{display:none}.note.ok{color:var(--up)}.note.err{color:var(--down)}
+.stp2{display:none}
 @media (max-width:900px){
-  .links{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;margin:0;padding:6px max(20px,env(safe-area-inset-right,0px)) 14px max(20px,env(safe-area-inset-left,0px));background:var(--bg);border-bottom:1px solid var(--line);
-    opacity:0;transform:translateY(-6px);pointer-events:none;transition:opacity 180ms ease-out,transform 200ms cubic-bezier(.2,.8,.2,1)}
-  .links.open{opacity:1;transform:none;pointer-events:auto}
-  .links a{padding:12px 0;border-bottom:1px solid var(--line);font-size:16px;color:var(--ink)}
-  .links a:last-child{border-bottom:0}
-  .menu{display:inline-grid}
+  .plans{grid-template-columns:1fr;gap:16px;margin-bottom:40px}.plans .say{display:none}
+  .plan{background:var(--bg);border-radius:var(--r)!important;padding:24px}.plan .who,.plan .eq{min-height:0}.plan .go{margin-top:20px}
+  .cmp col{width:auto!important}
+  .cmp,.cmp tbody{display:block}.cmp colgroup{display:none}
+  .cmp thead{display:block;position:static}
+  .cmp tr{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);padding:12px 0 8px}
+  .cmp tr>*{border:0!important}
+  .cmp th[scope=row]{grid-column:1/-1;padding:0 0 4px;font-weight:500}.cmp td{padding:2px 0;background:none!important}
+  .cmp thead tr{border:0;font-weight:600}.cmp thead th:first-child{display:none}.cmp thead th{text-align:left}
+  .rpt,.pnotes{grid-template-columns:1fr}
 }
-@media (max-width:420px){.right .btn.sm{padding:7px 12px;font-size:13px}.logo{font-size:16px}.logo img{width:26px;height:26px}}
+@media (min-width:901px){.cmp thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
 
-/* hero */
-.hero{position:relative;padding-top:76px}
-.hero::before{content:"";position:absolute;inset:-80px 0 0;pointer-events:none;z-index:-2;
-  background:radial-gradient(55% 45% at 72% 8%,color-mix(in srgb,var(--acc) 17%,transparent),transparent 72%),
-    radial-gradient(40% 35% at 10% 30%,color-mix(in srgb,var(--acc) 8%,transparent),transparent 70%)}
-.hero::after{content:"";position:absolute;inset:-80px 0 30%;pointer-events:none;z-index:-2;opacity:.6;
-  background:linear-gradient(var(--line) 1px,transparent 1px) 0 0/56px 56px,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/56px 56px;
-  -webkit-mask-image:radial-gradient(70% 60% at 50% 0%,#000 30%,transparent 80%);mask-image:radial-gradient(70% 60% at 50% 0%,#000 30%,transparent 80%)}
-/* the triage in 3D (assets/hero3d.js): headlines stream into the gate; the few that matter drop into the terminal below */
-.h3d{position:absolute;left:0;top:-80px;width:100%;height:calc(100% + 80px);z-index:-1;pointer-events:none;opacity:0;transition:opacity 900ms ease}
-.h3d.on{opacity:1}
-@media (max-width:560px){.hero .micro{max-width:14.5rem}}
-.pill{display:inline-flex;align-items:center;gap:10px;font:500 13px/1 var(--mono);color:var(--ink2);text-decoration:none;border:1px solid var(--line2);background:color-mix(in srgb,var(--panel) 80%,transparent);border-radius:999px;padding:7px 14px 7px 10px;transition:border-color 160ms ease}
-.pill b{color:var(--ink);font-weight:600}
-.livedot{width:8px;height:8px;border-radius:50%;background:var(--act);box-shadow:0 0 0 0 color-mix(in srgb,var(--act) 55%,transparent);animation:ping 2.2s ease-out infinite;flex:none}
-@keyframes ping{to{box-shadow:0 0 0 8px transparent}}
-h1{font-size:var(--fs-hero);line-height:.98;letter-spacing:-.045em;font-weight:600;margin:24px 0 24px;max-width:15ch;text-wrap:balance}
-h1 .hl{color:var(--acc)}
-.sub{font-size:var(--fs-lead);line-height:1.5;color:var(--mute);max-width:46ch;margin:0 0 32px}
-.ctas{display:flex;gap:12px;flex-wrap:wrap}
-.micro{font:var(--fs-micro)/1.4 var(--mono);color:var(--faint);margin:16px 0 0;letter-spacing:.02em}
+/* firms and partners */
+.firms .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px clamp(40px,6vw,112px);margin-top:clamp(32px,4vw,56px)}
+.firms .g>div{border-top:2px solid var(--line2);padding-top:20px;display:flex;flex-direction:column;align-items:flex-start}
+.firms p{margin:10px 0 16px;color:var(--ink2);max-width:52ch}.firms .btn{margin-top:auto}
+@media (max-width:760px){.firms .g{grid-template-columns:1fr}}
 
-/* product shot */
-.stage{perspective:1700px;margin:64px auto 0;max-width:1220px;padding-inline:max(20px,env(safe-area-inset-left,0px)) max(20px,env(safe-area-inset-right,0px))}
-.tilt{transform-origin:50% 0;will-change:transform}
-.device{background:var(--term);color:var(--termfg);border:1px solid var(--termline);border-radius:18px;overflow:hidden;
-  box-shadow:0 60px 120px -50px color-mix(in srgb,var(--acc) 55%,transparent),0 30px 70px -35px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.06)}
-.dv-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid var(--termline);font:500 12.5px/1 var(--mono)}
-.dv-brand{display:flex;align-items:center;gap:8px;font-weight:600;letter-spacing:.14em;font-size:13px;margin-right:4px}
-.dv-brand i{width:9px;height:9px;border-radius:50%;background:var(--t-acc);box-shadow:0 0 0 3px #a58bff26,0 0 14px var(--t-acc)}
-.tp{border:1px solid var(--termline);border-radius:6px;padding:4px 8px;color:var(--termmute);white-space:nowrap}
-.tp.ok{color:var(--t-act);border-color:#3ecf8e55}
-.tp.pre{color:var(--t-watch);border-color:#f2b24c55}
-.dv-bar .sp{margin-left:auto}
-.dv-body{display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr)}
-.dv-pm{border-right:1px solid var(--termline);padding:14px 16px;display:grid;gap:10px;align-content:start}
-.dv-h{display:flex;justify-content:space-between;align-items:center;gap:8px;font:600 12px/1 var(--mono);letter-spacing:.12em;color:var(--t-acc)}
-.sent{font:600 11px/1 var(--mono);letter-spacing:.06em;border-radius:5px;padding:4px 7px;background:#3f3f4699;color:var(--termfg)}
-.sent.bull{background:#14532d99;color:#86efac}.sent.bear{background:#7f1d1d99;color:#fca5a5}
-.ck{display:grid;grid-template-columns:14px minmax(0,1fr);gap:2px 8px;font-size:12.5px;padding-block:8px;border-top:1px solid var(--termline)}
-.ck .ar{font-size:9px;margin-top:4px;color:var(--termmute)}
-.ck .ar.up{color:var(--t-act)}.ck .ar.down{color:var(--t-bad)}
-.ck span{color:var(--termmute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.ck b{grid-column:2;font:500 13px/1.3 var(--mono);color:var(--termfg)}
-.ck b.up{color:var(--t-act)}.ck b.down{color:var(--t-bad)}
-.dv-sig{padding:6px 0;min-width:0}
-.sg{display:grid;grid-template-columns:52px 64px minmax(0,1fr);gap:12px;align-items:start;padding:11px 16px;border-bottom:1px solid var(--termline);font-size:13.5px}
-.sg:last-child{border-bottom:0}
-.sg .t{font:12px/1.6 var(--mono);color:var(--termmute)}
-.vb{font:600 10.5px/1 var(--mono);letter-spacing:.08em;text-align:center;border-radius:5px;padding:5px 0;margin-top:1px}
-.vb.act{background:var(--t-act);color:#06140e}.vb.watch{border:1px solid #f2b24c88;color:var(--t-watch)}.vb.ignore{border:1px solid var(--termline);color:var(--termmute)}
-.sg .hd{min-width:0}
-.sg .hd b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-weight:500;line-height:1.4}
-.sg.ig .hd b{color:var(--termmute)}
-.sg .hd small{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;color:var(--termmute);font-size:12px;margin-top:4px}
-.tk{font:500 11px/1.5 var(--mono);color:#c9b6ff;border:1px solid #a58bff55;border-radius:4px;padding:0 5px}
-@media (max-width:820px){.dv-body{grid-template-columns:1fr}.dv-pm{display:none}.dv-bar .hide-s{display:none}.sg{grid-template-columns:58px minmax(0,1fr);gap:4px 10px}.sg .t{display:none}.stage{margin-top:44px}}
+/* questions */
+.qs .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:40px clamp(40px,6vw,112px)}
+.qs .in>div:first-child p{margin-top:20px;color:var(--ink2)}
+.qs details{border-bottom:1px solid var(--line)}.qs details:first-child{border-top:2px solid var(--line2)}
+.qs summary{display:flex;justify-content:space-between;gap:24px;padding:18px 0 15px;font-size:20px;font-weight:600;line-height:1.3;cursor:pointer;list-style:none}
+.qs summary::-webkit-details-marker{display:none}
+.qs summary::after{content:"";flex:none;width:12px;height:12px;margin-top:4px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.qs details[open] summary::after{transform:translateY(6px) rotate(225deg)}
+.qs details p{padding-bottom:22px;color:var(--ink2);max-width:64ch}
+@media (max-width:900px){.qs .in{grid-template-columns:1fr}}
 
-/* scale row and reviews */
-.scale{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 24px;margin-top:22px}
-.scale div{min-width:0;border-top:1px solid var(--line);padding-top:12px}
-.scale b{display:block;font:500 22px/1.1 var(--mono);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.scale span{display:block;color:var(--mute);font-size:var(--fs-xs);margin-top:4px}
-.rv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.rv figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--elev);display:flex;flex-direction:column;gap:12px;min-width:0}
-.rv .st{color:#e3a008;letter-spacing:2px;font-size:15px}
-.rv blockquote{margin:0;font-size:var(--fs-sm);color:var(--ink2);line-height:1.6}
-.rv figcaption{font-size:var(--fs-xs);color:var(--mute)}
-.rv figcaption b{color:var(--ink);font-weight:600}
-.rvline{margin:-6px 0 18px;font-size:var(--fs-sm);color:var(--ink2)}
-.rvline .st{color:#e3a008;letter-spacing:1px}
-@media (max-width:860px){.scale{grid-template-columns:repeat(2,minmax(0,1fr))}.rv{grid-template-columns:1fr}}
-/* proof */
-.proof{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:72px;border:1px solid var(--line);border-radius:18px;background:var(--panel);box-shadow:var(--elev);overflow:hidden}
-.proof div{padding:22px 24px;border-right:1px solid var(--line);min-width:0}
-.proof div:last-child{border-right:0}
-.proof b{display:block;font:500 clamp(30px,3.6vw,44px)/1 var(--mono);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-.proof span{display:block;color:var(--mute);font-size:var(--fs-xs);margin-top:8px}
-.proof .act b{color:var(--act)}.proof .watch b{color:var(--watch)}
-.pnote{font:var(--fs-micro)/1.5 var(--mono);color:var(--faint);margin:12px 4px 0}
-@media (max-width:760px){.proof{grid-template-columns:repeat(2,minmax(0,1fr))}.proof div:nth-child(2){border-right:0}.proof div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
-.srcs{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin-top:40px;color:var(--mute);font-size:var(--fs-xs)}
-.srcs b{font:500 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+/* last call */
+.last .in{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px clamp(40px,6vw,112px);align-items:end}
+.last .acts{margin-top:32px}
+.mail label{display:block;font-size:17px;margin-bottom:8px}
+.mail .fld{border-color:transparent;background:#fff;color:#000}.mail .fld::placeholder{color:#616161}
+.mail .note,.mail .note.ok,.mail .note.err{color:#fff}
+@media (max-width:900px){.last .in{grid-template-columns:1fr}}
 
-/* section heads */
-.s{padding-top:120px}
-.kick{font:500 var(--fs-micro)/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin:0 0 14px}
-h2{font-size:var(--fs-h2);line-height:1.04;letter-spacing:-.04em;font-weight:600;margin:0 0 18px;max-width:19ch;text-wrap:balance}
-.lede{color:var(--mute);font-size:var(--fs-lead);line-height:1.5;max-width:52ch;margin:0 0 44px}
-
-/* founding story */
-.origin{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:56px;align-items:start}
-.letter p{color:var(--mute);font-size:var(--fs-lead);line-height:1.55;margin:0 0 18px;max-width:56ch}
-.letter strong{color:var(--ink);font-weight:500}
-.letter .sig{font:500 var(--fs-sm)/1.4 var(--mono);color:var(--ink);margin-top:28px}
-.beliefs{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px 24px 8px;box-shadow:var(--elev)}
-.beliefs h3{font:500 var(--fs-micro)/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin:0 0 4px}
-.beliefs ol{list-style:none;margin:0;padding:0;counter-reset:b}
-.beliefs li{counter-increment:b;display:grid;grid-template-columns:34px minmax(0,1fr);gap:6px;padding:16px 0;border-top:1px solid var(--line);font-size:var(--fs-body);line-height:1.45;color:var(--ink)}
-.beliefs li:first-child{border-top:0}
-.beliefs li::before{content:counter(b,decimal-leading-zero);font:500 var(--fs-xs)/1.7 var(--mono);color:var(--acc)}
-@media (max-width:820px){.origin{grid-template-columns:1fr;gap:32px}}
-
-/* scroll story */
-.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:64px;align-items:start}
-.steps{list-style:none;margin:0;padding:0}
-.step{min-height:62vh;display:flex;flex-direction:column;justify-content:center;padding-block:24px;opacity:.38;transition:opacity 220ms ease-out}
-.step:first-child{min-height:48vh;justify-content:flex-start;padding-top:40px}
-.step:last-child{min-height:56vh}
-.step.on{opacity:1}
-.step .n{font:500 13px/1 var(--mono);color:var(--acc);margin-bottom:14px}
-.step h3{font-size:var(--fs-h3);letter-spacing:-.025em;line-height:1.2;margin:0 0 10px;font-weight:600}
-.step p{color:var(--mute);margin:0;max-width:42ch;font-size:var(--fs-body);line-height:1.6}
-.step .inline{display:none}
-.viz{position:sticky;top:calc(env(safe-area-inset-top,0px) + 110px)}
-.vframe{position:relative;background:var(--term);color:var(--termfg);border:1px solid var(--termline);border-radius:18px;overflow:hidden;height:500px;
-  box-shadow:0 50px 100px -50px color-mix(in srgb,var(--acc) 50%,transparent),0 24px 60px -34px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.06)}
-/* the outgoing view leaves fast (ease-in), the incoming one arrives a beat later (ease-out), so text never overlaps */
-.pane{position:absolute;inset:0;opacity:0;transform:translateY(-6px);transition:opacity 120ms ease-in,transform 120ms ease-in;pointer-events:none}
-.pane.on{opacity:1;transform:none;pointer-events:auto;transition:opacity 220ms ease-out 100ms,transform 260ms cubic-bezier(.2,.8,.2,1) 100ms}
-.ph{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 18px;border-bottom:1px solid var(--termline);font:500 12.5px/1.3 var(--mono);color:var(--termmute)}
-.ph b{color:var(--termfg);font-weight:500}
-.raw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding:12px 18px;border-bottom:1px solid var(--termline);font-size:13.5px}
-.raw b{font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.raw span{font:11.5px/1.6 var(--mono);color:var(--termmute);white-space:nowrap}
-.why2{grid-column:1/-1;color:var(--termmute);font-size:12.5px}
-.chipset{display:flex;flex-wrap:wrap;gap:6px;padding:12px 18px;border-bottom:1px solid var(--termline)}
-.chipset .tk{font-size:12px;padding:2px 8px}
-.pmsum{align-items:center}.pmsum>span:last-child{font-size:13.5px;color:var(--termmute);flex:1 1 220px}
-.foot2{position:absolute;left:0;right:0;bottom:0;padding:12px 18px;border-top:1px solid var(--termline);background:var(--term2);font:12px/1.5 var(--mono);color:var(--termmute)}
-@media (max-width:900px){
-  .story{grid-template-columns:1fr;gap:0}
-  .viz{display:none}
-  .step,.step:first-child,.step:last-child{min-height:0;opacity:1;padding-block:22px 34px}
-  .step .inline{display:block;margin-top:20px}
-  .step .inline .vframe{height:auto}
-  .step .inline .pane{position:static;opacity:1;transform:none}
-  .step .inline .foot2{position:static}
-}
-
-/* verdict cards */
-.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.vc{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px 24px;box-shadow:var(--elev);min-width:0}
-.tag{display:inline-block;font:600 11.5px/1 var(--mono);letter-spacing:.1em;border-radius:6px;padding:6px 10px;margin-bottom:18px}
-.vc.a .tag{background:var(--act);color:var(--bg)}.vc.w .tag{border:1px solid var(--watch);color:var(--watch)}.vc.i .tag{border:1px solid var(--line2);color:var(--mute)}
-.vc h3{font-size:20px;letter-spacing:-.02em;margin:0 0 8px;font-weight:600}
-.vc p{margin:0;color:var(--mute);font-size:var(--fs-sm)}
-.vc .ex{margin-top:16px;padding-top:16px;border-top:1px dashed var(--line2);font:var(--fs-micro)/1.55 var(--mono);color:var(--faint)}
-@media (max-width:820px){.vgrid{grid-template-columns:1fr}}
-
-/* demo: watchlist + terminal */
-.desk{display:grid;grid-template-columns:330px minmax(0,1fr);gap:20px;align-items:start}
-.desk>*{min-width:0}
-@media (max-width:920px){.desk{grid-template-columns:1fr}}
-.wl{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--elev);transition:border-color 160ms ease,background-color 160ms ease}
-.wl h3{font-size:17px;font-weight:600;margin:0 0 4px;letter-spacing:-.01em}
-.wl .hint{font-size:14px;color:var(--mute);margin:0 0 14px}
-.wl label{display:block;font:500 11.5px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:8px}
-.wl textarea{width:100%;min-height:100px;resize:vertical;background:var(--fld);border:1px solid transparent;border-radius:10px;padding:10px 12px;font:16px/1.45 var(--mono);transition:border-color 160ms ease,box-shadow 160ms ease}
-.wl textarea:focus{border-color:var(--acc);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 18%,transparent)}
-.acts{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
-.b1{background:var(--btn);color:var(--btnfg);border:0;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:500}
-.b2{background:none;border:1px solid var(--line2);border-radius:999px;padding:8px 14px;font-size:14px}
-.hold{list-style:none;margin:18px 0 0;padding:0;border-top:1px solid var(--line)}
-.hold li{display:flex;align-items:center;gap:10px;padding-block:9px;border-bottom:1px solid var(--line);font:13.5px/1.4 var(--mono)}
-.hold li b{font-weight:500}
-.hold li span{color:var(--mute);margin-left:auto}
-.hold li button{background:none;border:0;color:var(--mute);padding:2px 6px;border-radius:6px;font-size:15px;line-height:1}
-.hold .empty{font-family:var(--sans);font-size:14px;color:var(--mute);padding:14px 0 2px;border:0}
-.saved,.imp-msg{font-size:13px;color:var(--mute);margin:10px 0 0}
-.imp-msg.ok{color:var(--acc)}
-.wl.drag{border-color:var(--acc);background:var(--acc-soft)}
-.term{background:var(--term);color:var(--termfg);border-radius:16px;border:1px solid var(--termline);overflow:hidden;box-shadow:0 40px 80px -40px color-mix(in srgb,var(--acc) 45%,transparent),inset 0 1px 0 rgba(255,255,255,.06);font-size:14px}
-.thead{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;border-bottom:1px solid var(--termline);font:12px/1.4 var(--mono);color:var(--termmute)}
-.lights{display:flex;gap:6px}.lights i{width:10px;height:10px;border-radius:50%;background:var(--termline)}
-.tabs{display:flex;gap:2px;padding:0 10px;border-bottom:1px solid var(--termline);overflow-x:auto;scrollbar-width:none}
-.tab{background:none;border:0;border-bottom:2px solid transparent;color:var(--termmute);padding:11px 10px 10px;font-size:13.5px;white-space:nowrap;transition:color 150ms ease,border-color 150ms ease}
-.tab[aria-selected="true"]{color:var(--termfg);border-bottom-color:var(--t-acc)}
-.tab .n{display:inline-block;min-width:18px;margin-left:6px;padding:0 5px;border-radius:999px;background:var(--termline);font:11px/1.6 var(--mono);text-align:center}
-.chips{display:flex;gap:6px;flex-wrap:wrap;align-items:center;padding:10px 16px;border-bottom:1px solid var(--termline)}
-.chip{background:none;border:1px solid var(--termline);color:var(--termmute);border-radius:999px;padding:3px 11px;font:12px/1.6 var(--mono);transition:color 150ms ease,border-color 150ms ease,background-color 150ms ease}
-.chip[aria-pressed="true"]{border-color:var(--t-acc);color:var(--termfg);background:#a58bff22}
-.q{margin-left:auto;min-width:0;flex:0 1 220px;background:transparent;border:1px solid var(--termline);color:var(--termfg);border-radius:999px;padding:4px 12px;font-size:16px}
-.q::placeholder{color:var(--termmute)}
-.q:focus{outline:none;border-color:var(--t-acc)}
-@media (max-width:640px){.q{flex-basis:100%;margin-left:0}}
-.feed{list-style:none;margin:0;padding:0;min-height:320px}
-.feed.live{max-height:620px;overflow-y:auto}
-.row{border-bottom:1px solid var(--termline)}
-.rb{display:grid;grid-template-columns:48px 64px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 16px;width:100%;background:none;border:0;text-align:left;transition:background-color 150ms ease}
-.row.open .rb{background:#a58bff12}
-.det{padding:2px 16px 16px 142px;font-size:13.5px;color:var(--termmute);display:grid;gap:10px;background:#a58bff12}
-.det p{margin:0;color:var(--termfg);max-width:62ch}
-.det .meta{display:flex;flex-wrap:wrap;gap:6px 14px;font:12px/1.5 var(--mono)}
-.det a{color:#c9b6ff}
-.fb{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13px}
-.fb button{background:none;border:1px solid var(--termline);color:var(--termmute);border-radius:999px;padding:3px 12px;font-size:12.5px}
-.fb button[aria-pressed="true"]{border-color:var(--t-acc);color:var(--termfg);background:#a58bff22}
-.row.new .rb{animation:in 220ms cubic-bezier(.2,.8,.2,1) both}
-@keyframes in{from{opacity:0;transform:translateY(-4px)}}
-.t{font:12px/1 var(--mono);color:var(--termmute)}
-.v{font:600 10.5px/1 var(--mono);letter-spacing:.08em;text-align:center;border-radius:5px;padding:5px 0}
-.v.act{background:var(--t-act);color:#06140e}.v.watch{border:1px solid #f2b24c88;color:var(--t-watch)}.v.ignore{border:1px solid var(--termline);color:var(--termmute)}
-.h{min-width:0}
-.h b{display:block;font-weight:500}
-.row.ig .h b{color:var(--termmute)}
-.h span{display:block;color:var(--termmute);font-size:12.5px;margin-top:2px}
-.h .tk{margin-right:6px}
-.hz{font:11px/1 var(--mono);color:var(--termmute);border:1px solid var(--termline);border-radius:999px;padding:4px 9px;white-space:nowrap}
-.fempty{padding:48px 20px;text-align:center;color:var(--termmute)}
-.fempty b{display:block;color:var(--termfg);font-weight:500;margin-bottom:6px}
-.tfoot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding:12px 16px;border-top:1px solid var(--termline);font:12px/1.5 var(--mono);color:var(--termmute)}
-@media (max-width:640px){.rb{grid-template-columns:64px minmax(0,1fr);gap:6px 12px}.rb .t{display:none}.rb .v{grid-row:1;grid-column:1}.rb .hz{grid-row:1;grid-column:2;justify-self:end}.rb .h{grid-column:1/-1}.det{padding-left:16px}}
-
-/* audit + track record */
-.split{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:center}
-@media (max-width:900px){.split{grid-template-columns:1fr;gap:28px}}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--elev);min-width:0}
-.card .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:18px;font:12.5px/1.4 var(--mono);color:var(--mute)}
-.card .top b{font:600 15px/1.3 var(--sans);color:var(--ink)}
-.tally{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:18px}
-.tally div{background:var(--fld);border-radius:12px;padding:14px}
-.tally strong{display:block;font:500 26px/1.1 var(--mono);letter-spacing:-.03em}
-.tally small{font:11.5px/1.4 var(--mono);color:var(--mute);letter-spacing:.06em;text-transform:uppercase}
-.tally .a strong{color:var(--act)}.tally .wt strong{color:var(--watch)}
-.why{list-style:none;margin:0;padding:0;font-size:14.5px}
-.why li{display:flex;justify-content:space-between;gap:14px;padding-block:10px;border-top:1px solid var(--line)}
-.why li span:last-child{font-family:var(--mono);color:var(--mute)}
-.bul{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:16px}
-.bul li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:2px 10px;font-size:17px}
-.bul li::before{content:"";width:8px;height:8px;margin-top:9px;background:var(--acc);transform:rotate(45deg)}
-.bul b{font-weight:600}
-.bul span{grid-column:2;color:var(--mute);font-size:var(--fs-sm)}
-.trk{list-style:none;margin:0;padding:0}
-.trk li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;padding-block:11px;border-top:1px solid var(--line);font-size:14.5px}
-.trk li b{font-family:var(--mono);font-weight:500}
-.trk li small{display:block;color:var(--faint);font-size:var(--fs-micro);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.trk .mv{font-family:var(--mono)}
-.trk .mv.up{color:var(--act)}.trk .mv.down{color:#c8323c}
-:root[data-theme="dark"] .trk .mv.down{color:#ff7a7a}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .trk .mv.down{color:#ff7a7a}}
-.vt{font:600 10.5px/1 var(--mono);letter-spacing:.08em;border-radius:5px;padding:5px 7px;border:1px solid var(--line2);color:var(--mute)}
-.vt.watch{border-color:var(--watch);color:var(--watch)}.vt.act{background:var(--act);border-color:var(--act);color:var(--bg)}
-
-/* pricing */
-.trial{display:flex;align-items:center;justify-content:space-between;gap:14px 24px;flex-wrap:wrap;border:1px solid color-mix(in srgb,var(--acc) 40%,var(--line));border-radius:18px;padding:22px 24px;margin-bottom:18px;background:var(--acc-soft)}
-.trial b{display:block;font-weight:600;font-size:20px;letter-spacing:-.015em}
-.trial span{font-size:var(--fs-sm);color:var(--mute)}
-.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
-.plan{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px 24px;box-shadow:var(--elev);display:flex;flex-direction:column;gap:14px;min-width:0}
-.plan.hi{border-color:var(--acc);box-shadow:var(--elev),0 30px 70px -40px color-mix(in srgb,var(--acc) 70%,transparent)}
-.pn{display:flex;justify-content:space-between;align-items:center;gap:8px;font:500 12.5px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
-.badge{font:500 11px/1 var(--mono);letter-spacing:.06em;color:var(--acc);border:1px solid var(--acc);border-radius:999px;padding:4px 9px}
-.pr{font:500 42px/1 var(--mono);letter-spacing:-.04em}
-.pr small{font:400 15px/1 var(--sans);color:var(--mute);letter-spacing:0}
-.ps{font-size:var(--fs-xs);color:var(--mute);margin:-4px 0 0}
-.plan ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:var(--fs-sm);color:var(--ink2);flex:1;align-content:start}
-.plan li{display:grid;grid-template-columns:16px minmax(0,1fr);gap:8px}
-.plan li::before{content:"";width:7px;height:7px;margin-top:9px;background:var(--acc);transform:rotate(45deg)}
-.plan .go{display:block;text-align:center;text-decoration:none;border-radius:999px;padding:12px 18px;font-size:15px;font-weight:500;border:1px solid var(--line2);transition:transform 160ms cubic-bezier(.2,.8,.2,1),border-color 160ms ease,background-color 160ms ease;will-change:transform}
-.plan.hi .go{background:var(--btn);color:var(--btnfg);border-color:var(--btn)}
-.plan .go:active{transform:scale(.97)}
-.paynote{font-size:var(--fs-xs);color:var(--faint);margin:18px 0 0;max-width:80ch}
-@media (max-width:920px){.plans{grid-template-columns:1fr}}
-/* pricing: billing switch, offer prices, codes, partners */
-.bill{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line2);border-radius:999px;margin:0 0 16px}
-.bill button{border:0;background:transparent;color:var(--mute);font:500 14px/1 var(--sans);padding:9px 16px;border-radius:999px;cursor:pointer}
-.bill button span{font:500 12px/1 var(--mono);color:var(--acc);margin-left:6px}
-.bill button[aria-pressed="true"]{background:var(--btn);color:var(--btnfg)}
-.bill button[aria-pressed="true"] span{color:inherit;opacity:.8}
-.who{margin:-6px 0 0;font-size:var(--fs-sm);color:var(--ink2)}
-.pr .was{font:400 18px/1 var(--mono);color:var(--faint);letter-spacing:0;margin-right:4px}
-.pr .was:empty{display:none}
-.plan .cd{margin:0;font:500 12.5px/1.4 var(--mono);color:var(--acc)}
-.pfoot{display:flex;flex-wrap:wrap;gap:14px 32px;align-items:flex-start;justify-content:space-between;margin-top:20px}
-.pfoot>.launch{flex:1 1 100%}
-.rpt{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;margin-top:16px;border:1px solid var(--line);border-radius:18px;padding:22px 24px;background:var(--panel);box-shadow:var(--elev)}
-.rpt .rl{display:flex;flex-direction:column;gap:6px;min-width:0;flex:1 1 420px}
-.rpt .rl b{font-weight:600;font-size:19px;letter-spacing:-.01em}
-.rpt .rl>span:last-child{font-size:var(--fs-sm);color:var(--mute)}
-.rpt .badge{align-self:flex-start}
-.rpt .rr{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
-.rpt .pr{font-size:32px}
-.rpt .incl{font-size:var(--fs-xs);color:var(--mute)}
-.launch{font-size:var(--fs-sm);color:var(--ink2);max-width:62ch;margin:0}
-.pfoot>.also{display:flex;flex-direction:column;gap:8px;min-width:0;flex:1 1 260px}
-.pfoot>.also a{font-size:var(--fs-sm);color:var(--ink2);text-decoration:none}
-.pfoot>.also a b{color:var(--acc);font-weight:600}
-.wa-fab{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;display:inline-flex;align-items:center;gap:8px;padding:11px 16px 11px 13px;border-radius:999px;background:var(--btn);color:var(--btnfg);font:500 14px/1 var(--sans);text-decoration:none;box-shadow:0 10px 30px -10px rgba(0,0,0,.45);transition:transform 160ms cubic-bezier(.2,.8,.2,1)}
-.wa-fab svg{width:18px;height:18px;fill:currentColor;flex:none}
-.wa-fab:active{transform:scale(.97)}
-@media (max-width:560px){.wa-fab span{display:none}.wa-fab{padding:12px}}
-.code{display:flex;flex-direction:column;gap:8px;min-width:0;flex:0 1 380px}
-.code label{font-size:var(--fs-sm);font-weight:500}
-.code .note{margin:0}
-.note.err{color:#c8323c}
-:root[data-theme="dark"] .note.err{color:#ff7a7a}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .note.err{color:#ff7a7a}}
-.pp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.ptn{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:12px;min-width:0;box-shadow:var(--elev)}
-.ptn h3{margin:0;font-size:20px;letter-spacing:-.01em}
-.ptn ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:var(--fs-sm);color:var(--ink2)}
-.ptn li{display:grid;grid-template-columns:16px minmax(0,1fr);gap:8px}
-.ptn li::before{content:"";width:7px;height:7px;margin-top:9px;background:var(--acc);transform:rotate(45deg)}
-.pform{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
-.pform input,.pform select{min-width:0;background:var(--fld);border:1px solid transparent;border-radius:12px;padding:12px 14px;font:inherit;font-size:15px;color:inherit}
-.pform input:focus,.pform select:focus{border-color:var(--acc);outline:none}
-.pform .btn{justify-self:start}
-.pform .note{grid-column:1/-1;margin:0}
-@media (max-width:760px){.pp{grid-template-columns:1fr}.pform{grid-template-columns:1fr}}
-
-/* forms */
-.f{display:flex;gap:8px;max-width:460px}
-.f input{flex:1;min-width:0;background:var(--fld);border:1px solid transparent;border-radius:999px;padding:12px 18px;font-size:16px;transition:border-color 160ms ease,box-shadow 160ms ease}
-.f input:focus{border-color:var(--acc);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 18%,transparent)}
-.f button{background:var(--btn);color:var(--btnfg);border:0;border-radius:999px;padding:12px 20px;white-space:nowrap;font-size:15px;font-weight:500;transition:transform 160ms cubic-bezier(.2,.8,.2,1);will-change:transform}
-.f button:active{transform:scale(.97)}
-.f button:disabled{opacity:.6}
-.note{font-size:13.5px;color:var(--mute);margin:10px 0 0}
-.note.ok{color:var(--acc)}
-
-/* faq */
-.faq{max-width:820px}
-.faq details{border-bottom:1px solid var(--line)}
-.faq details:first-of-type{border-top:1px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:20px;font-size:18px;font-weight:500;letter-spacing:-.01em}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"";width:10px;height:10px;border-right:1.5px solid var(--mute);border-bottom:1.5px solid var(--mute);transform:rotate(45deg) translate(-2px,-2px);transition:transform 200ms cubic-bezier(.2,.8,.2,1);flex:none}
-.faq details[open] summary::after{transform:rotate(225deg) translate(-2px,-2px)}
-.faq details p{margin:-4px 0 22px;color:var(--mute);font-size:var(--fs-sm);line-height:1.65;max-width:64ch}
-
-/* final cta */
-.final{margin-top:120px;border-radius:24px;padding:64px max(20px,5vw);text-align:center;position:relative;overflow:hidden;background:var(--term);color:var(--termfg)}
-.final::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 80% at 50% 0%,#a58bff38,transparent 70%);pointer-events:none}
-.final>*{position:relative}
-.final h2{margin:0 auto 14px;max-width:18ch}
-.final p{color:var(--termmute);font-size:var(--fs-lead);margin:0 auto 28px;max-width:44ch}
-.final .dim{color:#6e6b80}
-.final .btn.pri{background:#f1f0f6;color:#0a090f}
-.final .btn.ghost{border-color:var(--termline);color:var(--termfg);background:transparent}
-.final .ctas{justify-content:center}
-.final .f{margin:28px auto 0}
-.final .f input{background:#1d1c26;color:var(--termfg)}
-.final .f button{background:var(--t-acc);color:#120f1d}
-.final .note{color:var(--termmute)}
-.final .note.ok{color:var(--t-acc)}
-
-/* owner-only list in the claude.ai preview */
-.admin{margin-top:28px;border:1px dashed var(--acc);border-radius:14px;padding:18px 20px;font-size:14px}
-.admin h3{margin:0 0 4px;font-size:15px}.admin p{margin:0 0 12px;color:var(--mute);font-size:13px}
-.admin ol{margin:0;padding-left:22px;display:grid;gap:4px}.admin li span{color:var(--mute);margin-left:8px;font-size:12px}.admin .tw{overflow-x:auto}
-
-/* footer */
-footer{margin-top:96px;border-top:1px solid var(--line);padding-block:48px 40px;font-size:14.5px}
-.fgrid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px}
-.fgrid h4{font:500 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin:6px 0 14px}
-.fgrid ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.fgrid a{color:var(--mute);text-decoration:none;transition:color 150ms ease}
-.fgrid p{color:var(--mute);font-size:var(--fs-sm);margin:12px 0 0;max-width:36ch}
-.legal{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);color:var(--faint);font-size:var(--fs-micro);line-height:1.6;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
-.legal p{margin:0;max-width:90ch}
-@media (max-width:760px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.fgrid>div:first-child{grid-column:1/-1}}
-
-@media (hover:hover){
-  .links a:hover,.fgrid a:hover{color:var(--ink)}
-  .btn.pri:hover{background:color-mix(in srgb,var(--btn) 86%,var(--acc))}
-  .btn.ghost:hover,.thm:hover,.menu:hover,.b2:hover,.plan .go:hover,.pill:hover{border-color:var(--acc)}
-  .btn:hover .arr{transform:translateX(3px)}
-  .plan.hi .go:hover,.b1:hover,.f button:hover{background-color:color-mix(in srgb,var(--btn) 86%,var(--acc))}
-  .final .btn.pri:hover{background:#ffffff}
-  .final .f button:hover{background:#c0aeff}
-  .chip:hover,.tab:hover{color:var(--termfg)}
-  .rb:hover{background:#ffffff08}
-  .hold li button:hover{color:var(--ink);background:var(--fld)}
-}
-
-/* phones */
-@media (max-width:600px){
-  :root{--fs-body:15.5px;--fs-sm:14px;--fs-xs:12.5px;--fs-micro:11.5px;--fs-lead:17.5px;--fs-h3:21px}
-  body{font-size:var(--fs-body)}
-  .hero{padding-top:40px}
-  h1{margin:18px 0 14px}
-  .sub{margin-bottom:22px}
-  .ctas .btn.lg{padding:13px 18px;font-size:15px;flex:1 1 auto}
-  .proof{margin-top:48px}.proof div{padding:16px}
-  .s{padding-top:80px}
-  .lede{margin-bottom:30px}
-  .sg{padding:10px 12px;font-size:13px}
-  .wl{padding:16px}
-  .final{margin-top:80px;padding:44px 18px;border-radius:20px}
-  .faq summary{font-size:16.5px;padding-block:17px}
-  footer{margin-top:64px}
-}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.tilt{transform:none!important}}
-/* Intro video: a tilted 3D screen that flattens as it scrolls into view; a click opens the full player */
-.watch{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;border:1px solid transparent}
-.watch .pi{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--acc);color:var(--acc-ink);box-shadow:0 0 0 6px color-mix(in srgb,var(--acc) 18%,transparent)}
-.watch .pi svg{width:12px;height:12px;margin-left:2px;fill:currentColor}
-.watch small{color:var(--mute);font:500 13px/1 var(--mono)}
-.watch:hover{border-color:var(--line2)}
-@media (max-width:560px){.ctas .watch{width:100%;justify-content:center}}
-.vsec h2{max-width:24ch}
-.vstage{perspective:1600px;margin-top:10px}
-.vtilt{display:block;position:relative;width:100%;padding:0;border:0;background:#07060b;border-radius:20px;overflow:hidden;cursor:pointer;aspect-ratio:16/9;transform-origin:50% 100%;will-change:transform;
-  box-shadow:0 0 0 1px color-mix(in srgb,var(--acc) 35%,transparent),0 70px 140px -60px color-mix(in srgb,var(--acc) 70%,transparent),0 30px 70px -35px rgba(0,0,0,.6)}
-.vtilt img,.vtilt video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.vtilt video{opacity:0;transition:opacity .4s}
-.vtilt .vov{position:absolute;inset:0;display:flex;align-items:flex-end;padding:clamp(14px,3vw,30px);background:linear-gradient(0deg,rgba(7,6,11,.8),transparent 48%)}
-.vtilt .vbtn{display:inline-flex;align-items:center;gap:14px;color:#fff;text-align:left}
-.vtilt .vbtn i{flex:none;width:clamp(46px,6vw,68px);height:clamp(46px,6vw,68px);border-radius:50%;display:grid;place-items:center;background:#6c43f0;box-shadow:0 0 0 8px #6c43f040,0 10px 30px #6c43f088;transition:transform .2s}
-.vtilt .vbtn i svg{width:30%;height:30%;margin-left:6%;fill:#fff}
-.vtilt .vbtn b{display:block;font-size:clamp(16px,2vw,21px);font-weight:600}
-.vtilt .vbtn small{display:block;font:500 12.5px/1.4 var(--mono);color:#c9c6d6;margin-top:3px}
-.vtilt:hover .vbtn i{transform:scale(1.08)}
-.vbox{padding:0;border:0;background:transparent;width:min(1200px,94vw);max-width:none;max-height:none;overflow:visible}
-.vbox::backdrop{background:rgba(5,4,9,.86);backdrop-filter:blur(6px)}
-.vbox[open] .vin{animation:vin .55s cubic-bezier(.2,.8,.2,1)}
-.vin{position:relative}
-.vin video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:16px;box-shadow:0 0 0 1px #6c43f055,0 40px 120px -30px #6c43f0aa}
-.vclose{position:absolute;right:0;top:-48px;background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer}
-@keyframes vin{from{opacity:0;transform:perspective(1600px) rotateX(18deg) translateY(50px) scale(.86)}to{opacity:1;transform:none}}
+.wa{position:fixed;z-index:30;right:max(12px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));display:grid;place-items:center;width:48px;height:48px;border-radius:var(--r);background:#000;color:#fff;border:1px solid #4a4a4a}
+.wa svg{width:24px;height:24px;fill:currentColor}
+@media (hover:hover){.wa:hover{background:var(--blue)}}
 </style>
 </head>
 <body>
-
-<header id="hdr">
-  <div class="w bar">
-    <a class="logo" href="#top" aria-label="PulsEdge home"><img class="lt" src="assets/icon.png" alt="" width="30" height="30"><img class="dk" src="assets/icon-dark.png" alt="" width="30" height="30">PulsEdge</a>
-    <nav class="links" id="links" aria-label="Main">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" id="top">
+  <div class="in bar">
+    <a class="logo" href="index.html" aria-label="PulsEdge home"><svg viewBox="160 114 368 472" aria-hidden="true"><path d="M313 150 333 142V134L370 124 387 133V152L403 166V190L385 200 400 212V250L381 268V304L404 320 419 309V300L452 285 468 293V305L484 302 500 310V335L518 342 514 390 484 399 466 391V382L411 356V418L428 430V450L444 458V478L462 490V565L426 575 389 558V535L372 527V478L355 466V396L336 392V464L313 471V508L279 519 238 502V478L218 466 222 412 245 402V390L262 386V374L282 371V360L303 352 285 338V312L313 304 190 263V238L170 228V205L205 190 222 196 250 186 288 206V232L306 240V262L328 276V232L311 218Z"/></svg>PulsEdge</a>
+    <nav class="nav" id="nav" aria-label="Main">
       <a href="#how">How it works</a>
-      <a href="#demo">Try it</a>
       <a href="track.html">Track record</a>
       <a href="#pricing">Pricing</a>
-      <a href="business.html">For business</a>
-      <a href="#faq">FAQ</a>
+      <a href="business.html">For firms</a>
+      <a href="#faq">Questions</a>
+      <a href="terminal.html">Open the terminal</a>
     </nav>
-    <div class="right">
+    <div class="tools">
       <button class="thm" id="thm" type="button" aria-label="Switch to dark mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" hidden><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
-      <a class="btn pri sm" href="terminal.html#trial">Start free trial</a>
-      <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="Open menu"><i></i></button>
+      <a class="btn sm" href="terminal.html#trial">Start free trial</a>
+      <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><i></i></button>
     </div>
   </div>
 </header>
 
-<main id="top">
-  <section class="hero">
-    <canvas class="h3d" id="h3d" aria-hidden="true"></canvas>
-    <div class="w">
-      <a class="pill" href="#proof"><span class="livedot"></span><span id="h-pill">Live · reading today's market news</span></a>
-      <h1>Indian market news, <span class="hl">triaged</span> for the stocks you own.</h1>
-      <p class="sub"><strong>Every NSE filing, SEBI and RBI release and market headline gets a verdict: ignore, watch or act.</strong> With the reason, and a link to the source.</p>
-      <div class="ctas">
-        <a class="btn pri lg" href="terminal.html#trial">Start free trial <span class="arr" aria-hidden="true">→</span></a>
-        <a class="btn ghost lg" href="#demo">Try it with your stocks</a>
-        <a class="watch" href="#intro" data-play><span class="pi"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></span>Watch the intro <small>1 min</small></a>
-      </div>
-      <p class="micro">5 trading sessions free · no card · nothing to cancel</p>
-    </div>
-    <div class="stage" id="stage">
-      <div class="tilt" id="tilt">
-        <div class="device" aria-label="PulsEdge terminal preview">
-          <div class="dv-bar">
-            <span class="dv-brand"><i></i>PULSE</span>
-            <span class="tp" id="dv-clock">--:-- IST</span>
-            <span class="tp" id="dv-mkt">MARKET CLOSED</span>
-            <span class="tp ok hide-s">Engine · live</span>
-            <span class="tp sp hide-s" id="dv-upd">updated –</span>
-          </div>
-          <div class="dv-body">
-            <div class="dv-pm">
-              <div class="dv-h">PRE-MARKET <span class="sent" id="dv-sent">–</span></div>
-              <div id="dv-ck"></div>
-            </div>
-            <div class="dv-sig" id="dv-sig"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="w">
-      <div class="proof" id="proof">
-        <div><b class="num" id="p-read">–</b><span>headlines read <span id="p-day">today</span></span></div>
-        <div class="act"><b class="num" id="p-act">–</b><span>marked act</span></div>
-        <div class="watch"><b class="num" id="p-watch">–</b><span>marked watch</span></div>
-        <div><b class="num" id="p-ign">–</b><span>set aside, with a reason</span></div>
-      </div>
-      <p class="pnote" id="p-note">Live numbers from the PulsEdge pipeline.</p>
-      <div class="scale" aria-label="PulsEdge in numbers">
-        <div><b>500</b><span>NSE companies covered: the whole Nifty 500</span></div>
-        <div><b id="s-ver">1,900+</b><span>verdicts checked against NSE closing prices</span></div>
-        <div><b>~1 min</b><span>from a market-moving post to your phone</span></div>
-        <div><b>9:15</b><span>the pre-market brief lands before the open, every trading day</span></div>
-      </div>
-      <div class="srcs" aria-label="Sources PulsEdge reads"><b>Reads</b><span>NSE announcements</span><span>SEBI</span><span>RBI</span><span>Economic Times Markets</span><span>Mint</span><span>Business Standard</span><span>Moneycontrol</span></div>
-    </div>
-  </section>
-
-  <section class="s w vsec" id="intro">
-    <p class="kick">New here? Start with this</p>
-    <h2>PulsEdge in one minute. <span class="dim">What it does, and how to use it.</span></h2>
-    <div class="vstage">
-      <button class="vtilt" id="vtilt" type="button" aria-label="Play the one-minute PulsEdge intro video">
-        <img src="assets/intro-poster.jpg" alt="" loading="lazy" width="1920" height="1080">
-        <video id="vprev" muted playsinline loop preload="none" aria-hidden="true" tabindex="-1"></video>
-        <span class="vov"><span class="vbtn"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i><span><b>Watch the intro</b><small>1 minute · voice-over and captions</small></span></span></span>
-      </button>
-    </div>
-  </section>
-
-  <section class="s w" id="why">
-    <p class="kick">Why PulsEdge exists</p>
-    <h2>I got tired of seeing investors <span class="dim">lose their mornings to noise.</span></h2>
-    <div class="origin">
-      <div class="letter">
-        <p>It started with a results day. I had a position in Torrent Pharma riding on its quarterly numbers, and I was at work, checking my phone between meetings, waiting for one filing. <strong>When it landed, I didn't need ten opinions. I needed to know it was out and what it meant.</strong> Calling an advisor or asking a friend would have taken longer than the market takes to react.</p>
-        <p>Every trading day, Indian markets put out hundreds of headlines: exchange filings, regulator circulars, news and rumours. <strong>Most of it is paperwork.</strong> A newspaper advertisement, a trading-window closure, a change of registrar. The few lines that matter for a stock you own look exactly like the rest.</p>
-        <p>So people end up with two choices. <strong>Read everything and still miss what mattered.</strong> Or hand the decision to a tip channel that never tells you why, and never shows the calls that went wrong.</p>
-        <p>I didn't think those should be the only two choices. You should see, before 9:15, <strong>the few things that matter for your own stocks, with the reason and the source</strong>, and then decide for yourself. And whoever filters the news for you should publish every call they get wrong.</p>
-        <p>That's why I built PulsEdge.</p>
-        <p class="sig">Aditya Sawant, founder</p>
-      </div>
-      <div class="beliefs">
-        <h3>What we believe</h3>
-        <ol>
-          <li>What matters should reach you before 9:15, not after the move.</li>
-          <li>Every verdict should show its reason and its source.</li>
-          <li>Every verdict should be checked in public, misses included.</li>
-          <li>You decide. We never sell tips or trade for you.</li>
-        </ol>
-      </div>
-    </div>
-  </section>
-
-  <section class="s w" id="how">
-    <p class="kick">How it works</p>
-    <h2>A few headlines matter to you. <span class="dim">PulsEdge finds them.</span></h2>
-    <div class="story">
-      <ol class="steps" id="steps">
-        <li class="step on" data-i="0"><div class="n">01</div><h3>It reads everything, as it lands</h3><p><strong>NSE announcements, SEBI and RBI circulars and four newsrooms</strong>, checked through the trading day and de-duplicated across sources.</p><div class="inline"></div></li>
-        <li class="step" data-i="1"><div class="n">02</div><h3>Each headline gets a verdict</h3><p><strong>Ignore, watch or act</strong>, with the companies it touches, a time horizon and a one-line reason. Routine filings are set aside, and you can see why.</p><div class="inline"></div></li>
-        <li class="step" data-i="2"><div class="n">03</div><h3>It narrows to the stocks you own</h3><p>Paste your holdings or import your broker's CSV. <strong>My stocks shows only news about the companies you own</strong>, and the <a href="calendar.html">news calendar</a> lays out every day's stories and how each stock moved after them. Your holdings stay in your browser.</p><div class="inline"></div></li>
-        <li class="step" data-i="3"><div class="n">04</div><h3>You're prepared before 9:15</h3><p><strong>One checklist of the overnight moves</strong> that set the tone for Indian stocks: GIFT Nifty's opening indication, US close, Asia, the dollar and rupee, crude and India VIX, with prices that update live.</p><div class="inline"></div></li>
-      </ol>
-      <div class="viz" aria-hidden="true"><div class="vframe" id="viz"></div></div>
-    </div>
-  </section>
-
-  <section class="s w" id="verdicts">
-    <p class="kick">Three verdicts</p>
-    <h2>One word tells you what to read. <span class="dim">No scores, no stars.</span></h2>
-    <p class="lede">Each verdict carries <strong>its reason and a time horizon</strong>, so you can check it in seconds, and disagree when you know better.</p>
-    <div class="vgrid">
-      <div class="vc a"><span class="tag">ACT</span><h3>Material to a holding</h3><p>Results, guidance changes, regulatory orders or deals that change the picture for a company.</p><p class="ex">e.g. a pharma company receives a USFDA warning letter for its main plant</p></div>
-      <div class="vc w"><span class="tag">WATCH</span><h3>Could become material</h3><p>Early signals that need a second data point: a pledge change, a management exit, a draft circular.</p><p class="ex">e.g. promoter pledge rises sharply in a quarter</p></div>
-      <div class="vc i"><span class="tag">IGNORE</span><h3>Noise for your portfolio</h3><p>Routine compliance filings, recycled stories and market chatter with no new information.</p><p class="ex">e.g. Regulation 74(5) certificate, trading window closure</p></div>
-    </div>
-  </section>
-
-  <section class="s w" id="demo">
-    <p class="kick">Try it now</p>
-    <h2>Your stocks. Your feed. <span class="dim">Nothing else.</span></h2>
-    <p class="lede"><strong>Add a few holdings</strong> and today's real feed below narrows to the companies you own.</p>
-    <div class="desk">
-      <div class="wl">
-        <h3>Your holdings</h3>
-        <p class="hint">Search for each company you own and pick it from the list. Or drop your broker's holdings CSV here.</p>
-        <div id="hold-pick"></div>
-        <div class="acts">
-          <button class="b2" id="hold-imp" type="button">Import CSV</button>
-          <button class="b2" id="hold-ex" type="button">Try an example</button>
-          <input id="hold-file" type="file" accept=".csv,text/csv" hidden>
-        </div>
-        <p class="imp-msg" id="imp-msg">Works with holdings exports from Zerodha Kite or Console, or any CSV with symbol and quantity columns.</p>
-        <ul class="hold" id="hold-list"></ul>
-        <p class="saved" id="hold-saved">Saved in this browser only.</p>
-      </div>
-      <div class="term">
-        <div class="thead"><div class="lights"><i></i><i></i><i></i></div><span id="mode">pulse://feed · sample headlines</span></div>
-        <div class="tabs" role="tablist" aria-label="Feed sections">
-          <button class="tab" role="tab" data-s="mine" aria-selected="true">My stocks<span class="n" id="n-mine">0</span></button>
-          <button class="tab" role="tab" data-s="trading" aria-selected="false">Trading</button>
-          <button class="tab" role="tab" data-s="news" aria-selected="false">Company news</button>
-          <button class="tab" role="tab" data-s="macro" aria-selected="false">Macro</button>
-          <button class="tab" role="tab" data-s="all" aria-selected="false">Everything</button>
-        </div>
-        <div class="chips" role="group" aria-label="Filter by verdict">
-          <button class="chip" data-f="all" aria-pressed="true">all</button>
-          <button class="chip" data-f="act" aria-pressed="false">act</button>
-          <button class="chip" data-f="watch" aria-pressed="false">watch</button>
-          <button class="chip" data-f="ignore" aria-pressed="false">ignore</button>
-          <input class="q" id="q" type="search" placeholder="search symbol or word" aria-label="Search the feed" autocomplete="off">
-        </div>
-        <ul class="feed" id="feedlist" aria-live="polite"></ul>
-        <div class="tfoot"><span id="stat"></span><span id="srcnote">sample headlines until the live feed loads · tap one for details</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="s w">
-    <div class="split">
-      <div>
-        <p class="kick">Audit trail</p>
-        <h2>See what was set aside, <span class="dim">and why.</span></h2>
-        <p class="lede">Filtering only works if you can check it. <strong>Every ignored headline keeps its reason</strong>, and every verdict links to the original filing or article.</p>
-        <ul class="bul">
-          <li><b>Reasons on everything</b><span>Routine filing, no listed company affected, duplicate story.</span></li>
-          <li><b>One tap to the source</b><span>Open the exchange filing or article behind any verdict.</span></li>
-          <li><b>Tell us when it's wrong</b><span>Mark a verdict right or wrong straight from the feed.</span></li>
-        </ul>
-      </div>
-      <div class="card" aria-label="Today's triage">
-        <div class="top"><b id="dg-date">Today's triage</b><span id="dg-tag">sample</span></div>
-        <div class="tally">
-          <div class="a"><strong id="dg-act">3</strong><small>act</small></div>
-          <div class="wt"><strong id="dg-watch">7</strong><small>watch</small></div>
-          <div><strong id="dg-ign">214</strong><small>ignored</small></div>
-        </div>
-        <ul class="why" id="dg-why">
-          <li><span>Routine compliance filing</span><span>71</span></li>
-          <li><span>No listed company affected</span><span>47</span></li>
-          <li><span>Duplicate story</span><span>96</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="s w" id="track">
-    <div class="split">
-      <div class="card" aria-label="Latest tracked calls">
-        <div class="top"><b>Latest Act verdicts</b><span id="tr-since">from NSE closing prices</span></div>
-        <ul class="trk" id="tr-list"><li><span><b>Loading…</b><small>Fetching the track record</small></span></li></ul>
-      </div>
-      <div>
-        <p class="kick">Track record</p>
-        <h2>Every call, <span class="dim">checked against the closing price.</span></h2>
-        <p class="lede">Each Watch and Act verdict on a named stock is logged the moment it's made, then <strong>checked against NSE's official close one and five trading sessions later.</strong> Nothing is removed.</p>
-        <a class="btn ghost" href="track.html">See the full track record <span class="arr" aria-hidden="true">→</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="s w" id="reviews" hidden>
-    <p class="kick">Reviews</p>
-    <h2>What members say. <span class="dim" id="rv-avg"></span></h2>
-    <div class="rv" id="rv-list"></div>
-    <p class="paynote">Reviews from paying members, published with their permission, as they wrote them. <a href="review.html">Leave a review</a>.</p>
-  </section>
-
-  <section class="s w" id="pricing">
-    <p class="kick">Pricing</p>
-    <h2>One plan for how you invest. <span class="dim">The same price every year you renew.</span></h2>
-    <p class="lede">Choose how you want the news: <strong>on your phone the moment it breaks</strong>, in the PULSE terminal, or both. Every plan starts with the free trial.</p>
-    <p class="rvline" id="rv-line" hidden></p>
-
-    <div class="bill" role="group" aria-label="Billing period">
-      <button type="button" id="bill-y" aria-pressed="true">Yearly <span id="bill-save">save up to 35%</span></button>
-      <button type="button" id="bill-m" aria-pressed="false">Monthly</button>
-    </div>
-
-    <div class="plans">
-      <div class="plan" data-product="alerts">
-        <div class="pn"><span>Alerts</span></div>
-        <p class="who">For traders who live on their phone</p>
-        <div class="pr"><s class="was">₹6,999</s> <span class="amt">₹3,999</span> <small class="per">/ year</small></div>
-        <p class="ps eq"><span class="em">₹333 a month</span></p>
-        <ul><li><span>Private Telegram channel: every Act alert about a minute after the news</span></li><li><span>Market-moving global and India news as it breaks</span></li><li><span>Morning brief before 9:15 with GIFT Nifty's opening read</span></li><li><span>Evening summary of what mattered today</span></li></ul>
-        <p class="cd" hidden></p>
-        <a class="go" href="pay.html?plan=alerts_y">Get Alerts</a>
-      </div>
-      <div class="plan" data-product="pro">
-        <div class="pn"><span>Pro</span></div>
-        <p class="who">For investors who want the full picture</p>
-        <div class="pr"><s class="was">₹11,999</s> <span class="amt">₹7,999</span> <small class="per">/ year</small></div>
-        <p class="ps eq"><span class="em">₹667 a month</span></p>
-        <ul><li><span>PULSE terminal: a verdict and its reason on every headline</span></li><li><span>My stocks: news on your own holdings only</span></li><li><span>Pre-market checklist with live GIFT Nifty and global prices</span></li><li><span>Search any stock for a one-page brief in plain English</span></li><li><span>Big money: bulk and block deals, FII positioning</span></li><li><span>A monthly report on your holdings, checked by us before it's sent</span></li><li><span>Simple view for beginners, Pro view for the detail</span></li></ul>
-        <p class="cd" hidden></p>
-        <a class="go" href="pay.html?plan=pro_y">Get Pro</a>
-      </div>
-      <div class="plan hi" data-product="complete">
-        <div class="pn"><span>Complete</span><span class="badge">recommended</span></div>
-        <p class="who">The terminal and the alerts together</p>
-        <div class="pr"><s class="was">₹14,999</s> <span class="amt">₹9,999</span> <small class="per">/ year</small></div>
-        <p class="ps eq"><span class="em">₹833 a month</span> · <span class="more">₹2,000 a year more than Pro</span></p>
-        <ul><li><span>Everything in Pro</span></li><li><span>Everything in Alerts</span></li><li><span>The monthly report on your holdings</span></li><li><span>Priority help on WhatsApp</span></li></ul>
-        <p class="cd" hidden></p>
-        <a class="go" href="pay.html?plan=complete_y">Get Complete</a>
-      </div>
-    </div>
-
-    <div class="rpt" id="rpt">
-      <div class="rl"><span class="badge">Portfolio Report</span><b>Just want a monthly review of your stocks?</b><span>Each month: the news that mattered in India and abroad, FII flows and sectors, and a section on your own holdings, each stock's move and the news behind it. Checked by us before it's sent. Your stock list never leaves your device.</span></div>
-      <div class="rr"><div class="pr"><s class="was" data-list="report_y">₹2,999</s> <span class="amt" data-price="report_y">₹1,999</span> <small>/ year</small></div><a class="btn ghost" id="rpt-go" href="pay.html?plan=report_y">Get the report <span class="arr" aria-hidden="true">&rarr;</span></a><small class="incl">Included with Pro and Complete · <a href="report.html">See a report</a></small></div>
-    </div>
-
-    <div class="pfoot">
-      <p class="launch" id="launch">Offer prices until 31 January 2027. From 1 February the plans cost the struck-through prices; anyone who joins before then keeps their price for as long as they renew.</p>
-      <div class="also">
-        <a href="pay.html?plan=complete_y&amp;gift=1">Buying for a parent? <b>Gift a year</b> <span aria-hidden="true">&rarr;</span></a>
-        <a href="business.html">An advisory team or firm? <b>Annual packages</b> <span aria-hidden="true">&rarr;</span></a>
-      </div>
-      <form class="code" id="code-f" autocomplete="off" novalidate>
-        <label for="code-in">Have a code?</label>
-        <div class="f"><input type="text" id="code-in" placeholder="e.g. YOUTUBE10" autocapitalize="characters" spellcheck="false" aria-describedby="code-note"><button type="submit">Apply</button></div>
-        <p class="note" id="code-note" aria-live="polite"></p>
-      </form>
-    </div>
-    <p class="paynote" id="paynote">Pay by UPI from any app; your terminal link and Telegram invite follow by email and WhatsApp, usually within a few hours. Plans don't renew by themselves. Prices in Indian rupees. Full refund on a first payment within 7 days: see the <a href="refund.html">refund policy</a>.</p>
-  </section>
-
-  <section class="s w" id="partners">
-    <p class="kick">Partners</p>
-    <h2>For wealth firms, advisers <span class="dim">and communities.</span></h2>
-    <p class="lede">Your clients want to know when news touches their holdings, before they read it in the paper. PulsEdge does the watching; you keep the relationship.</p>
-    <div class="pp">
-      <div class="ptn">
-        <h3>Wealth and advisory firms</h3>
-        <ul><li><span>Seats for your advisers and relationship managers, billed to the firm</span></li><li><span>Client seats you can include in your service, at your own price</span></li><li><span>A news-only edition without verdicts, for SEBI-registered firms</span></li><li><span>A compliance pack: sources, method and disclosures for your team to review</span></li></ul>
-        <p class="ps">Annual packages from ₹49,999 for 5 advisers, with a free 30-day pilot. Agreements are with the firm.</p>
-        <a class="btn ghost" href="business.html">See business packages <span class="arr" aria-hidden="true">&rarr;</span></a>
-      </div>
-      <div class="ptn">
-        <h3>Partners, students and creators</h3>
-        <ul><li><span>Your own code: your audience saves 10% on any plan</span></li><li><span>A fixed bonus for every new customer you bring, up to ₹1,800 a sale</span></li><li><span>Paid monthly, with a statement of your sales</span></li></ul>
-        <p class="ps">Students and freshers welcome. Not for SEBI-registered intermediaries or their staff, who should use the firm plan.</p>
-        <a class="btn ghost" href="sell.html">Become a partner <span class="arr" aria-hidden="true">&rarr;</span></a>
-      </div>
-    </div>
-    <form class="pform" id="partner-f" novalidate>
-      <input type="text" id="pt-name" placeholder="Your name" autocomplete="name" aria-label="Your name" required>
-      <input type="text" id="pt-org" placeholder="Firm or community" autocomplete="organization" aria-label="Firm or community">
-      <input type="email" id="pt-email" placeholder="you@firm.com" autocomplete="email" aria-label="Email" required>
-      <input type="tel" id="pt-phone" placeholder="WhatsApp number" autocomplete="tel" aria-label="WhatsApp number">
-      <select id="pt-kind" aria-label="Partnership type"><option value="firm">Wealth or advisory firm</option><option value="community">Community or creator</option></select>
-      <input type="text" id="pt-msg" placeholder="How many clients or members? (optional)" aria-label="Message">
-      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
-      <button class="btn pri" type="submit">Talk to us</button>
-      <p class="note" id="pt-note" aria-live="polite"></p>
-    </form>
-  </section>
-
-  <section class="s w" id="faq">
-    <p class="kick">Questions</p>
-    <h2>Before you start. <span class="dim">Quick answers.</span></h2>
-    <div class="faq">
-      <details><summary>Is PulsEdge investment advice?</summary><p>No. PulsEdge is not registered with SEBI as an investment adviser or research analyst. Verdicts are automated triage of public news that tell you what to read, not what to buy or sell. Always check the source and make your own decision.</p></details>
-      <details><summary>Which plan should I choose?</summary><p>Alerts if you want the important news on your phone the moment it breaks, in a private Telegram channel. Pro if you'd rather read it in the PULSE terminal with your own holdings, the pre-market checklist and stock briefs. Complete gives you both. The free Telegram channel gets a few of the same alerts, 30 minutes later.</p></details>
-      <details><summary>What's in the monthly report?</summary><p>At the start of each month: the month's biggest news in India and abroad, FII flows and sector moves in plain English, and a section on your own stocks, with each one's move and the news behind it. We check every report before it goes out. It comes with Pro and Complete, or on its own as the Portfolio Report. Your stock list stays on your device: the report is put together in your browser.</p></details>
-      <details><summary>Do you work with wealth managers and advisers?</summary><p>Yes, through agreements with the firm: seats for advisers, and client seats the firm can include in its service at its own price. SEBI-registered firms get a news-only edition without verdicts. Use the form in <a href="#partners">Partners</a> and we'll reply within a day.</p></details>
-      <details><summary>Where does the news come from?</summary><p>Public sources: NSE corporate announcements, SEBI and RBI releases, and markets coverage from Economic Times, Mint, Business Standard and Moneycontrol. Every item links back to where it was published.</p></details>
-      <details><summary>How are verdicts made?</summary><p>Each headline is matched to Nifty 500 companies and classified as ignore, watch or act, with a horizon and a one-line reason. Most verdicts come from AI models, with a second check on Act verdicts; when no model is available, keyword rules decide, and each verdict says which. The <a href="track.html">track record</a> shows how they've done.</p></details>
-      <details><summary>How does the free trial work?</summary><p>Enter your email in the terminal and you get 5 NSE trading sessions, usually one calendar week. Weekends and market holidays don't count. No card is needed and nothing is charged when it ends.</p></details>
-      <details><summary>Do you see my holdings?</summary><p>No. Holdings you add, typed or imported from a CSV, are saved in your own browser and never uploaded to us.</p></details>
-      <details><summary>Which stocks are covered?</summary><p>The Nifty 500, refreshed weekly from NSE's official list. That covers most of the market's value and the stocks most portfolios hold.</p></details>
-      <details><summary>Can I cancel or get a refund?</summary><p>Yes. Plans don't renew automatically: you pay each period by UPI, and keep access until the end of the period you paid for. If a paid plan isn't right for you, ask within 7 days of your first payment for a full refund. Details are in the <a href="refund.html">refund policy</a>.</p></details>
-    </div>
-  </section>
-
-  <div class="w">
-    <section class="final" id="join">
-      <p class="kick" style="color:var(--t-acc)">Free trial</p>
-      <h2>Spend 30 seconds on the news, <span class="dim">not 30 minutes.</span></h2>
-      <p>Open the terminal, add your stocks, and see what today's news means for them.</p>
-      <div class="ctas"><a class="btn pri lg" href="terminal.html#trial">Start free trial <span class="arr" aria-hidden="true">→</span></a><a class="btn ghost lg" href="https://t.me/pulsedgein" target="_blank" rel="noopener">Follow on Telegram</a></div>
-      <form class="f" data-form="cta">
-        <input id="email-cta" type="email" required placeholder="Or get PulsEdge updates by email" aria-label="Email address" autocomplete="email">
-        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
-        <button type="submit">Subscribe</button>
-      </form>
-      <p class="note" data-note>No spam. Occasional updates; unsubscribe any time.</p>
-    </section>
-
-    <section class="admin" id="admin" hidden>
-      <h3>Email subscribers <span id="admin-n"></span></h3>
-      <p>Only you see this list. Visitors see the signup form.</p>
-      <div class="tw"><ol id="admin-list"></ol></div>
-    </section>
-
-    <footer>
-      <div class="fgrid">
+<main id="main">
+  <section class="hero blue">
+    <div class="in">
+      <h1>Indian stock market news, filtered for the shares you own</h1>
+      <div class="row">
+        <p class="lead">PulsEdge is a news service for investors. It reads hundreds of headlines a day, marks each one Act, Watch or Ignore, and tells you why in plain English. Read it on the web or get alerts on Telegram.</p>
         <div>
-          <a class="logo" href="#top"><img class="lt" src="assets/icon.png" alt="" width="30" height="30"><img class="dk" src="assets/icon-dark.png" alt="" width="30" height="30">PulsEdge</a>
-          <p>Indian market news, triaged for the stocks you own.</p>
+          <div class="acts"><a class="btn" href="terminal.html#trial">Start free trial</a><a class="btn line" href="#demo">Try it with your stocks</a></div>
+          <p class="small">Free for 5 trading days. No card needed.</p>
         </div>
-        <div><h4>Product</h4><ul><li><a href="terminal.html">Terminal</a></li><li><a href="calendar.html">News calendar</a></li><li><a href="track.html">Track record</a></li><li><a href="#pricing">Pricing</a></li><li><a href="business.html">For business</a></li><li><a href="#partners">Partners</a></li><li><a href="terminal.html#trial">Free trial</a></li></ul></div>
-        <div><h4>Company</h4><ul><li><a href="contact.html">Contact</a></li><li><a href="sell.html">Earn with PulsEdge</a></li><li><a href="https://t.me/pulsedgein" target="_blank" rel="noopener">Telegram</a></li><li><a href="https://www.instagram.com/pulsedge.in/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
-        <div><h4>Legal</h4><ul><li><a href="terms.html">Terms</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="refund.html">Refunds &amp; delivery</a></li><li><a href="disclosures.html">Disclosures</a></li></ul></div>
       </div>
-      <div class="legal"><p>Educational information only. PulsEdge is not registered with SEBI as an investment adviser or research analyst. Trading involves substantial risk of loss. Past performance doesn't predict future results.</p><p>&copy; 2026 Aditya Sawant (PulsEdge) · Bengaluru, India · <a href="contact.html#biz">Business details</a></p></div>
-    </footer>
-  </div>
+      <div class="pulse" id="proof">
+        <div class="cap">
+          <p id="pl-cap"><b>Today's headlines.</b> The taller the spike, the more the headline matters.</p>
+          <div class="pick" id="pl-pick" role="group" aria-label="Choose which headlines to show"></div>
+        </div>
+        <div class="plot" id="pl"><svg id="pl-svg" role="img" aria-label="Every headline of the day, drawn as spikes by time and importance"></svg></div>
+      </div>
+    </div>
+    <div class="read" id="pl-read" aria-live="polite">
+      <div class="in">
+        <span class="at n" id="pl-at"></span>
+        <div class="tx" id="pl-tx"><b>Loading today's news</b></div>
+        <div class="stp"><button type="button" id="pl-prev">Earlier</button><button type="button" id="pl-next">Later</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" id="how">
+    <div class="in">
+      <h2>Every headline gets one of three verdicts</h2>
+      <p class="lead">Each verdict comes with its reason and a link to where the news was published, so you can check it yourself.</p>
+    </div>
+    <div class="bands" id="verdicts">
+      <div class="band a"><div class="in"><span class="w">Act</span><p><b>Read this now.</b>Results, a change in guidance, a regulator's order or a deal that changes the picture for a company.</p><p class="ex" id="ex-act"><b>For example</b>A drug maker receives a USFDA warning letter for its main plant.</p></div></div>
+      <div class="band w2"><div class="in"><span class="w">Watch</span><p><b>Keep an eye on it.</b>An early sign that needs a second fact: a board meeting, a change in promoter stake, a draft rule.</p><p class="ex" id="ex-watch"><b>For example</b>Promoters pledge a larger share of their holding.</p></div></div>
+      <div class="band i"><div class="in"><span class="w">Ignore</span><p><b>Safe to skip.</b>Routine filings, repeated stories and market chatter with nothing new in it.</p><p class="ex" id="ex-ignore"><b>For example</b>A company closes its trading window before results.</p></div></div>
+    </div>
+  </section>
+
+  <section class="sec try" id="demo">
+    <div class="in">
+      <h2>Try it with your own stocks</h2>
+      <p class="lead">Add the companies you own and today's real news narrows to them. Your list stays in this browser.</p>
+      <div class="desk">
+        <div class="wl" id="wl">
+          <div id="hold-pick"></div>
+          <div class="two">
+            <button class="lk" id="hold-ex" type="button">Use an example list</button>
+            <button class="lk" id="hold-imp" type="button">Import a broker CSV</button>
+            <input id="hold-file" type="file" accept=".csv,text/csv" hidden>
+          </div>
+          <ul class="hold" id="hold-list"></ul>
+          <p class="small" id="imp-msg" aria-live="polite">CSV exports from Zerodha Kite and Console work, and so does any file with a symbol column.</p>
+        </div>
+        <div class="news">
+          <div class="hd">
+            <div class="seg" role="group" aria-label="Which news to show"><button type="button" data-s="mine" aria-pressed="false">Your stocks</button><button type="button" data-s="all" aria-pressed="true">All news</button></div>
+            <input class="fld" id="q" type="search" placeholder="Search today's news" aria-label="Search today's news" autocomplete="off">
+          </div>
+          <ul class="feed" id="feedlist"></ul>
+          <p class="small stat" id="stat"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec day soft">
+    <div class="in">
+      <h2>What you get, and when</h2>
+      <div class="slots">
+        <div class="slot"><p class="tm">Before 9:15</p><div><h3>The morning brief</h3><p>How the US closed, how Asia is trading, GIFT Nifty, the rupee, crude oil and India VIX, in one short checklist.</p></div><div class="now" id="d-am"></div></div>
+        <div class="slot"><p class="tm">9:15 to 15:30</p><div><h3>Alerts as news breaks</h3><p>News that could move the market reaches the members' Telegram channel about a minute after it is published.</p></div><div class="now" id="d-day"></div></div>
+        <div class="slot"><p class="tm">After the close</p><div><h3>The evening wrap</h3><p>What mattered today, and what you didn't need to read.</p></div><div class="now" id="d-pm"></div></div>
+        <div class="slot"><p class="tm">Every month</p><div><h3>A report on your holdings</h3><p>How each of your stocks moved, the news behind it, and where foreign investors put their money. We check every report before it goes out.</p></div><div class="now"><a class="tl2" style="margin-top:0" href="report.html">See a report</a></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec rec rev" id="track">
+    <div class="in">
+      <div>
+        <h2>We check every verdict against the closing price</h2>
+        <p class="lead">When a verdict names a stock, we log it with the time and compare it with NSE's official close one and five trading days later. Nothing is removed, including the ones we got wrong.</p>
+        <a class="btn" href="track.html">See the full track record</a>
+      </div>
+      <div>
+        <table>
+          <caption class="sr">The latest Act verdicts with both results in, and how the stock moved</caption>
+          <thead><tr><th scope="col">Stock</th><th scope="col">Expected</th><th scope="col">Next close</th><th scope="col">5 days later</th></tr></thead>
+          <tbody id="tr-list"><tr><td colspan="4">Loading the track record</td></tr></tbody>
+        </table>
+        <p class="small" id="tr-since"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec why" id="why">
+    <div class="in">
+      <h2>Why I built this</h2>
+      <div class="let">
+        <p>It started with a results day. I had a position in Torrent Pharma riding on its quarterly numbers, and I was at work, checking my phone between meetings, waiting for one filing. When it landed, I didn't need ten opinions. I needed to know it was out and what it meant.</p>
+        <p>Every trading day brings hundreds of headlines, and most of them are paperwork. The few lines that matter for a stock you own look exactly like the rest. So people read everything and still miss it, or they hand the decision to a tip channel that never says why and never shows the calls that went wrong.</p>
+        <p>I wanted a third choice: the few things that matter for your own stocks, with the reason and the source. Then you decide. We don't sell tips and we don't trade for you.</p>
+        <p class="sig">Aditya Sawant<span>Founder, PulsEdge</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="reviews" hidden>
+    <div class="in">
+      <h2>What members say</h2>
+      <p class="lead" id="rv-avg" style="margin-top:20px"></p>
+      <div class="rv" id="rv-list"></div>
+      <p class="small" style="margin-top:32px">From paying members, published with their permission, as they wrote them. <a href="review.html">Leave a review</a></p>
+    </div>
+  </section>
+
+  <section class="sec price soft" id="pricing">
+    <div class="in">
+      <div class="top2">
+        <div><h2>Pricing</h2><p class="lead">Start with the free trial on any plan. Your price stays the same every year you renew.</p></div>
+        <div class="seg" role="group" aria-label="Billing period"><button type="button" id="bill-y" aria-pressed="true">Yearly, <span id="bill-save">save up to 35%</span></button><button type="button" id="bill-m" aria-pressed="false">Monthly</button></div>
+      </div>
+      <p class="small" id="rv-line" hidden></p>
+      <div class="plans">
+        <p class="say small" id="launch">Offer prices until 31 January 2027.</p>
+        <div class="plan" data-product="alerts">
+        <h3>Alerts</h3>
+        <p class="who">The important news, on your phone as it breaks</p>
+        <p class="wl2"><s class="was">₹6,999</s></p>
+        <p class="pr"><span class="amt">₹3,999</span> <span class="per">a year</span></p>
+        <p class="eq"><span class="em">₹333 a month</span></p>
+        <p class="cd" hidden></p>
+        <a class="btn go" href="pay.html?plan=alerts_y">Get Alerts</a>
+      </div>
+        <div class="plan" data-product="pro">
+        <h3>Pro</h3>
+        <p class="who">The full picture, on the web, for the stocks you own</p>
+        <p class="wl2"><s class="was">₹11,999</s></p>
+        <p class="pr"><span class="amt">₹7,999</span> <span class="per">a year</span></p>
+        <p class="eq"><span class="em">₹667 a month</span></p>
+        <p class="cd" hidden></p>
+        <a class="btn go" href="pay.html?plan=pro_y">Get Pro</a>
+      </div>
+        <div class="plan" data-product="complete">
+        <h3>Complete</h3>
+        <p class="who">Both together, and what most investors should pick</p>
+        <p class="wl2"><s class="was">₹14,999</s></p>
+        <p class="pr"><span class="amt">₹9,999</span> <span class="per">a year</span></p>
+        <p class="eq"><span class="em">₹833 a month</span></p>
+        <p class="cd" hidden></p>
+        <a class="btn go" href="pay.html?plan=complete_y">Get Complete</a>
+      </div>
+      </div>
+      <table class="cmp">
+        <caption class="sr">What each plan includes</caption>
+        <colgroup><col><col><col><col></colgroup>
+        <thead><tr><th scope="col">Feature</th><th scope="col">Alerts</th><th scope="col">Pro</th><th scope="col">Complete</th></tr></thead>
+        <tbody><tr><th scope="row">Act alerts on Telegram, about a minute after the news</th><td><span class="yes"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span class="sr">Included</span></span></td><td><span class="no"><span class="sr">Not included</span></span></td><td><span class="yes"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span class="sr">Included</span></span></td></tr><tr><th scope="row">Morning brief and evening wrap on Telegram</th><td><span class="yes"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span class="sr">Included</span></span></td><td><span class="no"><span class="sr">Not included</span></span></td><td><span class="yes"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span class="sr">Included</span></span></td></tr><tr><th scope="row">The terminal: a verdict and a reason on every headline</th><td><span class="no"><span class="sr">Not included</span></span></td><td><span class="yes"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span class="sr">Included</span></span></td><td><span class="yes"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span class="sr">Included</span></span></td></tr><tr><th scope="row">My stocks: only the news on companies you own</th><td><span class="no"><span class="sr">Not included</span></span></td><td><span class="yes"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span class="sr">Included</span></span></td><td><span class="yes"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span class="sr">Included</span></span></td></tr><tr><th scope="row">Pre-market checklist with live prices</th><td><span class="no"><span class="sr">Not included</span></span></td><td><span class="yes"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span class="sr">Included</span></span></td><td><span class="yes"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span class="sr">Included</span></span></td></tr><tr><th scope="row">A one-page brief on any Nifty 500 stock</th><td><span class="no"><span class="sr">Not included</span></span></td><td><span class="yes"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span class="sr">Included</span></span></td><td><span class="yes"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span class="sr">Included</span></span></td></tr><tr><th scope="row">Bulk deals, block deals and FII positions</th><td><span class="no"><span class="sr">Not included</span></span></td><td><span class="yes"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span class="sr">Included</span></span></td><td><span class="yes"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span class="sr">Included</span></span></td></tr><tr><th scope="row">Monthly report on your holdings, checked by us</th><td><span class="no"><span class="sr">Not included</span></span></td><td><span class="yes"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span class="sr">Included</span></span></td><td><span class="yes"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span class="sr">Included</span></span></td></tr><tr><th scope="row">Priority help on WhatsApp</th><td><span class="no"><span class="sr">Not included</span></span></td><td><span class="no"><span class="sr">Not included</span></span></td><td><span class="yes"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span class="sr">Included</span></span></td></tr></tbody>
+      </table>
+      <div class="rpt" id="rpt">
+        <div><h3>Only want the monthly report?</h3><p>A review of your holdings each month, on its own. It is already included with Pro and Complete. <a href="report.html">See a report</a></p></div>
+        <div class="rr"><span><span class="amt" data-price="report_y">₹1,999</span> a year <s class="small" data-list="report_y">₹2,999</s></span><a class="btn line" id="rpt-go" href="pay.html?plan=report_y">Get the report</a></div>
+      </div>
+      <div class="pnotes">
+        <div id="paynote">
+          <p class="small">Pay by UPI from any app. Your terminal link and Telegram invite follow by email and WhatsApp, usually within a few hours. Plans don't renew by themselves, and a first payment is refunded in full if you ask within 7 days. Read the <a href="refund.html">refund policy</a>.</p>
+          <p class="small">Buying for a parent? <a href="pay.html?plan=complete_y&amp;gift=1">Gift a year of Complete</a></p>
+        </div>
+        <form class="code" id="code-f" autocomplete="off" novalidate>
+          <label for="code-in">Have a discount code?</label>
+          <div class="f"><input class="fld" type="text" id="code-in" autocapitalize="characters" spellcheck="false" aria-describedby="code-note"><button class="btn sm" type="submit">Apply</button></div>
+          <p class="note" id="code-note" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec firms" id="partners">
+    <div class="in">
+      <h2>For firms and partners</h2>
+      <div class="g">
+        <div><h3>Wealth and advisory firms</h3><p>Seats for your advisers, billed to the firm, so they know when news touches a client's holding. SEBI-registered firms get a news-only edition without verdicts. From ₹49,999 a year for 5 advisers, with a free 30-day pilot.</p><a class="btn line" href="business.html">See business packages</a></div>
+        <div><h3>Creators, students and communities</h3><p>Your own code saves your audience 10% on any plan, and you earn a fixed bonus of up to ₹1,800 for each new customer, paid monthly. Not open to SEBI-registered intermediaries or their staff.</p><a class="btn line" href="sell.html">Become a partner</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec qs" id="faq" style="padding-top:0">
+    <div class="in">
+      <div><h2>Questions</h2><p>Not answered here? <a href="https://wa.me/918073708940?text=Hi%2C%20which%20PulsEdge%20plan%20suits%20me%3F" target="_blank" rel="noopener">Ask us on WhatsApp</a> or <a href="contact.html">write to us</a>.</p></div>
+      <div><details><summary>Is PulsEdge investment advice?</summary><p>No. PulsEdge is not registered with SEBI as an investment adviser or research analyst. Verdicts are automated sorting of public news: they tell you what to read, not what to buy or sell. Always check the source and make your own decision.</p></details><details><summary>Which plan should I choose?</summary><p>Choose Alerts if you want the important news on your phone the moment it breaks. Choose Pro if you'd rather open the terminal and see your own holdings, the pre-market checklist and stock briefs. Complete gives you both. Our free Telegram channel gets a few of the same alerts, 30 minutes later.</p></details><details><summary>How does the free trial work?</summary><p>Enter your email in the terminal and you get 5 trading days, usually one calendar week. Weekends and market holidays don't count. No card is needed and nothing is charged when it ends.</p></details><details><summary>Where does the news come from?</summary><p>Public sources: NSE corporate announcements, SEBI and RBI releases, and markets coverage from Economic Times, Mint, Business Standard and Moneycontrol. Every item links back to where it was published.</p></details><details><summary>How are verdicts made?</summary><p>Each headline is matched to Nifty 500 companies and marked Act, Watch or Ignore, with a one-line reason. Most verdicts come from AI models, with a second check on Act verdicts. When no model is available, keyword rules decide, and the verdict says so. The <a href="track.html">track record</a> shows how they have done.</p></details><details><summary>Which stocks are covered?</summary><p>The Nifty 500, refreshed every week from NSE's official list. That is most of the market's value and the stocks most portfolios hold.</p></details><details><summary>Do you see my holdings?</summary><p>No. The stocks you add, typed in or imported from a CSV, are saved in your own browser and are not uploaded to us.</p></details><details><summary>What is in the monthly report?</summary><p>The month's biggest news in India and abroad, FII flows and sector moves in plain English, and a section on your own stocks: how each one moved and the news behind it. We check every report before it goes out. <a href="report.html">See a report</a>.</p></details><details><summary>Can I cancel or get a refund?</summary><p>Yes. Plans don't renew by themselves: you pay for each period by UPI and keep access until it ends. If a plan isn't right for you, ask within 7 days of your first payment for a full refund. Details are in the <a href="refund.html">refund policy</a>.</p></details><details><summary>Do you work with wealth managers and advisers?</summary><p>Yes, through agreements with the firm. SEBI-registered firms get a news-only edition without verdicts. See <a href="business.html">PulsEdge for business</a>.</p></details></div>
+    </div>
+  </section>
+
+  <section class="sec last blue" id="join">
+    <div class="in">
+      <div>
+        <h2>See what today's news means for your stocks</h2>
+        <div class="acts"><a class="btn" href="terminal.html#trial">Start free trial</a><a class="btn line" href="https://t.me/pulsedgein" target="_blank" rel="noopener">Follow on Telegram</a></div>
+      </div>
+      <form class="mail" id="mail-f" novalidate>
+        <label for="mail-in">Or get occasional updates by email</label>
+        <div class="f"><input class="fld" id="mail-in" type="email" required autocomplete="email"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" hidden><button class="btn sm" type="submit">Subscribe</button></div>
+        <p class="note" id="mail-note" aria-live="polite">No spam. Unsubscribe any time.</p>
+      </form>
+    </div>
+  </section>
 </main>
-<a class="wa-fab" href="https://wa.me/918073708940?text=Hi%2C%20which%20PulsEdge%20plan%20suits%20me%3F" target="_blank" rel="noopener" aria-label="Ask us on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg><span>Questions? WhatsApp us</span></a>
-<dialog class="vbox" id="vbox" aria-label="PulsEdge intro video">
-  <div class="vin"><button class="vclose" id="vclose" type="button">Close ✕</button><video id="vfull" controls playsinline preload="none" poster="assets/intro-poster.jpg"></video></div>
-</dialog>
+
+<footer class="foot">
+  <div class="in">
+    <div class="fg">
+      <div><a class="logo" href="#top"><svg viewBox="160 114 368 472" aria-hidden="true"><path d="M313 150 333 142V134L370 124 387 133V152L403 166V190L385 200 400 212V250L381 268V304L404 320 419 309V300L452 285 468 293V305L484 302 500 310V335L518 342 514 390 484 399 466 391V382L411 356V418L428 430V450L444 458V478L462 490V565L426 575 389 558V535L372 527V478L355 466V396L336 392V464L313 471V508L279 519 238 502V478L218 466 222 412 245 402V390L262 386V374L282 371V360L303 352 285 338V312L313 304 190 263V238L170 228V205L205 190 222 196 250 186 288 206V232L306 240V262L328 276V232L311 218Z"/></svg>PulsEdge</a><p>Indian stock market news, filtered for the shares you own.</p></div>
+      <div><h4>Product</h4><ul><li><a href="terminal.html">Terminal</a></li><li><a href="calendar.html">News calendar</a></li><li><a href="track.html">Track record</a></li><li><a href="#pricing">Pricing</a></li><li><a href="report.html">Monthly report</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="business.html">For firms</a></li><li><a href="sell.html">Partners</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://t.me/pulsedgein" target="_blank" rel="noopener">Telegram</a></li><li><a href="https://www.instagram.com/pulsedge.in/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="terms.html">Terms</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="refund.html">Refunds and delivery</a></li><li><a href="disclosures.html">Disclosures</a></li></ul></div>
+    </div>
+    <div class="law"><p>Educational information only. PulsEdge is not registered with SEBI as an investment adviser or research analyst. Trading involves substantial risk of loss. Past performance doesn't predict future results.</p><p>&copy; 2026 Aditya Sawant (PulsEdge), Bengaluru, India. <a href="contact.html#biz">Business details</a></p></div>
+  </div>
+</footer>
+<a class="wa" href="https://wa.me/918073708940?text=Hi%2C%20which%20PulsEdge%20plan%20suits%20me%3F" target="_blank" rel="noopener" aria-label="Ask us on WhatsApp" title="Ask us on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg></a>
 
 <script src="assets/stockpick.js"></script>
-<script>
-(function(){
-  // Formspree form ID for signups. From https://formspree.io/f/abcdwxyz the ID is "abcdwxyz".
-  var FORMSPREE_ID="mkjoaaga";
-  var SIGNUP_ENDPOINT=FORMSPREE_ID?"https://formspree.io/f/"+FORMSPREE_ID:"";
-
-  function $(id){return document.getElementById(id)}
-  function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
-  function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
-  function getJson(u){return fetch(u,{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(u);return r.json()})}
-  var reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
-
-  // ---------- header ----------
-  var hdr=$("hdr"),menu=$("menu"),links=$("links");
-  function onScroll(){hdr.classList.toggle("scrolled",scrollY>8)}
-  addEventListener("scroll",onScroll,{passive:true});onScroll();
-  menu.addEventListener("click",function(){var o=menu.getAttribute("aria-expanded")!=="true";menu.setAttribute("aria-expanded",String(o));menu.setAttribute("aria-label",o?"Close menu":"Open menu");links.classList.toggle("open",o)});
-  links.addEventListener("click",function(e){if(e.target.tagName==="A"){menu.setAttribute("aria-expanded","false");links.classList.remove("open")}});
-
-  // ---------- product shot: tilt that flattens as you scroll ----------
-  var tilt=$("tilt"),stage=$("stage"),ticking=false;
-  function setTilt(){
-    ticking=false;
-    var r=stage.getBoundingClientRect(),vh=innerHeight||800,p=Math.min(1,Math.max(0,(vh*0.92-r.top)/(vh*0.62)));
-    var max=innerWidth<820?9:17,rx=(1-p)*max,sc=0.955+0.045*p;
-    tilt.style.transform="rotateX("+rx.toFixed(2)+"deg) scale("+sc.toFixed(3)+")";
-  }
-  if(!reduce){setTilt();addEventListener("scroll",function(){if(!ticking){ticking=true;requestAnimationFrame(setTilt)}},{passive:true});addEventListener("resize",setTilt)}
-
-  // ---------- intro video: tilted screen that flattens on scroll, muted preview while in view, full player on click ----------
-  (function(){
-    var box=$("vtilt");if(!box)return;
-    var v0=document.createElement("video"),src=/probably|maybe/.test(v0.canPlayType('video/mp4; codecs="avc1.640028"'))?"assets/intro.mp4":"assets/intro.webm",prev=$("vprev"),dlg=$("vbox"),full=$("vfull"),busy=false;
-    var conn=navigator.connection||{},light=!!conn.saveData||/2g|^3g$/.test(conn.effectiveType||"");
-    function setV(){
-      busy=false;
-      var r=box.getBoundingClientRect(),vh=innerHeight||800,p=Math.min(1,Math.max(0,(vh*0.95-r.top)/(vh*0.6))),mx=innerWidth<820?10:22;
-      box.style.transform="rotateX("+((1-p)*mx).toFixed(2)+"deg) scale("+(0.92+0.08*p).toFixed(3)+")";
-    }
-    if(!reduce){setV();addEventListener("scroll",function(){if(!busy){busy=true;requestAnimationFrame(setV)}},{passive:true});addEventListener("resize",setV)}
-    prev.addEventListener("playing",function(){prev.style.opacity=1});
-    // the muted preview loads only when the screen is in view, and not on slow or data-saving connections
-    if(!reduce&&!light&&"IntersectionObserver" in window){
-      new IntersectionObserver(function(es){es.forEach(function(e){
-        if(e.isIntersecting){if(!prev.getAttribute("src"))prev.src=src;prev.play().catch(function(){})}
-        else if(prev.getAttribute("src"))prev.pause();
-      })},{threshold:.45}).observe(box);
-    }
-    function open(){
-      if(prev.getAttribute("src"))prev.pause();
-      if(!full.getAttribute("src"))full.src=src;
-      try{full.currentTime=0}catch(e){}
-      if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","");
-      full.play().catch(function(){});
-    }
-    function close(){full.pause();if(dlg.close)dlg.close();else dlg.removeAttribute("open")}
-    box.addEventListener("click",open);
-    $("vclose").addEventListener("click",close);
-    dlg.addEventListener("click",function(e){if(e.target===dlg)close()});
-    dlg.addEventListener("close",function(){full.pause();if(prev.getAttribute("src")&&!reduce)prev.play().catch(function(){})});
-    Array.prototype.forEach.call(document.querySelectorAll("[data-play]"),function(a){a.addEventListener("click",function(e){e.preventDefault();open()})});
-  })();
-
-  // ---------- clock + market state in the product shot ----------
-  function ist(){return new Date(Date.now()+(330+new Date().getTimezoneOffset())*60000)}
-  function pad(n){return (n<10?"0":"")+n}
-  var HOL={};
-  function clock(){
-    var d=ist(),m=d.getHours()*60+d.getMinutes(),mk=$("dv-mkt");
-    var wd=d.getDay()>0&&d.getDay()<6&&!HOL[d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())];
-    $("dv-clock").textContent=pad(d.getHours())+":"+pad(d.getMinutes())+" IST";
-    var st=!wd?["MARKET CLOSED",""]:m>=555&&m<930?["MARKET OPEN","ok"]:m>=480&&m<555?["PRE-MARKET","pre"]:["MARKET CLOSED",""];
-    mk.textContent=st[0];mk.className="tp"+(st[1]?" "+st[1]:"");
-  }
-  clock();setInterval(clock,20000);
-  fetch("data/calendar.json").then(function(r){return r.ok?r.json():{}}).then(function(c){(c.holidays||[]).forEach(function(x){HOL[x]=1});clock()}).catch(function(){});
-
-  // ---------- live data for the hero, proof numbers, story and track record ----------
-  function vOf(x){var c=String(x.call||"").toLowerCase();return c==="buy"||c==="sell"?"act":(c==="act"||c==="watch"?c:"ignore")}
-  function clean(h){
-    h=String(h||"").split(" |SUBJECT")[0];
-    var m=h.match(/^(.+?):\s+(.+)$/);
-    if(m){var co=m[1],rest=m[2].replace(new RegExp("^"+co.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"\\s+has\\s+(informed the Exchange|submitted to the Exchange)\\s*(about|regarding|,)?\\s*","i"),"");h=co+": "+rest.charAt(0).toUpperCase()+rest.slice(1)}
-    return h;
-  }
-  function tickers(x){return (Array.isArray(x.tickers)?x.tickers:[]).map(function(t){return String(t&&typeof t==="object"?t.symbol||"":t).toUpperCase()}).filter(Boolean)}
-  function hhmm(iso){var t=new Date(iso);return isNaN(t)?"":t.toLocaleTimeString("en-IN",{timeZone:"Asia/Kolkata",hour:"2-digit",minute:"2-digit",hour12:false})}
-  function realReason(x){var r=Array.isArray(x.reason)?x.reason.join(" "):String(x.reason||"");return /keyword rules/i.test(r)?"":r}
-  function why(x){return realReason(x)||x.category||""}
-  var SAMPLE=[
-    {time:"",headline:"Q2 results: IT services major cuts FY revenue guidance to 3–5%",source:"NSE Announcements",call:"act",tickers:["TCS"],category:"Earnings"},
-    {time:"",headline:"Promoter pledge rises to 18% of holding at mid-cap chemicals maker",source:"NSE Announcements",call:"watch",tickers:[],category:"Governance"},
-    {time:"",headline:"Regulation 74(5) certificate filed for quarter ended September",source:"NSE Announcements",call:"ignore",tickers:[],category:"Routine filing"},
-    {time:"",headline:"SEBI floats consultation paper on F&O position limits",source:"SEBI",call:"watch",tickers:[],category:"Regulator"},
-    {time:"",headline:"Markets open flat; Nifty trades near previous close",source:"ET Markets",call:"ignore",tickers:[],category:"Market colour"},
-    {time:"",headline:"RBI keeps repo rate unchanged; stance stays neutral",source:"RBI",call:"watch",tickers:[],category:"Policy"}
-  ];
-  var ITEMS=SAMPLE,PM=null;
-
-  function sigRow(x){
-    var v=vOf(x),r=el("div","sg"+(v==="ignore"?" ig":"")),hd=el("div","hd"),sm=el("small");
-    hd.appendChild(el("b",null,clean(x.headline)));
-    tickers(x).slice(0,3).forEach(function(t){sm.appendChild(el("span","tk",t))});
-    sm.appendChild(el("span",null,[x.source,v==="ignore"?why(x):""].filter(Boolean).join(" · ")));
-    hd.appendChild(sm);
-    r.append(el("span","t",hhmm(x.time)||"--:--"),el("span","vb "+v,v.toUpperCase()),hd);
-    return r;
-  }
-  function pick(items,n){
-    // the most useful mix for a preview: newest watch/act items about named companies, plus one routine filing set aside
-    var good=items.filter(function(x){return vOf(x)!=="ignore"&&tickers(x).length}),rest=items.filter(function(x){return vOf(x)!=="ignore"&&!tickers(x).length}),ign=items.filter(function(x){return vOf(x)==="ignore"});
-    var out=good.slice(0,n-1).concat(rest).slice(0,n-1);
-    if(ign.length)out.splice(Math.min(2,out.length),0,ign[0]);
-    return out.slice(0,n);
-  }
-  function short(t){return String(t||"").replace(/\s*\(.*?\)\s*/g," ").replace(/\s+-\s+.*$/,"").trim()}
-  function ckRows(pm,n){
-    var box=document.createDocumentFragment();
-    (pm&&pm.checklist||[]).slice(0,n).forEach(function(c){
-      var d=c.dir==="up"?"up":c.dir==="down"?"down":"flat",r=el("div","ck");
-      // dir says whether the move helps or hurts Indian stocks (falling crude is "up"), so show a coloured dot, not a price arrow
-      r.append(el("span","ar "+d,"●"),el("span",null,short(c.title)),el("b",null,c.value||""));
-      box.appendChild(r);
-    });
-    return box;
-  }
-  function sentCls(s){s=String(s||"").toLowerCase();return s.indexOf("bull")>=0?"bull":s.indexOf("bear")>=0?"bear":""}
-  function renderHero(){
-    var box=$("dv-sig");box.textContent="";pick(ITEMS,6).forEach(function(x){box.appendChild(sigRow(x))});
-    var ck=$("dv-ck");ck.textContent="";
-    if(PM){ck.appendChild(ckRows(PM,6));var s=$("dv-sent");s.textContent=String(PM.sentiment||"–").toUpperCase();s.className="sent "+sentCls(PM.sentiment)}
-  }
-
-  // ---------- scroll story ----------
-  var HOLD_EX=null;
-  function frame(head,right){var p=el("div","pane"),h=el("div","ph");h.append(el("b",null,head),el("span",null,right||""));p.appendChild(h);return p}
-  function panes(){
-    var items=ITEMS.slice(0),sample=pick(items,6),out=[];
-    // 1: raw headlines
-    var p0=frame("Incoming",items.length+" headlines");
-    mixSources(items,7).forEach(function(x){var r=el("div","raw");r.append(el("b",null,clean(x.headline)),el("span",null,(x.source||"").replace(" Announcements","")));p0.appendChild(r)});
-    p0.appendChild(el("div","foot2","sources: NSE · SEBI · RBI · ET · Mint · BS · Moneycontrol"));out.push(p0);
-    // 2: verdicts with reasons
-    var p1=frame("Triaged","ignore · watch · act");
-    sample.slice(0,4).forEach(function(x){var r=sigRow(x),w=realReason(x);if(w&&vOf(x)!=="ignore")r.querySelector(".hd").appendChild(el("div","why2",w));p1.appendChild(r)});
-    var c={act:0,watch:0,ignore:0};items.forEach(function(x){c[vOf(x)]++});
-    p1.appendChild(el("div","foot2",c.act+" act · "+c.watch+" watch · "+c.ignore+" set aside with a reason"));out.push(p1);
-    // 3: narrowed to holdings
-    var named=items.filter(function(x){return vOf(x)!=="ignore"&&tickers(x).length}),hold=[];
-    named.forEach(function(x){tickers(x).forEach(function(t){if(hold.indexOf(t)<0&&hold.length<4)hold.push(t)})});
-    if(!hold.length)hold=["TCS","HDFCBANK","SUNPHARMA"];
-    HOLD_EX=hold;
-    var p2=frame("My stocks",hold.length+" holdings"),cs=el("div","chipset");
-    hold.forEach(function(t){cs.appendChild(el("span","tk",t))});p2.appendChild(cs);
-    var mine=items.filter(function(x){return tickers(x).some(function(t){return hold.indexOf(t)>=0})});
-    (mine.length?mine:sample).slice(0,4).forEach(function(x){p2.appendChild(sigRow(x))});
-    p2.appendChild(el("div","foot2",mine.length+" of "+items.length+" headlines are about these stocks"));out.push(p2);
-    // 4: pre-market
-    var p3=frame("Pre-market",PM&&PM.date?new Date(PM.date+"T12:00:00+05:30").toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short"}):"before 9:15");
-    var sb=el("div","chipset pmsum");sb.appendChild(el("span","sent "+sentCls(PM&&PM.sentiment),String(PM&&PM.sentiment||"Neutral").toUpperCase()));
-    if(PM&&PM.summary)sb.appendChild(el("span",null,PM.summary));
-    p3.appendChild(sb);
-    var ckb=el("div");ckb.style.padding="0 18px 56px";ckb.appendChild(ckRows(PM,6));p3.appendChild(ckb);
-    p3.appendChild(el("div","foot2","US close · Asia · DXY and USD/INR · Brent · India VIX"));out.push(p3);
-    return out;
-  }
-  function mixSources(items,n){
-    var by={},order=[],out=[];
-    items.forEach(function(x){var k=x.source||"";if(!by[k]){by[k]=[];order.push(k)}by[k].push(x)});
-    for(var i=0;out.length<n&&i<n;i++)order.forEach(function(k){if(out.length<n&&by[k][i])out.push(by[k][i])});
-    return out;
-  }
-  var active=0;
-  function renderStory(){
-    var viz=$("viz");viz.textContent="";
-    panes().forEach(function(p,i){p.dataset.i=i;if(i===active)p.classList.add("on");viz.appendChild(p)});
-    var steps=document.querySelectorAll(".step");
-    panes().forEach(function(p,i){var box=steps[i]&&steps[i].querySelector(".inline");if(!box)return;box.textContent="";var f=el("div","vframe");p.classList.add("on");f.appendChild(p);box.appendChild(f)});
-  }
-  function setStep(i){
-    if(i===active)return;active=i;
-    document.querySelectorAll(".step").forEach(function(s){s.classList.toggle("on",+s.dataset.i===i)});
-    document.querySelectorAll("#viz .pane").forEach(function(p){p.classList.toggle("on",+p.dataset.i===i)});
-  }
-  if("IntersectionObserver" in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setStep(+e.target.dataset.i)})},{rootMargin:"-45% 0px -50% 0px"});
-    document.querySelectorAll(".step").forEach(function(s){io.observe(s)});
-  }else document.querySelectorAll(".step").forEach(function(s){s.classList.add("on")});
-
-  // ---------- proof numbers ----------
-  function num(n){return typeof n==="number"&&isFinite(n)?n.toLocaleString("en-IN"):"–"}
-  function renderProof(j){
-    var dg=j&&j.digest;if(!dg)return;
-    var read=(dg.act||0)+(dg.watch||0)+(dg.ignored||0),day=new Date((dg.date||new Date().toISOString().slice(0,10))+"T12:00:00+05:30"),now=ist();
-    var isToday=dg.date===now.getFullYear()+"-"+pad(now.getMonth()+1)+"-"+pad(now.getDate());
-    $("p-read").textContent=num(read);$("p-act").textContent=num(dg.act);$("p-watch").textContent=num(dg.watch);$("p-ign").textContent=num(dg.ignored);
-    $("p-day").textContent=isToday?"today":"on "+day.toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short"});
-    var upd=j.updated?new Date(j.updated):null;
-    $("p-note").textContent="Live numbers from the PulsEdge pipeline"+(upd&&!isNaN(upd)?", last updated "+upd.toLocaleString("en-IN",{timeZone:"Asia/Kolkata",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",hour12:false})+" IST.":".");
-    $("dv-upd").textContent="updated "+(upd&&!isNaN(upd)?hhmm(j.updated):"–");
-    $("h-pill").textContent="";$("h-pill").append("Live · ",el("b",null,num(read))," headlines "+(isToday?"today":"on "+day.toLocaleDateString("en-IN",{day:"numeric",month:"short"})));
-  }
-
-  // ---------- track record teaser ----------
-  function renderTrack(t){
-    var ul=$("tr-list");ul.textContent="";
-    var isAct=function(c){return c.call==="act"||c.call==="buy"||c.call==="sell"},acts=(t&&t.calls||[]).filter(isAct),calls=acts.slice(0,5);
-    if(!calls.length){var li=el("li");li.appendChild(el("span",null,"Tracking starts with the first calls of the day."));ul.appendChild(li);return}
-    var s=t.summary||{};
-    var cur=acts.filter(function(c){return c.time.slice(0,10)>="2026-11-20"&&c.hit1!=null}),hit=cur.filter(function(c){return c.hit1}).length;
-    $("tr-since").textContent=cur.length>=20?"Act verdicts since 20 Nov: "+Math.round(100*hit/cur.length)+"% moved the called way by the next close ("+hit+" of "+cur.length+")":(s.calls||calls.length)+" calls tracked";
-    calls.forEach(function(c){
-      var li=el("li"),a=el("span");a.append(el("b",null,c.symbol),el("small",null,clean(c.headline)));
-      var mv=c.r1!=null?el("span","mv "+(c.r1>0?"up":c.r1<0?"down":""),(c.r1>0?"+":"")+c.r1.toFixed(2)+"% 1D"):el("span","mv","1D pending");
-      li.append(a,el("span","vt "+c.call,String(c.call).toUpperCase()),mv);ul.appendChild(li);
-    });
-  }
-
-  Promise.all([
-    getJson("data/feed.json").catch(function(){return getJson("data/feed.sample.json")}).catch(function(){return null}),
-    getJson("data/premarket.json").catch(function(){return getJson("data/premarket.sample.json")}).catch(function(){return null}),
-    getJson("data/track.json").catch(function(){return null})
-  ]).then(function(r){
-    var f=r[0];
-    if(f&&Array.isArray(f.items)&&f.items.length){ITEMS=f.items.filter(function(x){return x&&x.headline}).sort(function(a,b){return (Date.parse(b.time)||0)-(Date.parse(a.time)||0)})}
-    PM=r[1];
-    renderHero();renderStory();if(f)renderProof(f);renderTrack(r[2]);
-    var calls=r[2]&&r[2].summary&&r[2].summary.calls;
-    if(calls>=100)$("s-ver").textContent=(Math.floor(calls/100)*100).toLocaleString("en-IN")+"+";
-  });
-  // member reviews (data/reviews.json): shown only once there are at least 3 real ones
-  getJson("data/reviews.json").then(function(d){
-    var rs=(d&&Array.isArray(d.reviews)?d.reviews:[]).filter(function(x){return x&&x.text&&x.name&&x.rating>=1&&x.rating<=5});
-    if(rs.length<3)return;
-    rs.sort(function(a,b){return String(b.date||"").localeCompare(String(a.date||""))});
-    var avg=rs.reduce(function(t,x){return t+x.rating},0)/rs.length,a1=avg.toFixed(1);
-    function stars(n){return "\u2605\u2605\u2605\u2605\u2605".slice(0,Math.round(n))+"\u2606\u2606\u2606\u2606\u2606".slice(0,5-Math.round(n))}
-    $("rv-avg").textContent=a1+" out of 5 from "+rs.length+" reviews.";
-    var list=$("rv-list");
-    rs.slice(0,6).forEach(function(x){
-      var f=el("figure"),cap=el("figcaption");
-      cap.append(el("b",null,x.name),document.createTextNode([x.role,x.place].filter(Boolean).length?" · "+[x.role,x.place].filter(Boolean).join(", "):""));
-      f.append(el("span","st",stars(x.rating)),el("blockquote",null,"\u201c"+x.text+"\u201d"),cap);list.appendChild(f);
-    });
-    $("reviews").hidden=false;
-    var line=$("rv-line");line.textContent="";line.append(el("span","st",stars(avg))," "+a1+" out of 5 from "+rs.length+" member reviews · ");
-    var a=el("a",null,"read them");a.href="#reviews";line.appendChild(a);line.hidden=false;
-  }).catch(function(){});
-  renderHero();renderStory();
-
-  // claude.ai runtime (absent when the page is hosted elsewhere)
-  var db=null,uid=null;
-  var ready=(window.claude&&window.claude.use)
-    ? Promise.all([window.claude.use("db"),window.claude.use("user")]).then(function(r){
-        db=r[0];var user=r[1];
-        if(!db||!user)return;
-        return Promise.all([user.id(),user.isOwner()]).then(function(x){uid=x[0];if(x[1])showAdmin()});
-      }).catch(function(){})
-    : Promise.resolve();
-
-  // ---------- email signups ----------
-  function setNote(n,msg,cls){n.textContent=msg;n.className="note"+(cls?" "+cls:"")}
-  document.querySelectorAll("[data-form]").forEach(function(f){
-    var note=f.nextElementSibling,btn=f.querySelector("button"),input=f.querySelector("input[type=email]"),trap=f.querySelector("input[name=_gotcha]");
-    function done(email){setNote(note,f.dataset.form==="founding"?"Application received. We'll email "+email+".":"You're subscribed. We'll send PulsEdge updates to "+email+".","ok");input.value=""}
-    f.addEventListener("submit",function(e){
-      e.preventDefault();
-      var email=input.value.trim().toLowerCase();
-      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){setNote(note,"Enter a full email address, like you@email.com.","err");return}
-      if(trap&&trap.value){done(email);return}
-      btn.disabled=true;setNote(note,"Saving…");
-      ready.then(function(){
-        var rec={email:email,source:f.dataset.form,at:Date.now()};
-        if(db&&uid)return db.doc("signups/"+uid).set(rec);
-        if(SIGNUP_ENDPOINT)return fetch(SIGNUP_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},
-          body:JSON.stringify({email:email,source:rec.source,_subject:f.dataset.form==="founding"?"PulsEdge founding application":"New PulsEdge subscriber"})})
-          .then(function(r){return r.json().catch(function(){return {}}).then(function(j){if(!r.ok)throw {code:"form",msg:j.errors&&j.errors[0]&&j.errors[0].message}})});
-        throw {code:"no_backend"};
-      }).then(function(){done(email)}).catch(function(err){
-        var c=err&&err.code;
-        setNote(note,c==="form"&&err.msg?err.msg+".":c==="no_backend"||c==="invalid_argument"?"Signup isn't open from this link yet.":"Couldn't save your email. Check your connection and try again.","err");
-      }).then(function(){btn.disabled=false});
-    });
-  });
-  function showAdmin(){
-    var box=$("admin"),list=$("admin-list"),n=$("admin-n");box.hidden=false;
-    db.collection("signups").orderBy("at","desc").onSnapshot(function(snap){
-      n.textContent="("+snap.size+")";list.textContent="";
-      if(snap.empty){list.appendChild(el("li",null,"No signups yet."));return}
-      snap.docs.forEach(function(d){var v=d.data()||{},li=el("li",null,String(v.email||""));li.appendChild(el("span",null,(v.at?new Date(v.at).toLocaleString("en-IN",{dateStyle:"medium",timeStyle:"short"}):"")+(v.source?" · "+v.source:"")));list.appendChild(li)});
-    },function(){n.textContent="(couldn't load)"});
-  }
-
-  // ---------- holdings / watchlist ----------
-  var holdings=[];
-  var holdList=$("hold-list"),holdSaved=$("hold-saved");
-  function parse(text){
-    var out=[];
-    text.split(/[\n;]+|,(?=\s*[A-Za-z])/).forEach(function(line){
-      var m=line.trim().toUpperCase().match(/^([A-Z][A-Z0-9&\-]{1,19})(?:\.NS|\.BO)?\s*[:,x×\-]?\s*([\d,]*)/);
-      if(m)out.push({s:m[1],q:m[2]?parseInt(m[2].replace(/,/g,""),10)||null:null});
-    });
-    return out;
-  }
-  function merge(list){list.forEach(function(h){var ex=holdings.find(function(x){return x.s===h.s});if(ex){if(h.q)ex.q=h.q}else holdings.push(h)})}
-  function save(){
-    store("pe_hold",JSON.stringify(holdings));
-    ready.then(function(){
-      if(!db||!uid){holdSaved.textContent="Saved in this browser only.";return}
-      return db.collection("data/users/"+uid).doc("watchlist").set({holdings:holdings,at:Date.now()}).then(function(){holdSaved.textContent="Saved to your account."}).catch(function(){holdSaved.textContent="Saved in this browser only."});
-    });
-  }
-  function renderHold(){
-    holdList.textContent="";
-    if(!holdings.length)holdList.appendChild(el("li","empty","No stocks yet. Paste your holdings above to build your feed."));
-    holdings.forEach(function(h,i){
-      var li=el("li"),x=el("button",null,"×");x.type="button";x.setAttribute("aria-label","Remove "+h.s);
-      x.onclick=function(){holdings.splice(i,1);save();renderHold();rebuild()};
-      li.append(el("b",null,h.s),el("span",null,h.q?h.q.toLocaleString("en-IN")+" sh":"watching"),x);holdList.appendChild(li);
-    });
-    $("n-mine").textContent=holdings.length;
-  }
-  // search-as-you-type picker (assets/stockpick.js): pick the company from the list, so the symbol is always right
-  var holdPick=window.PulsePick&&PulsePick.create({placeholder:"Company name, symbol or ISIN",held:function(s){return holdings.some(function(h){return h.s===s})},button:"Add to watchlist",
-    onAdd:function(items){merge(items);save();renderHold();rebuild();select("mine");holdPick.redraw()}});
-  if(holdPick)$("hold-pick").appendChild(holdPick.el);
-  $("hold-ex").onclick=function(){merge(parse((HOLD_EX&&HOLD_EX.length?HOLD_EX:["TCS","HDFCBANK","SUNPHARMA","LT"]).map(function(s,i){return s+" "+[40,120,35,15][i%4]}).join("\n")));save();renderHold();rebuild();select("mine")};
-  var impMsg=$("imp-msg"),fileIn=$("hold-file"),wl=document.querySelector(".wl");
-  function csvRows(text){
-    var rows=[],row=[],cell="",q=false;
-    for(var i=0;i<text.length;i++){
-      var ch=text[i];
-      if(q){if(ch==='"'){if(text[i+1]==='"'){cell+='"';i++}else q=false}else cell+=ch}
-      else if(ch==='"')q=true;
-      else if(ch===","||ch==="\t"){row.push(cell);cell=""}
-      else if(ch==="\n"||ch==="\r"){if(ch==="\r"&&text[i+1]==="\n")i++;row.push(cell);rows.push(row);row=[];cell=""}
-      else cell+=ch;
-    }
-    if(cell||row.length){row.push(cell);rows.push(row)}
-    return rows;
-  }
-  function fromCsv(text){
-    var rows=csvRows(text.replace(/^﻿/,"")),symRe=/^(instrument|symbol|trading ?symbol|stock symbol|scrip|ticker|nse symbol)$/,qtyRe=/^(qty\.?|quantity|quantity available|net qty|shares|holdings?)$/;
-    for(var r=0;r<Math.min(rows.length,25);r++){
-      var hdr=rows[r].map(function(c){return c.trim().toLowerCase()});
-      var si=hdr.findIndex(function(c){return symRe.test(c)}),qi=hdr.findIndex(function(c){return qtyRe.test(c)});
-      if(si<0)continue;
-      var out=[];
-      rows.slice(r+1).forEach(function(cells){
-        var sym=(cells[si]||"").trim().toUpperCase().replace(/\.(NS|BO)$|-(EQ|BE)$/,"");
-        if(!/^[A-Z][A-Z0-9&\-]{0,19}$/.test(sym))return;
-        var q=qi>=0?parseFloat(String(cells[qi]||"").replace(/,/g,"")):NaN;
-        out.push({s:sym,q:isFinite(q)&&q>0?Math.round(q):null});
-      });
-      return out;
-    }
-    return null;
-  }
-  function importFile(f){
-    if(!f)return;
-    if(!/\.csv$/i.test(f.name)&&f.type!=="text/csv"){impMsg.textContent="That file isn't a CSV. In your broker app, download holdings as CSV and try again.";impMsg.className="imp-msg";return}
-    var rd=new FileReader();
-    rd.onload=function(){
-      var got=fromCsv(String(rd.result||""));
-      if(!got||!got.length){impMsg.textContent="Couldn't find a symbol column in "+f.name+". The file needs a header like Symbol or Instrument.";impMsg.className="imp-msg";return}
-      merge(got);save();renderHold();rebuild();select("mine");
-      impMsg.textContent="Imported "+got.length+" stock"+(got.length===1?"":"s")+" from "+f.name+".";impMsg.className="imp-msg ok";
-    };
-    rd.readAsText(f);
-  }
-  $("hold-imp").onclick=function(){fileIn.click()};
-  fileIn.onchange=function(){importFile(fileIn.files[0]);fileIn.value=""};
-  ["dragenter","dragover"].forEach(function(t){wl.addEventListener(t,function(e){if(e.dataTransfer&&Array.prototype.indexOf.call(e.dataTransfer.types,"Files")>=0){e.preventDefault();wl.classList.add("drag")}})});
-  wl.addEventListener("dragleave",function(e){if(!wl.contains(e.relatedTarget))wl.classList.remove("drag")});
-  wl.addEventListener("drop",function(e){wl.classList.remove("drag");if(e.dataTransfer&&e.dataTransfer.files.length){e.preventDefault();importFile(e.dataTransfer.files[0])}});
-  try{holdings=JSON.parse(store("pe_hold")||"[]")||[]}catch(e){holdings=[]}
-  ready.then(function(){
-    if(!db||!uid)return;
-    return db.collection("data/users/"+uid).doc("watchlist").get().then(function(d){if(d.exists&&Array.isArray(d.data().holdings)){holdings=d.data().holdings.slice();holdSaved.textContent="Saved to your account.";renderHold();rebuild()}});
-  }).catch(function(){});
-
-  // ---------- demo feed ----------
-  // Live: data/feed.json (format in data/README.md). Until it loads: rotating sample headlines.
-  var general=[
-    ["news","act","Q2 results: IT services major cuts FY revenue guidance to 3–5%","Earnings · IT services","weeks"],
-    ["news","ignore","Regulation 74(5) certificate filed for quarter ended September","Compliance · routine","skip"],
-    ["news","watch","Promoter pledge rises to 18% of holding at mid-cap chemicals maker","Governance · Specialty chem","quarter"],
-    ["trading","ignore","Markets open flat; Nifty trades near previous close","Market colour · no new information","skip"],
-    ["news","act","USFDA issues warning letter for pharma company's oral solids unit","Regulatory · Pharma","months"],
-    ["macro","watch","SEBI floats consultation paper on F&O position limits","Regulator · Brokers, exchanges","quarter"],
-    ["trading","ignore","Same block-deal story syndicated across 6 outlets","Duplicate · 5 merged","skip"],
-    ["macro","watch","CPI inflation for September prints above consensus","Data · rate outlook","weeks"]
-  ];
-  var templates=[
-    ["news","act","{T}: board approves quarterly results; management revises margin guidance","Earnings · your holding","weeks"],
-    ["news","watch","{T}: change in promoter shareholding disclosed under SAST regulations","Governance · your holding","quarter"],
-    ["news","ignore","{T}: Regulation 74(5) certificate for the quarter","Compliance · routine","skip"],
-    ["trading","watch","{T} enters F&O ban list; open interest above 95% of limit","F&O · your holding","days"],
-    ["news","act","{T} wins order worth about 6% of trailing revenue","Order win · your holding","months"]
-  ];
-  var SAMPLE_REASON="Sample headline. In the live feed this shows why the verdict was given and links to the source.";
-  var live=false,buffer=[],gi=0,ti=0,tick=0,seq=0,section="mine",verdict="all",query="",openId=null,timer=null;
-  var clk=new Date();clk.setHours(9,15,0,0);
-  function nextItem(){
-    tick++;
-    var useT=holdings.length&&tick%2===0,it;
-    if(useT){var tpl=templates[ti++%templates.length],hh=holdings[(ti+Math.floor(ti/templates.length))%holdings.length];it={sec:tpl[0],v:tpl[1],head:tpl[2].replace("{T}",hh.s),d:tpl[3],hz:tpl[4],tk:[hh.s]}}
-    else{var g=general[gi++%general.length];it={sec:g[0],v:g[1],head:g[2],d:g[3],hz:g[4],tk:[]}}
-    clk=new Date(clk.getTime()+(2+Math.floor(Math.random()*5))*60000);
-    if(clk.getHours()>=15&&clk.getMinutes()>30)clk.setHours(9,15,0,0);
-    it.time=pad(clk.getHours())+":"+pad(clk.getMinutes());it.id="s"+(++seq);it.reason=SAMPLE_REASON;it.src="";it.url="";
-    return it;
-  }
-  var SECS={trading:1,news:1,macro:1};
-  function fromLive(x,i){
-    var v=vOf(x),sec=String(x.section||(/announcement|filing/i.test(x.source||"")?"news":/global|commodity|policy|macro/i.test(x.category||"")?"macro":"trading")).toLowerCase();
-    var reason=Array.isArray(x.reason)?x.reason.join(" "):String(x.reason||"");
-    if(/keyword rules/i.test(reason))reason="Sorted by keyword rules"+(x.category?" as "+String(x.category).toLowerCase():"")+". "+(x.action||"");
-    return {id:String(x.id||("l"+i)),time:hhmm(x.time),ts:Date.parse(x.time)||0,sec:SECS[sec]?sec:"news",v:v,head:clean(x.headline),
-      d:[x.category,x.source].filter(Boolean).join(" · "),hz:String(x.horizon||(v==="ignore"?"skip":"")),tk:tickers(x),
-      reason:reason||String(x.action||""),src:String(x.source||""),url:/^https?:\/\//.test(x.url||"")?x.url:""};
-  }
-  function loadLive(){
-    return getJson("data/feed.json").then(function(j){
-      var items=(j&&Array.isArray(j.items)?j.items:[]).filter(function(x){return x&&x.headline}).map(fromLive);
-      if(!items.length)throw 0;
-      items.sort(function(a,b){return b.ts-a.ts});
-      live=true;buffer=items.slice(0,300);
-      if(timer){clearInterval(timer);timer=null}
-      var upd=j.updated?new Date(j.updated):null;
-      $("mode").textContent="pulse://feed · live"+(upd&&!isNaN(upd)?" · updated "+upd.toLocaleString("en-IN",{timeZone:"Asia/Kolkata",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",hour12:false})+" IST":"");
-      $("srcnote").textContent="tap a headline for the reason and source";
-      list.classList.add("live");
-      if(j.digest)renderDigest(j.digest);
-      render();
-    });
-  }
-  function renderDigest(dg){
-    var dt=dg.date?new Date(dg.date+"T12:00:00+05:30"):null;
-    $("dg-date").textContent="Triage · "+(dt&&!isNaN(dt)?dt.toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short"}):"latest");
-    $("dg-tag").textContent="live";
-    $("dg-act").textContent=num(dg.act);$("dg-watch").textContent=num(dg.watch);$("dg-ign").textContent=num(dg.ignored);
-    var ul=$("dg-why");
-    if(Array.isArray(dg.reasons)&&dg.reasons.length){ul.textContent="";dg.reasons.slice(0,6).forEach(function(r){var li=el("li");li.append(el("span",null,String(r.label||"")),el("span",null,num(r.count)));ul.appendChild(li)})}
-  }
-  var fb={};try{fb=JSON.parse(store("pe_fb")||"{}")||{}}catch(e){fb={}}
-  function setFb(id,val){
-    if(fb[id]===val)delete fb[id];else fb[id]=val;
-    store("pe_fb",JSON.stringify(fb));
-    ready.then(function(){if(db&&uid)return db.collection("data/users/"+uid).doc("feedback").set({votes:fb,at:Date.now()})}).catch(function(){});
-    render();
-  }
-  function owned(it){return it.tk.some(function(t){return holdings.some(function(h){return h.s===t})})}
-  function visible(it){
-    if(section==="mine"&&!owned(it))return false;
-    if(section!=="mine"&&section!=="all"&&it.sec!==section)return false;
-    if(verdict!=="all"&&it.v!==verdict)return false;
-    if(query){var hay=(it.head+" "+it.d+" "+it.tk.join(" ")+" "+it.reason).toUpperCase();return query.split(/\s+/).every(function(w){return hay.indexOf(w)>=0})}
-    return true;
-  }
-  var list=$("feedlist");
-  function render(fresh){
-    list.textContent="";
-    var shown=buffer.filter(visible).slice(0,live?60:8);
-    if(!shown.length){
-      var e=el("li","fempty"),b=el("b"),s=el("span");
-      if(section==="mine"&&!holdings.length){b.textContent="Your feed is empty";s.textContent="Add your holdings and headlines about those stocks appear here."}
-      else if(section==="mine"){b.textContent="Nothing about your stocks yet today";s.textContent="Switch to Everything to see the whole feed."}
-      else if(query){b.textContent="No headlines match “"+query.toLowerCase()+"”";s.textContent="Try a stock symbol like TCS, or clear the search."}
-      else{b.textContent="Nothing here yet";s.textContent=live?"No headlines in this section today.":"New headlines arrive every few seconds."}
-      e.append(b,s);list.appendChild(e);
-    }
-    shown.forEach(function(it){
-      var open=it.id===openId,li=el("li","row"+(it.v==="ignore"?" ig":"")+(it===fresh?" new":"")+(open?" open":""));
-      var rb=el("button","rb");rb.type="button";rb.setAttribute("aria-expanded",open?"true":"false");
-      var h=el("span","h"),hs=el("span");
-      it.tk.forEach(function(t){hs.appendChild(el("span","tk",t))});
-      hs.appendChild(document.createTextNode(it.d));
-      h.append(el("b",null,it.head),hs);
-      rb.append(el("span","t",it.time),el("span","v "+it.v,it.v.toUpperCase()),h,el("span","hz",it.hz||"–"));
-      rb.onclick=function(){openId=open?null:it.id;render()};
-      li.appendChild(rb);
-      if(open){
-        var det=el("div","det");det.appendChild(el("p",null,it.reason||"No reason recorded for this headline."));
-        var meta=el("div","meta");
-        if(it.src)meta.appendChild(el("span",null,"Source: "+it.src));
-        if(it.tk.length)meta.appendChild(el("span",null,"Stocks: "+it.tk.join(", ")));
-        if(it.url){var a=el("a",null,"Open source ↗");a.href=it.url;a.target="_blank";a.rel="noopener";meta.appendChild(a)}
-        if(meta.childNodes.length)det.appendChild(meta);
-        var f=el("div","fb");f.appendChild(el("span",null,"Was this verdict right?"));
-        [["agree","Yes"],["disagree","No, wrong call"]].forEach(function(o){var bt=el("button",null,o[1]);bt.type="button";bt.setAttribute("aria-pressed",fb[it.id]===o[0]?"true":"false");bt.onclick=function(){setFb(it.id,o[0])};f.appendChild(bt)});
-        if(fb[it.id])f.appendChild(el("span",null,"Thanks, noted."));
-        det.appendChild(f);li.appendChild(det);
-      }
-      list.appendChild(li);
-    });
-    var mine=buffer.filter(owned),c={act:0,watch:0,ignore:0};buffer.forEach(function(it){c[it.v]++});
-    $("stat").textContent=buffer.length+" read · "+c.act+" act · "+c.watch+" watch · "+c.ignore+" ignored"+(holdings.length?" · "+mine.length+" about your stocks":"");
-  }
-  function push(){if(live||openId)return;var it=nextItem();buffer.unshift(it);if(buffer.length>60)buffer.pop();render(it)}
-  function rebuild(){if(live){render();return}buffer=[];tick=0;for(var k=0;k<24;k++)buffer.unshift(nextItem());render()}
-  function select(s){section=s;document.querySelectorAll(".tab").forEach(function(x){x.setAttribute("aria-selected",x.dataset.s===s?"true":"false")});render()}
-  document.querySelectorAll(".tab").forEach(function(x){x.onclick=function(){select(x.dataset.s)}});
-  document.querySelectorAll(".chip").forEach(function(c){c.onclick=function(){verdict=c.dataset.f;document.querySelectorAll(".chip").forEach(function(x){x.setAttribute("aria-pressed",x===c?"true":"false")});render()}});
-  $("q").addEventListener("input",function(e){query=e.target.value.trim().toUpperCase();render()});
-  renderHold();rebuild();
-  if(!holdings.length)select("all");
-  if(!reduce)timer=setInterval(push,3200);
-  loadLive().catch(function(){});
-  setInterval(function(){if(live&&!openId)loadLive().catch(function(){})},120000);
-})();
-</script>
-<script>
-// Theme: follows the phone/computer setting; the sun/moon button overrides it and the choice is shared by all PulsEdge pages.
-(function(){
-  var d=document.documentElement,b=document.getElementById("thm"),mq=matchMedia("(prefers-color-scheme: dark)");
-  function sys(){return mq.matches?"dark":"light"}
-  function cur(){return d.getAttribute("data-theme")||sys()}
-  function save(v){try{v?localStorage.setItem("th",v):localStorage.removeItem("th")}catch(e){}}
-  function sync(){var k=cur()==="dark",l=k?"Switch to light mode":"Switch to dark mode";b.querySelector(".i-sun").toggleAttribute("hidden",!k);b.querySelector(".i-moon").toggleAttribute("hidden",k);b.setAttribute("aria-label",l);b.title=l}
-  b.addEventListener("click",function(){var n=cur()==="dark"?"light":"dark";if(n===sys()){d.removeAttribute("data-theme");save(null)}else{d.setAttribute("data-theme",n);save(n)}sync()});
-  function onSys(){if(d.getAttribute("data-theme")===sys()){d.removeAttribute("data-theme");save(null)}sync()}
-  if(mq.addEventListener)mq.addEventListener("change",onSys);else mq.addListener(onSys);
-  window.addEventListener("storage",function(e){if(e.key!=="th")return;if(e.newValue)d.setAttribute("data-theme",e.newValue);else d.removeAttribute("data-theme");sync()});
-  sync();
-})();
-</script>
+<script src="assets/home.js"></script>
+<script src="assets/theme.js"></script>
 <script>
 // Pricing: plans from data/prices.json (PRICES_FALLBACK is the same list, used if that file can't load; pulsedge-bot/offers.py
 // check keeps them equal), discount codes from data/offers.json (SHA-256 hashes: the codes themselves aren't published),
-// the yearly/monthly switch and the partner form. A link like index.html?code=YOUTUBE10#pricing
+// and the yearly/monthly switch. A link like index.html?code=YOUTUBE10#pricing
 // applies a code on arrival. Struck-through prices show only until launch_until (the end of the offer): after that they'd no longer be true.
 (function(){
   var PRICES_FALLBACK={"launch_until":"2027-01-31","plans":{"alerts_m":{"price":499,"list":799,"name":"PulsEdge Alerts","period":"month"},"alerts_y":{"price":3999,"list":6999,"name":"PulsEdge Alerts","period":"year"},"pro_m":{"price":999,"list":1299,"name":"PulsEdge Pro","period":"month"},"pro_y":{"price":7999,"list":11999,"name":"PulsEdge Pro","period":"year"},"complete_m":{"price":1299,"list":1799,"name":"PulsEdge Complete","period":"month"},"complete_y":{"price":9999,"list":14999,"name":"PulsEdge Complete","period":"year"},"report_y":{"price":1999,"list":2999,"name":"PulsEdge Portfolio Report","period":"year"}}};//end
@@ -1455,7 +507,7 @@ footer{margin-top:96px;border-top:1px solid var(--line);padding-block:48px 40px;
       var now=price(key),was=off(key)?p.price:(launchOn()&&p.list?p.list:0);
       card.querySelector(".was").textContent=was?inr(was):"";
       card.querySelector(".amt").textContent=inr(now);
-      card.querySelector(".per").textContent=period==="y"?"/ year":"/ month";
+      card.querySelector(".per").textContent=period==="y"?"a year":"a month";
       card.querySelector(".em").textContent=period==="y"?inr(now/12)+" a month":"Try a month: it counts towards a year";
       var more=card.querySelector(".more"),pro=P.plans["pro_"+period];
       if(more&&pro)more.textContent=inr(now-price("pro_"+period))+(period==="y"?" a year":" a month")+" more than Pro";
@@ -1507,25 +559,7 @@ footer{margin-top:96px;border-top:1px solid var(--line);padding-block:48px 40px;
     if(want){$("code-in").value=norm(want);apply(want,true)}
   });
 
-  // partner enquiries
-  var pf=$("partner-f"),pn=$("pt-note");
-  if(pf)pf.addEventListener("submit",function(e){
-    e.preventDefault();
-    var name=$("pt-name").value.trim(),email=$("pt-email").value.trim(),btn=pf.querySelector("button");
-    function ps(t,c){pn.textContent=t;pn.className="note"+(c?" "+c:"")}
-    if(name.length<2){ps("Enter your name.","err");return}
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ps("Enter a full email address.","err");return}
-    if(pf.querySelector("[name=_gotcha]").value){ps("Thanks, we'll be in touch.","ok");return}
-    btn.disabled=true;ps("Sending\u2026");
-    fetch("https://formspree.io/f/mkjoaaga",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},
-      body:JSON.stringify({source:"partner",kind:$("pt-kind").value,name:name,org:$("pt-org").value.trim(),email:email,whatsapp:$("pt-phone").value.trim(),
-        message:$("pt-msg").value.trim(),_subject:"PulsEdge partner enquiry: "+($("pt-org").value.trim()||name)})})
-      .then(function(r){if(!r.ok)throw 0;ps("Thanks, "+name.split(" ")[0]+". We'll reply within a day.","ok");pf.reset()})
-      .catch(function(){ps("Couldn't send. WhatsApp +91 80737 08940 instead.","err")})
-      .then(function(){btn.disabled=false});
-  });
 })();
 </script>
-<script src="assets/hero3d.js" defer></script>
 </body>
 </html>

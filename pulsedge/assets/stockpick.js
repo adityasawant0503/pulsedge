@@ -112,7 +112,7 @@ window.PulsePick = (function(){
         var li=el("li");li.id=id+"-o"+i;li.setAttribute("role","option");li.setAttribute("aria-selected",i===sel?"true":"false");
         var already=isHeld(h.st.symbol)?"In your list":staged.some(function(x){return x.st.symbol===h.st.symbol})?"Picked":"";
         li.append(el("span","k",h.st.symbol),el("span","n",short(h.st.name)),el("span","t",already),
-          el("span","d",[h.st.sector,h.st.isin].filter(Boolean).join(" · ")));
+          el("span","d",[h.st.sector,h.st.isin].filter(Boolean).join(", ")));
         li.addEventListener("mousedown",function(e){e.preventDefault();pick(i)});
         ul.appendChild(li);
       });
@@ -140,7 +140,7 @@ window.PulsePick = (function(){
         q.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();inp.focus()}});
         rm.type="button";rm.setAttribute("aria-label","Remove "+x.st.symbol);
         rm.addEventListener("click",function(){staged=staged.filter(function(y){return y!==x});draw();inp.focus()});
-        li.append(el("b",null,x.st.symbol+(isHeld(x.st.symbol)?"  · in your list":"")),q,rm,el("span","n",short(x.st.name)+(x.st.isin?" · "+x.st.isin:"")));
+        li.append(el("b",null,x.st.symbol+(isHeld(x.st.symbol)?", in your list":"")),q,rm,el("span","n",short(x.st.name)+(x.st.isin?", "+x.st.isin:"")));
         st.appendChild(li);
       });
       go.disabled=!staged.length;
