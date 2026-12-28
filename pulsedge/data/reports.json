@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-28T19:33+05:30",
+ "updated": "2026-12-28T21:30+05:30",
  "nifty50": {
   "updated": "2026-12-28",
   "symbols": [
@@ -139,22 +139,6 @@
    "updated": "2026-12-28T10:46+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "OIL": {
-   "summary": "Oil India Ltd. (OIL) is in the Nifty 500 and its sector index moved +0.2% in the last session. Oil prices fell slightly, with Brent at $89.89/BBL and WTI at $80.24/BBL, while tensions in the Strait of Hormuz remain. The company also announced an interim dividend of ₹3 per share.",
-   "why": "The dividend gives shareholders a return, and oil price changes affect the company’s earnings and costs.",
-   "upside": "Higher oil prices could boost earnings, and the dividend adds to shareholder returns.",
-   "downside": "Persistently low oil prices could reduce earnings, and a weaker rupee could raise import costs.",
-   "watch": [
-    "Dividend record date and payout details",
-    "Brent and WTI price movements",
-    "Rupee exchange rate and its impact on import costs"
-   ],
-   "about": "",
-   "basis": "e8baa8512cb2",
-   "items": 13,
-   "updated": "2026-12-28T19:33+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "BANKINDIA": {
    "summary": "Bank of India recently announced a change in its Marginal Cost of Funds based Lending Rate (MCLR), which is the base rate used to price loans. The broader financial sector has seen mixed performance, rising slightly in the last session but falling over the past five days.",
    "why": "Changes to the MCLR directly affect how much the bank charges for loans, which can influence its profit margins and overall earnings.",
@@ -169,6 +153,22 @@
    "basis": "92ecf4342d75",
    "items": 13,
    "updated": "2026-12-28T18:30+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "OIL": {
+   "summary": "Oil India Ltd. is part of the Oil Gas & Consumable Fuels sector, which has seen slight fluctuations recently. Global oil prices dipped slightly to around $89.89 per barrel, while the Indian rupee weakened against the US dollar.",
+   "why": "Changes in oil prices and currency strength directly affect the company's costs and potential earnings, which can influence the value of its shares.",
+   "upside": "If tensions in the Middle East escalate, oil prices could rise sharply, potentially benefiting oil companies.",
+   "downside": "A weaker rupee makes imported crude oil more expensive, which could increase costs and reduce profits.",
+   "watch": [
+    "Oil price movements in the coming days",
+    "The strength of the Indian rupee against the US dollar",
+    "News regarding the Strait of Hormuz"
+   ],
+   "about": "Oil India Ltd. operates in the Oil Gas & Consumable Fuels sector.",
+   "basis": "8a0bfb1a5c1a",
+   "items": 12,
+   "updated": "2026-12-28T21:30+05:30",
    "model": "qwen/qwen3.8-27b"
   },
   "SONACOMS": {
@@ -313,20 +313,20 @@
    "model": "openai/gpt-oss-20b"
   },
   "IRCTC": {
-   "summary": "IRCTC has announced an interim cash dividend of ₹6 per share and set the record date for the dividend as 1‑Jan‑2027. It also disclosed changes in some of its top leadership positions.",
-   "why": "Shareholders will receive the dividend payout if they own the shares on the record date, and new leadership could influence the company’s future operations and profitability.",
-   "upside": "The dividend provides an immediate cash return to shareholders.",
-   "downside": "The share price may drop by the dividend amount on the ex‑date, and leadership changes could introduce uncertainty.",
+   "summary": "IRCTC has announced an interim dividend of six rupees per share, with a record date set for January 1, 2027. The company also reported changes in its top leadership team.",
+   "why": "The dividend provides a direct cash return to shareholders, while leadership changes may influence how the business is managed in the future.",
+   "upside": "New leaders could bring fresh strategies that improve the company's operations.",
+   "downside": "The departure of key executives might create uncertainty about the company's direction.",
    "watch": [
-    "Dividend record date 1‑Jan‑2027",
-    "Interim dividend declaration of ₹6 per share",
-    "Leadership changes at the company"
+    "The stock price adjustment on the ex-dividend date",
+    "How the new leadership team plans to run the business",
+    "Whether the dividend amount meets market expectations"
    ],
-   "about": "It provides catering and tourism services for Indian Railways.",
-   "basis": "d193b9f33da8",
-   "items": 5,
-   "updated": "2026-12-28T19:33+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "IRCTC is a consumer services company listed in India's Nifty 500 index.",
+   "basis": "002304968001",
+   "items": 4,
+   "updated": "2026-12-28T21:30+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "SUPREMEIND": {
    "summary": "PulsEdge noted recent exchange disclosures involving companies with similar names, including an update from Unitech Limited regarding a Supreme Court order and a financial clarification request for Supreme Infrastructure India Limited. These announcements highlight regulatory and legal updates tracked by the exchange.",
@@ -359,22 +359,6 @@
    "updated": "2026-12-28T15:31+05:30",
    "model": "openai/gpt-oss-120b"
   },
-  "RVNL": {
-   "summary": "Rail Vikas Nigam Ltd. has emerged as the lowest bidder for a new railway project from North Eastern Railway. At the same time, the government-owned company is approaching its upcoming dividend record date, and its shares have been highlighted as stocks to watch in the market.",
-   "why": "Winning new bids helps secure future revenue growth and adds potential income, while upcoming dividend payments provide cash returns to shareholders who own the stock before the record date.",
-   "upside": "Securing new railway project bids can add future revenue for the company.",
-   "downside": "Project execution delays could affect earnings, and being the lowest bidder does not guarantee final contract conversion.",
-   "watch": [
-    "Final conversion of the lowest bidder status into an official contract",
-    "Progress on project execution and potential delays",
-    "The upcoming dividend record date and ex-date price adjustments"
-   ],
-   "about": "Rail Vikas Nigam Ltd. is a rail infrastructure construction company included in the Nifty 500 index.",
-   "basis": "18f9db4a49dc",
-   "items": 4,
-   "updated": "2026-12-28T18:30+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "LLOYDSME": {
    "summary": "Lloyds Metals and Energy announced an update on its planned acquisition of a majority stake in Thriveni Earthmovers, investing an additional ₹606.76 crore to bring its holding to 71.69%. Details are still pending and the deal may not close.",
    "why": "The transaction could materially affect future earnings, but the deal is still pending and may not close.",
@@ -389,6 +373,22 @@
    "basis": "c0c72ce81f42",
    "items": 4,
    "updated": "2026-12-28T19:02+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "RVNL": {
+   "summary": "RVNL was announced as the lowest bidder (L1) for a North Eastern Railway project, winning the bid but still needing contract conversion and execution. The win could boost revenue, though delays remain a risk.",
+   "why": "Shareholders care because the project could add to earnings, but execution risk could affect profitability.",
+   "upside": "If the bid is converted into a contract and the project is completed on schedule, revenue and earnings could rise.",
+   "downside": "Project delays or failure to secure the final contract could hurt earnings.",
+   "watch": [
+    "Conversion of the L1 bid into a final contract",
+    "Project execution timeline and any delays",
+    "Potential stock volatility as highlighted in watch lists"
+   ],
+   "about": "Rail Vikas Nigam Ltd. is a rail infrastructure company that builds and maintains railway projects.",
+   "basis": "9b4e46c46ab5",
+   "items": 3,
+   "updated": "2026-12-28T21:30+05:30",
    "model": "openai/gpt-oss-120b"
   },
   "SOLARINDS": {
@@ -549,21 +549,6 @@
    "updated": "2026-12-28T19:02+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "IRCON": {
-   "summary": "PulsEdge flagged that IRCON International recently awarded a railway contract worth 234 crore rupees to HCC. The company is also approaching its cash dividend record date, meaning shareholders who own the stock in time will receive a payout.",
-   "why": "This matters because new contracts help support future business growth, while dividends provide a direct cash payout to current shareholders.",
-   "upside": "New project awards and upcoming dividend payouts could benefit the company and its investors.",
-   "downside": "Execution delays on projects could impact profit margins, and share prices often drop by the dividend amount on the ex-date.",
-   "watch": [
-    "Progress on the new railway contract",
-    "The upcoming dividend record date"
-   ],
-   "about": "IRCON International Ltd. is a construction company included in the Nifty 500 index of India's largest listed firms.",
-   "basis": "d7f0796d1c5e",
-   "items": 2,
-   "updated": "2026-12-28T13:30+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "BHARTIARTL": {
    "summary": "Bharti Airtel Ltd. was flagged by PulsEdge as a watch item.",
    "why": "It is one of India's largest listed companies in the Nifty 50 index.",
@@ -675,21 +660,21 @@
    "updated": "2026-12-28T11:15+05:30",
    "model": "openai/gpt-oss-120b"
   },
-  "IOC": {
-   "summary": "Indian Oil announced an interim dividend of ₹3 per share with record dates this week. It is listed among high dividend yield stocks for 2027. The Oil & Gas sector index fell 0.4% in the last session.",
-   "why": "Shareholders will receive the dividend, boosting total returns, but future cuts could happen if earnings fall.",
-   "upside": "Dividend payout could enhance shareholder returns.",
-   "downside": "Dividend cuts or earnings decline could reduce future payouts.",
+  "IRCON": {
+   "summary": "PulsEdge flagged that HCC secured a railway contract worth 234 crore rupees from IRCON International Ltd. This shows that IRCON is continuing to award new infrastructure work.",
+   "why": "This matters to shareholders because handing out and managing new contracts affects the company's future business growth and project pipeline.",
+   "upside": "Securing and managing new railway contracts could help support the company's ongoing business growth.",
+   "downside": "Execution delays or cost overruns on these projects could impact profit margins.",
    "watch": [
-    "Dividend record date and payout amount",
-    "Ex‑dividend price movement",
-    "Sustainability of high dividend yield in 2027"
+    "Progress on awarded railway contracts",
+    "Updates on project execution timelines",
+    "Any signs of cost overruns"
    ],
-   "about": "Indian Oil Corporation Ltd. operates in the oil and gas sector.",
-   "basis": "87fcbdc43399",
-   "items": 3,
-   "updated": "2026-12-28T09:46+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "IRCON International Ltd. is a construction company involved in infrastructure projects.",
+   "basis": "ebc583c9e6a2",
+   "items": 1,
+   "updated": "2026-12-28T21:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "BALKRISIND": {
    "summary": "Balkrishna Industries announced that it is converting some of its industrial land to residential or commercial use. This change could increase the value of the company's assets on its balance sheet, which is a record of what a company owns and owes.",
@@ -752,6 +737,22 @@
    "basis": "a61d141cb4e7",
    "items": 2,
    "updated": "2026-12-28T14:31+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "IOC": {
+   "summary": "Indian Oil Corporation Ltd. has announced an interim dividend of ₹3 per share. The company has also been highlighted on a list of stocks with high dividend yields for 2027.",
+   "why": "Dividend payouts can boost total returns for shareholders, making cash distributions an important part of owning the stock.",
+   "upside": "Being featured among high dividend yield stocks could bring more investor interest to the company.",
+   "downside": "Future dividend cuts or yields could become unsustainable if earnings fall.",
+   "watch": [
+    "The upcoming dividend record date this week",
+    "Any future changes in company earnings",
+    "Overall sector performance in oil and gas"
+   ],
+   "about": "Indian Oil Corporation Ltd. is a major player in India's oil, gas, and consumable fuels sector.",
+   "basis": "acd0668b64f7",
+   "items": 2,
+   "updated": "2026-12-28T21:30+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "DMART": {
