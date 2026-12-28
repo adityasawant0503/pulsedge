@@ -1,7 +1,32 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-28T11:09:02+05:30",
+ "updated": "2026-12-28T11:09:31+05:30",
  "items": [
+  {
+   "id": "7e2323c35b676274",
+   "time": "2026-12-28T11:08:36+05:30",
+   "headline": "Orchasp Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_24148_WebXMLFile_20261228_110835931.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "regulatory",
+   "action": "",
+   "reason": [],
+   "risks": [],
+   "plain": "Orchasp Limited announced its trading window will be closed for a period.",
+   "why": "No new business information, so share price is unlikely to move.",
+   "check": "",
+   "original": "Orchasp Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+   "latency": 56.0,
+   "lane": "fast"
+  },
   {
    "id": "f3b9d42add4e5a73",
    "time": "2026-12-28T11:08:22+05:30",
@@ -330,6 +355,53 @@
    "original": "Punjab Chemicals & Crop Protection Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 60.6,
    "lane": "fast"
+  },
+  {
+   "id": "82201e0f470c01e3",
+   "time": "2026-12-28T10:53:34+05:30",
+   "headline": "Axis Bank shares decline after lender reports cyber security incident",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/axis-bank-shares-decline-after-lender-reports-cyber-security-incident-126122800232_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "AXISBANK",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "impact": 45,
+   "confidence": 70,
+   "category": "operational",
+   "action": "Watch for any follow‑up statements on the incident’s resolution.",
+   "reason": [
+    "Cyber breach could affect customer confidence.",
+    "Bank says services remain unaffected, limiting immediate fallout."
+   ],
+   "risks": [
+    "Potential regulatory penalties.",
+    "Possible further system disruptions."
+   ],
+   "plain": "Axis Bank reported a cyber security breach but said its banking services are still running.",
+   "why": "A breach may worry investors, though no service impact yet, so the stock could dip.",
+   "check": "Look for updates on the investigation’s findings.",
+   "original": "The bank said it had initiated precautionary and remedial measures, adding that its banking services remained unaffected.",
+   "latency": 958.0,
+   "lane": "fast",
+   "quotes": {
+    "AXISBANK": {
+     "px": 1388.3,
+     "prev": 1393.3,
+     "move": -0.36,
+     "at": "2026-12-28T11:09:31+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "bcbe6afa921ea5ee",
@@ -2605,61 +2677,6 @@
    "check": "",
    "original": "INDIGO: GROWTH AFTER SEVERAL MONTHS DOMESTIC AIR TRAFFIC JUMPS IN DECEMBER 2026 DOMESTIC DAILY AIR TRAFFIC UP 5%/7% ON YOY/MOM BASIS",
    "latency": 41.1,
-   "lane": "fast"
-  },
-  {
-   "id": "53552de3572de99e",
-   "time": "2026-12-28T09:34:59+05:30",
-   "headline": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-   "source": "CNBC World Markets",
-   "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-   "section": "global",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "macro",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "Singapore charged a former Nvidia customer with $162 million in alleged criminal proceeds.",
-   "why": "No Indian listed company is involved, so it likely won’t affect Indian stock prices.",
-   "check": "",
-   "original": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
-   "latency": 63.1,
-   "lane": "fast"
-  },
-  {
-   "id": "6ded5263f9197a47",
-   "time": "2026-12-28T09:34:43+05:30",
-   "headline": "Oswal Cables IPO: Brokerages mixed on ₹435-cr issue; check key details",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/oswal-cables-ipo-brokerages-mixed-on-435-cr-issue-check-key-details-126122800146_1.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Cables"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "IPO News",
-   "action": "No action needed for existing listed stocks as this is a new company's IPO.",
-   "reason": [
-    "IPO news for a new listing.",
-    "No existing listed company impact."
-   ],
-   "risks": [],
-   "plain": "A new company is selling shares to the public for the first time.",
-   "why": "This does not affect companies that are already listed on the stock market.",
-   "check": "",
-   "original": "The IPO comprises a fresh issue of 2.83 crore shares worth ₹300 crore and an offer for sale of 1.27 crore shares aggregating ₹135 crore.",
-   "latency": 229.1,
    "lane": "fast"
   }
  ]
