@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-28T08:18:28+05:30",
+ "updated": "2026-12-28T08:24:27+05:30",
  "items": [
+  {
+   "id": "69a988f3f7afefa5",
+   "time": "2026-12-28T08:20:52+05:30",
+   "headline": "India's decade-long stock winning streak at risk as AI hedge fades",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/india-s-decade-long-stock-winning-streak-at-risk-as-ai-hedge-fades-126122800092_1.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Market"
+   ],
+   "impact": 20,
+   "confidence": 50,
+   "category": "Market Sentiment",
+   "action": "Monitor overall market breadth for signs of sustained weakness.",
+   "reason": [
+    "General market commentary on index performance.",
+    "No specific company or sector catalyst identified."
+   ],
+   "risks": [
+    "Broad market correction could affect all holdings."
+   ],
+   "plain": "The main stock market index has fallen recently, ending a long period of gains.",
+   "why": "This is a general market trend, not news about a specific company, so it does not change individual stock fundamentals.",
+   "check": "Look at the overall market index chart to see if the drop continues.",
+   "original": "The NSE Nifty 50 Index has dropped more than 3% in December after posting its best month since 2020 in November, a rally that briefly erased its losses for the year and took it close to a record high",
+   "latency": 216.0,
+   "lane": "fast"
+  },
   {
    "id": "a3157b9c206ae6f5",
    "time": "2026-12-28T08:18:01+05:30",
@@ -39,6 +71,62 @@
    "check": "Look for news on new gas station openings in Gujarat.",
    "original": "GUJARAT LAUNCHES CITY GAS DISTRIBUTION POLICY 2026 AIMED AT INCREASING PNG COVERAGE ACROSS EVERY TALUKA AND ACCELERATE HEAVY-DUTY CNG/LNG ADOPTION (GUJARAT ENERGY; ADANI TOTAL GAS)",
    "latency": 27.8,
+   "lane": "fast"
+  },
+  {
+   "id": "32e639130307b5ad",
+   "time": "2026-12-28T08:12:11+05:30",
+   "headline": "Stocks to watch: Infosys, Dr Reddy's, Olectra Green, IREDA, Tata Power",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stocks-to-watch-december-28-infosys-dr-reddy-s-olectra-green-ireda-tata-power-126122800085_1.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "IREDA",
+     "direction": "up"
+    },
+    {
+     "symbol": "INFY",
+     "direction": "up"
+    },
+    {
+     "symbol": "OLECTRA",
+     "direction": "up"
+    },
+    {
+     "symbol": "RAILTEL",
+     "direction": "up"
+    },
+    {
+     "symbol": "TATAPOWER",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "IT",
+    "Pharma",
+    "EV",
+    "Finance"
+   ],
+   "impact": 10,
+   "confidence": 10,
+   "category": "Stock Watchlist",
+   "action": "No specific action required as this is a routine list of stocks in focus.",
+   "reason": [
+    "Routine 'stocks to watch' list without specific news catalysts.",
+    "No new information provided for the named companies."
+   ],
+   "risks": [
+    "None specific to this headline."
+   ],
+   "plain": "A list of five companies is highlighted as being watched by traders today.",
+   "why": "This is just a list of names, not news about what happened to them, so it has no direct impact on their value.",
+   "check": "Check the news feed for specific updates on these companies later in the day.",
+   "original": "Stock to watch today: Infosys, Dr Reddy's Laboratories, Olectra Green, IREDA, Tata Power and RailTel Corporation of India are among the stocks in focus on key business developments.",
+   "latency": 737.0,
    "lane": "fast"
   }
  ]
