@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-28T09:46+05:30",
+ "updated": "2026-12-28T10:00+05:30",
  "nifty50": {
   "updated": "2026-12-28",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "Indian stocks started Monday with mixed signals, as the GIFT Nifty pointed to a higher opening despite falling Asian markets. Global tech stocks dipped after the US allowed a law to restrict chip exports to China, which weighed on Indian IT shares. Meanwhile, a railway company secured a new 234 crore rupee contract, and Gujarat launched a plan to expand gas usage for heavy vehicles.",
+  "summary": "The main stock index fell below a key short-term average, with experts noting a potential drop if it loses the 25,000 level. Foreign investors reduced their long-term bets, moving from 26% to 23% long positions. IT and consumer goods stocks were the weakest performers, while banks and metals held steady. Individual companies like Olectra and L&T saw positive news from new contracts and AI projects.",
   "themes": [
-   "US-China chip restrictions are creating uncertainty for global and Indian tech firms.",
-   "Government infrastructure projects continue to provide new work for construction and transport companies.",
-   "Market sentiment is cautious as the main index trades below key long-term averages."
+   "Big companies are expanding into new areas like AI and electric vehicles.",
+   "Weather and policy changes are affecting specific industries like sugar and gas.",
+   "Investor confidence is cooling as the main index drops below key support levels."
   ],
   "watch": [
-   "Whether the main stock index holds above the 25,000 level or faces further downside.",
-   "The outcome of the IRCTC board meeting regarding shareholder cash payments.",
-   "How global tech companies react to the new US export control laws."
+   "Whether the main index holds above the 25,000 level or drops further.",
+   "How the new Gujarat gas policy affects fuel company sales.",
+   "If the sugar company's business recovers as rain patterns improve."
   ],
   "date": "2026-12-28",
-  "basis": "4e9a0b535c89",
-  "updated": "2026-12-28T09:15+05:30",
+  "basis": "017fed0e0338",
+  "updated": "2026-12-28T10:00+05:30",
   "model": "qwen/qwen3.8-27b",
-  "items": 26
+  "items": 34
  },
  "stocks": {
   "VEDL": {
@@ -219,22 +219,6 @@
    "updated": "2026-12-28T09:30+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "BANKINDIA": {
-   "summary": "Bank of India reported a cyber incident that may have compromised some customer credentials and has temporarily suspended certain fund transfer services. The bank says the incident has no material impact on operations, but sector‑wide security concerns have risen, and the Financials index fell 0.4% in the last session.",
-   "why": "Shareholders should watch how the security breach affects the bank’s reputation and any potential regulatory penalties, as earnings are also tied to loan growth data released by the RBI.",
-   "upside": "If the breach is contained quickly and services resume without major issues, the bank’s reputation could recover, supporting its share performance.",
-   "downside": "Prolonged service disruptions or regulatory fines from the cyber incident could hurt the bank’s earnings and investor confidence.",
-   "watch": [
-    "Further updates on the cyber incident and any customer data exposure",
-    "RBI’s loan and advance figures for Bank of India",
-    "Restoration of the suspended fund transfer services and customer response"
-   ],
-   "about": "Bank of India is a commercial bank offering a range of banking and financial services in India.",
-   "basis": "939ac36c2c98",
-   "items": 4,
-   "updated": "2026-12-25T19:30+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
   "MINDACORP": {
    "summary": "Minda Corporation has disclosed several new commercial agreements, including a joint cooperation with Beijing Jingwei Hirain Technologies on advanced automotive electronics and EV technologies, and it has also reported a regulatory notice. The auto components sector index fell 1.6% in the last session, adding broader market pressure.",
    "why": "These developments could affect the company’s future revenue streams and earnings, making them important for shareholders.",
@@ -251,6 +235,22 @@
    "updated": "2026-12-28T06:57+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "OLECTRA": {
+   "summary": "Olectra Greentech shares rose over 8% after its subsidiary won a contract to supply 700 electric buses. This order is valued at approximately ₹800 crore.",
+   "why": "Winning large contracts like this can help the company grow its future sales. However, the stock has already fallen 19% in 2026, so investors are watching how this news affects its value.",
+   "upside": "The new contract shows strong demand for the company's electric buses, which could support future revenue.",
+   "downside": "Delays in delivering the buses could hurt investor confidence, and the share price might settle down after the recent jump.",
+   "watch": [
+    "How quickly the company starts delivering the 700 buses.",
+    "Whether the share price stabilizes after the recent 8% jump.",
+    "General trends in the auto sector, which has recently declined."
+   ],
+   "about": "Olectra Greentech operates in the automobile and auto components sector, specifically supplying electric buses.",
+   "basis": "bc32b3671d6f",
+   "items": 2,
+   "updated": "2026-12-28T10:00+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "INOXWIND": {
    "summary": "Inox Wind was highlighted in a recent analyst note as a sub‑₹100 stock to watch and the company announced it has secured a new contract to build wind turbines.",
    "why": "The contract could lift future sales, while the analyst mention may affect the share’s volatility.",
@@ -266,6 +266,22 @@
    "items": 2,
    "updated": "2026-12-28T08:16+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "BANKINDIA": {
+   "summary": "Bank of India is part of a group of banks recently hit by cyber attacks, which has raised security concerns across the sector. At the same time, the Reserve Bank of India released weekly data on bank loans, which is closely watched because it affects bank earnings.",
+   "why": "Security worries can make investors nervous and may cause short-term price drops, while loan growth data helps show how well the bank is performing.",
+   "upside": "The cyber attacks may be contained quickly without causing any major financial loss.",
+   "downside": "Security concerns could dent investor confidence and lead to short-term price drops for the bank's shares.",
+   "watch": [
+    "How quickly the cyber attacks are resolved",
+    "Updates to the RBI's weekly loan and advance figures",
+    "Overall movement of the Financials sector index"
+   ],
+   "about": "Bank of India is a financial services company listed in India's Nifty 500 index.",
+   "basis": "1419e385d1bd",
+   "items": 2,
+   "updated": "2026-12-28T10:00+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "ETERNAL": {
    "summary": "Eternal Ltd. secured more than ₹500 crore of orders from major food‑delivery platforms such as Blinkit, Zomato and District. The new contracts could lift the company's revenue and earnings. However, the company faces execution risk in delivering these orders.",
@@ -443,21 +459,21 @@
    "updated": "2026-12-28T09:30+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "OLECTRA": {
-   "summary": "Olectra Greentech secured an ₹800‑crore order for 700 electric buses, while its shares fell about 19% in 2026 and the auto sector index slipped.",
-   "why": "The large contract could improve growth prospects for the electric‑bus maker, impacting shareholders.",
-   "upside": "Successful delivery of the bus order could boost the company's growth outlook.",
-   "downside": "Execution delays could hurt sentiment and the share price.",
+  "LT": {
+   "summary": "Larsen & Toubro has launched a new computing platform called LTN in partnership with NVIDIA. The company also announced plans to build a large-scale AI data center in India to support local AI infrastructure.",
+   "why": "This move shows the company is expanding into the fast-growing artificial intelligence sector, which could create new sources of income beyond traditional construction work.",
+   "upside": "Building AI infrastructure could open up a new, high-growth area for the company and help position India as a key hub for technology.",
+   "downside": "These new projects may take a long time to start making money, and there are risks related to funding and successfully executing such large-scale technical builds.",
    "watch": [
-    "Progress on the 700‑bus order",
-    "Further movement of OLECTRA stock",
-    "Auto sector index trends"
+    "Updates on the construction progress of the AI data center.",
+    "Any news about how much money the company is spending on these new tech projects.",
+    "Signs that the new computing platform is starting to generate actual revenue."
    ],
-   "about": "Olectra Greentech manufactures electric buses.",
-   "basis": "cf9418143339",
-   "items": 1,
-   "updated": "2026-12-28T08:30+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "Larsen & Toubro is a major Indian construction company that is also expanding into building high-tech infrastructure like AI data centers.",
+   "basis": "06175711e4be",
+   "items": 3,
+   "updated": "2026-12-28T10:00+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "RVNL": {
    "summary": "Rail Vikas Nigam Ltd. is set to pay a cash dividend to shareholders who hold the stock before the record date in late December 2026. The stock is currently on watchlists for potential high trading activity and volatility.",
