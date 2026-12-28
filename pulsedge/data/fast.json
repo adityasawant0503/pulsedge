@@ -1,7 +1,37 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-28T09:03:27+05:30",
+ "updated": "2026-12-28T09:04:58+05:30",
  "items": [
+  {
+   "id": "cf3e09f63e23bf51",
+   "time": "2026-12-28T09:03:28+05:30",
+   "headline": "INDIA 10 YEAR BENCHMARK GOVT BOND YIELD AT 7.2710% VS 7.2706% PREVIOUS CLOSE",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/12352",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Bonds",
+    "Macro"
+   ],
+   "impact": 5,
+   "confidence": 90,
+   "category": "Market Data",
+   "action": "No specific action required for equity traders.",
+   "reason": [
+    "Bond yield movement is minimal (0.0004%)."
+   ],
+   "risks": [],
+   "plain": "The interest rate on a key government bond changed by a tiny amount.",
+   "why": "This is a routine daily data point that does not signal a major shift in the economy or stock market.",
+   "check": "",
+   "original": "INDIA 10 YEAR BENCHMARK GOVT BOND YIELD AT 7.2710% VS 7.2706% PREVIOUS CLOSE",
+   "latency": 90.5,
+   "lane": "fast"
+  },
   {
    "id": "ed1ae9e4cf723834",
    "time": "2026-12-28T09:02:54+05:30",
@@ -130,6 +160,58 @@
    "check": "",
    "original": "US markets today: AI chip stocks like Nvidia, AMD, Intel, Broadcom and Marvell Technology are likely to remain in focus on Monday, December 28, as reports of AI-assisted cyberattacks across Asia raise fresh questions about the growing cybersecurity risks.",
    "latency": 200.5,
+   "lane": "fast"
+  },
+  {
+   "id": "c30e50133cf9acee",
+   "time": "2026-12-28T08:35:47+05:30",
+   "headline": "Negative Breakout: These 6 stocks closed below their 200-DMAs",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-6-stocks-closed-below-their-200-dmas/slideshow/137095728.cms",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "GODREJPROP",
+     "direction": "down"
+    },
+    {
+     "symbol": "MPHASIS",
+     "direction": "down"
+    },
+    {
+     "symbol": "UNITDSPR",
+     "direction": "down"
+    },
+    {
+     "symbol": "WIPRO",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "IT",
+    "FMCG",
+    "Real Estate"
+   ],
+   "impact": 40,
+   "confidence": 70,
+   "category": "Technical Signal",
+   "action": "Monitor if these stocks can reclaim the 200-day average line in the coming days.",
+   "reason": [
+    "Closing below the 200-day moving average is a bearish technical signal.",
+    "Multiple large-cap stocks showing this pattern suggests broader weakness."
+   ],
+   "risks": [
+    "Technical signals can fail if strong buying returns.",
+    "No fundamental news provided to explain the drop."
+   ],
+   "plain": "Several large companies ended the day trading at prices lower than their long-term average.",
+   "why": "This pattern often suggests that the stock's long-term trend may be turning downward, which could affect its value.",
+   "check": "Look at the stock chart to see if it stays below the long-term average line.",
+   "original": "Six Nifty200 stocks, including Mphasis, United Spirits, Wipro and Godrej Properties, closed below their respective 200-day moving averages (DMA) on December 24, according to StockEdge technical scan data. The 200-DMA is a key indicator used by traders to assess a stock's long-term trend.",
+   "latency": 1751.5,
    "lane": "fast"
   },
   {
