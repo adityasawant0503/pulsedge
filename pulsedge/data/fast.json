@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-28T08:34:58+05:30",
+ "updated": "2026-12-28T08:37:57+05:30",
  "items": [
   {
    "id": "9c74d82f8172ae4b",
@@ -72,6 +72,45 @@
    "check": "Look at how aviation and paint stocks move in the first hour of trading.",
    "original": "Brent crude has remained steady at about $90 a barrel since Thursday, after US President Donald Trump ruled out any immediate military action against Iran, easing fears of further disruptions to Middle East supply.",
    "latency": 161.0,
+   "lane": "fast"
+  },
+  {
+   "id": "faff88cf8d0016a2",
+   "time": "2026-12-28T08:24:58+05:30",
+   "headline": "Oil falls as US push for direct talks with Iran reduces West Asia tensions",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/commodities/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-west-asia-tensions-126122800078_1.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "OIL",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Energy",
+    "Oil & Gas"
+   ],
+   "impact": 20,
+   "confidence": 60,
+   "category": "Commodity Price Movement",
+   "action": "Monitor global crude benchmarks for sustained declines before expecting significant movement in domestic oil stocks.",
+   "reason": [
+    "A 0.6% drop in Brent and WTI is a minor, routine fluctuation.",
+    "Geopolitical de-escalation reduces the risk premium on oil, but the magnitude is too small for immediate material impact."
+   ],
+   "risks": [
+    "Sudden geopolitical reversals could spike prices again.",
+    "Domestic refining margins may not adjust immediately to global price changes."
+   ],
+   "plain": "Global oil prices dropped slightly because tensions in the Middle East eased.",
+   "why": "A small price drop usually doesn't change the value of oil companies enough to act on immediately.",
+   "check": "Check if oil prices stay low for several days to see if it becomes a trend.",
+   "original": "Brent futures were down 55 cents, or 0.61%, at $90.25 a ‌barrel at 0139 GMT, while US West Texas Intermediate futures were down 50 cents, or 0.62%, at $80.43",
+   "latency": 779.1,
    "lane": "fast"
   },
   {
