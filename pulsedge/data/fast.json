@@ -1,7 +1,93 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-28T17:55:18+05:30",
+ "updated": "2026-12-28T17:55:50+05:30",
  "items": [
+  {
+   "id": "0d22d8002bf7787c",
+   "time": "2026-12-28T17:55:33+05:30",
+   "headline": "Share India Securities Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/SISL_28122026175440_Reg30Penalty28122026signed.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Share India Securities Limited has informed the Exchange about Action(s) taken or orders passed |SUBJECT: Action(s) taken or orders passed",
+   "latency": 17.5,
+   "lane": "fast"
+  },
+  {
+   "id": "88305606f9955518",
+   "time": "2026-12-28T17:55:32+05:30",
+   "headline": "Uravi Defence and Technology Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_16015_WebXMLFile_20261228_175532048.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "URAVI DEFENCE AND TECHNOLOGY LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+   "latency": 18.5,
+   "lane": "fast"
+  },
+  {
+   "id": "3dfec5073fadca81",
+   "time": "2026-12-28T17:55:15+05:30",
+   "headline": "Muthoot Finance Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_4732_WebXMLFile_20261228_175514562.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "MUTHOOTFIN",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Muthoot Finance Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+   "latency": 35.5,
+   "lane": "fast"
+  },
   {
    "id": "d51656a9476c1a2f",
    "time": "2026-12-28T17:53:06+05:30",
@@ -2198,104 +2284,6 @@
    "check": "",
    "original": "IFB Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 97.8,
-   "lane": "fast"
-  },
-  {
-   "id": "6d55a257ce694e16",
-   "time": "2026-12-28T17:15:17+05:30",
-   "headline": "Tata Steel Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/content/debt/WDM/NIDHIFADNAVIS_28122026171408_BSENSECP.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "TATASTEEL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Metals"
-   ],
-   "impact": 10,
-   "confidence": 90,
-   "category": "Corporate Action",
-   "action": "",
-   "reason": [
-    "Confirmation of debt servicing is a routine operational update."
-   ],
-   "risks": [],
-   "plain": "The company confirmed the timely payment of interest and principal on debt securities.",
-   "why": "Fulfilling debt obligations is expected and rarely moves the stock price significantly.",
-   "check": "",
-   "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
-   "latency": 132.4,
-   "lane": "fast"
-  },
-  {
-   "id": "c06bc77028dc52cb",
-   "time": "2026-12-28T17:15:00+05:30",
-   "headline": "RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’",
-   "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264",
-   "section": "macro",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "BANKINDIA",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Macro",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Today, the Reserve Bank of India released its annual web publication entitled ‘ Statistical Tables Relating to Banks in India: 2025-26 ’ covering the activities of the Indian banking sector. 2. The publication presents entity-wise information on major items of liabilities and assets along with their",
-   "latency": 79.5,
-   "lane": "fast"
-  },
-  {
-   "id": "3f379c6c1b486667",
-   "time": "2026-12-28T17:14:29+05:30",
-   "headline": "BHARAT FORGE: CO MAKES INVESTMENT OF ₹2338.44 MILLION IN BHARAT FORGE AMERICA INC.; INVESTMENT TO BE COMPLETED BY DECEMBER 28, 2026; BFA IS A WHOLLY OWNED SUBSIDIARY WITH A TURNOVER OF $3.76 MILLION FOR FY26",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/12416",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "BHARATFORG",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "BHARAT FORGE: CO MAKES INVESTMENT OF ₹2338.44 MILLION IN BHARAT FORGE AMERICA INC.; INVESTMENT TO BE COMPLETED BY DECEMBER 28, 2026; BFA IS A WHOLLY OWNED SUBSIDIARY WITH A TURNOVER OF $3.76 MILLION FOR FY26",
-   "latency": 81.2,
    "lane": "fast"
   }
  ]
