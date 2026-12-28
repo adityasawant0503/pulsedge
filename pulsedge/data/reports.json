@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-28T13:00+05:30",
+ "updated": "2026-12-28T13:15+05:30",
  "nifty50": {
   "updated": "2026-12-28",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "Bank stocks faced pressure from cyberattack worries and unconfirmed news about Yes Bank, while IT shares fell sharply. On the positive side, Ramky Infrastructure and Olectra Greentech saw gains after winning large government contracts. Cyient DLM dropped 20% after lowering its future profit expectations. Foreign investors slightly reduced their long positions in the market.",
+  "summary": "Today the market saw a mix of corporate news and sector moves. IZMO delivered its first custom semiconductor package for defence, while Cyient cut FY27 guidance and saw a 20% share fall. Yes Bank faced questions over a possible Japanese buyer and a fundraise, and EUREKA received a major tax relief. Sector indices were flat for banks, slightly down for metals, and IT, FMCG and realty were the weakest performers.",
   "themes": [
-   "Security concerns and ownership rumors weighed on bank stocks.",
-   "Infrastructure and EV companies rallied on new contract wins.",
-   "IT sector saw significant selling as investors adjusted positions."
+   "Defence and infrastructure contracts boosting companies",
+   "Earnings guidance and tax relief affecting shares",
+   "Bank sector facing ownership and funding questions"
   ],
   "watch": [
-   "Official confirmation or denial of the Japanese buyer for Yes Bank.",
-   "Box office collections for PVR Inox's recent film releases.",
-   "Further updates on cyberattack incidents affecting other banks."
+   "Yes Bank ownership and fundraise developments",
+   "Cyient future guidance and potential further downgrades",
+   "EUREKA tax appeal status and any further changes"
   ],
   "date": "2026-12-28",
-  "basis": "c1eb1291b558",
-  "updated": "2026-12-28T12:16+05:30",
-  "model": "qwen/qwen3.8-27b",
-  "items": 78
+  "basis": "44a13db40826",
+  "updated": "2026-12-28T13:15+05:30",
+  "model": "openai/gpt-oss-20b",
+  "items": 100
  },
  "stocks": {
   "VEDL": {
@@ -203,6 +203,38 @@
    "updated": "2026-12-28T06:57+05:30",
    "model": "qwen/qwen3.8-27b"
   },
+  "DIVISLAB": {
+   "summary": "Divi's Laboratories shares rallied along with other pharma stocks, while a large investor bought ₹88 crore of shares and another sold the same amount in a block deal. The activity reflects both confidence and potential cash needs.",
+   "why": "Large institutional trades can signal confidence or concern, and the pharma rally indicates strong demand and product pipelines.",
+   "upside": "Positive demand and product pipelines could support the stock.",
+   "downside": "Regulatory setbacks could reverse gains.",
+   "watch": [
+    "Regulatory news affecting pharma stocks",
+    "Future block deals by large investors",
+    "Sector index movement"
+   ],
+   "about": "",
+   "basis": "ebf4923006cf",
+   "items": 3,
+   "updated": "2026-12-28T13:15+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "TITAN": {
+   "summary": "Titan Company Ltd. saw a block buy of 1.1 lakh shares by Valient Capital Master Fund L P and a block sell of the same size by Valient Mauritius Partners Limited, each at ₹4,802.9, totaling ₹52.3 crore. The Consumer Durables sector index fell 1.2% in the last session and 1.9% over five sessions.",
+   "why": "Large institutional trades can indicate confidence or concern, but a single trade each way does not show a clear trend for shareholders.",
+   "upside": "",
+   "downside": "",
+   "watch": [
+    "Next block deals or institutional activity involving Titan",
+    "Sector index performance in the Consumer Durables segment",
+    "Any further large trades by major investors"
+   ],
+   "about": "Titan Company Ltd. is a consumer durables company listed in the Nifty 50.",
+   "basis": "26500ef59149",
+   "items": 2,
+   "updated": "2026-12-28T13:15+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "OIL": {
    "summary": "Oil India is navigating a market where oil prices slipped slightly and foreign investors pulled a large amount of money from Indian equities. The broader oil sector showed a modest decline in the last session.",
    "why": "Shareholders should watch earnings because lower oil prices can cut revenue, while foreign fund flows can move the stock price up or down.",
@@ -314,6 +346,21 @@
    "updated": "2026-12-28T08:16+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "HAL": {
+   "summary": "Hindustan Aeronautics management has shared a strong profit margin outlook for the coming years. Profit margins show how much money a company keeps as profit after paying its costs.",
+   "why": "This matters because stable or growing profit margins point to healthy business operations and good cost control.",
+   "upside": "Maintaining strong profit margins could support the company's financial health.",
+   "downside": "Execution delays in defense orders could create challenges.",
+   "watch": [
+    "Profit margin updates",
+    "Defense order execution progress"
+   ],
+   "about": "",
+   "basis": "c82310cde3e8",
+   "items": 1,
+   "updated": "2026-12-28T13:15+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "PVRINOX": {
    "summary": "PVR INOX shares fell about 8% recently, even though major films like Avengers: Doomsday and Dune were released. Investors are worried these movies may not earn enough to boost the company's profits.",
    "why": "If the films do not bring in strong ticket sales, the company's earnings could stay low, which may keep the share price under pressure.",
@@ -394,6 +441,22 @@
    "updated": "2026-12-25T14:31+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "RELIANCE": {
+   "summary": "Reliance Industries saw a large investor sell about ₹41 crore worth of shares in a single trade. Around the same time, an analyst suggested the stock could be a good buy, though no specific new news was given for this recommendation.",
+   "why": "These moves show that big investors are actively trading the stock, which can cause short-term price changes. The mixed signals from the sale and the analyst note mean the direction is not clear yet.",
+   "upside": "The analyst’s positive view suggests some experts believe the stock has room to grow.",
+   "downside": "The large sale by a major investor could indicate they are less confident in the stock's future performance.",
+   "watch": [
+    "Whether other large investors are buying or selling Reliance shares.",
+    "If the analyst provides more details on why they recommend the stock.",
+    "How the Oil & Gas sector performs in the coming days."
+   ],
+   "about": "Reliance Industries is a major Indian company in the oil, gas, and consumer fuels sector.",
+   "basis": "318e2dfe6e54",
+   "items": 2,
+   "updated": "2026-12-28T09:30+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "AEGISLOG": {
    "summary": "Aegis Logistics faces growth hurdles as temporary industry tailwinds fade. Project delays are also weighing on the company's high stock valuations.",
    "why": "High stock prices demand flawless execution from the company. When market tailwinds slow down, rich valuations often face a reality check.",
@@ -408,6 +471,37 @@
    "basis": "16b7f16e5638",
    "items": 1,
    "updated": "2026-12-28T11:45+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "M&MFIN": {
+   "summary": "Valiant Mauritius Partners sold 12.7 lakh shares of Mahindra & Mahindra Financial Services worth about ₹32 crore in a block deal. At the same time, Valiant Capital Master Fund bought shares worth the same amount. Meanwhile, the financial sector index saw small declines over the last one and five sessions.",
+   "why": "Large trades by major investors are worth noticing, though one trade does not make a trend. They can mean an investor needs cash or sees different prospects.",
+   "upside": "",
+   "downside": "Large investors selling their shares can sometimes mean they see less upside for the company.",
+   "watch": [
+    "Further block deals or large trades by major investors",
+    "Performance of the financial sector index",
+    "Company business updates and results"
+   ],
+   "about": "Mahindra & Mahindra Financial Services Ltd. is a company in the financial services sector and part of the Nifty 500 index.",
+   "basis": "92097cd9d058",
+   "items": 1,
+   "updated": "2026-12-28T13:15+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "DMART": {
+   "summary": "A large investor recently sold about 31 crore rupees worth of Avenue Supermarts shares in a single block trade. At the same time, another fund named Valiant Capital Master Fund bought shares worth the same amount.",
+   "why": "Big trades by large investors can mean they are changing their minds about the company's future, or they might just need cash. One trade on its own does not show a clear trend.",
+   "upside": "",
+   "downside": "Large investors selling their shares could mean they see less potential for the stock to rise.",
+   "watch": [
+    "More big-investor trades disclosed by the NSE",
+    "Whether other large shareholders buy or sell shares"
+   ],
+   "about": "Avenue Supermarts Ltd. is a consumer services company included in India's Nifty 500 index.",
+   "basis": "eea57818ed3d",
+   "items": 1,
+   "updated": "2026-12-28T13:15+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "IRCTC": {
@@ -649,54 +743,6 @@
    "items": 2,
    "updated": "2026-12-25T15:46+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "CDSL": {
-   "summary": "CDSL and its main competitor, NSDL, have started including bank deposit details in their consolidated account statements. This update makes the monthly reports more useful for investors by showing their full financial picture in one place.",
-   "why": "This feature could make CDSL's service more attractive to investors, potentially helping the company grow its customer base. However, the benefit may be limited if competitors offer the same feature soon.",
-   "upside": "The added utility of the account statements could help CDSL attract and retain more customers.",
-   "downside": "Competitors may launch similar features, which could reduce CDSL's advantage in the market.",
-   "watch": [
-    "How quickly competitors respond with similar bank deposit features",
-    "Whether this update leads to a noticeable increase in new customer sign-ups",
-    "General trends in the Financial Services sector, which has recently dipped slightly"
-   ],
-   "about": "CDSL is a financial services company that acts as a stock registry, holding investor securities in electronic form.",
-   "basis": "ce901ddb3f68",
-   "items": 2,
-   "updated": "2026-12-28T08:30+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
-  "DIVISLAB": {
-   "summary": "Divi's Laboratories saw its shares rally sharply as part of a broader surge in healthcare stocks. The company also experienced a block deal where shares worth 88 crore rupees changed hands between two related entities.",
-   "why": "Big stock price moves and large share trades matter because they show high market interest and shifting positions among major investors.",
-   "upside": "Strong demand and product pipelines could continue to support the stock.",
-   "downside": "Regulatory setbacks could reverse recent gains.",
-   "watch": [
-    "Regulatory news that could impact pharma stocks",
-    "Further large share trades by big investors",
-    "Overall movement in the healthcare sector index"
-   ],
-   "about": "Divi's Laboratories Ltd. is a healthcare company listed on India's Nifty 500 index.",
-   "basis": "6c271235233b",
-   "items": 1,
-   "updated": "2026-12-28T13:00+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "RELIANCE": {
-   "summary": "Reliance Industries saw a large investor sell about ₹41 crore worth of shares in a single trade. Around the same time, an analyst suggested the stock could be a good buy, though no specific new news was given for this recommendation.",
-   "why": "These moves show that big investors are actively trading the stock, which can cause short-term price changes. The mixed signals from the sale and the analyst note mean the direction is not clear yet.",
-   "upside": "The analyst’s positive view suggests some experts believe the stock has room to grow.",
-   "downside": "The large sale by a major investor could indicate they are less confident in the stock's future performance.",
-   "watch": [
-    "Whether other large investors are buying or selling Reliance shares.",
-    "If the analyst provides more details on why they recommend the stock.",
-    "How the Oil & Gas sector performs in the coming days."
-   ],
-   "about": "Reliance Industries is a major Indian company in the oil, gas, and consumer fuels sector.",
-   "basis": "318e2dfe6e54",
-   "items": 2,
-   "updated": "2026-12-28T09:30+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "ENGINERSIN": {
    "summary": "Engineers India was mentioned in a short‑term buying recommendation by an expert. No other recent company‑specific events were flagged.",
