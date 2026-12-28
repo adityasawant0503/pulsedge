@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-28T10:19:01+05:30",
+ "updated": "2026-12-28T10:22:03+05:30",
  "items": [
   {
    "id": "b1ffd183c5a1ec14",
@@ -227,6 +227,43 @@
    }
   },
   {
+   "id": "c6e144a219737780",
+   "time": "2026-12-28T10:11:45+05:30",
+   "headline": "GMDC among 4 stocks showing RSI Trending Up. Own any?",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/gmdc-among-4-stocks-showing-rsi-trending-up-own-any/slideshow/137097206.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "JUBLINGREA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Pharma"
+   ],
+   "impact": 10,
+   "confidence": 20,
+   "category": "technical_scan",
+   "action": "No action required; technical scans do not confirm fundamental changes.",
+   "reason": [
+    "RSI trending up is a lagging technical indicator, not a fundamental catalyst.",
+    "The headline describes a past price move rather than new information."
+   ],
+   "risks": [
+    "Technical signals can reverse quickly without underlying news."
+   ],
+   "plain": "A computer scan noted that one stock's price momentum looked strong recently.",
+   "why": "This is just a math calculation on past prices, not new news about the company's business.",
+   "check": "",
+   "original": "On 24 December, the RSI Trending Up scan flagged four Nifty500 stocks that gained over 6%, based on StockEdge data. Jubilant Ingrevia had the highest reading, with RSI at 69.83 against 47.63 earlier, at Rs 662.4.",
+   "latency": 618.2,
+   "lane": "fast"
+  },
+  {
    "id": "590711b070bafa72",
    "time": "2026-12-28T10:11:26+05:30",
    "headline": "Pidilite In Focus (-ve) Pidilite hikes dealer rebates/discounts by Rs 4–10/kg (~3%)",
@@ -304,6 +341,38 @@
    "check": "Monitor FDA updates for any further observations or corrective actions.",
    "original": "IOL CHEMICALS & PHARMACEUTICALS : CO COMPLETES USFDA INSPECTION AT BARNALA FACILITY; INSPECTION CONDUCTED FROM DECEMBER 21 TO DECEMBER 25, 2026; ONE PROCEDURAL OBSERVATION ISSUED, NO DATA INTEGRITY ISSUES",
    "latency": 87.5,
+   "lane": "fast"
+  },
+  {
+   "id": "a1cbbd877e79b4e3",
+   "time": "2026-12-28T10:10:26+05:30",
+   "headline": "Rupee falls 9 paise to 93.10 against US dollar in early trade",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-9-paise-to-93-10-against-us-dollar-in-early-trade/articleshow/137097127.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Macro"
+   ],
+   "impact": 15,
+   "confidence": 80,
+   "category": "currency_move",
+   "action": "Monitor currency-sensitive sectors if the rupee weakness persists beyond the day.",
+   "reason": [
+    "A 9-paise move is minor and within normal daily volatility.",
+    "No specific listed company is named or directly impacted in a material way."
+   ],
+   "risks": [
+    "Sustained rupee weakness could hurt import-heavy sectors later."
+   ],
+   "plain": "The Indian rupee lost a tiny amount of value against the US dollar this morning.",
+   "why": "This is a very small change that happens every day and does not change the value of your shares.",
+   "check": "",
+   "original": "The rupee fell nine paise to 93.10 against the dollar in early Monday trade, pressured by dollar strength, weaker equities, elevated Treasury yields and thin holiday liquidity. The dollar index gained 0.28 per cent, while Brent crude was at USD 90.84 a barrel. Analysts saw USD/INR moving toward 93.5",
+   "latency": 697.2,
    "lane": "fast"
   },
   {
@@ -799,6 +868,58 @@
    "check": "",
    "original": "Finolex Cables Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 73.1,
+   "lane": "fast"
+  },
+  {
+   "id": "281db53c92692b4b",
+   "time": "2026-12-28T09:49:37+05:30",
+   "headline": "Tech picks: Eternal among 4 stocks to buy for healthy returns in short term",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-eternal-among-4-stocks-to-buy-for-healthy-returns-in-short-term/slideshow/137097054.cms",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "CIPLA",
+     "direction": "up"
+    },
+    {
+     "symbol": "ETERNAL",
+     "direction": "up"
+    },
+    {
+     "symbol": "HEGAM",
+     "direction": "up"
+    },
+    {
+     "symbol": "LICHSGFIN",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Pharma",
+    "IT",
+    "Metals",
+    "Financials"
+   ],
+   "impact": 5,
+   "confidence": 10,
+   "category": "broker_recommendation",
+   "action": "Ignore broker 'buy' lists; they are opinions, not facts about the company.",
+   "reason": [
+    "This is a round-up of analyst recommendations, not company-specific news.",
+    "Broker ratings do not guarantee price movement and are often lagging."
+   ],
+   "risks": [
+    "Following buy lists blindly can lead to buying at local highs."
+   ],
+   "plain": "Some financial advisors suggested buying four different stocks for short-term gains.",
+   "why": "This is just an opinion from experts, not a new fact about the companies that changes their value.",
+   "check": "",
+   "original": "Markets traded in a narrow range near year-end as rising crude prices and long-term bond yields fueled inflation and valuation concerns. Analysts nonetheless highlighted four short-term opportunities: HEG Advanced Materials, LIC Housing Finance, Eternal and Cipla. HEG's plan set entry at Rs 323, sto",
+   "latency": 1946.2,
    "lane": "fast"
   },
   {
@@ -2059,6 +2180,38 @@
    "why": "This is just a snapshot of how the market is doing right now and doesn't point to a specific problem with any one company.",
    "check": "",
    "original": "Sensex Today | Stock Market LIVE Updates Monday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.27 per cent and 0.46 per cent, respectively",
+   "lane": "fast"
+  },
+  {
+   "id": "96404a064aa05134",
+   "time": "2026-12-28T07:18:19+05:30",
+   "headline": "Stock Market Live Updates: Sensex falls 200 pts, Nifty below 25,200; Kotak Bank, Power Grid slip 1% each",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-28-december-2026/liveblog/137094554.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Banking",
+    "Power"
+   ],
+   "impact": 10,
+   "confidence": 90,
+   "category": "market_colour",
+   "action": "No specific action; general market dip is routine.",
+   "reason": [
+    "A 200-point drop in Sensex is minor daily volatility.",
+    "No new fundamental news is provided, just price movement."
+   ],
+   "risks": [
+    "Market sentiment can shift quickly, but this specific headline adds no new info."
+   ],
+   "plain": "The main stock market index went down a little bit today.",
+   "why": "Small daily ups and downs are normal and do not mean the companies are in trouble.",
+   "check": "",
+   "original": "Stock Market Live Updates: Sensex falls 200 pts, Nifty below 25,200; Kotak Bank, Power Grid slip 1% each",
    "lane": "fast"
   },
   {
