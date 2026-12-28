@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-28T14:16+05:30",
+ "updated": "2026-12-28T14:31+05:30",
  "nifty50": {
   "updated": "2026-12-28",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "Today the market saw a mix of corporate news and sector moves. IZMO delivered its first custom semiconductor package for defence, while Cyient cut FY27 guidance and saw a 20% share fall. Yes Bank faced questions over a possible Japanese buyer and a fundraise, and EUREKA received a major tax relief. Sector indices were flat for banks, slightly down for metals, and IT, FMCG and realty were the weakest performers.",
+  "summary": "PulsEdge flagged a busy day of corporate news, including new contracts for defence and infrastructure firms, alongside major updates on tax disputes and company growth plans. While some companies celebrated big order wins and capacity expansions, others faced lowered future earnings goals or entered insolvency processes. Meanwhile, Yes Bank drew attention over possible ownership changes and fundraising plans.",
   "themes": [
-   "Defence and infrastructure contracts boosting companies",
-   "Earnings guidance and tax relief affecting shares",
-   "Bank sector facing ownership and funding questions"
+   "New business orders and contract wins across sectors",
+   "Mixed outlooks with growth plans and lowered targets",
+   "Regulatory and tax updates affecting company finances"
   ],
   "watch": [
-   "Yes Bank ownership and fundraise developments",
-   "Cyient future guidance and potential further downgrades",
-   "EUREKA tax appeal status and any further changes"
+   "Updates regarding Yes Bank and potential stake purchases",
+   "Execution progress on newly announced infrastructure and defence orders",
+   "Broader market trends following foreign funds' index-futures positions"
   ],
   "date": "2026-12-28",
-  "basis": "44a13db40826",
-  "updated": "2026-12-28T13:15+05:30",
-  "model": "openai/gpt-oss-20b",
-  "items": 100
+  "basis": "ceb605e8089a",
+  "updated": "2026-12-28T14:31+05:30",
+  "model": "gemini-flash-lite-latest",
+  "items": 119
  },
  "stocks": {
   "VEDL": {
@@ -252,20 +252,20 @@
    "model": "openai/gpt-oss-120b"
   },
   "BANKINDIA": {
-   "summary": "Bank of India’s shares have dropped about 10% over the past ten days after a third cyber‑attack disclosure this month, adding to sector‑wide security concerns. The broader financials index is also down, and recent RBI data on overseas investment and loan growth are under watch.",
-   "why": "The share decline reflects investor worries about cyber‑risk and its potential impact on earnings, while RBI data can influence expectations for loan growth.",
-   "upside": "If the cyber incidents are contained quickly without material loss, confidence could improve.",
-   "downside": "Further negative news on bank cyber breaches could push the stock lower.",
+   "summary": "Bank of India shares have fallen after the bank reported a data breach and multiple cyber incidents this month. These computer security issues have also caused worries for other bank stocks in the sector.",
+   "why": "This matters because security problems can hurt investor confidence and lead to falling share prices in the short term.",
+   "upside": "Cyber attacks might be contained quickly without causing material financial loss.",
+   "downside": "Further negative news on specific bank breaches could cause more share price drops.",
    "watch": [
-    "New cyber‑attack developments on Bank of India",
-    "RBI overseas direct investment and loan‑growth data releases",
-    "Financials sector index movement"
+    "Updates on the bank's cyber incidents and data breach",
+    "Overall banking sector security news",
+    "Loan growth and RBI statistical data"
    ],
-   "about": "Bank of India is a commercial bank that provides banking and financial services in India.",
-   "basis": "6d7cc3c39538",
-   "items": 5,
-   "updated": "2026-12-28T12:46+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "Bank of India is a financial services company and part of India's 500 largest listed companies.",
+   "basis": "97ae070e40fb",
+   "items": 6,
+   "updated": "2026-12-28T14:31+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "MINDACORP": {
    "summary": "Minda Corporation has disclosed several new commercial agreements, including a joint cooperation with Beijing Jingwei Hirain Technologies on advanced automotive electronics and EV technologies, and it has also reported a regulatory notice. The auto components sector index fell 1.6% in the last session, adding broader market pressure.",
@@ -422,22 +422,6 @@
    "items": 1,
    "updated": "2026-12-25T18:01+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "GROWW": {
-   "summary": "Groww's shares have jumped 22% over the past three months, and the platform has crossed the milestone of five crore (50 million) demat accounts, becoming the first Indian investment platform to do so.",
-   "why": "More users typically translate into higher transaction volumes and revenue, but the recent price surge means the stock may already be priced for further gains.",
-   "upside": "If the user base continues to expand, Groww could see stronger earnings and market share.",
-   "downside": "The rapid share price rise may limit upside and could be vulnerable to a pull‑back, especially as the broader financials sector is under pressure.",
-   "watch": [
-    "Quarterly updates on new demat account openings",
-    "Share price movement after the 22% rally",
-    "Performance of the Financials index and any sector‑wide news"
-   ],
-   "about": "Billionbrains Garage Ventures Ltd. runs Groww, an online investment platform that offers demat accounts and related financial services.",
-   "basis": "a49d98718f85",
-   "items": 1,
-   "updated": "2026-12-25T14:31+05:30",
-   "model": "openai/gpt-oss-120b"
   },
   "RELIANCE": {
    "summary": "Reliance Industries saw a large investor sell about ₹41 crore worth of shares in a single trade. Around the same time, an analyst suggested the stock could be a good buy, though no specific new news was given for this recommendation.",
@@ -692,6 +676,21 @@
    "items": 3,
    "updated": "2026-12-28T09:46+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "TRIDENT": {
+   "summary": "Trident Ltd. has appointed Sunil Duggal as its new Group Chief Executive Officer, starting December 28, 2026. The new leader brings past experience from companies like Vedanta, Hindustan Zinc, and Ambuja Cements.",
+   "why": "A new leader often brings strategic changes that can affect a company's future performance.",
+   "upside": "An experienced new CEO could bring positive strategic changes to the company.",
+   "downside": "The transition period while bringing in a new CEO may cause execution delays.",
+   "watch": [
+    "Updates on the new CEO's strategic plans",
+    "Any signs of transition delays"
+   ],
+   "about": "Trident Ltd. is a textile company that is part of India's Nifty 500 index.",
+   "basis": "a61d141cb4e7",
+   "items": 2,
+   "updated": "2026-12-28T14:31+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "RVNL": {
    "summary": "Rail Vikas Nigam Ltd. is currently in the news as traders watch its shares for potential activity and volatility. The company is also approaching its dividend record date, where eligible shareholders will soon receive a cash payout.",
