@@ -9,7 +9,7 @@
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,100..800&display=swap">
 <!--
   PulsEdge Live: the screen to stream on YouTube. In OBS: Sources -> + -> Browser, URL
   https://adityasawant0503.github.io/pulsedge/live.html, width 1920, height 1080. It refreshes itself:
@@ -21,46 +21,43 @@
 -->
 <style>
 :root{
-  --bg:#0b0b10;--panel:#121219;--panel2:#171720;--line:#262532;--fg:#ecebf3;--mute:#8e8a9e;--dim:#5f5c6d;
-  --pur:#8b5cf6;--pur-l:#a78bfa;--pur-soft:#8b5cf61f;--pur-edge:#4c3d8f;
-  --green:#22c55e;--green-l:#4ade80;--red:#ef4444;--red-l:#f87171;--amber:#f59e0b;--amber-l:#fbbf24;--amber-soft:#f59e0b1f;
-  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-  --mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
-  color-scheme:dark
+  --bg:#000;--panel:#141414;--panel2:#141414;--line:#383838;--fg:#fff;--mute:#a3a3a3;--dim:#a3a3a3;
+  --pur:#2b10ff;--pur-l:#a99fff;--pur-soft:#1f1660;--pur-edge:#383838;
+  --green:#43cf80;--green-l:#43cf80;--red:#ff7a82;--red-l:#ff7a82;--amber:#fff;--amber-l:#fff;--amber-soft:transparent;
+  --sans:"Anek Latin","Noto Sans",system-ui,sans-serif;--mono:var(--sans);color-scheme:dark
 }
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;background:#000;overflow:hidden}
 body{color:var(--fg);font:20px/1.4 var(--sans);-webkit-font-smoothing:antialiased}
-#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;background:
-  radial-gradient(1200px 600px at 85% -10%,#8b5cf61a,transparent 60%),radial-gradient(900px 500px at -10% 110%,#22c55e0d,transparent 60%),var(--bg);
+#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;background:var(--bg);
   display:grid;grid-template-rows:96px 1fr 112px;overflow:hidden}
 .up{color:var(--green-l)}.down{color:var(--red-l)}.flat{color:var(--mute)}
 
 /* top bar */
-.top{display:flex;align-items:center;gap:28px;padding:0 40px;border-bottom:1px solid var(--line);background:#0e0e15cc}
-.brand{display:flex;align-items:center;gap:14px;font:700 34px/1 var(--sans);letter-spacing:.14em}
+.top{display:flex;align-items:center;gap:28px;padding:0 40px;border-bottom:1px solid var(--line);background:#2b10ff}
+.brand{display:flex;align-items:center;gap:14px;font:700 34px/1 var(--sans);}
 .brand b{color:var(--pur-l);font-weight:700}
 .pdot{width:16px;height:16px;border-radius:50%;background:var(--red);box-shadow:0 0 0 0 #ef444480;animation:rec 1.6s infinite}
 @keyframes rec{0%{box-shadow:0 0 0 0 #ef444480}70%{box-shadow:0 0 0 14px #ef444400}100%{box-shadow:0 0 0 0 #ef444400}}
-.pill{font:600 20px/1 var(--mono);letter-spacing:.08em;padding:10px 16px;border-radius:8px;border:1px solid var(--line)}
+.pill{font:600 20px/1 var(--mono);padding:10px 16px;border-radius:8px;border:1px solid var(--line)}
 .pill.open{color:var(--green-l);border-color:#22c55e66;background:#22c55e14}
 .pill.pre{color:var(--amber-l);border-color:#f59e0b66;background:var(--amber-soft)}
 .pill.closed{color:var(--mute)}
 .cd{font:500 24px/1 var(--mono);color:var(--mute)}.cd b{color:var(--fg);font-weight:600}
-.clock{margin-left:auto;font:600 40px/1 var(--mono);font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.clock{margin-left:auto;font:600 40px/1 var(--mono);font-variant-numeric:tabular-nums;}
 .clock small{font-size:22px;color:var(--mute);margin-left:8px}
 
 /* columns */
 main{display:grid;grid-template-columns:600px 1fr 440px;gap:24px;padding:24px 40px;min-height:0}
 .col{min-height:0;display:flex;flex-direction:column;gap:16px}
-.h{font:600 18px/1 var(--mono);letter-spacing:.16em;color:var(--mute);text-transform:uppercase;display:flex;align-items:center;gap:12px}
-.h .n{margin-left:auto;color:var(--dim);letter-spacing:.04em;text-transform:none}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:inset 0 1px 0 rgba(255,255,255,.04)}
+.h{font:600 18px/1 var(--mono);color:var(--mute);display:flex;align-items:center;gap:12px}
+.h .n{margin-left:auto;color:var(--dim);text-transform:none}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;}
 
 /* markets */
-.hero{padding:20px 24px;border-color:var(--pur-edge);background:linear-gradient(180deg,#1a1630,#121219)}
-.hero .hl{display:flex;align-items:center;gap:10px;font:600 18px/1 var(--mono);letter-spacing:.12em;color:var(--pur-l)}
-.hero .hl i{font-style:normal;margin-left:auto;font-size:15px;letter-spacing:.04em}
+.hero{padding:20px 24px;border-color:var(--pur-edge);background:var(--panel)}
+.hero .hl{display:flex;align-items:center;gap:10px;font:600 18px/1 var(--mono);color:var(--pur-l)}
+.hero .hl i{font-style:normal;margin-left:auto;font-size:15px;}
 .hero .px{display:flex;align-items:baseline;gap:18px;margin-top:10px}
 .hero .px b{font:600 64px/1 var(--mono);font-variant-numeric:tabular-nums}
 .hero .px span{font:500 30px/1 var(--mono)}
@@ -85,10 +82,10 @@ main{display:grid;grid-template-columns:600px 1fr 440px;gap:24px;padding:24px 40
 .al.new{animation:arrive 1.2s ease-out}
 @keyframes arrive{from{transform:translateY(-18px);opacity:0;background:#2a2150}to{transform:none;opacity:1}}
 .al .m{display:flex;align-items:center;gap:12px;font:500 16px/1 var(--mono);color:var(--mute)}
-.tag{font:700 15px/1 var(--mono);letter-spacing:.08em;padding:6px 10px;border-radius:6px}
-.tag.act{color:#e9e2ff;background:#8b5cf6;}
+.tag{font:700 15px/1 var(--mono);padding:6px 10px;border-radius:6px}
+.tag.act{color:#e9e2ff;background:#2b10ff;}
 .tag.watch{color:var(--amber-l);background:var(--amber-soft);border:1px solid #f59e0b55}
-.nw{font:700 14px/1 var(--mono);color:#0b0b10;background:var(--green-l);padding:5px 8px;border-radius:5px;letter-spacing:.08em}
+.nw{font:700 14px/1 var(--mono);color:#0b0b10;background:var(--green-l);padding:5px 8px;border-radius:5px;}
 .al h3{margin:10px 0 0;font:600 27px/1.25 var(--sans);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .al p{margin:8px 0 0;font-size:20px;color:#c9c6d6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .al .tk{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
@@ -99,7 +96,7 @@ main{display:grid;grid-template-columns:600px 1fr 440px;gap:24px;padding:24px 40
 
 /* side */
 .side{padding:20px 22px;flex:1;min-height:0;overflow:hidden}
-.sent{display:inline-block;font:700 18px/1 var(--mono);letter-spacing:.08em;padding:7px 10px;border-radius:6px;background:#3f3f4666;margin:12px 0 4px}
+.sent{display:inline-block;font:700 18px/1 var(--mono);padding:7px 10px;border-radius:6px;background:#3f3f4666;margin:12px 0 4px}
 .sent.bull{background:#14532d99;color:var(--green-l)}.sent.bear{background:#7f1d1d99;color:var(--red-l)}
 .cl{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
 .cl li{display:grid;grid-template-columns:22px 1fr;gap:8px;align-items:start}
@@ -111,28 +108,37 @@ main{display:grid;grid-template-columns:600px 1fr 440px;gap:24px;padding:24px 40
 .stat b{font:600 54px/1 var(--mono);font-variant-numeric:tabular-nums}
 .stat span{color:var(--mute);font-size:18px}
 .risk{margin-top:14px;font-size:17px;color:#d8d4e6;line-height:1.35}.risk b{color:var(--amber-l)}
-.cta{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center;padding:18px 20px;border-color:var(--pur-edge);background:linear-gradient(135deg,#1a1630,#121219)}
+.cta{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center;padding:18px 20px;border-color:var(--pur-edge);background:var(--panel)}
 .cta img{width:150px;height:150px;border-radius:10px;display:block}
 .cta b{display:block;font-size:24px;line-height:1.2}
 .cta .hd{font:700 26px/1.2 var(--mono);color:var(--pur-l);margin:6px 0}
 .cta span{display:block;color:var(--mute);font-size:17px;line-height:1.35}
 
 /* bottom */
-footer{border-top:1px solid var(--line);background:#0e0e15e6;display:grid;grid-template-rows:62px 1fr}
+footer{border-top:1px solid var(--line);background:#000;display:grid;grid-template-rows:62px 1fr}
 .tape{position:relative;overflow:hidden;display:flex;align-items:center;border-bottom:1px solid var(--line)}
-.tape .lb{position:relative;z-index:2;height:100%;display:flex;align-items:center;padding:0 22px 0 40px;font:700 18px/1 var(--mono);letter-spacing:.14em;color:#0b0b10;background:var(--pur-l)}
+.tape .lb{position:relative;z-index:2;height:100%;display:flex;align-items:center;padding:0 22px 0 40px;font:700 18px/1 var(--mono);color:#0b0b10;background:var(--pur-l)}
 .tape .in{white-space:nowrap;font-size:24px;padding-left:30px;will-change:transform}
 .tape .in span{margin-right:56px}.tape .in span::before{content:"●";color:var(--pur-l);margin-right:16px;font-size:14px;vertical-align:middle}
 .disc{display:flex;align-items:center;padding:0 40px;font-size:16px;color:var(--mute);gap:24px}
 .disc b{color:var(--fg);font-weight:500}
 @media (prefers-reduced-motion:reduce){.pdot,.ldot,.al.new,.tile b.tku,.tile b.tkd{animation:none}}
+
+.brand{font-weight:700;font-stretch:125%;font-size:36px;gap:16px}.brand svg{width:44px;height:58px;fill:#fff}.brand b{color:#fff;font-weight:400}
+.pdot,.ldot{display:none}
+.pill,.pill.open,.pill.pre,.pill.closed{border:0;background:#1d06c7;color:#fff;border-radius:6px}.top{border-bottom:0}.cd,.clock small{color:#d8d3ff}
+.card{border:0;border-radius:8px}.tile{border:0;border-radius:6px}
+.h{font-size:24px;font-weight:600;color:#fff}.hero .hl{font-size:22px;color:#fff}.hero p{font-size:22px}
+.al{border-left:0;padding:20px 24px}.tag{border:0!important;font-size:18px;font-weight:600;border-radius:4px}.tag.act{background:#2b10ff;color:#fff}.tag.watch{background:#fff;color:#000}.nw{background:none;color:#a99fff;font-size:18px}.al .m{font-size:19px}.al p{color:#d4d4d4}.chip{border:0;background:#2b2b2b;font-size:18px}
+.sent,.sent.bull,.sent.bear{background:none;color:#fff;padding:0;font-size:22px}
+.tape .lb{background:#2b10ff;color:#fff}.tape .in span::before{content:none}.risk{color:#d4d4d4}
 </style>
 </head>
 <body>
 <div id="stage">
   <header class="top">
-    <div class="brand"><span class="pdot"></span>PULSEDGE <b>LIVE</b></div>
-    <span class="pill closed" id="mkt">MARKET CLOSED</span>
+    <div class="brand"><svg viewBox="160 114 368 472" aria-hidden="true"><path d="M313 150 333 142V134L370 124 387 133V152L403 166V190L385 200 400 212V250L381 268V304L404 320 419 309V300L452 285 468 293V305L484 302 500 310V335L518 342 514 390 484 399 466 391V382L411 356V418L428 430V450L444 458V478L462 490V565L426 575 389 558V535L372 527V478L355 466V396L336 392V464L313 471V508L279 519 238 502V478L218 466 222 412 245 402V390L262 386V374L282 371V360L303 352 285 338V312L313 304 190 263V238L170 228V205L205 190 222 196 250 186 288 206V232L306 240V262L328 276V232L311 218Z"/></svg>PulsEdge <b>Live</b></div>
+    <span class="pill closed" id="mkt">Market closed</span>
     <span class="cd" id="cd"></span>
     <div class="clock" id="clock">--:--:--<small>IST</small></div>
   </header>
@@ -140,7 +146,7 @@ footer{border-top:1px solid var(--line);background:#0e0e15e6;display:grid;grid-t
   <main>
     <section class="col">
       <div class="h">Markets <span class="n" id="upd"></span></div>
-      <div class="card hero" id="hero"><div class="hl">GIFT NIFTY</div><div class="px"><b>–</b></div></div>
+      <div class="card hero" id="hero"><div class="hl">GIFT Nifty</div><div class="px"><b>–</b></div></div>
       <div class="tiles" id="tiles"></div>
     </section>
 
@@ -159,8 +165,8 @@ footer{border-top:1px solid var(--line);background:#0e0e15e6;display:grid;grid-t
   </main>
 
   <footer>
-    <div class="tape"><div class="lb">HEADLINES</div><div class="in" id="tape"></div></div>
-    <div class="disc"><span><b>News and information only, not investment advice.</b> PulsEdge is not a SEBI-registered investment adviser or research analyst. AI can be wrong: check the source.</span><span style="margin-left:auto">Prices: TradingView · NSE 15 min delayed, US futures 10</span></div>
+    <div class="tape"><div class="lb">Headlines</div><div class="in" id="tape"></div></div>
+    <div class="disc"><span><b>News and information only, not investment advice.</b> PulsEdge is not a SEBI-registered investment adviser or research analyst. AI can be wrong: check the source.</span><span style="margin-left:auto">Prices from TradingView: NSE 15 minutes late, US futures 10 minutes late</span></div>
   </footer>
 </div>
 
@@ -194,7 +200,7 @@ footer{border-top:1px solid var(--line);background:#0e0e15e6;display:grid;grid-t
   function tick(){
     var d=ist(),s=session(),k=document.getElementById("mkt"),cd=document.getElementById("cd");
     document.getElementById("clock").firstChild.nodeValue=pad(d.getHours())+":"+pad(d.getMinutes())+":"+pad(d.getSeconds());
-    k.textContent=s==="pre"?"PRE-MARKET":s==="preopen"?"PRE-OPEN":s==="open"?"MARKET OPEN":"MARKET CLOSED";
+    k.textContent=s==="pre"?"Before the open":s==="preopen"?"Pre-open":s==="open"?"Market open":"Market closed";
     k.className="pill "+(s==="open"?"open":s==="closed"?"closed":"pre");
     cd.textContent="";
     if(s==="pre"||s==="preopen"){cd.append("NSE opens in ",el("b",null,left(555)))}
@@ -234,7 +240,7 @@ footer{border-top:1px solid var(--line);background:#0e0e15e6;display:grid;grid-t
         var gap=g.px-f.px,gp=gap/f.px*100,a=Math.abs(gp);
         var w=a<0.15?"a flat start":a<0.5?(gp>0?"a slightly higher start":"a slightly lower start"):(gp>0?"a gap-up start":"a gap-down start");
         p.append(el("span","k","Opening indication: "),document.createTextNode(sgn(gap,0)+" pts ("+sgn(gp,2)+"%) vs Nifty futures' close, pointing to "+w+(n?"; Nifty near "+num(Math.round(n.px*(1+gp/100)),0):"")+"."));
-      }else if(n){p.append(el("span","k","Nifty 50 "),document.createTextNode(num(n.px,2)+" "),chg(n.ch),el("span","k"," · 15 min delayed"))}
+      }else if(n){p.append(el("span","k","Nifty 50 "),document.createTextNode(num(n.px,2)+" "),chg(n.ch),el("span","k",", 15 min delayed"))}
       h.appendChild(p);
     }
     var t=document.getElementById("tiles");t.textContent="";
@@ -276,7 +282,7 @@ footer{border-top:1px solid var(--line);background:#0e0e15e6;display:grid;grid-t
     list.forEach(function(x){
       var act=x.call==="buy"||x.call==="sell",isNew=!first&&!seen[x.id],li=el("li","card al"+(act?" act":"")+(isNew?" new":""));
       seen[x.id]=Date.now();
-      var m=el("div","m");m.append(el("span","tag "+(act?"act":"watch"),act?"ACT · WORTH READING NOW":"WATCH"),document.createTextNode(hhmm(x.time)+(x.source?" · "+x.source:"")));
+      var m=el("div","m");m.append(el("span","tag "+(act?"act":"watch"),act?"Act":"Watch"),document.createTextNode(hhmm(x.time)+(x.source?", "+x.source:"")));
       var age=Date.now()-Date.parse(x.time);if(age>=0&&age<5*60e3)m.appendChild(el("span","nw","NEW"));
       li.append(m,el("h3",null,clean(x.headline)));
       var why=x.plain||x.why||(x.reason&&x.reason[0]);if(why)li.appendChild(el("p",null,why));
@@ -298,7 +304,7 @@ footer{border-top:1px solid var(--line);background:#0e0e15e6;display:grid;grid-t
     var box=document.getElementById("side"),s=session();box.textContent="";
     if((s==="pre"||s==="preopen")&&pm&&Array.isArray(pm.checklist)){
       box.appendChild(el("div","h","Pre-market checklist"));
-      var st=String(pm.sentiment||"Neutral");box.appendChild(el("span","sent"+(/bull/i.test(st)?" bull":/bear/i.test(st)?" bear":""),st.toUpperCase()));
+      var st=String(pm.sentiment||"Neutral");box.appendChild(el("span","sent"+(/bull/i.test(st)?" bull":/bear/i.test(st)?" bear":""),st));
       var ul=el("ul","cl");
       pm.checklist.slice(0,6).forEach(function(c){var li=el("li"),d=c.dir==="up"?"up":c.dir==="down"?"down":"flat",b=el("div");
         b.append(el("div","t",String(c.title).replace(/\s*\(.*?\)\s*/g," ").replace(/\s+-\s+.*$/,"").trim()),el("div","v",c.value||""));

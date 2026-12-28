@@ -10,85 +10,110 @@
 <meta property="og:title" content="PulsEdge monthly report">
 <meta property="og:description" content="The month in Indian markets: the news that mattered, sectors, FII flows, and what it meant for your own stocks.">
 <meta property="og:url" content="https://adityasawant0503.github.io/pulsedge/report.html">
-<meta property="og:image" content="https://adityasawant0503.github.io/pulsedge/assets/share.jpg">
+<meta property="og:image" content="https://adityasawant0503.github.io/pulsedge/assets/share.jpg?v=2">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="The PulsEdge monthly report: the month's market news in plain English, and a section on your own holdings.">
+<meta name="theme-color" content="#2b10ff">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,100..800&display=swap">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/doc.css">
 <style>
 /* The monthly report. Holdings come from this browser (the same list as the terminal's My stocks) and are matched
    here against data/monthly/<month>.json; nothing about them is sent anywhere. Drafts show only to the owner. */
-.w.wide{max-width:900px}
 .up{color:#0f8a4b}.down{color:#c8323c}
 :root[data-theme="dark"] .up{color:#3ddc84}:root[data-theme="dark"] .down{color:#ff6b74}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .up{color:#3ddc84}:root:not([data-theme="light"]) .down{color:#ff6b74}}
-.mbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 18px;font-size:13.5px;color:var(--mute)}
-.mbar select{width:auto;padding:7px 10px;font-size:14px}
-.mbar .pdf{font:500 13px var(--sans);padding:7px 12px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--fg);cursor:pointer;margin-left:auto}
-.draft{border:1px solid #f59e0b;background:#f59e0b14;border-radius:12px;padding:12px 14px;margin:0 0 18px;font-size:14.5px}
-.lead{font-size:20px;line-height:1.45;letter-spacing:-.01em;margin:4px 0 22px;max-width:62ch}
+.mbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 18px;font-size:16px;color:var(--mute)}
+.mbar select{width:auto;padding:7px 10px;font-size:16.5px}
+.mbar .pdf{font:500 16px var(--font);padding:7px 12px;border-radius:6px;border:1px solid var(--line);background:transparent;color:var(--fg);cursor:pointer;margin-left:auto}
+.draft{border:1px solid #f59e0b;background:#f59e0b14;border-radius:8px;padding:12px 14px;margin:0 0 18px;font-size:16.5px}
+.lead{font-size:20px;line-height:1.45;margin:4px 0 22px;max-width:62ch}
 section{margin:34px 0 0}
-section>h2{font-size:22px;letter-spacing:-.02em;margin:0 0 12px}
-h3{font-size:15px;margin:22px 0 8px}
-.card{border:1px solid var(--line);border-radius:14px;background:var(--card);box-shadow:var(--elev);padding:16px 18px}
+section>h2{font-size:22px;margin:0 0 12px}
+h3{font-size:17px;margin:22px 0 8px}
+.card{border:1px solid var(--line);border-radius:8px;background:var(--card);padding:16px 18px}
 .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0}
-.kpis>div{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--card);min-width:0}
-.kpis b{display:block;font:500 22px/1.15 var(--mono);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.kpis span{display:block;font-size:12.5px;color:var(--mute);margin-top:4px}
+.kpis>div{border:1px solid var(--line);border-radius:8px;padding:12px 14px;background:var(--card);min-width:0}
+.kpis b{display:block;font:500 22px/1.15 var(--font);font-variant-numeric:tabular-nums}
+.kpis span{display:block;font-size:16px;color:var(--mute);margin-top:4px}
 .ov p{margin:0 0 10px}.ov b{font-weight:600}
 .bars{display:grid;gap:6px}
-.bar{display:grid;grid-template-columns:130px minmax(0,1fr) 64px;gap:10px;align-items:center;font-size:13.5px}
-.bar .tr{height:10px;border-radius:5px;background:var(--line);position:relative;overflow:hidden}
-.bar .tr i{position:absolute;top:0;bottom:0;border-radius:5px}
-.bar .v{font-family:var(--mono);text-align:right;font-variant-numeric:tabular-nums}
+.hbar{display:grid;grid-template-columns:130px minmax(0,1fr) 64px;gap:10px;align-items:center;font-size:16px}
+.hbar .tr{height:10px;border-radius:5px;background:var(--line);position:relative;overflow:hidden}
+.hbar .tr i{position:absolute;top:0;bottom:0;border-radius:5px}
+.hbar .v{text-align:right;font-variant-numeric:tabular-nums}
 .stories{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .stories li{border-bottom:1px solid var(--line);padding:0 0 10px;margin:0}
 .stories li:last-child{border-bottom:0}
-.stories .d{font:500 12px var(--mono);color:var(--mute)}
+.stories .d{font:500 16px var(--font);color:var(--mute)}
 .stories a{color:var(--fg);text-decoration:none;font-weight:500}
-.stories p{margin:2px 0 0;font-size:14px;color:var(--mute)}
+.stories p{margin:2px 0 0;font-size:16.5px;color:var(--mute)}
 .port{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 14px}
-.port>div{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--card);min-width:0}
-.port b{display:block;font:500 22px/1.15 var(--mono);font-variant-numeric:tabular-nums}
-.port span{display:block;font-size:12.5px;color:var(--mute);margin-top:4px}
+.port>div{border:1px solid var(--line);border-radius:8px;padding:12px 14px;background:var(--card);min-width:0}
+.port b{display:block;font:500 22px/1.15 var(--font);font-variant-numeric:tabular-nums}
+.port span{display:block;font-size:16px;color:var(--mute);margin-top:4px}
 .hold{display:grid;gap:10px}
-.hc{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card);box-shadow:var(--elev)}
+.hc{border:1px solid var(--line);border-radius:8px;padding:14px 16px;background:var(--card);}
 .hc.major{border-left:4px solid var(--pur)}
-.hc .top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px}
-.hc .sym{font:600 16px var(--mono)}
-.hc .nm{color:var(--mute);font-size:13.5px}
-.hc .chg{margin-left:auto;font:500 16px var(--mono)}
-.badge{font:600 11px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:4px 7px;border-radius:5px;background:var(--pur-soft);color:var(--pur)}
+.hc .hct{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px}
+.hc .sym{font:600 17px var(--font)}
+.hc .nm{color:var(--mute);font-size:16px}
+.hc .chg{margin-left:auto;font:500 17px var(--font)}
+.badge{font:600 16px/1 var(--font);padding:4px 7px;border-radius:5px;background:var(--pur-soft);color:var(--pur)}
 .hc .note{margin:8px 0 6px}
-.hc ul{margin:0;padding-left:18px;font-size:13.5px;color:var(--mute)}
+.hc ul{margin:0;padding-left:18px;font-size:16px;color:var(--mute)}
 .hc ul a{color:inherit}
-.quiet{font-size:14px;color:var(--mute)}
-.quiet b{font-family:var(--mono);color:var(--fg);font-weight:500}
-.lock{border:1px dashed var(--pur);border-radius:14px;padding:18px;background:var(--pur-soft)}
+.quiet{font-size:16.5px;color:var(--mute)}
+.quiet b{color:var(--fg);font-weight:500}
+.lock{border:1px dashed var(--pur);border-radius:8px;padding:18px;background:var(--pur-soft)}
 .lock p{margin:0 0 10px}
 .ed{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
 .ed input{flex:1 1 220px;width:auto}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
-.chip{display:inline-flex;align-items:center;gap:6px;font:500 13px var(--mono);border:1px solid var(--line);border-radius:999px;padding:4px 6px 4px 10px;background:var(--card)}
-.chip button{border:0;background:none;color:var(--mute);cursor:pointer;font-size:15px;line-height:1;padding:0 4px}
+.chip{display:inline-flex;align-items:center;gap:6px;font:500 16px var(--font);border:1px solid var(--line);border-radius:6px;padding:4px 6px 4px 10px;background:var(--card)}
+.chip button{border:0;background:none;color:var(--mute);cursor:pointer;font-size:17px;line-height:1;padding:0 4px}
 .flag{border-left:3px solid #f59e0b;padding-left:10px}
 .rv .hc{box-shadow:none}
 .empty{color:var(--mute)}
-@media (max-width:720px){.kpis,.port{grid-template-columns:repeat(2,minmax(0,1fr))}.bar{grid-template-columns:96px minmax(0,1fr) 56px}.lead{font-size:18px}}
-@media print{.head .r,.mbar select,.mbar .pdf,.ed,.chips button,.no-print{display:none!important}body{background:#fff;color:#000}.card,.hc,.kpis>div,.port>div{box-shadow:none}section{break-inside:avoid-page}}
+@media (max-width:720px){.kpis,.port{grid-template-columns:repeat(2,minmax(0,1fr))}.hbar{grid-template-columns:96px minmax(0,1fr) 56px}.lead{font-size:18px}}
+@media print{.top,.foot,.mbar select,.mbar .pdf,.ed,.chips button,.no-print{display:none!important}body{background:#fff;color:#000}.card,.hc,.kpis>div,.port>div{box-shadow:none}section{break-inside:avoid-page}}
+
+.up{color:var(--up)!important}.down{color:var(--down)!important}
+.draft,.flag{border:0;background:var(--soft);border-radius:6px;padding:14px 18px 12px}
+.w .lead{font-size:22px;max-width:60ch;margin:0 0 24px}
+.mbar{font-size:17px;gap:10px 16px}.mbar select{width:auto;min-height:44px;font-size:17px}.mbar .pdf{border:1.5px solid var(--ink);font-size:16.5px;font-weight:600;padding:9px 16px 7px}
+section{margin:56px 0 0}section>h2{margin:0 0 16px!important}
+.card,.kpis>div,.port>div{border:0;background:var(--soft);padding:20px 22px 18px}
+.kpis b,.port b{font-size:30px;font-weight:700}
+.hbar{display:grid;min-height:0}.hbar .tr{border-radius:2px}.hbar .tr i{border-radius:2px}
+.hc{border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;padding:18px 0 16px}.hc.major{border-left:0}.hc .hct{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.hc .sym{font-size:20px}.hc .chg{font-size:20px;font-weight:600}.badge{font-size:15px;background:var(--blue);color:#fff;padding:5px 9px 3px;border-radius:4px}
+.lock{border:0;background:var(--soft);padding:24px}.chip{border-radius:6px;font-size:16.5px;padding:7px 8px 5px 12px;background:var(--soft);border:0}
 </style>
 </head>
 <body>
-<main class="w wide">
-  <div class="head">
-    <a href="index.html" aria-label="PulsEdge home"><img class="logo lt" src="assets/icon.png" alt="PulsEdge" width="44" height="44"><img class="logo dk" src="assets/icon-dark.png" alt="PulsEdge" width="44" height="44"></a>
-    <div class="r"><a href="terminal.html">Terminal</a><a href="calendar.html" id="cal-link">Calendar</a><a href="index.html#pricing">Plans</a>
-      <button class="thm" id="thm" type="button" aria-label="Switch to dark mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" hidden><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button></div>
+<header class="top">
+  <div class="in bar">
+    <a class="logo" href="index.html" aria-label="PulsEdge home"><svg viewBox="160 114 368 472" aria-hidden="true"><path d="M313 150 333 142V134L370 124 387 133V152L403 166V190L385 200 400 212V250L381 268V304L404 320 419 309V300L452 285 468 293V305L484 302 500 310V335L518 342 514 390 484 399 466 391V382L411 356V418L428 430V450L444 458V478L462 490V565L426 575 389 558V535L372 527V478L355 466V396L336 392V464L313 471V508L279 519 238 502V478L218 466 222 412 245 402V390L262 386V374L282 371V360L303 352 285 338V312L313 304 190 263V238L170 228V205L205 190 222 196 250 186 288 206V232L306 240V262L328 276V232L311 218Z"/></svg>PulsEdge</a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html#how">How it works</a>
+      <a href="track.html">Track record</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="business.html">For firms</a>
+      <a href="index.html#faq">Questions</a>
+      <a href="terminal.html">Open the terminal</a>
+    </nav>
+    <div class="tools">
+      <button class="thm" id="thm" type="button" aria-label="Switch to dark mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" hidden><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
+      <a class="btn sm" href="terminal.html#trial">Start free trial</a>
+      <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><i></i></button>
+    </div>
   </div>
-  <p class="kick">PulsEdge monthly report</p>
+</header>
+<main class="w wide">
   <h1 id="title">Monthly report</h1>
   <div class="mbar"><label for="m-sel">Month</label><select id="m-sel"></select><span id="period"></span><button class="pdf" id="pdf" type="button">Save as PDF</button></div>
   <div class="draft" id="draft" hidden></div>
@@ -118,12 +143,20 @@ h3{font-size:15px;margin:22px 0 8px}
     <p class="muted">Only you see this. Each member's holdings section is built from these notes, so checking them here checks every report. Flagged notes first.</p>
     <div class="hold" id="rv-list"></div>
   </section>
-
-  <footer>
-    <p>News and information only, not investment advice. PulsEdge is not registered with SEBI as an investment adviser or research analyst. Price changes are past moves from NSE closing prices and don't predict future ones. AI can be wrong: check the source.</p>
-    <p><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="disclosures.html">Disclosures</a> · <a href="contact.html">Contact</a></p>
-  </footer>
 </main>
+
+<footer class="foot">
+  <div class="in">
+    <div class="fg">
+      <div><a class="logo" href="index.html"><svg viewBox="160 114 368 472" aria-hidden="true"><path d="M313 150 333 142V134L370 124 387 133V152L403 166V190L385 200 400 212V250L381 268V304L404 320 419 309V300L452 285 468 293V305L484 302 500 310V335L518 342 514 390 484 399 466 391V382L411 356V418L428 430V450L444 458V478L462 490V565L426 575 389 558V535L372 527V478L355 466V396L336 392V464L313 471V508L279 519 238 502V478L218 466 222 412 245 402V390L262 386V374L282 371V360L303 352 285 338V312L313 304 190 263V238L170 228V205L205 190 222 196 250 186 288 206V232L306 240V262L328 276V232L311 218Z"/></svg>PulsEdge</a><p>Indian stock market news, filtered for the shares you own.</p></div>
+      <div><h4>Product</h4><ul><li><a href="terminal.html">Terminal</a></li><li><a href="calendar.html">News calendar</a></li><li><a href="track.html">Track record</a></li><li><a href="index.html#pricing">Pricing</a></li><li><a href="report.html">Monthly report</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="business.html">For firms</a></li><li><a href="sell.html">Partners</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://t.me/pulsedgein" target="_blank" rel="noopener">Telegram</a></li><li><a href="https://www.instagram.com/pulsedge.in/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="terms.html">Terms</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="refund.html">Refunds and delivery</a></li><li><a href="disclosures.html">Disclosures</a></li></ul></div>
+    </div>
+    <div class="law"><p>Educational information only. PulsEdge is not registered with SEBI as an investment adviser or research analyst. Trading involves substantial risk of loss. Past performance doesn't predict future results.</p><p>&copy; 2026 Aditya Sawant (PulsEdge), Bengaluru, India. <a href="contact.html#biz">Business details</a></p></div>
+  </div>
+</footer>
+<script src="assets/nav.js"></script>
 <script src="assets/theme.js"></script>
 <script src="assets/member.js"></script>
 <script src="assets/stockpick.js"></script>
@@ -145,9 +178,9 @@ h3{font-size:15px;margin:22px 0 8px}
 
   // ---------- the month in review ----------
   function renderMarket(){
-    $("title").textContent=R.title;document.title="PulsEdge report · "+R.title;
+    $("title").textContent=R.title;document.title="PulsEdge report, "+R.title;
     $("cal-link").href="calendar.html?m="+encodeURIComponent(R.month);
-    var p=R.period||{};$("period").textContent=(p.news_from?"News "+dshort(p.news_from)+" to "+dshort(p.news_to):"")+(p.prices_to?" · prices to "+dshort(p.prices_to):"");
+    var p=R.period||{};$("period").textContent=(p.news_from?"News "+dshort(p.news_from)+" to "+dshort(p.news_to):"")+(p.prices_to?", prices to "+dshort(p.prices_to):"");
     $("headline").textContent=(R.overview&&R.overview.headline)||R.title;
     var k=$("kpis");k.textContent="";
     (R.markets||[]).forEach(function(m){var d=el("div");d.append(el("b",cls(m.chg),pct(m.chg)),el("span",null,m.label));k.appendChild(d)});
@@ -155,13 +188,13 @@ h3{font-size:15px;margin:22px 0 8px}
     var ov=$("ov");ov.textContent="";var o=R.overview||{};
     [["india","India"],["global","Global"],["flows","Money flows"],["sectors","Sectors"]].forEach(function(x){if(o[x[0]]){var pp=el("p");pp.append(el("b",null,x[1]+". "),document.createTextNode(o[x[0]]));ov.appendChild(pp)}});
     var sb=$("sectors");sb.textContent="";var max=Math.max.apply(null,(R.sectors||[]).map(function(s){return Math.abs(s.chg)}).concat([1]));
-    (R.sectors||[]).forEach(function(s){var r=el("div","bar"),tr=el("div","tr"),i=el("i");
+    (R.sectors||[]).forEach(function(s){var r=el("div","hbar"),tr=el("div","tr"),i=el("i");
       i.style.width=Math.max(2,Math.abs(s.chg)/max*50)+"%";i.style.left=s.chg>=0?"50%":(50-Math.abs(s.chg)/max*50)+"%";i.style.background=s.chg>=0?"#0f8a4b":"#c8323c";tr.appendChild(i);
       r.append(el("span",null,s.label),tr,el("span","v "+cls(s.chg),pct(s.chg)));sb.appendChild(r)});
     [["india","india"],["global","global"],["policy","policy"]].forEach(function(x){
       var ul=$(x[0]);ul.textContent="";var list=R[x[1]]||[];
       if(!list.length){ul.appendChild(el("li","empty","Nothing major this month."));return}
-      list.forEach(function(s){var li=el("li");li.appendChild(el("span","d",dshort(s.date)+(s.source?" · "+s.source:"")));li.appendChild(document.createElement("br"));
+      list.forEach(function(s){var li=el("li");li.appendChild(el("span","d",dshort(s.date)+(s.source?", "+s.source:"")));li.appendChild(document.createElement("br"));
         var a=el("a",null,s.headline);if(s.url){a.href=s.url;a.target="_blank";a.rel="noopener"}li.appendChild(a);if(s.why)li.appendChild(el("p",null,s.why));ul.appendChild(li)});
     });
   }
@@ -177,7 +210,7 @@ h3{font-size:15px;margin:22px 0 8px}
     }
     var ch=el("div","chips");hold.forEach(function(h){var c=el("span","chip",h.s),x=el("button",null,"×");x.type="button";x.setAttribute("aria-label","Remove "+h.s);
       x.addEventListener("click",function(){hold=hold.filter(function(y){return y.s!==h.s});saveHold()});c.appendChild(x);ch.appendChild(c)});
-    w.appendChild(ch);w.appendChild(el("p","muted","Your list stays on this device. It's the same list as My stocks in the PULSE terminal; quantities you add there make the portfolio change exact."));
+    w.appendChild(ch);w.appendChild(el("p","muted","Your list stays on this device. It's the same list as My stocks in the PulsEdge terminal; quantities you add there make the portfolio change exact."));
     box.appendChild(w);
   }
   function renderMine(){
@@ -213,12 +246,12 @@ h3{font-size:15px;margin:22px 0 8px}
     var det=el("details","no-print");det.appendChild(el("summary",null,"Change your stocks"));editor(det);box.appendChild(det);
   }
   function stockCard(s,x,m,showFlag){
-    var c=el("div","hc"+(x.level==="major"?" major":"")),top=el("div","top");
+    var c=el("div","hc"+(x.level==="major"?" major":"")),top=el("div","hct");
     top.append(el("span","sym",s),el("span","nm",x.name||""));
     if(x.level==="major")top.appendChild(el("span","badge","major news"));
     var ch=m?m[2]:x.chg;top.appendChild(el("span","chg "+cls(ch),pct(ch)));c.appendChild(top);
     var note=el("p","note"+(showFlag?" flag":""),x.note||"");c.appendChild(note);
-    var ul=el("ul");(x.items||[]).slice(0,3).forEach(function(i){var li=el("li");li.appendChild(document.createTextNode(dshort(i.date)+" · "));var a=el("a",null,i.headline);if(i.url){a.href=i.url;a.target="_blank";a.rel="noopener"}li.appendChild(a);ul.appendChild(li)});
+    var ul=el("ul");(x.items||[]).slice(0,3).forEach(function(i){var li=el("li");li.appendChild(document.createTextNode(dshort(i.date)+": "));var a=el("a",null,i.headline);if(i.url){a.href=i.url;a.target="_blank";a.rel="noopener"}li.appendChild(a);ul.appendChild(li)});
     c.appendChild(ul);return c;
   }
 
@@ -249,7 +282,7 @@ h3{font-size:15px;margin:22px 0 8px}
     reps.forEach(function(x){var o=el("option",null,x.title+(x.status!=="published"?" (draft)":""));o.value=x.month;sel.appendChild(o)});
     var want=new URLSearchParams(location.search).get("m");
     var m=(want&&reps.some(function(x){return x.month===want}))?want:(reps[0]&&reps[0].month);
-    if(!m){$("headline").textContent="The first monthly report is on its way: it reaches members in the first days of next month.";renderMine();return}
+    if(!m){$("headline").textContent="The first monthly report is on its way: it reaches members in the first days of next month.";document.querySelector(".mbar").hidden=true;$("ov-h").parentNode.hidden=true;renderMine();return}
     sel.value=m;sel.addEventListener("change",function(){history.replaceState(null,"","?m="+sel.value);show(sel.value)});
     show(m);
   });

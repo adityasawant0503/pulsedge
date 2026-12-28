@@ -148,39 +148,36 @@
   var ready=Promise.all([calP,passP,revokedP]).then(function(r){return current(r[2])});
 
   // ---------- UI ----------
+  // colours and type come from the page's own tokens (assets/site.css)
   var css=""+
-  ".pe-gate{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top,0px)) 16px max(16px,env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--bg) 55%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);opacity:0;transition:opacity 200ms ease-out}"+
-  ".pe-gate.in{opacity:1}.pe-gate.out{opacity:0;transition:opacity 150ms ease-in}"+
-  ".pe-card{width:min(440px,100%);max-height:calc(100dvh - 32px);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:var(--elev),0 30px 80px -30px rgba(0,0,0,.55);transform:scale(.97);transition:transform 200ms cubic-bezier(.2,.8,.2,1);will-change:transform}"+
-  ".pe-gate.in .pe-card{transform:none}.pe-gate.out .pe-card{transform:scale(.98);transition:transform 150ms ease-in}"+
-  ".pe-k{font:500 11.5px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--pur-l);margin:0 0 8px}"+
-  ".pe-card h2{font-size:22px;line-height:1.2;letter-spacing:-.02em;margin:0 0 8px;font-weight:650;text-wrap:balance}"+
-  ".pe-card p{color:var(--mute);margin:0 0 14px;font-size:14.5px}"+
-  ".pe-card ul{margin:0 0 16px;padding:0;list-style:none;display:grid;gap:6px;font-size:14px}"+
-  ".pe-card li::before{content:'✓';color:var(--green-l);margin-right:8px}"+
-  ".pe-f{display:flex;gap:8px;flex-wrap:wrap}.pe-f input{flex:1 1 200px;min-width:0;font-size:16px;padding:11px 12px;border-radius:9px;border:1px solid var(--line);background:var(--panel2);color:var(--fg)}"+
-  ".pe-f input:focus{outline:none;border-color:var(--pur)}"+
-  ".pe-b{font:600 14.5px/1 var(--sans);padding:12px 16px;border-radius:9px;border:1px solid var(--pur);background:var(--pur);color:#fff;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;transition:transform 160ms cubic-bezier(.2,.8,.2,1),opacity 160ms ease;will-change:transform}"+
-  ".pe-b.ghost{background:none;color:var(--fg);border-color:var(--line)}"+
-  ".pe-b:active{transform:scale(.97)}.pe-b[disabled]{opacity:.6}"+
+  ".pe-gate{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top,0px)) 16px max(16px,env(safe-area-inset-bottom,0px));background:rgba(0,0,0,.62);opacity:0;transition:opacity 180ms ease-out}"+
+  ".pe-gate.in{opacity:1}.pe-gate.out{opacity:0;transition:opacity 140ms ease-in}"+
+  ".pe-card{width:min(480px,100%);max-height:calc(100dvh - 32px);overflow:auto;background:var(--bg);color:var(--ink);border-radius:8px;padding:32px;font:400 17px/1.5 var(--font)}"+
+  ".pe-k{font:600 16px/1.4 var(--font);color:var(--mute);margin:0 0 6px}"+
+  ".pe-card h2{font:700 28px/1.08 var(--font);font-stretch:125%;letter-spacing:-.015em;margin:0 0 14px;text-wrap:balance}"+
+  ".pe-card p{color:var(--ink2);margin:0 0 16px;font-size:17px}"+
+  ".pe-card ul{margin:0 0 20px;padding:0 0 0 20px;list-style:disc;display:grid;gap:6px;font-size:17px}"+
+  ".pe-f{display:flex;gap:8px;flex-wrap:wrap}.pe-f input{flex:1 1 200px;min-width:0;min-height:48px;font:400 17px/1.2 var(--font);padding:4px 14px 2px;border-radius:6px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink)}"+
+  ".pe-b{min-height:48px;font:600 17px/1.2 var(--font);padding:4px 20px 2px;border-radius:6px;border:1.5px solid var(--blue);background:var(--blue);color:#fff;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;cursor:pointer}"+
+  ".pe-b.ghost{background:none;color:var(--ink);border-color:var(--ink)}"+
+  ".pe-b[disabled]{opacity:.6}"+
   ".pe-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.pe-row>*{flex:1 1 auto}"+
-  ".pe-s{font-size:12px!important;color:var(--dim)!important;margin:10px 0 0!important}.pe-s a{color:var(--mute)}"+
-  ".pe-msg{font-size:13px!important;margin:10px 0 0!important}.pe-msg:empty{display:none}.pe-msg.err{color:var(--red-l)!important}.pe-msg.ok{color:var(--green-l)!important}"+
-  ".pe-link{display:block;background:none;border:0;padding:0;color:var(--mute);text-decoration:underline;text-underline-offset:3px;font-size:13px;margin-top:14px}"+
+  ".pe-s{font-size:15.5px!important;color:var(--mute)!important;margin:14px 0 0!important}.pe-s a{color:inherit}"+
+  ".pe-msg{font-size:16px!important;margin:10px 0 0!important}.pe-msg:empty{display:none}.pe-msg.err{color:var(--down)!important}.pe-msg.ok{color:var(--up)!important}"+
+  ".pe-link{display:block;background:none;border:0;padding:4px 0;color:var(--ink);text-decoration:underline;text-underline-offset:.25em;font:600 16px/1.4 var(--font);margin-top:14px;cursor:pointer}"+
   ".pe-f+.pe-msg,.pe-link+.pe-f{margin-top:10px}"+
   ".pe-hide{display:none!important}"+
   ".pe-gsi{display:flex;justify-content:center;min-height:44px;margin:4px 0 2px}"+
-  ".pill.plan{cursor:pointer;color:var(--pur-l);border-color:var(--pur-edge);background:var(--pur-soft);transition:transform 160ms cubic-bezier(.2,.8,.2,1)}"+
-  ".pill.plan:active{transform:scale(.97)}.pill.plan.warn{color:var(--amber-l);border-color:#f59e0b66;background:var(--amber-soft)}"+
-  ".pe-pop{position:fixed;z-index:40;width:min(300px,calc(100vw - 24px));background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;box-shadow:var(--elev),0 20px 50px -20px rgba(0,0,0,.5);font-size:13.5px;opacity:0;transform:scale(.97);transform-origin:top right;transition:opacity 160ms ease-out,transform 160ms cubic-bezier(.2,.8,.2,1)}"+
-  ".pe-pop.in{opacity:1;transform:none}.pe-pop b{display:block;font-size:14.5px;margin-bottom:4px}.pe-pop p{margin:0 0 10px;color:var(--mute)}"+
-  ".pe-pop .pe-b{width:100%;padding:10px 12px;font-size:13.5px}.pe-pop .pe-b+.pe-b{margin-top:6px}"+
-  ".pe-bar{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;padding:8px 16px;font-size:13px;background:var(--pur-box);border-bottom:1px solid var(--pur-edge);color:var(--fg)}"+
-  ".pe-bar button{font:600 12.5px/1 var(--sans);padding:7px 11px;border-radius:7px;border:1px solid var(--pur);background:var(--pur);color:#fff}"+
-  ".pe-fb textarea{width:100%;min-height:110px;font:16px/1.4 var(--sans);padding:10px 12px;border-radius:9px;border:1px solid var(--line);background:var(--panel2);color:var(--fg);resize:vertical}"+
-  ".pe-fb textarea:focus{outline:none;border-color:var(--pur)}"+
-  "@media (prefers-reduced-motion:reduce){.pe-gate,.pe-card,.pe-pop{transition:none!important}}"+
-  "@media (max-width:520px){.pe-card{padding:20px 18px}.pe-card h2{font-size:20px}}";
+  ".pill.plan{cursor:pointer;border:0;color:#fff;background:var(--blue-deep)}"+
+  ".pill.plan.warn{color:#000;background:#fff}"+
+  ".pe-pop{position:fixed;z-index:40;width:min(320px,calc(100vw - 24px));background:var(--bg);color:var(--ink);border:1.5px solid var(--ink);border-radius:8px;padding:18px;font:400 16px/1.45 var(--font);opacity:0;transition:opacity 140ms ease-out}"+
+  ".pe-pop.in{opacity:1}.pe-pop b{display:block;font-size:18px;font-weight:600;margin-bottom:4px}.pe-pop p{margin:0 0 12px;color:var(--ink2)}"+
+  ".pe-pop .pe-b{width:100%;min-height:44px;font-size:16px}.pe-pop .pe-b+.pe-b{margin-top:8px}"+
+  ".pe-bar{display:flex;align-items:center;justify-content:center;gap:8px 16px;flex-wrap:wrap;padding:10px 16px;font:400 16px/1.4 var(--font);background:#000;color:#fff}"+
+  ".pe-bar button{font:600 16px/1.2 var(--font);padding:9px 14px 7px;border-radius:6px;border:0;background:#fff;color:#000;cursor:pointer}"+
+  ".pe-fb textarea{width:100%;min-height:120px;font:400 17px/1.4 var(--font);padding:12px 14px;border-radius:6px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);resize:vertical}"+
+  "@media (prefers-reduced-motion:reduce){.pe-gate,.pe-pop{transition:none!important}}"+
+  "@media (max-width:520px){.pe-card{padding:24px 20px}.pe-card h2{font-size:24px}}";
   function h(tag,attrs,kids){var e=document.createElement(tag);for(var k in attrs||{}){if(k==="text")e.textContent=attrs[k];else if(k==="html")e.innerHTML=attrs[k];else e.setAttribute(k,attrs[k])}(kids||[]).forEach(function(c){if(c)e.appendChild(c)});return e}
 
   var open=null;
@@ -237,7 +234,7 @@
     var s=who(),mask=maskMail(a.email),kids=[
       h("p",{"class":"pe-k",text:"Sign in to open your access"}),
       h("h2",{text:"This access is for one Google account"}),
-      h("p",{text:"Sign in with "+mask+" to open PULSE. Other Google accounts can't open this link, even if they have it."})];
+      h("p",{text:"Sign in with "+mask+" to open PulsEdge. Other Google accounts can't open this link, even if they have it."})];
     if(s&&normMail(s.email)!==normMail(a.email))kids.push(h("p",{"class":"pe-msg err",text:"You're signed in as "+s.email+", not "+mask+". Sign out, then sign in with the right account."}));
     if(s){var so=h("button",{"class":"pe-b ghost",type:"button",text:"Sign out"});so.onclick=function(){store("pe_who",null);location.reload()};kids.push(h("div",{"class":"pe-row"},[so]))}
     else kids.push(googleBox());
@@ -250,8 +247,8 @@
   function gate(a,onSample){
     if(a.state==="locked")return lockedGate(a,onSample);
     var ended=a.state==="ended";
-    var k=h("p",{"class":"pe-k",text:ended?(a.kind==="pass"&&!a.trial?"Access ended":"Trial ended"):"PULSE terminal"});
-    var title=h("h2",{text:ended?(a.trial?"Your free trial has ended":"Your access has ended"):"Try PULSE free for "+TRIAL_SESSIONS+" trading sessions"});
+    var k=h("p",{"class":"pe-k",text:ended?(a.kind==="pass"&&!a.trial?"Access ended":"Trial ended"):"PulsEdge terminal"});
+    var title=h("h2",{text:ended?(a.trial?"Your free trial has ended":"Your access has ended"):"Try PulsEdge free for "+TRIAL_SESSIONS+" trading sessions"});
     var kids=[k,title];
     if(ended){
       kids.push(h("p",{text:a.trial?"You've used all "+a.trial.total+" trading sessions. Keep the terminal with Pro or Complete; yearly plans cost the least.":"Your "+(a.label||"access")+" ran until "+nice(a.until)+". Renew to keep live signals."}));
@@ -298,15 +295,15 @@
               function(){msg.textContent="Couldn't send. Message us on Telegram instead: t.me/pulsedgein";msg.className="pe-msg err"})
         .then(function(){send.disabled=false});
     });
-    var g=modal(h("div",{"class":"pe-card"},[h("p",{"class":"pe-k",text:"Feedback"}),h("h2",{text:"Tell us how PULSE is working for you"}),f]),true);
+    var g=modal(h("div",{"class":"pe-card"},[h("p",{"class":"pe-k",text:"Feedback"}),h("h2",{text:"Tell us how PulsEdge is working for you"}),f]),true);
     g.dataset.esc="1";
   }
 
   function chip(a,anchor){
     var t=a.trial,c;
     if(t)c=h("button",{type:"button","class":"pill plan"+(t.left<=1?" warn":""),
-      text:t.lastDay?"TRIAL · LAST DAY":t.left?"TRIAL · "+t.left+" LEFT":"TRIAL · ENDS "+nice(t.next).split(",")[0].toUpperCase()});
-    else c=h("button",{type:"button","class":"pill plan",text:(a.plan==="founding"?"FOUNDING":a.plan==="complete"?"COMPLETE":a.plan==="report"?"REPORT":a.plan==="desk"?"PARTNER":a.plan==="comp"?"GUEST":a.plan==="owner"?"OWNER":"PRO")});
+      text:t.lastDay?"Trial, last day":t.left?"Trial, "+t.left+" days left":"Trial ends "+nice(t.next).split(",")[0]});
+    else c=h("button",{type:"button","class":"pill plan",text:(a.plan==="founding"?"Member":a.plan==="complete"?"Complete":a.plan==="report"?"Report":a.plan==="desk"?"Partner":a.plan==="comp"?"Guest":a.plan==="owner"?"Owner":"Pro")});
     c.setAttribute("aria-haspopup","dialog");
     c.onclick=function(e){e.stopPropagation();popover(a,c)};
     anchor.parentNode.insertBefore(c,anchor);
@@ -324,7 +321,7 @@
       var hs=h("button",{"class":"pe-b ghost",type:"button",text:"Add to Home Screen"});
       hs.onclick=function(e){
         e.stopPropagation();history.replaceState(null,"",homeUrl(tok));
-        hs.replaceWith(h("p",{"class":"pe-s",text:"Ready. iPhone: tap Share, then Add to Home Screen. Android: tap ⋮, then Add to Home screen. The icon opens PULSE signed in. It works for anyone who has it, so keep it on your own phone."}));
+        hs.replaceWith(h("p",{"class":"pe-s",text:"Ready. iPhone: tap Share, then Add to Home Screen. Android: tap ⋮, then Add to Home screen. The icon opens PulsEdge signed in. It works for anyone who has it, so keep it on your own phone."}));
       };
       kids.push(hs);
     }
@@ -345,7 +342,7 @@
   function guard(){
     var style=h("style",{text:css});document.head.appendChild(style);
     return ready.then(function(a){
-      var anchor=document.querySelector(".top .back");
+      var anchor=document.querySelector("[data-plan-slot]")||document.querySelector(".top .back");
       if(a.granted){if(anchor)chip(a,anchor);return {mode:"live",access:a}}
       var sampleOk=false;try{sampleOk=sessionStorage.getItem("pe_sample")==="1"&&!/[#&]trial\b/.test(location.hash)}catch(e){}
       var reopen=function(){gate(a,function(){})};

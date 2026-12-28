@@ -10,69 +10,90 @@
 <meta property="og:title" content="Get PulsEdge">
 <meta property="og:description" content="Pay by UPI. Plans from ₹499 a month; your price stays the same every year you renew.">
 <meta property="og:url" content="https://adityasawant0503.github.io/pulsedge/pay.html">
-<meta property="og:image" content="https://adityasawant0503.github.io/pulsedge/assets/share.jpg">
+<meta property="og:image" content="https://adityasawant0503.github.io/pulsedge/assets/share.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="PulsEdge: Indian market news sorted into Ignore, Watch and Act">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="Pay for a PulsEdge plan by UPI and get your PULSE terminal access link.">
+<meta name="description" content="Pay for a PulsEdge plan by UPI and get your PulsEdge terminal access link.">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#2b10ff">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,100..800&display=swap">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/doc.css">
 <style>
 .plans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0 8px}
 @media (max-width:900px){.plans{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.plans label{position:relative;display:block;border:1px solid var(--line);border-radius:12px;padding:14px;cursor:pointer;background:var(--card)}
+.plans label{position:relative;display:block;border:1px solid var(--line);border-radius:8px;padding:14px;cursor:pointer;background:var(--card)}
 .plans input{position:absolute;top:0;left:0;width:1px;height:1px;margin:0;opacity:0;pointer-events:none}
 .plans label:has(input:checked){border-color:var(--pur);box-shadow:0 0 0 1px var(--pur)}
-.plans b{display:block;font-size:15px}
-.plans .amt{font:600 20px/1.3 var(--mono);margin-top:6px}
-.plans small{display:block;color:var(--mute);font-size:12.5px;margin-top:2px}
-.pay{display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0;background:var(--card)}
-.pay img{width:200px;height:200px;border-radius:8px;background:#fff;display:block}
-.pay .big{font:600 26px/1.2 var(--mono)}
-.pay .vpa{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0;font:500 15px/1.4 var(--mono)}
-.pay .copy{font:500 13px var(--sans);padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:transparent;color:inherit;cursor:pointer}
+.plans b{display:block;font-size:17px}
+.plans .amt{font:600 20px/1.3 var(--font);margin-top:6px}
+.plans small{display:block;color:var(--mute);font-size:16px;margin-top:2px}
+.pay{display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px;align-items:center;border:1px solid var(--line);border-radius:8px;padding:18px;margin:14px 0;background:var(--card)}
+.pay img{width:200px;height:200px;border-radius:6px;background:#fff;display:block}
+.pay .big{font:600 26px/1.2 var(--font)}
+.pay .vpa{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0;font:500 17px/1.4 var(--font)}
+.pay .copy{font:500 16px var(--font);padding:5px 10px;border-radius:6px;border:1px solid var(--line);background:transparent;color:inherit;cursor:pointer}
 .pay .app{display:none;margin-top:6px}
-.bill{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:999px;margin:6px 0 4px}
-.bill button{border:0;background:transparent;color:var(--mute);font:500 14px/1 var(--sans);padding:8px 14px;border-radius:999px;cursor:pointer}
+.bill{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:6px;margin:6px 0 4px}
+.bill button{border:0;background:transparent;color:var(--mute);font:500 16.5px/1 var(--font);padding:8px 14px;border-radius:6px;cursor:pointer}
 .bill button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
 .bill[hidden]{display:none}
 .code{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 0}
-.code input{flex:0 1 220px;min-width:0;text-transform:uppercase}
+.code input{flex:0 1 220px;min-width:0;}
 .code .note{flex-basis:100%;margin:0}
 .opts{display:flex;flex-direction:column;gap:8px;margin:12px 0 0}
-.opt{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;cursor:pointer}
+.opt{display:flex;gap:10px;align-items:flex-start;font-size:16.5px;cursor:pointer}
 .opt input{width:auto;margin-top:5px;accent-color:var(--pur)}
 .gift{display:grid;gap:10px}
 .gift p{margin:4px 0 0}
-.pay s{font:400 18px/1 var(--mono);color:var(--mute);margin-left:8px}
-.pay .noqr{width:200px;height:200px;border:1px dashed var(--line);border-radius:8px;display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;font-size:13px;color:var(--mute)}
+.pay s{font:400 18px/1 var(--font);color:var(--mute);margin-left:8px}
+.pay .noqr{width:200px;height:200px;border:1px dashed var(--line);border-radius:6px;display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;font-size:16px;color:var(--mute)}
 @media (max-width:640px){.plans{grid-template-columns:1fr}.pay{grid-template-columns:1fr;justify-items:start}.pay .app{display:inline-block}}
 .steps{margin:6px 0 0;padding-left:20px}
 .steps li{margin:4px 0}
+
+.plans{gap:12px}.plans label{border:1.5px solid var(--line);padding:18px 18px 16px}.plans b{font-size:19px;font-weight:600}.plans .amt{font-size:26px;font-weight:700}.plans label:has(input:checked){border-color:var(--blue);background:var(--blue);color:#fff;box-shadow:none}.plans label:has(input:checked) small,.plans label:has(input:checked) s{color:var(--on-blue2)}
+.plans label:has(input:focus-visible){outline:3px solid var(--acc);outline-offset:3px}
+.pay{border:0;background:var(--soft);padding:24px;gap:28px}.pay .big{font-size:38px;font-weight:700}
+.bill{border:0;background:var(--soft);padding:3px}.bill button{font-size:17px;padding:12px 18px 10px;border-radius:4px;color:var(--ink2)}
+.pay .copy{border:1.5px solid var(--ink);font-size:16px;font-weight:600;padding:6px 12px 4px}
+.code input{text-transform:uppercase}.opt{font-size:17px}
 </style>
 </head>
 <body>
-<main class="w">
-  <div class="head">
-    <a href="index.html" aria-label="PulsEdge home"><img class="logo lt" src="assets/icon.png" alt="PulsEdge" width="44" height="44"><img class="logo dk" src="assets/icon-dark.png" alt="PulsEdge" width="44" height="44"></a>
-    <div class="r"><a href="index.html#pricing">Plans</a><a href="contact.html">Contact</a>
-      <button class="thm" id="thm" type="button" aria-label="Switch to dark mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" hidden><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button></div>
+<header class="top">
+  <div class="in bar">
+    <a class="logo" href="index.html" aria-label="PulsEdge home"><svg viewBox="160 114 368 472" aria-hidden="true"><path d="M313 150 333 142V134L370 124 387 133V152L403 166V190L385 200 400 212V250L381 268V304L404 320 419 309V300L452 285 468 293V305L484 302 500 310V335L518 342 514 390 484 399 466 391V382L411 356V418L428 430V450L444 458V478L462 490V565L426 575 389 558V535L372 527V478L355 466V396L336 392V464L313 471V508L279 519 238 502V478L218 466 222 412 245 402V390L262 386V374L282 371V360L303 352 285 338V312L313 304 190 263V238L170 228V205L205 190 222 196 250 186 288 206V232L306 240V262L328 276V232L311 218Z"/></svg>PulsEdge</a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html#how">How it works</a>
+      <a href="track.html">Track record</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="business.html">For firms</a>
+      <a href="index.html#faq">Questions</a>
+      <a href="terminal.html">Open the terminal</a>
+    </nav>
+    <div class="tools">
+      <button class="thm" id="thm" type="button" aria-label="Switch to dark mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" hidden><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
+      <a class="btn sm" href="terminal.html#trial">Start free trial</a>
+      <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><i></i></button>
+    </div>
   </div>
-  <p class="kick">Checkout</p>
+</header>
+<main class="w">
   <h1>Pay by UPI</h1>
   <p class="upd">Any UPI app works: PhonePe, Google Pay, Paytm or your bank's app.</p>
 
   <h2>1. Choose your plan</h2>
   <div class="plans" role="radiogroup" aria-label="Plan">
     <label><input type="radio" name="prod" value="alerts"><b>Alerts</b><span class="amt" data-prod="alerts">₹3,999</span><small>Private Telegram channel</small></label>
-    <label><input type="radio" name="prod" value="pro"><b>Pro</b><span class="amt" data-prod="pro">₹7,999</span><small>PULSE terminal</small></label>
-    <label><input type="radio" name="prod" value="complete"><b>Complete</b><span class="amt" data-prod="complete">₹9,999</span><small>Terminal and alerts · recommended</small></label>
-    <label><input type="radio" name="prod" value="report"><b>Portfolio Report</b><span class="amt" data-prod="report">₹1,999</span><small>A monthly report on your holdings · yearly</small></label>
+    <label><input type="radio" name="prod" value="pro"><b>Pro</b><span class="amt" data-prod="pro">₹7,999</span><small>PulsEdge terminal</small></label>
+    <label><input type="radio" name="prod" value="complete"><b>Complete</b><span class="amt" data-prod="complete">₹9,999</span><small>Terminal and alerts, recommended</small></label>
+    <label><input type="radio" name="prod" value="report"><b>Portfolio Report</b><span class="amt" data-prod="report">₹1,999</span><small>A monthly report on your holdings, yearly</small></label>
   </div>
   <div class="bill" id="bill" role="group" aria-label="Billing period">
     <button type="button" id="bill-y" aria-pressed="true">Yearly</button>
@@ -94,7 +115,7 @@
     <div class="noqr" id="noqr" hidden>Pay the amount shown to the UPI ID.</div>
     <div>
       <div class="big"><span id="amt">₹9,999</span><s id="was" hidden></s></div>
-      <div class="muted" id="pname">PulsEdge Complete · yearly</div>
+      <div class="muted" id="pname">PulsEdge Complete, yearly</div>
       <div class="vpa"><span>UPI ID: <b id="vpa">8073708940@ybl</b></span><button class="copy" id="copy" type="button">Copy</button></div>
       <p class="muted">Paid to <b>Aditya Sawant (PulsEdge)</b>. Scan the code with your UPI app, or pay the UPI ID above the amount shown.</p>
       <a class="btn app" id="app" href="#">Open my UPI app</a>
@@ -124,18 +145,25 @@
     <p><b>What happens next</b></p>
     <ol class="steps">
       <li>We match your transaction ID with the payment, usually within a few hours (9 am to 9 pm IST).</li>
-      <li>By email, and on WhatsApp if you gave a number, you get your PULSE terminal link (Pro and Complete), an invite to the private Telegram channel (Alerts and Complete), or the link that unlocks your monthly report (Portfolio Report; your first report arrives at the start of next month).</li>
+      <li>By email, and on WhatsApp if you gave a number, you get your PulsEdge terminal link (Pro and Complete), an invite to the private Telegram channel (Alerts and Complete), or the link that unlocks your monthly report (Portfolio Report; your first report arrives at the start of next month).</li>
       <li>Open the link once on each device you use. It stays unlocked for your plan.</li>
     </ol>
     <p class="muted">Questions or a problem with a payment? WhatsApp <a href="https://wa.me/918073708940" target="_blank" rel="noopener">+91 80737 08940</a> or email <a href="mailto:asawant.work@gmail.com">asawant.work@gmail.com</a>. Full refund on a first payment within 7 days: see the <a href="refund.html">refund policy</a>.</p>
   </div>
-
-  <footer>
-    <p>Educational information only. Not SEBI-registered investment advice. Trading involves substantial risk of loss.</p>
-    <p><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="refund.html">Refunds &amp; delivery</a> · <a href="disclosures.html">Disclosures</a> · <a href="contact.html">Contact</a> · <a href="https://t.me/pulsedgein" target="_blank" rel="noopener">Telegram</a></p>
-    <p>&copy; 2026 Aditya Sawant (PulsEdge) · Kalena Agrahara, Bannerghatta Road, Bengaluru, Karnataka</p>
-  </footer>
 </main>
+
+<footer class="foot">
+  <div class="in">
+    <div class="fg">
+      <div><a class="logo" href="index.html"><svg viewBox="160 114 368 472" aria-hidden="true"><path d="M313 150 333 142V134L370 124 387 133V152L403 166V190L385 200 400 212V250L381 268V304L404 320 419 309V300L452 285 468 293V305L484 302 500 310V335L518 342 514 390 484 399 466 391V382L411 356V418L428 430V450L444 458V478L462 490V565L426 575 389 558V535L372 527V478L355 466V396L336 392V464L313 471V508L279 519 238 502V478L218 466 222 412 245 402V390L262 386V374L282 371V360L303 352 285 338V312L313 304 190 263V238L170 228V205L205 190 222 196 250 186 288 206V232L306 240V262L328 276V232L311 218Z"/></svg>PulsEdge</a><p>Indian stock market news, filtered for the shares you own.</p></div>
+      <div><h4>Product</h4><ul><li><a href="terminal.html">Terminal</a></li><li><a href="calendar.html">News calendar</a></li><li><a href="track.html">Track record</a></li><li><a href="index.html#pricing">Pricing</a></li><li><a href="report.html">Monthly report</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="business.html">For firms</a></li><li><a href="sell.html">Partners</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://t.me/pulsedgein" target="_blank" rel="noopener">Telegram</a></li><li><a href="https://www.instagram.com/pulsedge.in/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="terms.html">Terms</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="refund.html">Refunds and delivery</a></li><li><a href="disclosures.html">Disclosures</a></li></ul></div>
+    </div>
+    <div class="law"><p>Educational information only. PulsEdge is not registered with SEBI as an investment adviser or research analyst. Trading involves substantial risk of loss. Past performance doesn't predict future results.</p><p>&copy; 2026 Aditya Sawant (PulsEdge), Bengaluru, India. <a href="contact.html#biz">Business details</a></p></div>
+  </div>
+</footer>
+<script src="assets/nav.js"></script>
 <script src="assets/theme.js"></script>
 <script>
 (function(){
@@ -160,11 +188,11 @@
   function credit(){return upgrade&&canUp()}
   function due(){return credit()?P.plans[plan].price-P.plans[prod()+"_m"].price:amount(plan)}
   function show(){
-    var x=P.plans[plan],a=due(),name=x.name+(per()==="y"?" · yearly":" · monthly");
+    var x=P.plans[plan],a=due(),name=x.name+(per()==="y"?", yearly":", monthly");
     var cut=credit()||off(plan);
     $("amt").textContent=inr(a);
     $("was").hidden=!cut;$("was").textContent=cut?inr(x.price):"";
-    $("pname").textContent=name+(credit()?" · less the month you paid":off(plan)?" · code "+code.code:"")+(gift?" · gift":"");
+    $("pname").textContent=name+(credit()?", less the month you paid":off(plan)?", code "+code.code:"")+(gift?", gift":"");
     $("opt-up-l").hidden=!canUp();$("pf-prev").hidden=!credit();$("gift-f").hidden=!gift;
     $("qr").hidden=false;$("noqr").hidden=true;$("qr").src="assets/pay/upi-"+a+".svg";
     $("app").href="upi://pay?pa="+VPA+"&pn="+encodeURIComponent(PAYEE)+"&am="+a+".00&cu=INR&tn="+encodeURIComponent(name);
