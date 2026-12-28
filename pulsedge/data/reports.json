@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-28T10:30+05:30",
+ "updated": "2026-12-28T10:46+05:30",
  "nifty50": {
   "updated": "2026-12-28",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "The main stock index fell below a key short-term average, with experts noting a potential drop if it loses the 25,000 level. Foreign investors reduced their long-term bets, moving from 26% to 23% long positions. IT and consumer goods stocks were the weakest performers, while banks and metals held steady. Individual companies like Olectra and L&T saw positive news from new contracts and AI projects.",
+  "summary": "The market saw several bank‑related headlines, with regulators asking Yes Bank to clarify a possible SMBC acquisition and the bank also planning a fundraise. Cyient cut its FY27 growth and profit targets, causing a 20% drop in its shares. Olectra Greentech jumped over 8% after winning an 800‑crore order for 700 electric buses, while cyber‑attack concerns pushed several bank stocks lower. Manaksia Coated Metals added a new coating line, and Pidilite increased dealer rebates, both affecting earnings outlooks.",
   "themes": [
-   "Big companies are expanding into new areas like AI and electric vehicles.",
-   "Weather and policy changes are affecting specific industries like sugar and gas.",
-   "Investor confidence is cooling as the main index drops below key support levels."
+   "Bank regulatory scrutiny and funding plans",
+   "Earnings guidance and contract wins",
+   "Cyber‑attack concerns affecting bank stocks"
   ],
   "watch": [
-   "Whether the main index holds above the 25,000 level or drops further.",
-   "How the new Gujarat gas policy affects fuel company sales.",
-   "If the sugar company's business recovers as rain patterns improve."
+   "Yes Bank’s clarification on the SMBC acquisition rumor",
+   "Cyient’s FY27 guidance cut and potential future downgrades",
+   "Olectra’s execution of the 800‑crore bus order and related earnings impact"
   ],
   "date": "2026-12-28",
-  "basis": "017fed0e0338",
-  "updated": "2026-12-28T10:00+05:30",
-  "model": "qwen/qwen3.8-27b",
-  "items": 34
+  "basis": "4cee21087e3d",
+  "updated": "2026-12-28T10:46+05:30",
+  "model": "openai/gpt-oss-20b",
+  "items": 52
  },
  "stocks": {
   "VEDL": {
@@ -90,6 +90,22 @@
    "items": 1,
    "updated": "2026-12-28T09:30+05:30",
    "model": "qwen/qwen3.8-27b"
+  },
+  "YESBANK": {
+   "summary": "Yes Bank is in the news due to a possible acquisition by Japan's SMBC and a planned fundraise. Regulators have asked the bank to clarify the acquisition report. The board is meeting to discuss a preferential share allotment to raise funds.",
+   "why": "Shareholders should watch because the acquisition could change ownership and the fundraise could dilute existing shares.",
+   "upside": "A successful acquisition or fundraise could strengthen the bank's capital.",
+   "downside": "If the acquisition fails or the fundraise dilutes shareholders, the share price could fall.",
+   "watch": [
+    "Regulatory clarification on SMBC acquisition",
+    "Board meeting on preferential share allotment",
+    "Market reaction to fundraise announcement"
+   ],
+   "about": "",
+   "basis": "4d9f4c7e15e8",
+   "items": 6,
+   "updated": "2026-12-28T10:46+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "CYIENT": {
    "summary": "Cyient Ltd. shares fell sharply after the company lowered its growth and profit expectations for the upcoming year. This news came while the broader IT sector was also seeing a decline in stock prices.",
@@ -123,22 +139,6 @@
    "updated": "2026-12-25T17:30+05:30",
    "model": "openai/gpt-oss-120b"
   },
-  "YESBANK": {
-   "summary": "Yes Bank shares rose 5% as the company's board prepares to discuss raising new money from investors. This move follows reports that a Japanese partner is increasing its ownership stake in the bank.",
-   "why": "Raising new funds can help the bank grow, but issuing new shares might reduce the ownership percentage of current shareholders.",
-   "upside": "The bank may use the new funds to support its growth plans.",
-   "downside": "Existing shareholders could see their stake diluted if the new shares are sold at unfavorable terms.",
-   "watch": [
-    "The outcome of the board meeting on the fundraising plan",
-    "Details on the Japanese partner's increased stake",
-    "How the stock price reacts after the initial 5% jump"
-   ],
-   "about": "Yes Bank is a financial services company listed in India's Nifty 500 index.",
-   "basis": "102ed68a4802",
-   "items": 4,
-   "updated": "2026-12-28T10:15+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
   "BHARATFORG": {
    "summary": "Bharat Forge Ltd. has been selected as a Level‑1 bidder in a consortium to supply parts for India’s AMCA fifth‑generation fighter jet programme. The announcement came amid a recent dip in the auto sector index.",
    "why": "The defence contract could add a new revenue stream, but the project’s long timeline means earnings may not show up soon.",
@@ -154,6 +154,22 @@
    "items": 4,
    "updated": "2026-12-28T08:16+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "OLECTRA": {
+   "summary": "Olectra Greentech won an ₹800 crore order for 700 electric buses, pushing shares up about 8%. The deal is expected to boost sales and profit.",
+   "why": "The order should raise sales and profit, benefiting shareholders.",
+   "upside": "The order could increase sales and profit.",
+   "downside": "Execution delays could hurt earnings and sentiment.",
+   "watch": [
+    "Execution timeline of the 700‑bus order",
+    "Potential price consolidation after the spike",
+    "Sector index performance in the auto sector"
+   ],
+   "about": "The company manufactures electric buses.",
+   "basis": "06f13c3e52cf",
+   "items": 3,
+   "updated": "2026-12-28T10:46+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "BEML": {
    "summary": "BEML submitted a general update to the exchange and was named as a member of the lead‑bidder consortium for the government’s AMCA fighter‑jet programme.",
@@ -251,6 +267,22 @@
    "updated": "2026-12-28T06:57+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "BANKINDIA": {
+   "summary": "Bank of India shares are falling as investors react to cyberattack concerns affecting the banking sector. Recent cyber incidents at several banks have raised worries about security and potential losses. RBI’s weekly statistical supplement on loan and advance figures could also influence the bank’s earnings outlook.",
+   "why": "Share price movements affect shareholders because they reflect the bank’s perceived risk and earnings potential, especially as loan growth is a key driver of profitability.",
+   "upside": "If the cyberattacks are contained quickly without material loss, the negative impact on the bank’s shares could ease.",
+   "downside": "Further negative news about specific bank breaches could worsen investor sentiment and drive prices lower.",
+   "watch": [
+    "New cyberattack reports involving Bank of India",
+    "Revisions to RBI’s loan and advance data",
+    "Sector index performance in the Financials group"
+   ],
+   "about": "Bank of India is a financial services company that provides banking and related services.",
+   "basis": "48170d91194c",
+   "items": 3,
+   "updated": "2026-12-28T10:46+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "PIDILITIND": {
    "summary": "Pidilite has increased dealer rebates and discounts by Rs 4–10 per kilogram, effectively rolling back part of a price hike from November 2026. Analysts suggest this move may be intended to clear excess inventory, which could negatively impact the company's third-quarter earnings.",
    "why": "This matters because higher discounts reduce the profit the company makes on each unit sold, which can lower overall earnings and potentially affect the share price.",
@@ -265,22 +297,6 @@
    "basis": "408048a2543c",
    "items": 3,
    "updated": "2026-12-28T10:15+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
-  "OLECTRA": {
-   "summary": "Olectra Greentech shares rose over 8% after its subsidiary won a contract to supply 700 electric buses. This order is valued at approximately ₹800 crore.",
-   "why": "Winning large contracts like this can help the company grow its future sales. However, the stock has already fallen 19% in 2026, so investors are watching how this news affects its value.",
-   "upside": "The new contract shows strong demand for the company's electric buses, which could support future revenue.",
-   "downside": "Delays in delivering the buses could hurt investor confidence, and the share price might settle down after the recent jump.",
-   "watch": [
-    "How quickly the company starts delivering the 700 buses.",
-    "Whether the share price stabilizes after the recent 8% jump.",
-    "General trends in the auto sector, which has recently declined."
-   ],
-   "about": "Olectra Greentech operates in the automobile and auto components sector, specifically supplying electric buses.",
-   "basis": "bc32b3671d6f",
-   "items": 2,
-   "updated": "2026-12-28T10:00+05:30",
    "model": "qwen/qwen3.8-27b"
   },
   "INOXWIND": {
@@ -298,22 +314,6 @@
    "items": 2,
    "updated": "2026-12-28T08:16+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "BANKINDIA": {
-   "summary": "Bank of India is part of a group of banks recently hit by cyber attacks, which has raised security concerns across the sector. At the same time, the Reserve Bank of India released weekly data on bank loans, which is closely watched because it affects bank earnings.",
-   "why": "Security worries can make investors nervous and may cause short-term price drops, while loan growth data helps show how well the bank is performing.",
-   "upside": "The cyber attacks may be contained quickly without causing any major financial loss.",
-   "downside": "Security concerns could dent investor confidence and lead to short-term price drops for the bank's shares.",
-   "watch": [
-    "How quickly the cyber attacks are resolved",
-    "Updates to the RBI's weekly loan and advance figures",
-    "Overall movement of the Financials sector index"
-   ],
-   "about": "Bank of India is a financial services company listed in India's Nifty 500 index.",
-   "basis": "1419e385d1bd",
-   "items": 2,
-   "updated": "2026-12-28T10:00+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "ETERNAL": {
    "summary": "Eternal Ltd. secured more than ₹500 crore of orders from major food‑delivery platforms such as Blinkit, Zomato and District. The new contracts could lift the company's revenue and earnings. However, the company faces execution risk in delivering these orders.",
