@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-28T09:15+05:30",
+ "updated": "2026-12-28T09:30+05:30",
  "nifty50": {
   "updated": "2026-12-28",
   "symbols": [
@@ -76,19 +76,19 @@
  },
  "stocks": {
   "VEDL": {
-   "summary": "Vedanta Aluminium is conducting a share buyback of up to 8 crore shares at ₹425 each, with the record date falling this week. The broader Metals sector has seen slight declines recently, dropping 1.6% over the last five sessions.",
-   "why": "A share buyback reduces the number of shares available in the market, which can support the stock price. Investors often watch these dates closely because payouts can cause short-term price movements.",
-   "upside": "If the buyback is fully subscribed, the reduced share supply could help lift the stock price.",
-   "downside": "If the buyback is under-subscribed, its impact on the stock price may be limited, and the share price might drop after the record date once the payout is processed.",
+   "summary": "Vedanta Aluminium has announced a share buyback of up to 8 crore shares at ₹425 each. The record date for this buyback is scheduled for this week.",
+   "why": "A buyback reduces the number of shares in circulation, which can potentially support the stock price for existing shareholders.",
+   "upside": "If the buyback is fully subscribed, the reduced share supply could provide support to the stock price.",
+   "downside": "The impact on the stock price may be limited if the buyback is not fully subscribed by investors.",
    "watch": [
-    "The final outcome and subscription level of the Vedanta Aluminium buyback.",
-    "Any immediate price adjustment following the record date.",
-    "Trends in the broader Metals sector index."
+    "The record date for the Vedanta Aluminium buyback this week",
+    "The level of subscription for the buyback offer",
+    "Trends in the Metals sector index"
    ],
-   "about": "Vedanta Ltd. operates in the Metals & Mining sector.",
-   "basis": "f5df2c18795b",
-   "items": 2,
-   "updated": "2026-12-28T06:57+05:30",
+   "about": "Vedanta Ltd. is a company in the Metals & Mining sector.",
+   "basis": "0f6043f7a081",
+   "items": 1,
+   "updated": "2026-12-28T09:30+05:30",
    "model": "qwen/qwen3.8-27b"
   },
   "STLTECH": {
@@ -171,21 +171,53 @@
    "updated": "2026-12-28T06:57+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "OIL": {
-   "summary": "Oil India Ltd. is facing a modest dip in oil prices, a pull‑back by foreign investors and upcoming dividend record dates, while the rupee is expected to stay stable.",
-   "why": "These factors can affect earnings and total returns for shareholders through dividend income and share price moves.",
-   "upside": "Higher oil prices from geopolitical tensions or a return of foreign inflows could boost earnings and the share price.",
-   "downside": "Falling oil prices and continued foreign outflows could pressure earnings and push the stock lower.",
+  "DIVISLAB": {
+   "summary": "Divi's Laboratories shares have risen sharply recently, joining a broader rally in pharma stocks driven by strong demand and product pipelines. On December 24, a large investor bought 68,025 shares in a block deal, while another large investor sold the same number of shares at the same price.",
+   "why": "These moves matter because they show active trading by large investors, which can influence share price stability and reflect changing views on the company's future performance.",
+   "upside": "Continued robust demand and successful product launches could support further gains in the stock.",
+   "downside": "Regulatory setbacks or negative news could reverse the recent price increases.",
    "watch": [
-    "Oil price trends (Brent and WTI)",
-    "Foreign investor net flows into Indian equities",
-    "Dividend record date and payout for Oil India"
+    "Regulatory updates that might affect pharma stocks",
+    "Further large investor trades in Divi's Laboratories",
+    "Overall movement of the Healthcare sector index"
    ],
-   "about": "Oil India Ltd. is an Indian oil and gas company engaged in exploration and production.",
-   "basis": "008c35fbc536",
-   "items": 9,
-   "updated": "2026-12-28T08:16+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "Divi's Laboratories is a healthcare company listed in India's Nifty 500 index.",
+   "basis": "ebf4923006cf",
+   "items": 3,
+   "updated": "2026-12-28T09:30+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "TITAN": {
+   "summary": "PulsEdge flagged a large block deal where Valiant Capital Master Fund bought 1.1 lakh shares of Titan Company for ₹52.3 crore. On the same day, Valiant Mauritius Partners sold an equal number of shares at the same price. These trades occurred while the broader consumer durables sector saw a slight decline.",
+   "why": "These moves show that large investors are actively trading the stock, which can signal shifting views on the company's value. However, because one entity bought while another sold, it is unclear if this represents a net increase in confidence or just a transfer of ownership.",
+   "upside": "The purchase by Valiant Capital Master Fund could indicate that some large investors see potential in the company.",
+   "downside": "The simultaneous sale by Valiant Mauritius Partners suggests that other large investors may be reducing their exposure or taking profits.",
+   "watch": [
+    "Future block deals to see if buying or selling continues",
+    "Performance of the consumer durables sector index",
+    "Company announcements regarding earnings or strategy"
+   ],
+   "about": "",
+   "basis": "26500ef59149",
+   "items": 2,
+   "updated": "2026-12-28T09:30+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "OIL": {
+   "summary": "Oil India Ltd. is part of the Oil & Gas sector, which has seen minor price fluctuations recently. Global oil prices dipped slightly despite ongoing tensions in the Middle East, while foreign investors have pulled significant funds out of Indian stocks this year.",
+   "why": "Changes in global oil prices and the value of the Indian rupee can directly affect how much money the company earns and what it costs to operate. Large movements of money by foreign investors can also cause the share price to rise or fall.",
+   "upside": "If tensions in the Middle East worsen, oil prices could jump, which might increase the company's revenue.",
+   "downside": "If oil prices stay low or foreign investors continue to sell Indian stocks, the share price could face downward pressure.",
+   "watch": [
+    "Global oil price movements",
+    "Foreign investor buying or selling activity",
+    "Changes in the value of the Indian rupee"
+   ],
+   "about": "",
+   "basis": "90857fa41895",
+   "items": 8,
+   "updated": "2026-12-28T09:30+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "BANKINDIA": {
    "summary": "Bank of India reported a cyber incident that may have compromised some customer credentials and has temporarily suspended certain fund transfer services. The bank says the incident has no material impact on operations, but sector‑wide security concerns have risen, and the Financials index fell 0.4% in the last session.",
@@ -299,6 +331,54 @@
    "updated": "2026-12-25T14:31+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "RELIANCE": {
+   "summary": "Reliance Industries saw a large investor sell about ₹41 crore worth of shares in a single trade. Around the same time, an analyst suggested the stock could be a good buy, though no specific new news was given for this recommendation.",
+   "why": "These moves show that big investors are actively trading the stock, which can cause short-term price changes. The mixed signals from the sale and the analyst note mean the direction is not clear yet.",
+   "upside": "The analyst’s positive view suggests some experts believe the stock has room to grow.",
+   "downside": "The large sale by a major investor could indicate they are less confident in the stock's future performance.",
+   "watch": [
+    "Whether other large investors are buying or selling Reliance shares.",
+    "If the analyst provides more details on why they recommend the stock.",
+    "How the Oil & Gas sector performs in the coming days."
+   ],
+   "about": "Reliance Industries is a major Indian company in the oil, gas, and consumer fuels sector.",
+   "basis": "318e2dfe6e54",
+   "items": 2,
+   "updated": "2026-12-28T09:30+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "M&MFIN": {
+   "summary": "A large investor sold about 12.7 lakh shares of Mahindra & Mahindra Financial Services in a single trade worth ₹32 crore. This sale was matched by a purchase from another large investor, Valiant Capital Master Fund LP.",
+   "why": "When big investors trade large blocks of shares, it can signal changes in their outlook, though a single trade does not confirm a trend.",
+   "upside": "The fact that another large investor bought the same amount of shares suggests there is still interest from institutional buyers.",
+   "downside": "The initial sale by a major investor could indicate they see less future growth potential or need to raise cash.",
+   "watch": [
+    "Future block deals involving this stock",
+    "Performance of the broader Financials sector index",
+    "Any official company announcements regarding investor relations"
+   ],
+   "about": "Mahindra & Mahindra Financial Services Ltd. operates in the Financial Services sector.",
+   "basis": "92097cd9d058",
+   "items": 1,
+   "updated": "2026-12-28T09:30+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "DMART": {
+   "summary": "Avenue Supermarts saw a block trade on Dec 24 where Valiant Mauritius Partners sold about ₹31 cr of shares while Valiant Capital Master Fund bought a similar amount. The net effect is unclear as both buying and selling occurred in the same day.",
+   "why": "Large investors moving sizable blocks can signal changing sentiment and affect the stock’s short‑term price movement for existing shareholders.",
+   "upside": "The purchase by Valiant Capital could provide buying support and signal confidence.",
+   "downside": "The sale by Valiant Mauritius could add selling pressure and suggest a lack of upside.",
+   "watch": [
+    "Future block or bulk deals involving major investors",
+    "Net buying versus selling trends in upcoming disclosures",
+    "Any upcoming earnings or guidance from the company"
+   ],
+   "about": "Avenue Supermarts operates the DMart chain of discount retail stores across India.",
+   "basis": "eea57818ed3d",
+   "items": 1,
+   "updated": "2026-12-28T09:30+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "TORNTPOWER": {
    "summary": "Torrent Power has disclosed pending litigation and a High Court order related to a public interest case, flagging legal risk. Its sector index has slipped modestly recently.",
    "why": "Legal outcomes can affect the company’s profits and cash flow, which matters to shareholders.",
@@ -349,18 +429,18 @@
   },
   "IRCON": {
    "summary": "IRCON International recently awarded a 234 crore rupee railway contract to Hindustan Construction Company for work in West Bengal. The company is also set to pay a cash dividend to shareholders, with the record date falling between December 28 and January 1.",
-   "why": "Awarding contracts shows the company is actively managing its infrastructure projects, while the upcoming dividend provides a direct cash payment to current shareholders.",
-   "upside": "Active project awarding indicates ongoing business activity and engagement with the construction sector.",
-   "downside": "The share price may drop by the dividend amount on the ex-date, and infrastructure projects generally carry risks of execution delays.",
+   "why": "Awarding new contracts shows the company is actively managing its infrastructure projects, which supports its long-term business operations. The upcoming dividend provides a direct cash return for shareholders who hold the stock before the specific cutoff date.",
+   "upside": "Successful completion of awarded projects like the one in West Bengal could demonstrate effective project management and steady business activity.",
+   "downside": "Shareholders should note that the stock price typically drops by the dividend amount on the ex-date, and infrastructure projects always carry a risk of execution delays.",
    "watch": [
-    "The specific record date for the dividend payment",
-    "Progress on the Mellli Yard slope protection project",
-    "Any announcements regarding future contract awards"
+    "The exact record date for the dividend payment.",
+    "Progress updates on the 12-month slope protection project in West Bengal.",
+    "Any announcements regarding new contract awards or project completions."
    ],
-   "about": "IRCON International is a government infrastructure firm involved in railway construction and project management.",
-   "basis": "d66d6902d99e",
-   "items": 6,
-   "updated": "2026-12-28T08:45+05:30",
+   "about": "IRCON International is a government-owned infrastructure firm involved in railway construction and development.",
+   "basis": "8fdb6130c0a2",
+   "items": 5,
+   "updated": "2026-12-28T09:30+05:30",
    "model": "qwen/qwen3.8-27b"
   },
   "OLECTRA": {
@@ -489,38 +569,6 @@
    "basis": "64cd042d6524",
    "items": 2,
    "updated": "2026-12-28T08:45+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
-  "DIVISLAB": {
-   "summary": "Divi's Laboratories shares have risen sharply along with other pharma stocks, driven by strong demand and new product pipelines. A large investor recently bought shares worth Rs 88 crore in a block deal.",
-   "why": "This matters because the stock's recent gains show high market interest, but the sector index has been slightly volatile in the last few days.",
-   "upside": "Continued strong demand and successful product launches could support further growth.",
-   "downside": "Regulatory setbacks could reverse recent gains and hurt the stock price.",
-   "watch": [
-    "Regulatory news that might affect pharma companies",
-    "Updates on the company's product pipeline",
-    "Future block deals by large investors"
-   ],
-   "about": "",
-   "basis": "6c271235233b",
-   "items": 1,
-   "updated": "2026-12-28T09:15+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
-  "RELIANCE": {
-   "summary": "Reliance Industries is one of India's largest companies in the oil and gas sector. Recently, a large investor bought shares worth Rs 41 crore, while another sold the same amount in a separate deal.",
-   "why": "These large trades show that big investors are actively moving money in and out of the company, which can influence how the stock price moves.",
-   "upside": "An analyst has suggested the stock could rise, though no specific reason for this increase was given.",
-   "downside": "The stock price could fall if the analyst's prediction does not come true or if the recent selling by large investors continues.",
-   "watch": [
-    "Future news about why the analyst recommended the stock",
-    "Whether other large investors are buying or selling shares",
-    "How the overall oil and gas sector performs in the coming days"
-   ],
-   "about": "Reliance Industries operates in the oil, gas, and consumable fuels sector.",
-   "basis": "22d3323dcdf2",
-   "items": 1,
-   "updated": "2026-12-28T09:15+05:30",
    "model": "qwen/qwen3.8-27b"
   },
   "INOXINDIA": {
