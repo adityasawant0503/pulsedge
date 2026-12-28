@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-28T14:02:03+05:30",
+ "updated": "2026-12-28T14:02:40+05:30",
  "items": [
+  {
+   "id": "cd507cba969c1b40",
+   "time": "2026-12-28T14:02:02+05:30",
+   "headline": "Moneyboxx Finance Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/MONEYBOXX_28122026140134_Press_Release_Signed.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "ICICIBANK",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Moneyboxx Finance Limited has informed the Exchange regarding a press release dated December 28, 2026, titled \"Moneyboxx Finance Strengthens Its Lender Base with the Addition of ICICI Bank\". |SUBJECT: Press Release",
+   "latency": 38.5,
+   "lane": "fast",
+   "quotes": {
+    "ICICIBANK": {
+     "px": 1645.1,
+     "prev": 1630.0,
+     "move": 0.93,
+     "at": "2026-12-28T14:02:40+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "db8b6b2437d5d539",
    "time": "2026-12-28T14:00:26+05:30",
@@ -2294,33 +2335,6 @@
    "check": "",
    "original": "Anupam Rasayan India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 61.4,
-   "lane": "fast"
-  },
-  {
-   "id": "5080b225b9e17cc3",
-   "time": "2026-12-28T12:51:20+05:30",
-   "headline": "Magnatron November 2025",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/content/debt/WDM/MITCON7_28122026125112_Payment__Confirmation.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
-   "latency": 105.0,
    "lane": "fast"
   }
  ]
