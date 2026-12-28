@@ -1,7 +1,32 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-28T10:49:01+05:30",
+ "updated": "2026-12-28T10:51:02+05:30",
  "items": [
+  {
+   "id": "e398d1d998039f34",
+   "time": "2026-12-28T10:49:58+05:30",
+   "headline": "Supriya Lifescience Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/SUPRIYA_28122026104923_IntimationofTWC28126.pdf",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "trading",
+   "action": "",
+   "reason": [],
+   "risks": [],
+   "plain": "The company announced its trading window is closed as per insider‑trading regulations.",
+   "why": "No new business information; it doesn’t affect share price.",
+   "check": "",
+   "original": "Supriya Lifescience Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+   "latency": 64.3,
+   "lane": "fast"
+  },
   {
    "id": "c41e403470deab0c",
    "time": "2026-12-28T10:48:00+05:30",
@@ -498,6 +523,37 @@
    "check": "",
    "original": "Rajputana Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 54.6,
+   "lane": "fast"
+  },
+  {
+   "id": "fe09270f41c8ba55",
+   "time": "2026-12-28T10:36:31+05:30",
+   "headline": "Lumax Auto hits new high, up 55% from Oct low; MOFSL initiates 'Buy' rating",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/lumax-auto-hits-new-high-up-55-from-oct-low-mofsl-initiates-buy-rating-126122800213_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "Automobile"
+   ],
+   "impact": 25,
+   "confidence": 35,
+   "category": "news",
+   "action": "Watch for price movement if the rating leads to increased buying interest.",
+   "reason": [
+    "Analyst coverage can influence short‑term sentiment."
+   ],
+   "risks": [
+    "Rating may be revised later."
+   ],
+   "plain": "A brokerage started coverage of Lumax Auto with a buy recommendation and price target.",
+   "why": "Analyst opinions can sway short‑term sentiment, but they’re not a fundamental change.",
+   "check": "See if Lumax Auto’s share price rises after the report.",
+   "original": "Motilal Oswal Financial Services has initiated coverage on Lumax Auto with a 'Buy' rating and a target price of ₹3,250 per share.",
+   "latency": 871.3,
    "lane": "fast"
   },
   {
@@ -2700,78 +2756,6 @@
    "check": "Look for official company announcements confirming the contract details and expected completion date.",
    "original": "HCC: CO SECURES RS 234 CRORE RAILWAY CONTRACT FROM IRCON",
    "latency": 21.3,
-   "lane": "fast"
-  },
-  {
-   "id": "6f277cb0c3b06551",
-   "time": "2026-12-28T08:32:17+05:30",
-   "headline": "Indian shares likely to open higher on steady oil",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/indian-shares-likely-to-open-higher-on-steady-oil-11798426631697.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Energy",
-    "Aviation"
-   ],
-   "impact": 10,
-   "confidence": 20,
-   "category": "Market Colour",
-   "action": "Monitor opening volatility in fuel-heavy sectors like aviation and paints.",
-   "reason": [
-    "Headline is a general market outlook based on stable oil prices.",
-    "No specific new corporate news or material change in oil price levels."
-   ],
-   "risks": [
-    "Oil prices could still spike if geopolitical tensions rise."
-   ],
-   "plain": "Stocks may start the day higher because oil prices have stayed steady.",
-   "why": "Stable fuel costs help companies that use a lot of energy, but this is just a general market guess.",
-   "check": "Look at how aviation and paint stocks move in the first hour of trading.",
-   "original": "Brent crude has remained steady at about $90 a barrel since Thursday, after US President Donald Trump ruled out any immediate military action against Iran, easing fears of further disruptions to Middle East supply.",
-   "latency": 161.0,
-   "lane": "fast"
-  },
-  {
-   "id": "faff88cf8d0016a2",
-   "time": "2026-12-28T08:24:58+05:30",
-   "headline": "Oil falls as US push for direct talks with Iran reduces West Asia tensions",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/commodities/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-west-asia-tensions-126122800078_1.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "OIL",
-     "direction": "down"
-    }
-   ],
-   "sectors": [
-    "Energy",
-    "Oil & Gas"
-   ],
-   "impact": 20,
-   "confidence": 60,
-   "category": "Commodity Price Movement",
-   "action": "Monitor global crude benchmarks for sustained declines before expecting significant movement in domestic oil stocks.",
-   "reason": [
-    "A 0.6% drop in Brent and WTI is a minor, routine fluctuation.",
-    "Geopolitical de-escalation reduces the risk premium on oil, but the magnitude is too small for immediate material impact."
-   ],
-   "risks": [
-    "Sudden geopolitical reversals could spike prices again.",
-    "Domestic refining margins may not adjust immediately to global price changes."
-   ],
-   "plain": "Global oil prices dropped slightly because tensions in the Middle East eased.",
-   "why": "A small price drop usually doesn't change the value of oil companies enough to act on immediately.",
-   "check": "Check if oil prices stay low for several days to see if it becomes a trend.",
-   "original": "Brent futures were down 55 cents, or 0.61%, at $90.25 a ‌barrel at 0139 GMT, while US West Texas Intermediate futures were down 50 cents, or 0.62%, at $80.43",
-   "latency": 779.1,
    "lane": "fast"
   }
  ]
