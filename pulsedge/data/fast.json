@@ -1,7 +1,107 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-28T11:34:33+05:30",
+ "updated": "2026-12-28T11:35:06+05:30",
  "items": [
+  {
+   "id": "cd5af75012dae8a2",
+   "time": "2026-12-28T11:34:30+05:30",
+   "headline": "M & B Engineering Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_24557_WebXMLFile_20261228_113429801.xml",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Regulatory",
+   "action": "",
+   "reason": [
+    "Routine regulatory filing about trading window closure."
+   ],
+   "risks": [],
+   "plain": "A company announced a routine temporary pause in stock trading for its insiders.",
+   "why": "This is a standard administrative procedure and does not affect the business operations or share value.",
+   "check": "",
+   "original": "M & B Engineering Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+   "latency": 36.5,
+   "lane": "fast"
+  },
+  {
+   "id": "3b642c5603c233c4",
+   "time": "2026-12-28T11:34:07+05:30",
+   "headline": "Pelatro Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/PELATRO_28122026113329_Trading_window_closure_Intimation_Q3.pdf",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Regulatory",
+   "action": "",
+   "reason": [
+    "Routine trading window closure intimation."
+   ],
+   "risks": [],
+   "plain": "A company reported a temporary halt on trading for its internal employees and directors.",
+   "why": "This is a mandatory compliance filing carrying no new financial information for public investors.",
+   "check": "",
+   "original": "Pelatro Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+   "latency": 59.5,
+   "lane": "fast"
+  },
+  {
+   "id": "2751d5185c704b73",
+   "time": "2026-12-28T11:34:05+05:30",
+   "headline": "Sona BLW Precision Forgings Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/SONACOMS_28122026113251_Outcome_of_Board_Meeting.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "SONACOMS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Auto Ancillaries"
+   ],
+   "impact": 60,
+   "confidence": 80,
+   "category": "Business Expansion",
+   "action": "Watch for management commentary on revenue growth and utilization rates from the new capacity.",
+   "reason": [
+    "Capacity addition indicates growing demand and future revenue potential.",
+    "Positive development for long-term manufacturing growth."
+   ],
+   "risks": [
+    "Demand may take time to catch up with the increased capacity, impacting margins temporarily."
+   ],
+   "plain": "An auto parts maker is expanding its manufacturing capacity to produce more goods.",
+   "why": "More factory space usually means the company expects higher sales in the future, which can help grow the business.",
+   "check": "Look for updates on how quickly the new capacity starts generating sales.",
+   "original": "Sona Blw Precision Forgings Limited has informed the Exchange about Capacity addition |SUBJECT: Capacity addition",
+   "latency": 61.5,
+   "lane": "fast",
+   "quotes": {
+    "SONACOMS": {
+     "px": 1002.6,
+     "prev": 973.95,
+     "move": 2.94,
+     "at": "2026-12-28T11:35:06+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "1e749ea6eadaae26",
    "time": "2026-12-28T11:32:59+05:30",
@@ -2358,123 +2458,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "c6e144a219737780",
-   "time": "2026-12-28T10:11:45+05:30",
-   "headline": "GMDC among 4 stocks showing RSI Trending Up. Own any?",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/gmdc-among-4-stocks-showing-rsi-trending-up-own-any/slideshow/137097206.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [
-    {
-     "symbol": "JUBLINGREA",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Pharma"
-   ],
-   "impact": 10,
-   "confidence": 20,
-   "category": "technical_scan",
-   "action": "No action required; technical scans do not confirm fundamental changes.",
-   "reason": [
-    "RSI trending up is a lagging technical indicator, not a fundamental catalyst.",
-    "The headline describes a past price move rather than new information."
-   ],
-   "risks": [
-    "Technical signals can reverse quickly without underlying news."
-   ],
-   "plain": "A computer scan noted that one stock's price momentum looked strong recently.",
-   "why": "This is just a math calculation on past prices, not new news about the company's business.",
-   "check": "",
-   "original": "On 24 December, the RSI Trending Up scan flagged four Nifty500 stocks that gained over 6%, based on StockEdge data. Jubilant Ingrevia had the highest reading, with RSI at 69.83 against 47.63 earlier, at Rs 662.4.",
-   "latency": 618.2,
-   "lane": "fast"
-  },
-  {
-   "id": "590711b070bafa72",
-   "time": "2026-12-28T10:11:26+05:30",
-   "headline": "Pidilite In Focus (-ve) Pidilite hikes dealer rebates/discounts by Rs 4–10/kg (~3%)",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/12365",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "PIDILITIND",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Chemicals"
-   ],
-   "impact": 55,
-   "confidence": 45,
-   "category": "company",
-   "action": "Watch for volume and price reaction over the next few sessions.",
-   "reason": [
-    "Dealer discount may compress margins",
-    "Discount could stimulate dealer orders and sustain demand"
-   ],
-   "risks": [
-    "Margin erosion if volume doesn’t rise",
-    "Competitors may match discounts"
-   ],
-   "plain": "Pidilite announced extra dealer discounts, lowering its effective price from Dec 24.",
-   "why": "The discount may cut margins but could boost sales, so the stock may react either way.",
-   "check": "Look at the next quarterly earnings call for guidance on margin impact.",
-   "original": "Pidilite partially rolls back the effective price hike taken in November 2026 All orders billed from 24th Dec, 2026 will include rebates/discounts Orders from Dec 1 till Dec 23 will also be retrospectively eligible Analysts believe the increase in rebates could be to liquidate inventory Analysts bel",
-   "latency": 66.5,
-   "lane": "fast",
-   "quotes": {
-    "PIDILITIND": {
-     "px": 1577.5,
-     "prev": 1581.0,
-     "move": -0.22,
-     "at": "2026-12-28T10:12:32+05:30",
-     "delay": 900
-    }
-   }
-  },
-  {
-   "id": "bbccbd13473f8b7b",
-   "time": "2026-12-28T10:11:05+05:30",
-   "headline": "IOL CHEMICALS & PHARMACEUTICALS : CO COMPLETES USFDA INSPECTION AT BARNALA FACILITY; INSPECTION CONDUCTED FROM DECEMBER 21 TO DECEMBER 25, 2026; ONE PROCEDURAL OBSERVATION ISSUED, NO DATA INTEGRITY ISSUES",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/12364",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "up",
-   "tickers": [],
-   "sectors": [
-    "Pharmaceuticals"
-   ],
-   "impact": 30,
-   "confidence": 60,
-   "category": "company",
-   "action": "Watch for any follow‑up FDA findings that could affect product approvals.",
-   "reason": [
-    "Inspection removes regulatory hurdle",
-    "Minor observation may need corrective action"
-   ],
-   "risks": [
-    "Observation could lead to future compliance costs",
-    "Delays in product approvals if issues arise"
-   ],
-   "plain": "IOL’s Barnala plant passed a USFDA check with only a minor procedural note.",
-   "why": "A clean inspection reduces regulatory risk, which can be good for the company’s outlook.",
-   "check": "Monitor FDA updates for any further observations or corrective actions.",
-   "original": "IOL CHEMICALS & PHARMACEUTICALS : CO COMPLETES USFDA INSPECTION AT BARNALA FACILITY; INSPECTION CONDUCTED FROM DECEMBER 21 TO DECEMBER 25, 2026; ONE PROCEDURAL OBSERVATION ISSUED, NO DATA INTEGRITY ISSUES",
-   "latency": 87.5,
-   "lane": "fast"
   }
  ]
 }
