@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-28T11:15+05:30",
+ "updated": "2026-12-28T11:31+05:30",
  "nifty50": {
   "updated": "2026-12-28",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "The market saw several bank‑related headlines, with regulators asking Yes Bank to clarify a possible SMBC acquisition and the bank also planning a fundraise. Cyient cut its FY27 growth and profit targets, causing a 20% drop in its shares. Olectra Greentech jumped over 8% after winning an 800‑crore order for 700 electric buses, while cyber‑attack concerns pushed several bank stocks lower. Manaksia Coated Metals added a new coating line, and Pidilite increased dealer rebates, both affecting earnings outlooks.",
+  "summary": "The day saw mixed activity across sectors. Yes Bank rose about 5% after news of a fundraise and a larger stake from a Japanese partner, while Olectra Greentech jumped over 8% following a big electric‑bus order. Cyient’s shares fell 20% after it cut FY27 guidance, and Ramky Infrastructure gained 14% on a new textile‑city contract. PVR Inox fell 8% after the release of several big‑ticket films, and IZMO delivered its first custom semiconductor package for defence use.",
   "themes": [
-   "Bank regulatory scrutiny and funding plans",
-   "Earnings guidance and contract wins",
-   "Cyber‑attack concerns affecting bank stocks"
+   "Bank sector moves tied to funding and cyber‑security concerns",
+   "Contract wins and project wins driving upside",
+   "Guidance cuts causing downside in tech and infrastructure stocks"
   ],
   "watch": [
-   "Yes Bank’s clarification on the SMBC acquisition rumor",
-   "Cyient’s FY27 guidance cut and potential future downgrades",
-   "Olectra’s execution of the 800‑crore bus order and related earnings impact"
+   "Yes Bank’s fundraise plans and the impact of the Japanese stake increase",
+   "Cyient’s future earnings outlook after the FY27 guidance cut",
+   "Olectra Greentech’s ability to execute the 700‑bus order"
   ],
   "date": "2026-12-28",
-  "basis": "4cee21087e3d",
-  "updated": "2026-12-28T10:46+05:30",
+  "basis": "4cf1aed17bea",
+  "updated": "2026-12-28T11:31+05:30",
   "model": "openai/gpt-oss-20b",
-  "items": 52
+  "items": 64
  },
  "stocks": {
   "VEDL": {
@@ -283,6 +283,22 @@
    "updated": "2026-12-28T06:57+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "INOXINDIA": {
+   "summary": "PulsEdge flagged that INOX India Ltd. was mentioned in recent broker reports as a potential short-term trade and a low-priced stock option. The company is part of the Nifty 500 index, which tracks India's 500 largest listed companies.",
+   "why": "These mentions suggest that some market participants are watching the stock for possible price movements, which can affect its trading activity and volatility.",
+   "upside": "Analysts have highlighted the stock as a potential candidate for short-term trades or as a low-priced investment option.",
+   "downside": "Low-priced stocks can be volatile, and trading ideas are often speculative without firm underlying news.",
+   "watch": [
+    "Whether the stock price reacts to the recent broker recommendations",
+    "Any new official announcements from the company",
+    "General market trends affecting small-cap or low-priced stocks"
+   ],
+   "about": "",
+   "basis": "317407c4ef3b",
+   "items": 2,
+   "updated": "2026-12-28T08:45+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
   "PIDILITIND": {
    "summary": "Pidilite has increased dealer rebates and discounts by Rs 4–10 per kilogram, effectively rolling back part of a price hike from November 2026. Analysts suggest this move may be intended to clear excess inventory, which could negatively impact the company's third-quarter earnings.",
    "why": "This matters because higher discounts reduce the profit the company makes on each unit sold, which can lower overall earnings and potentially affect the share price.",
@@ -314,6 +330,22 @@
    "items": 2,
    "updated": "2026-12-28T08:16+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "PVRINOX": {
+   "summary": "PVR INOX shares fell about 8% recently, even though major films like Avengers: Doomsday and Dune were released. Investors are worried these movies may not earn enough to boost the company's profits.",
+   "why": "If the films do not bring in strong ticket sales, the company's earnings could stay low, which may keep the share price under pressure.",
+   "upside": "",
+   "downside": "Weak box-office collections could continue to weigh on the stock price.",
+   "watch": [
+    "Box-office numbers for the newly released films",
+    "The overall trend of the Media sector index",
+    "Future announcements about upcoming movie releases"
+   ],
+   "about": "PVR INOX is a company in the Media Entertainment & Publication sector.",
+   "basis": "bbd782f0e87b",
+   "items": 1,
+   "updated": "2026-12-28T11:31+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "ETERNAL": {
    "summary": "Eternal Ltd. secured more than ₹500 crore of orders from major food‑delivery platforms such as Blinkit, Zomato and District. The new contracts could lift the company's revenue and earnings. However, the company faces execution risk in delivering these orders.",
@@ -663,22 +695,6 @@
    ],
    "about": "Dr. Reddy's Laboratories is a healthcare company and one of India's 50 largest listed firms.",
    "basis": "64cd042d6524",
-   "items": 2,
-   "updated": "2026-12-28T08:45+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
-  "INOXINDIA": {
-   "summary": "PulsEdge flagged that INOX India Ltd. was mentioned in recent broker reports as a potential short-term trade and a low-priced stock option. The company is part of the Nifty 500 index, which tracks India's 500 largest listed companies.",
-   "why": "These mentions suggest that some market participants are watching the stock for possible price movements, which can affect its trading activity and volatility.",
-   "upside": "Analysts have highlighted the stock as a potential candidate for short-term trades or as a low-priced investment option.",
-   "downside": "Low-priced stocks can be volatile, and trading ideas are often speculative without firm underlying news.",
-   "watch": [
-    "Whether the stock price reacts to the recent broker recommendations",
-    "Any new official announcements from the company",
-    "General market trends affecting small-cap or low-priced stocks"
-   ],
-   "about": "",
-   "basis": "317407c4ef3b",
    "items": 2,
    "updated": "2026-12-28T08:45+05:30",
    "model": "qwen/qwen3.8-27b"
