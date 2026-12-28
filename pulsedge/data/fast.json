@@ -1,7 +1,35 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-28T12:26:35+05:30",
+ "updated": "2026-12-28T12:27:04+05:30",
  "items": [
+  {
+   "id": "269e7b6972d0ae6e",
+   "time": "2026-12-28T12:25:51+05:30",
+   "headline": "Interise Trust",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/INDINFRINVIT_28122026122513_IntimationofTWC.pdf",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Corporate Governance",
+   "action": "",
+   "reason": [
+    "Routine trading window closure intimation.",
+    "No material price-sensitive information."
+   ],
+   "risks": [],
+   "plain": "The trust announced a standard temporary closure of its trading window for insiders.",
+   "why": "This is a routine regulatory compliance step with no impact on business operations or share price.",
+   "check": "",
+   "original": "Interise Trust has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+   "latency": 73.9,
+   "lane": "fast"
+  },
   {
    "id": "64d475999e27def3",
    "time": "2026-12-28T12:25:33+05:30",
@@ -2334,52 +2362,6 @@
    "original": "LAXMI INDIA FINANCE LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 60.5,
    "lane": "fast"
-  },
-  {
-   "id": "99174e28e57b578b",
-   "time": "2026-12-28T11:23:20+05:30",
-   "headline": "INDUSIND BANK: BANK EXPECT IT & CYBERSECURITY SPENDING ACROSS BANKS TO INCREASE",
-   "source": "RedBox Global India",
-   "url": "https://t.me/Indiaredboxglobal/12375",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "INDUSINDBK",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Banking"
-   ],
-   "impact": 30,
-   "confidence": 55,
-   "category": "sector",
-   "action": "Watch for any guidance on cost impact in upcoming earnings",
-   "reason": [
-    "Higher IT spending may raise operating expenses"
-   ],
-   "risks": [
-    "Margins could be pressured",
-    "Spending may not boost revenue"
-   ],
-   "plain": "IndusInd Bank says banks will spend more on IT and cybersecurity.",
-   "why": "Higher spending could raise the bank’s costs, affecting profits.",
-   "check": "Look for the bank’s expense guidance in its next earnings report.",
-   "original": "INDUSIND BANK: BANK EXPECT IT & CYBERSECURITY SPENDING ACROSS BANKS TO INCREASE",
-   "latency": 12.7,
-   "lane": "fast",
-   "quotes": {
-    "INDUSINDBK": {
-     "px": 1005.65,
-     "prev": 1015.2,
-     "move": -0.94,
-     "at": "2026-12-28T11:23:32+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
