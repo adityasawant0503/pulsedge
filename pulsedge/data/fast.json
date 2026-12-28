@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-28T11:04:01+05:30",
+ "updated": "2026-12-28T11:06:01+05:30",
  "items": [
   {
    "id": "11bd9df3d731ae4f",
@@ -76,6 +76,53 @@
    "original": "Aeroflex Neu Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 82.1,
    "lane": "fast"
+  },
+  {
+   "id": "baf98d4ea1935b9b",
+   "time": "2026-12-28T11:00:00+05:30",
+   "headline": "Overseas Direct Investment for October 2026",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64258",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BANKINDIA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 30,
+   "confidence": 40,
+   "category": "macro",
+   "action": "Watch for market reaction in banking stocks after the ODI data release",
+   "reason": [
+    "ODI inflows signal foreign confidence in India’s economy",
+    "Banking stocks may benefit from increased capital flows"
+   ],
+   "risks": [
+    "Data could be below expectations, hurting sentiment",
+    "Impact may be limited if markets have already priced in the figures"
+   ],
+   "plain": "The RBI released October overseas direct investment data.",
+   "why": "Foreign investment levels can affect overall market mood and banking sector outlook.",
+   "check": "Observe the banking index’s movement in the next trading session.",
+   "original": "The Reserve Bank of India has today released the data on Overseas Direct Investment , both under Automatic Route and the Approval Route, for the month of November 2026. Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1780",
+   "latency": 361.8,
+   "lane": "fast",
+   "quotes": {
+    "BANKINDIA": {
+     "px": 159.66,
+     "prev": 162.2,
+     "move": -1.57,
+     "at": "2026-12-28T11:06:01+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "25d8a91371ee9f51",
@@ -2660,34 +2707,6 @@
    "check": "Look at how the rupee moves over the next few days to see if there is a trend.",
    "original": "INDIA RUPEE OPENS AT 92.89 AGAINST DOLLAR VS 92.93 PREVIOUS CLOSE",
    "latency": 33.4,
-   "lane": "fast"
-  },
-  {
-   "id": "e6f90ef0f5738958",
-   "time": "2026-12-28T08:59:57+05:30",
-   "headline": "V2 Retail Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_2621_WebXMLFile_20261228_085956647.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "routine",
-   "action": "No action required for this routine filing.",
-   "reason": [
-    "Routine regulatory disclosure.",
-    "No new business information."
-   ],
-   "risks": [],
-   "plain": "The company filed a standard notice that its trading window has closed.",
-   "why": "This is a routine administrative update with no impact on the business or share price.",
-   "check": "",
-   "original": "V2 RETAIL LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-   "latency": 30.6,
    "lane": "fast"
   }
  ]
