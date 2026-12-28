@@ -1,7 +1,34 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-28T14:33:25+05:30",
+ "updated": "2026-12-28T14:33:57+05:30",
  "items": [
+  {
+   "id": "dc0dd2a577de6503",
+   "time": "2026-12-28T14:32:40+05:30",
+   "headline": "EPACK Durable Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/EPACKNSE_28122026143217_EDLTRADINGWINDOWQ3FY27.pdf",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Compliance",
+   "action": "",
+   "reason": [
+    "Routine trading window closure intimation."
+   ],
+   "risks": [],
+   "plain": "The company announced a routine temporary closure of its trading window for insiders.",
+   "why": "This is a standard compliance filing that has no impact on regular share prices.",
+   "check": "",
+   "original": "EPACK Durable Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+   "latency": 77.5,
+   "lane": "fast"
+  },
   {
    "id": "b3f1546907e0d144",
    "time": "2026-12-28T14:31:37+05:30",
@@ -2371,47 +2398,6 @@
    "original": "Narmada Agrobase Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 75.8,
    "lane": "fast"
-  },
-  {
-   "id": "86d6dfa0454b956c",
-   "time": "2026-12-28T13:15:35+05:30",
-   "headline": "The South Indian Bank Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/SOUTHBANK_28122026131428_SD_STT_ESOSALLOTMENT_28DEC2026.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "INDIANB",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 25,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "The South Indian Bank Limited has informed the Exchange regarding Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Allotment of Equity Shares under SIB ESOS Scheme 2008 |SUBJECT: Allotment of Securities",
-   "latency": 28.0,
-   "lane": "fast",
-   "quotes": {
-    "INDIANB": {
-     "px": 866.15,
-     "prev": 872.6,
-     "move": -0.74,
-     "at": "2026-12-28T13:16:03+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
