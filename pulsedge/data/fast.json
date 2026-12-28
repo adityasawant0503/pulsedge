@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-28T17:15:50+05:30",
+ "updated": "2026-12-28T17:16:19+05:30",
  "items": [
+  {
+   "id": "c06bc77028dc52cb",
+   "time": "2026-12-28T17:15:00+05:30",
+   "headline": "RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BANKINDIA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 25,
+   "confidence": 30,
+   "category": "Macro",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Today, the Reserve Bank of India released its annual web publication entitled ‘ Statistical Tables Relating to Banks in India: 2025-26 ’ covering the activities of the Indian banking sector. 2. The publication presents entity-wise information on major items of liabilities and assets along with their",
+   "latency": 79.5,
+   "lane": "fast"
+  },
   {
    "id": "3f379c6c1b486667",
    "time": "2026-12-28T17:14:29+05:30",
@@ -2235,33 +2267,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "SIMPLEX INFRASTRUCTURES: CO PROPOSES SALE OF ENTIRE 49% STAKE IN BAHRAIN JV SIMPLEX ALMOAYYED FOR BHD 7 LAKH (APPROX. ₹17.15 CRORE)",
    "latency": 21.1,
-   "lane": "fast"
-  },
-  {
-   "id": "99fd739e25cf1880",
-   "time": "2026-12-28T16:42:02+05:30",
-   "headline": "Remsons Industries Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_1286_WebXMLFile_20261228_164201754.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "REMSONS INDUSTRIES LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-   "latency": 48.3,
    "lane": "fast"
   }
  ]
