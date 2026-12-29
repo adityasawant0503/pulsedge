@@ -23,6 +23,8 @@ from datetime import datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import monthly_report as mr  # noqa: E402  (news filters, history reader, headline clean-up)
+from companies import wrong_tags  # noqa: E402
+from news_pipeline import load_universe  # noqa: E402
 
 OUT = os.path.join(mr.DATA, "newscal")
 CLOSES = os.path.join(HERE, "state", "closes.json")
@@ -94,9 +96,13 @@ def add_items(m, xs):
     the time it first came out is the one "since the news" counts from."""
     # the filters apply to stories already kept too, so a rule added later tidies past months on their next run
     m["items"] = [r for r in m["items"] if not mr.noise({"headline": r["h"]})]
+    uni = load_universe()
     for r in m["items"]:
         if FILLER.search(r.get("w", "")):
             r["w"] = ""
+        bad = wrong_tags(r["h"], r["s"], uni)
+        if bad:
+            r["s"] = [s for s in r["s"] if s not in bad]
     have = {r["i"] for r in m["items"]}
     by_day = {}
     for r in m["items"]:
