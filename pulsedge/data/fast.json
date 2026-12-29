@@ -1,7 +1,55 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T12:40:41+05:30",
+ "updated": "2026-12-29T12:41:13+05:30",
  "items": [
+  {
+   "id": "c6c92e50f386a598",
+   "time": "2026-12-29T12:39:12+05:30",
+   "headline": "PSU stock dividend alert: Last chance to buy stock today to qualify for ₹3/share; record date, dividend history, yield",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/psu-stock-dividend-alert-last-chance-to-buy-stock-today-to-qualify-for-rs-3-share-record-date-dividend-history-yield-11798526825902.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "IOC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Energy",
+    "PSU"
+   ],
+   "impact": 40,
+   "confidence": 70,
+   "category": "Dividend",
+   "action": "Watch for price stabilization near the ex-dividend adjustment level.",
+   "reason": [
+    "Interim dividend of ₹3/share announced.",
+    "Record date is Dec 30, creating a short-term demand window."
+   ],
+   "risks": [
+    "Price may drop by dividend amount on ex-date.",
+    "Market sentiment could override dividend yield appeal."
+   ],
+   "plain": "Indian Oil will pay a small cash bonus to owners who hold the stock by a specific date.",
+   "why": "It adds a small amount of cash to your holding if you buy before the cutoff date.",
+   "check": "Check the exact ex-dividend date to know when the price adjusts.",
+   "original": "Indian Oil Corporation announced an interim dividend of ₹3 per share for FY2026-27, with December 30 set as the record date. Eligible shareholders are due payment within 30 days of the declaration.",
+   "latency": 121.3,
+   "lane": "fast",
+   "quotes": {
+    "IOC": {
+     "px": 146.85,
+     "prev": 146.98,
+     "move": -0.09,
+     "at": "2026-12-29T12:41:13+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "cd4fd8121ee530d8",
    "time": "2026-12-29T12:39:02+05:30",
@@ -27,6 +75,38 @@
    "check": "",
    "original": "Rajnandini Metal Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 67.3,
+   "lane": "fast"
+  },
+  {
+   "id": "dd7d4ce7a587e106",
+   "time": "2026-12-29T12:38:55+05:30",
+   "headline": "Kirloskar Ferrous share price surges 11%, but remains down 27% in 2026; Relief rally or trend reversal? Experts decode",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/kirloskar-ferrous-share-price-surges-11-but-remains-down-27-in-2026-relief-rally-or-trend-reversal-experts-decode-11798525064913.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Metals"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Market Color",
+   "action": "No specific action required for listed candidates.",
+   "reason": [
+    "Headline describes a price move without new fundamental news.",
+    "No candidate symbols provided for Kirloskar Ferrous."
+   ],
+   "risks": [
+    "Volatility may continue without clear catalyst."
+   ],
+   "plain": "A metal company's stock price went up sharply after falling a lot recently.",
+   "why": "This is just a description of price movement, not new information that changes the company's value.",
+   "check": "",
+   "original": "Kirloskar Ferrous shares surged over 11% after touching a 52-week low, with trading volumes rising sharply. Despite the rebound, the stock remains down nearly 27% in 2026. Analysts identify ₹390 as key resistance and say the five-month Hiriyur plant shutdown warrants monitoring.",
+   "latency": 138.3,
    "lane": "fast"
   },
   {
@@ -2375,70 +2455,6 @@
    "check": "",
    "original": "Galaxy Surfactants Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 51.8,
-   "lane": "fast"
-  },
-  {
-   "id": "a59ddbc925f7e4c7",
-   "time": "2026-12-29T11:46:30+05:30",
-   "headline": "Paradeep Phosphates Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/PPLTD_29122026114117_Closureoftradingwindow31122026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "PARADEEP",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Paradeep Phosphates Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 96.8,
-   "lane": "fast"
-  },
-  {
-   "id": "2907218315084f4d",
-   "time": "2026-12-29T11:46:15+05:30",
-   "headline": "Divi's Labs zooms 51% from October low; hits new high in tepid market",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/divi-s-labs-zooms-51-from-october-low-hits-new-high-in-tepid-market-126122900292_1.html",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "DIVISLAB",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 15,
-   "confidence": 30,
-   "category": "Low importance",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company, but nothing in it usually moves a share price.",
-   "check": "",
-   "original": "Share price of Divi's Laboratories hit a record high of ₹13,285, gaining 2.5% on the BSE in Tuesday's intraday deals.",
-   "latency": 487.9,
    "lane": "fast"
   }
  ]
