@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T17:33:39+05:30",
+ "updated": "2026-12-29T17:34:09+05:30",
  "items": [
+  {
+   "id": "92f359239aa17ae6",
+   "time": "2026-12-29T17:33:06+05:30",
+   "headline": "Bajaj Housing Finance Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_23913_WebXMLFile_20261229_173305442.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BAJAJHFL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Bajaj Housing Finance Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+   "latency": 63.3,
+   "lane": "fast"
+  },
   {
    "id": "99cd9be0f5193349",
    "time": "2026-12-29T17:32:31+05:30",
@@ -2292,34 +2324,6 @@
    "check": "",
    "original": "Apex Ecotech Limited has informed the Exchange regarding Appointment of Ms. Aishwarya Aiyer as Process Coordinator of the company w.e.f. January 01, 2027. |SUBJECT: Appointment",
    "latency": 53.7,
-   "lane": "fast"
-  },
-  {
-   "id": "0c2b3beed49832d3",
-   "time": "2026-12-29T16:32:23+05:30",
-   "headline": "GE Power India Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/GEPIL_29122026163132_ClosingTradingWindow.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Trading Window",
-   "action": "",
-   "reason": [
-    "Routine trading window closure intimation.",
-    "Standard regulatory compliance with no direct impact on business operations."
-   ],
-   "risks": [],
-   "plain": "The company announced a temporary closure of its trading window for insiders as required by regulations.",
-   "why": "This is a standard administrative procedure before financial results and does not change company fundamentals.",
-   "check": "",
-   "original": "GE Power India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 69.7,
    "lane": "fast"
   }
  ]
