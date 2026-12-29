@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T13:25:11+05:30",
+ "updated": "2026-12-29T13:26:46+05:30",
  "items": [
+  {
+   "id": "45c546dc829e5cb5",
+   "time": "2026-12-29T13:25:55+05:30",
+   "headline": "Rama Steel Tubes Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/RAMASTEEL_29122026132413_SignedWOSStrikeoffMCANoticeIntimation29122026.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Metals"
+   ],
+   "impact": 10,
+   "confidence": 90,
+   "category": "Corporate Action",
+   "action": "Ignore as routine subsidiary updates typically have negligible stock impact.",
+   "reason": [
+    "Subsidiary striking off is a routine administrative update.",
+    "Rama Defence is a wholly owned subsidiary with minimal impact on consolidated operations."
+   ],
+   "risks": [
+    "Potential write-offs if the subsidiary held significant capital."
+   ],
+   "plain": "A subsidiary company that makes defense products is being officially closed down.",
+   "why": "This is a routine cleanup of a small, inactive subsidiary and does not affect the main business.",
+   "check": "",
+   "original": "Rama Steel Tubes Limited has informed the Exchange about Update on striking-off of Rama Defence Private Limited, a wholly owned subsidiary of the Company. |SUBJECT: General Updates",
+   "latency": 52.0,
+   "lane": "fast"
+  },
   {
    "id": "33e4c60377e2d4ce",
    "time": "2026-12-29T13:24:13+05:30",
@@ -2314,38 +2346,6 @@
    "why": "A routine notice that companies must file. It rarely affects the share price.",
    "check": "",
    "original": "FINIETF : ICICI Prudential Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of ICICI Prudential Mutual Fund - ICICI Pru Nifty Fin Ser Ex-Bank ETF as on December 28, 2026 is Rs. 32.4022. |SUBJECT: Declaration of NAV",
-   "latency": 144.5,
-   "lane": "fast"
-  },
-  {
-   "id": "4eeb90783e9f4d50",
-   "time": "2026-12-29T12:02:00+05:30",
-   "headline": "ICICI Prudential Mutual Fund - ICICI Prudential Nifty Commodities ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "ICICIAMC",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "COMMOIETF : ICICI Prudential Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of ICICI Prudential Mutual Fund - ICICI Prudential Nifty Commodities ETF as on December 28, 2026 is Rs. 92.2673. |SUBJECT: Declaration of NAV",
    "latency": 144.5,
    "lane": "fast"
   }
