@@ -1,7 +1,45 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T19:45:18+05:30",
+ "updated": "2026-12-29T19:54:50+05:30",
  "items": [
+  {
+   "id": "9a32597ba2e58bb8",
+   "time": "2026-12-29T19:52:25+05:30",
+   "headline": "Invested in BSE shares at the start of 2026? Here's how much your investment would be worth now as stock surges 60%",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/invested-in-bse-shares-at-the-start-of-2026-heres-how-much-your-investment-would-be-worth-now-as-stock-surges-60-11798552137618.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "BSE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "impact": 20,
+   "confidence": 80,
+   "category": "Market Performance",
+   "action": "Do not chase past performance based on retrospective reports.",
+   "reason": [
+    "Reports on past stock price surges and historical returns.",
+    "No new fundamental business announcement."
+   ],
+   "risks": [
+    "High past returns do not guarantee future gains.",
+    "Vulnerable to profit booking after a large rally."
+   ],
+   "plain": "A major stock exchange saw its share price surge significantly due to strong trading volumes.",
+   "why": "Past price increases describe history rather than changing future sales, costs, or business operations.",
+   "check": "",
+   "original": "BSE was the Nifty 100’s top performer, gaining 60% year to date and extending a seven-year rise of about 7,500%. Strong derivatives market share, trading volumes, earnings and Nifty 50 inclusion supported the rally.&nbsp;",
+   "latency": 145.5,
+   "lane": "fast"
+  },
   {
    "id": "1a409f3574fa07eb",
    "time": "2026-12-29T19:44:56+05:30",
@@ -2244,33 +2282,6 @@
    "why": "A routine notice that companies must file. It rarely affects the share price.",
    "check": "",
    "original": "Adjudication Order in the matter of inspection of SMC Global Securities Limited",
-   "latency": 0.0,
-   "lane": "fast"
-  },
-  {
-   "id": "87a0c4a22e4d5ced",
-   "time": "2026-12-29T18:03:39+05:30",
-   "headline": "General Remittance Order against Kaushtubh Credit and Holdings Pvt Ltd in the matter of Alka India Ltd under Recovery Certificate no.9003 of 2026",
-   "source": "SEBI",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-kaushtubh-credit-and-holdings-pvt-ltd-in-the-matter-of-alka-india-ltd-under-recovery-certificate-no-9003-of-2026_106418.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "General Remittance Order against Kaushtubh Credit and Holdings Pvt Ltd in the matter of Alka India Ltd under Recovery Certificate no.9003 of 2026",
    "latency": 0.0,
    "lane": "fast"
   }
