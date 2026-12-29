@@ -42,13 +42,14 @@ async function main() {
   if (!feed || !feed.digest) throw new Error("feed.json has no digest yet; run the news pipeline first");
   const items = (feed.items || []).filter((x) => x && x.headline).sort((a, b) => (Date.parse(b.time) || 0) - (Date.parse(a.time) || 0));
   const day = feed.digest.date || new Date().toISOString().slice(0, 10);
-  const dateLabel = new Date(day + "T12:00:00+05:30").toLocaleDateString("en-IN", { weekday: "short", day: "numeric", month: "short", timeZone: "Asia/Kolkata" }).toUpperCase();
+  const dateLabel = new Date(day + "T12:00:00+05:30").toLocaleDateString("en-IN", { weekday: "short", day: "numeric", month: "short", timeZone: "Asia/Kolkata" });
 
+  const names = Object.fromEntries((((load("universe.json") || {}).stocks) || []).map((u) => [u.symbol, String(u.name).replace(/\s+(Limited|Ltd\.?)$/i, "")]));
   const chrome = process.env.CHROME_PATH;
   const browser = await pw.chromium.launch(chrome ? { executablePath: chrome, headless: false, args: ["--headless=new"] } : {});
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
   await page.goto("file://" + path.join(HERE, "reel.html"));
-  const sum = await page.evaluate((d) => init(d), { digest: feed.digest, items, premarket: pm, dateLabel });
+  const sum = await page.evaluate((d) => init(d), { digest: feed.digest, items, premarket: pm, dateLabel, names });
   await page.evaluate(() => document.fonts.ready);
   await page.waitForFunction(() => Array.from(document.images).every((i) => i.complete));
   const duration = await page.evaluate(() => REEL.duration);
@@ -79,11 +80,11 @@ async function main() {
   const vo = [
     `[0:00] ${n(sum.read)} market headlines hit Indian markets today. Only ${n(sum.worth)} were worth a look.`,
     `[0:03] PulsEdge read every single one.`,
-    `[0:05] Sorted in seconds: ${n(sum.ignored)} set aside, ${n(sum.worth - sum.act)} to watch${sum.act ? ", " + n(sum.act) + " to act on" : ""}.`,
+    `[0:05] Sorted in seconds: ${n(sum.ignored)} set aside, ${n(sum.worth - sum.act)} to watch${sum.act ? ", " + n(sum.act) + " marked Act" : ""}.`,
     `[0:09] Most were routine filings. And every one keeps its reason.`,
     `[0:12] These made the cut${uniq.length ? ": " + spokenList(uniq) : ""}.`,
     `[0:16] And the market setup? ${sum.sentiment}.`,
-    `[0:20] PulsEdge. Market news, triaged for the stocks you own. Try it free. Link in bio.`,
+    `[0:20] PulsEdge. Indian stock market news, filtered for the shares you own. Try it free. Link in bio.`,
   ].join("\n");
   const caption = [
     `${n(sum.read)} headlines today. ${n(sum.worth)} worth a look. Here's what PulsEdge flagged 👇`,
