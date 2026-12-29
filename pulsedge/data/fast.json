@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T18:34:18+05:30",
+ "updated": "2026-12-29T18:34:58+05:30",
  "items": [
+  {
+   "id": "648a7a6f640c9514",
+   "time": "2026-12-29T18:34:19+05:30",
+   "headline": "Treasury yields rise as investors look ahead to Fed minutes",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Banks",
+    "IT",
+    "Realty"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: US rates",
+   "action": "Check how these sectors open",
+   "reason": [
+    "US rates news usually moves Indian Banks, IT, Realty",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about US rates abroad often moves Indian Banks, IT, Realty shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "Treasury yields rise as investors look ahead to Fed minutes",
+   "latency": 39.2,
+   "lane": "fast"
+  },
   {
    "id": "6a08dbab17dd2b2c",
    "time": "2026-12-29T18:33:24+05:30",
@@ -2239,33 +2271,6 @@
    "check": "",
    "original": "Dhanlaxmi Bank Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 42.9,
-   "lane": "fast"
-  },
-  {
-   "id": "7e59b587ceb86be7",
-   "time": "2026-12-29T17:21:03+05:30",
-   "headline": "GSP Crop Science Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_25062_WebXMLFile_20261229_172102307.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "GSP Crop Science Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-   "latency": 37.4,
    "lane": "fast"
   }
  ]
