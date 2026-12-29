@@ -56,11 +56,11 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
 .rs .track{grid-column:1/-1;height:24px}.rs .track b{background:#000}
 #s4 .cap{display:block;font:400 48px/1.35 Anek;color:var(--mute);margin-top:40px}
 #s4 .cap b{color:var(--ink);font-weight:600}
-#s5 .h{display:block;font-size:112px;margin:50px 0 60px}
-.card{display:block;background:#fff;color:#000;border-radius:14px;padding:36px 40px 34px;margin-bottom:26px}
-.card .mt{display:flex;align-items:center;gap:22px;margin-bottom:18px;font:600 40px/1 Anek}
+#s5 .h{display:block;font-size:112px;margin:30px 0 50px}
+.card{display:block;background:#fff;color:#000;border-radius:14px;padding:34px 40px 30px;margin-bottom:24px}
+.card .mt{display:flex;align-items:center;gap:22px;margin-bottom:16px;font:600 40px/1 Anek}
 .card .mt b{font:700 34px/1 Anek;border-radius:8px;padding:12px 24px 8px;color:#fff;background:#000}.card .mt b.act{background:#2b10ff}
-.card .hl{font:500 45px/1.25 Anek;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card .hl{font:500 44px/1.22 Anek;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 #s6 .lab{display:block;margin-top:90px}
 #s6 .sent{display:block;font-size:150px;margin:18px 0 80px}
 .ck{display:grid;grid-template-columns:44px 1fr;gap:6px 18px;padding:28px 0 24px;border-top:2px solid var(--line)}
@@ -146,6 +146,15 @@ function clean(h){
   if(m){var co=m[1],rest=m[2].replace(new RegExp("^"+co.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"\\s+has\\s+(informed the Exchange|submitted to the Exchange)\\s*(about|regarding|,)?\\s*","i"),"");h=co+": "+rest.charAt(0).toUpperCase()+rest.slice(1)}
   return h;
 }
+// Some feeds shout. Put those headlines in sentence case, keeping short forms and the company's own name.
+var KEEP=/^(nse|bse|rbi|sebi|ipo|ofs|qip|ceo|cfo|md|us|uk|eu|uae|usfda|fda|ebitda|pat|yoy|qoq|usd|inr|gst|nclt|nbfc|psu|ev|ai|it|q[1-4]|h[12]|fy\d*|[a-z]*\d[a-z\d]*)$/i;
+function calm(h,name){
+  var L=h.replace(/[^A-Za-z]/g,"");if(L.length<12||L.replace(/[^A-Z]/g,"").length/L.length<.7)return h;
+  var own=String(name||"").toLowerCase().match(/[a-z]{3,}/g)||[];
+  h=h.split(";")[0];
+  h=h.replace(/^[^:]{2,40}:\s*/,function(m){return own.some(function(w){return m.toLowerCase().indexOf(w)>=0})?"":m}).replace(/[A-Za-z\d&]+/g,function(w){var l=w.toLowerCase();return KEEP.test(w)?(l==="yoy"?"YoY":l==="qoq"?"QoQ":w):own.indexOf(l)>=0?l.charAt(0).toUpperCase()+l.slice(1):l==="co"?"company":l==="bps"?"bps":l});
+  return h.charAt(0).toUpperCase()+h.slice(1);
+}
 function tickers(x){return (x.tickers||[]).map(function(t){return String(t&&t.symbol||t).toUpperCase()}).filter(Boolean)}
 
 function init(d){
@@ -172,9 +181,11 @@ function init(d){
   // cards: newest watch/act items about named companies, one per company. Broker ratings and price targets stay out of the reel.
   var TIP=/\b(buy|sell|hold|accumulate|target|upgrades?|downgrades?|multibagger|stop-?loss|rally|returns?)\b/i;
   var seen={},cards=$("s5cards"),picked=[];
-  (d.items||[]).forEach(function(x){var v=String(x.call||"").toLowerCase(),tk=tickers(x);if(picked.length>=3||v==="ignore"||!tk.length||seen[tk[0]]||TIP.test(x.headline+" "+(x.plain||"")))return;seen[tk[0]]=1;picked.push(x)});
+  // headlines written normally first, then the ones sent in capitals
+  function loud(x){return calm(x.plain||x.headline,"")!==(x.plain||x.headline)?1:0}
+  (d.items||[]).slice().sort(function(a,b){return loud(a)-loud(b)}).forEach(function(x){var v=String(x.call||"").toLowerCase(),tk=tickers(x);if(picked.length>=3||v==="ignore"||!tk.length||seen[tk[0]]||TIP.test(x.headline+" "+(x.plain||"")))return;seen[tk[0]]=1;picked.push(x)});
   picked.forEach(function(x){var c=el("div","card pop"),mt=el("div","mt"),act=/^(buy|sell)$/.test(String(x.call).toLowerCase()),n=(d.names||{})[tickers(x)[0]]||tickers(x)[0];
-    mt.append(el("b",act?"act":"",act?"Act":"Watch"),document.createTextNode(n));c.append(mt,el("div","hl",x.plain||clean(x.headline)));cards.appendChild(c)});
+    mt.append(el("b",act?"act":"",act?"Act":"Watch"),document.createTextNode(n));c.append(mt,el("div","hl",calm(x.plain||clean(x.headline),n)));cards.appendChild(c)});
   d.picked=picked.map(function(x){return tickers(x)[0]});
   // setup
   var pm=d.premarket||{},s=String(pm.sentiment||"Neutral");
