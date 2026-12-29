@@ -1,7 +1,66 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T20:07:17+05:30",
+ "updated": "2026-12-29T20:09:47+05:30",
  "items": [
+  {
+   "id": "f37fd931b56298d8",
+   "time": "2026-12-29T20:09:16+05:30",
+   "headline": "Sadbhav Engineering Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/SADBHAV_ROID_106479_KMP_Doc.zip",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Sadbhav Engineering Limited has informed the Exchange about Resignation of Director/KMP/SMP |SUBJECT: Resignation of Director/KMP/SMP",
+   "latency": 32.0,
+   "lane": "fast"
+  },
+  {
+   "id": "57d9729e802e962f",
+   "time": "2026-12-29T20:08:36+05:30",
+   "headline": "JM Financial Credit Solutions Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/JMFCSL1_29122026200805_ClosureofTradingWindow.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "JMFINANCIL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Trading Window |SUBJECT: Trading Window",
+   "latency": 72.0,
+   "lane": "fast"
+  },
   {
    "id": "5d877acb6085b8e2",
    "time": "2026-12-29T20:05:27+05:30",
@@ -2227,68 +2286,6 @@
    "check": "",
    "original": "Ramco Systems Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 101.8,
-   "lane": "fast"
-  },
-  {
-   "id": "d2b91db5c134383b",
-   "time": "2026-12-29T18:17:28+05:30",
-   "headline": "Arvind SmartSpaces Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/539301_29122026181645_WindowClosureQ3FY27.pdf",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Real Estate"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Regulatory",
-   "action": "",
-   "reason": [
-    "Routine trading window closure intimation.",
-    "No new fundamental business information."
-   ],
-   "risks": [],
-   "plain": "The company announced a routine temporary closure of its trading window for insiders.",
-   "why": "This is a standard regulatory compliance requirement with no impact on business operations, sales, or profits.",
-   "check": "",
-   "original": "Arvind SmartSpaces Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 91.1,
-   "lane": "fast"
-  },
-  {
-   "id": "bad89dd080cc63a6",
-   "time": "2026-12-29T18:16:20+05:30",
-   "headline": "Vedanta Aluminium vs NALCO: Which stock could gain as experts see aluminium prices stabilising in 2027? Target price",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-vs-nalco-which-stock-could-gain-as-experts-see-aluminium-prices-stabilising-in-2027-target-price-11798545042787.html",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "VAML",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 15,
-   "confidence": 30,
-   "category": "Low importance",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company, but nothing in it usually moves a share price.",
-   "check": "",
-   "original": "Aditya Birla Money initiated coverage on NALCO and Vedanta Aluminium, forecasting a recovery in aluminium prices through 2027. It set targets of ₹335 for NALCO and ₹390 for Vedanta Aluminium, while noting softer price assumptions pose earnings risks that may already be reflected in both stocks.",
-   "latency": 236.8,
    "lane": "fast"
   }
  ]
