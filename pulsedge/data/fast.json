@@ -1,7 +1,49 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T08:46:17+05:30",
+ "updated": "2026-12-29T08:53:47+05:30",
  "items": [
+  {
+   "id": "899093c63b612024",
+   "time": "2026-12-29T08:51:58+05:30",
+   "headline": "Dividend, buyback record date today: Can Fin Homes, Vedanta Aluminium Metal - Details",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/dividend-buyback-record-date-today-can-fin-homes-vedanta-aluminium-metal-details-11798512838855.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "VAML",
+     "direction": "up"
+    },
+    {
+     "symbol": "CANFINHOME",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Financials",
+    "Metals"
+   ],
+   "impact": 10,
+   "confidence": 90,
+   "category": "Corporate Action",
+   "action": "Note that record dates do not change the fundamental value of the stock; price adjustments happen on the ex-dividend date.",
+   "reason": [
+    "Routine corporate announcement of record dates.",
+    "No new fundamental information disclosed."
+   ],
+   "risks": [
+    "Price may drop by the dividend amount on the ex-date."
+   ],
+   "plain": "The company set today as the date to check who owns the shares for the upcoming payout.",
+   "why": "This is a standard administrative step. It does not change the company's business or future earnings.",
+   "check": "Look up the ex-dividend date to see when the share price will adjust.",
+   "original": "Dividend, buyback record date today: December 29 is the record date for Can Fin Homes’ ₹8.50 interim dividend and Vedanta Aluminium Metal’s first-ever ₹3,400 crore buyback",
+   "latency": 109.5,
+   "lane": "fast"
+  },
   {
    "id": "5a8133033548a306",
    "time": "2026-12-29T08:45:17+05:30",
@@ -2223,33 +2265,6 @@
    "check": "",
    "original": "Dalal Street bets big on cybersecurity. But is the rally running ahead of reality?",
    "latency": 740.3,
-   "lane": "fast"
-  },
-  {
-   "id": "d1d180db1035a3d5",
-   "time": "2026-12-28T18:42:38+05:30",
-   "headline": "D. P. Abhushan Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/DPABHUSHAN_28122026184230_Closure_of_Trading_Window.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "D. P. Abhushan Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 42.4,
    "lane": "fast"
   }
  ]
