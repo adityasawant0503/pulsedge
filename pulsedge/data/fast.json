@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T13:28:48+05:30",
+ "updated": "2026-12-29T13:30:56+05:30",
  "items": [
   {
    "id": "759103bba88dd118",
@@ -34,6 +34,75 @@
    "original": "SHOPPERS STOP: CO. REPORTS YEAR-END HIGHLIGHTS SHOWING 73% OF SALES FROM PREMIUM BRANDS; FIRST CITIZEN MEMBERSHIP REACHES 1.41 CRORE; 5.1 CRORE STORE VISITS RECORDED",
    "latency": 39.6,
    "lane": "fast"
+  },
+  {
+   "id": "553944439c17579d",
+   "time": "2026-12-29T13:26:56+05:30",
+   "headline": "SBI, PNB, Bank of Baroda shares: Jefferies sees up to 22% upside in PSU Bank stocks as government plans FDI limit hike",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/sbi-pnb-bank-of-baroda-shares-jefferies-sees-up-to-22-upside-in-psu-bank-stocks-as-government-plans-fdi-limit-hike-11798530174970.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "SBIN",
+     "direction": "up"
+    },
+    {
+     "symbol": "PNB",
+     "direction": "up"
+    },
+    {
+     "symbol": "BANKBARODA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 65,
+   "confidence": 70,
+   "category": "Policy",
+   "action": "Watch for official policy announcements regarding the FDI limit hike.",
+   "reason": [
+    "Brokerage report suggests potential upside from higher foreign investment limits.",
+    "Raising FDI limits could increase foreign capital inflow into public sector banks."
+   ],
+   "risks": [
+    "Proposed policy changes may face delays or opposition in parliament.",
+    "Brokerage targets are opinions and do not guarantee future price movements."
+   ],
+   "plain": "Foreign investors might be allowed to buy more shares in government-owned banks if investment limits are raised.",
+   "why": "Higher foreign investment can bring in more money and improve the standing of these major public sector banks.",
+   "check": "Look for official government statements regarding changes to the foreign direct investment rules.",
+   "original": "FDI limit in public sector banks: Currently, FDI in PSBs (public sector banks) is restricted to 20% of the paid-up capital. Jefferies said that raising the FDI limit in public sector banks will broaden foreign institutional participation and improve stock liquidity.",
+   "latency": 240.4,
+   "lane": "fast",
+   "quotes": {
+    "SBIN": {
+     "px": 1080.0,
+     "prev": 1101.8,
+     "move": -1.98,
+     "at": "2026-12-29T13:30:56+05:30",
+     "delay": 900
+    },
+    "PNB": {
+     "px": 140.37,
+     "prev": 144.4,
+     "move": -2.79,
+     "at": "2026-12-29T13:30:56+05:30",
+     "delay": 900
+    },
+    "BANKBARODA": {
+     "px": 289.15,
+     "prev": 295.0,
+     "move": -1.98,
+     "at": "2026-12-29T13:30:56+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "45c546dc829e5cb5",
@@ -2315,38 +2384,6 @@
    "why": "A routine notice that companies must file. It rarely affects the share price.",
    "check": "",
    "original": "INFRAIETF : ICICI Prudential Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of ICICI Prudential Mutual Fund-ICICI Prudential Nifty Infrastructure ETF as on December 28, 2026 is Rs. 94.3898. |SUBJECT: Declaration of NAV",
-   "latency": 144.5,
-   "lane": "fast"
-  },
-  {
-   "id": "d63a7febc117c246",
-   "time": "2026-12-29T12:02:00+05:30",
-   "headline": "ICICI Prudential MF - ICICI Prudential Nifty Top 15 Equal Weight ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "ICICIAMC",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 15,
-   "confidence": 30,
-   "category": "Low importance",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company, but nothing in it usually moves a share price.",
-   "check": "",
-   "original": "TOP15IETF : ICICI Prudential Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of ICICI Prudential MF - ICICI Prudential Nifty Top 15 Equal Weight ETF as on December 28, 2026 is Rs. 10.5728. |SUBJECT: Declaration of NAV",
    "latency": 144.5,
    "lane": "fast"
   }
