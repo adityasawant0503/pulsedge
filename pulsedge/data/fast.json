@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T11:00:16+05:30",
+ "updated": "2026-12-29T11:00:46+05:30",
  "items": [
+  {
+   "id": "acbf740dd9bd694b",
+   "time": "2026-12-29T10:59:50+05:30",
+   "headline": "HFCL: CO PROMOTER GROUP ACQUIRED 7 LAKH SHARES VIA OPEN MARKET ON DECEMBER 28",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/12458",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "HFCL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 15,
+   "confidence": 30,
+   "category": "Low importance",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company, but nothing in it usually moves a share price.",
+   "check": "",
+   "original": "HFCL: CO PROMOTER GROUP ACQUIRED 7 LAKH SHARES VIA OPEN MARKET ON DECEMBER 28",
+   "latency": 56.5,
+   "lane": "fast"
+  },
   {
    "id": "0846dc067b2e7d6e",
    "time": "2026-12-29T10:59:24+05:30",
@@ -2450,34 +2482,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "bf2ca91d4e74848a",
-   "time": "2026-12-29T09:12:50+05:30",
-   "headline": "MIC Electronics Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_19898_WebXMLFile_20261229_091248813.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "routine",
-   "action": "No specific action required for this routine filing.",
-   "reason": [
-    "Routine regulatory disclosure regarding trading window closure.",
-    "No new business or financial information provided."
-   ],
-   "risks": [],
-   "plain": "The company filed a standard notice that its trading window period has ended.",
-   "why": "This is a routine administrative update that does not change the company's business or financial outlook.",
-   "check": "",
-   "original": "MIC Electronics Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-   "latency": 27.8,
-   "lane": "fast"
   }
  ]
 }
