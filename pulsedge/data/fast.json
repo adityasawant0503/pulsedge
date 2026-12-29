@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T10:57:19+05:30",
+ "updated": "2026-12-29T10:57:50+05:30",
  "items": [
+  {
+   "id": "427cd5f3ed3b9b27",
+   "time": "2026-12-29T10:56:57+05:30",
+   "headline": "IREDA shares rise 4% today after 15% fall in 2026 | What's behind the rally today? Check target, returns",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/ireda-shares-rise-4-today-after-15-fall-in-2026-whats-behind-the-rally-today-check-target-returns-11798518994169.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "IREDA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "IREDA share price opened at ₹114.30 apiece on NSE today, as compared to previous close of ₹113.92 on Monday and touched an intraday high of ₹119.90 on December 29.",
+   "latency": 53.3,
+   "lane": "fast",
+   "quotes": {
+    "IREDA": {
+     "px": 117.75,
+     "prev": 113.92,
+     "move": 3.36,
+     "at": "2026-12-29T10:57:50+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "8b1e6f8fd31c0758",
    "time": "2026-12-29T10:55:54+05:30",
@@ -2461,41 +2502,6 @@
    "check": "",
    "original": "US markets today: Nvidia shares fell around 3% in pre-market trading, while AMD declined 1.5% and Broadcom dropped 3.2%. Intel and Marvell Technology were also under pressure, with losses of up to 4% before the opening bell.",
    "latency": 165.2,
-   "lane": "fast"
-  },
-  {
-   "id": "723c38ab2459cf58",
-   "time": "2026-12-29T08:23:34+05:30",
-   "headline": "Positive Breakout: These 4 stocks closed above their 200-DMAs",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-closed-above-their-200-dmas/slideshow/137126281.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "up",
-   "tickers": [],
-   "sectors": [
-    "Banking",
-    "IT Services",
-    "Consumer Durables",
-    "FMCG"
-   ],
-   "impact": 10,
-   "confidence": 20,
-   "category": "technical_analysis",
-   "action": "No specific trade action; this is a general market observation.",
-   "reason": [
-    "The headline is a market color piece listing stocks that crossed a technical level.",
-    "It does not provide new fundamental news or specific catalysts for individual stocks."
-   ],
-   "risks": [
-    "Technical breakouts can fail, leading to false signals."
-   ],
-   "plain": "Four stocks ended the day trading higher than their long-term average price.",
-   "why": "This is a general market update, not specific news about any single company's performance.",
-   "check": "",
-   "original": "Four Nifty500 stocks, including Yes Bank, eClerx Services, PG Electroplast and Emami, gained over 1.5% and closed above their respective 200-day moving averages on December 28, according to StockEdge's technical scan data. The breakout signals a potential improvement in their long-term price trends.",
-   "latency": 1934.0,
    "lane": "fast"
   }
  ]
