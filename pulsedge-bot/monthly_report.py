@@ -117,7 +117,7 @@ def collect(start, end, ref):
         if c.get("id") and c["id"] not in items and in_month(c.get("time"), start, end) and c.get("call") != "ignore":
             items[c["id"]] = {"id": c["id"], "time": c["time"], "headline": c.get("headline", ""), "source": c.get("source", ""),
                               "url": c.get("url", ""), "call": c.get("call"), "section": "news",
-                              "tickers": [{"symbol": c["symbol"], "direction": c.get("dir")}], "impact": None}
+                              "tickers": [] if c.get("wrong") else [{"symbol": c["symbol"], "direction": c.get("dir")}], "impact": None}
     log(f"  {len(items)} news items worth a look in {start:%B %Y}")
     return list(items.values())
 

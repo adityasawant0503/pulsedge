@@ -189,7 +189,7 @@ if(focus)c.append(el("b",null,"If you own "+name(focus)+", "+n+" of "+num(DAY.le
 
   // ---------- track record ----------
   function track(t){
-    var body=$("tr-list"),acts=(t&&t.calls||[]).filter(function(c){return verdict(c)==="act"}),seen={};
+    var body=$("tr-list"),acts=(t&&t.calls||[]).filter(function(c){return verdict(c)==="act"&&!c.wrong}),seen={};
     var done=acts.filter(function(c){var k=c.symbol+istDay(c.time)+c.call;if(c.r1==null||c.r5==null||seen[k])return false;seen[k]=1;return true}).slice(0,6);
     body.textContent="";
     if(!done.length){var r0=el("tr"),c0=el("td",null,"The next results appear after the market closes.");c0.colSpan=4;r0.appendChild(c0);body.appendChild(r0);return}
