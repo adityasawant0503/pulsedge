@@ -1,7 +1,43 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T15:08:31+05:30",
+ "updated": "2026-12-29T15:09:01+05:30",
  "items": [
+  {
+   "id": "6b4549dfe3ec7ef5",
+   "time": "2026-12-29T15:08:16+05:30",
+   "headline": "Gland Pharma Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/GLAND_29122026150638_29122026_BM_Announcement.pdf",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "GLAND",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Healthcare"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Corporate Action",
+   "action": "Watch for details in the official filing.",
+   "reason": [
+    "Routine board meeting outcome announcement."
+   ],
+   "risks": [
+    "Lack of immediate specific details in the headline."
+   ],
+   "plain": "The pharmaceutical company announced the results of its recent board meeting.",
+   "why": "Board meetings can cover various routine or strategic matters, but generic notices without specifics do not immediately change business value.",
+   "check": "Read the detailed exchange filing to see if any major decisions were approved.",
+   "original": "Gland Pharma Limited has informed the Exchange regarding Outcome of Board Meeting held on December 29, 2026. |SUBJECT: Outcome of Board Meeting",
+   "latency": 45.5,
+   "lane": "fast"
+  },
   {
    "id": "1816ccbbba9d6fbb",
    "time": "2026-12-29T15:06:19+05:30",
@@ -2362,33 +2398,6 @@
    "why": "Capital raising can change the number of shares available, which affects future earnings per share calculations.",
    "check": "Read the official filing details to see how much capital was raised.",
    "original": "The Federal Bank Limited has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
-   "lane": "fast"
-  },
-  {
-   "id": "8eb44930cf0fffd2",
-   "time": "2026-12-29T13:29:27+05:30",
-   "headline": "Bajaj Healthcare shares rally 10% to 52-week high on high volumes",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/markets/news/bajaj-healthcare-shares-rally-10-to-52-week-high-on-high-volumes-126122900450_1.html",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Bajaj Healthcare shares surged 10 per cent to a fresh 52-week high, driven by strong volumes and Vijay Kedia's recent 2.9 per cent stake purchase.",
-   "latency": 554.5,
    "lane": "fast"
   }
  ]
