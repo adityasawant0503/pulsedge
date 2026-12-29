@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-29T14:45+05:30",
+ "updated": "2026-12-29T15:17+05:30",
  "nifty50": {
   "updated": "2026-12-28",
   "symbols": [
@@ -57,24 +57,40 @@
   ]
  },
  "today": {
-  "summary": "Today the market saw a mix of regulatory updates, sharp price swings, and new business moves. IIFL said tax claims are unlikely to lead to penalties, while Cyient shares fell 42% after a revenue cut. Several companies announced new orders or acquisitions – Bikewo, Bharat Forge, and Sungarner – and Ola Electric was added to the F&O segment, which may boost trading volume. Banks faced mixed signals: SBI/PNB were seen as upside with a planned FDI hike, but the PSU Bank index fell after a cyber‑security directive.",
+  "summary": "PulsEdge flagged major new business orders for Solar Industries and Aimtron Electronics, while Cyient shares fell sharply following a revenue cut. In the banking sector, IIFL addressed tax allegations and public sector banks drew attention over potential foreign investment rule changes. Meanwhile, companies like Bharat Forge announced acquisitions and Bandhan Bank reported a cyber security incident.",
   "themes": [
-   "Regulatory and legal developments",
-   "Stock volatility in specific names",
-   "Business expansion and new contracts"
+   "New business orders and defence contracts boosting growth prospects",
+   "Company challenges including stock drops, tax issues, and cyber security incidents",
+   "Expansion and acquisition moves across manufacturing, retail, and hospitality"
   ],
   "watch": [
-   "Cyient earnings release for confirmation of revenue outlook",
-   "Impact of FDI limit hike on PSU banks",
-   "Progress on IIFL tax case and potential penalties"
+   "Execution of large defence and tech orders by Solar Industries and Aimtron",
+   "Progress on public sector bank policy changes and foreign investment limits",
+   "Cyient's upcoming earnings results to confirm revenue impact"
   ],
   "date": "2026-12-29",
-  "basis": "79d11343b6f0",
-  "updated": "2026-12-29T14:30+05:30",
-  "model": "openai/gpt-oss-20b",
-  "items": 64
+  "basis": "6445bbcd53fc",
+  "updated": "2026-12-29T15:17+05:30",
+  "model": "gemini-flash-lite-latest",
+  "items": 81
  },
  "stocks": {
+  "SOLARINDS": {
+   "summary": "Solar Industries India Ltd. has secured a defence export order worth 3,400 crore rupees, which exceeds its guidance for FY27. The order is expected to boost the company’s sales and profit if it is delivered on schedule.",
+   "why": "Shareholders may see higher earnings and revenue growth from this large defence contract, potentially improving the company’s financial performance.",
+   "upside": "The successful delivery of the defence order could lift sales and profit.",
+   "downside": "There is a risk that the company may face execution challenges in fulfilling the order.",
+   "watch": [
+    "Progress on order fulfillment and delivery timelines",
+    "Any regulatory or approval delays for the defence contract",
+    "Changes in defence procurement policy that could affect the order"
+   ],
+   "about": "Solar Industries India Ltd. operates in the chemicals sector.",
+   "basis": "1596f445aca2",
+   "items": 3,
+   "updated": "2026-12-29T15:17+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "IIFL": {
    "summary": "IIFL Finance says recent income tax allegations are unlikely to result in a penalty and is awaiting regulatory approval for a capital raise funded by Blackstone.",
    "why": "Reduced legal risk and potential new capital could strengthen the company's balance sheet for shareholders.",
@@ -124,20 +140,20 @@
    "model": "openai/gpt-oss-20b"
   },
   "INDIAMART": {
-   "summary": "IndiaMART approved a ₹124.13 crore internal restructuring to acquire stakes in six investee companies, including Superprocure, Aerchain and EasyEcom, and also approved buying the entire shareholding of Tradezea.",
-   "why": "These acquisitions could alter earnings and growth, which matters to existing shareholders.",
-   "upside": "Successful integration could lift revenue and broaden services.",
-   "downside": "Integration challenges or overpayment could hurt profitability.",
+   "summary": "IndiaMART InterMESH has approved several acquisitions, including full stakes in Tradezea and a 34.5% stake in Superprocure. The company also approved an internal restructuring worth ₹124.13 crore to directly acquire stakes in six investee companies.",
+   "why": "These moves use company cash to buy other businesses, which can help the company grow faster but may also affect its profits in the short term.",
+   "upside": "Buying these companies could help IndiaMART enter new areas and offer more services to its customers.",
+   "downside": "There is a risk that the company might overpay for these businesses or struggle to combine them smoothly with its existing operations.",
    "watch": [
-    "Progress of the internal restructuring plan",
-    "Integration of Tradezea and other acquired firms",
-    "Effect of the Superprocure stake on earnings"
+    "How the new companies perform after being added to IndiaMART",
+    "The impact of the ₹124.13 crore restructuring on the company's cash flow",
+    "Any updates on the integration of Tradezea and Superprocure"
    ],
-   "about": "",
-   "basis": "c8e0cb38da87",
-   "items": 4,
-   "updated": "2026-12-28T16:30+05:30",
-   "model": "openai/gpt-oss-120b"
+   "about": "IndiaMART InterMESH is a business marketplace company listed in the Nifty 500 index.",
+   "basis": "166247a43fd7",
+   "items": 5,
+   "updated": "2026-12-29T15:17+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "SONACOMS": {
    "summary": "Sona BLW Precision Forgings Ltd announced a new partnership and approved a capital spend of about INR 1.49 billion to boost its reducer‑gear capacity by 397,000 units per year by FY 2027‑28. The expansion is being funded from internal accruals.",
@@ -473,22 +489,6 @@
    "updated": "2026-12-28T19:33+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "SOLARINDS": {
-   "summary": "Solar Industries India Ltd won a defence contract worth about Rs 34 billion, pushing its expected FY27 revenue above the Rs 45 billion guidance.",
-   "why": "The order could lift earnings, which matters to current shareholders.",
-   "upside": "If the contract is delivered on time, revenue and profit could exceed expectations.",
-   "downside": "Delays or cost overruns in the defence project could hurt results.",
-   "watch": [
-    "Progress on the Rs 34 billion defence order",
-    "FY27 earnings versus guidance",
-    "Any new order wins or cancellations"
-   ],
-   "about": "Solar Industries India Ltd is a chemicals company that also supplies products for defence applications.",
-   "basis": "3bcd6f7c41e0",
-   "items": 2,
-   "updated": "2026-12-29T14:45+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
   "IRCON": {
    "summary": "IRCON International Ltd. announced a cash dividend of ₹2 per share, setting a specific deadline for shareholders to qualify. Additionally, the company awarded a new railway contract worth ₹234 crore to another firm, indicating ongoing infrastructure activity.",
    "why": "The dividend provides a direct cash return to shareholders, while the new contract suggests continued business activity in the railway sector. However, the stock price usually drops by the dividend amount on the ex-date, which can affect short-term value.",
@@ -678,6 +678,22 @@
    "items": 2,
    "updated": "2026-12-29T08:45+05:30",
    "model": "qwen/qwen3.8-27b"
+  },
+  "GLAND": {
+   "summary": "Gland Pharma Ltd. (GLAND) has approved a $2 million investment in JTW Therapeutics Pte. Ltd., acquiring a 19.90% equity stake. The company plans additional investments up to $8 million to broaden access to innovative medicines in India.",
+   "why": "The investment could expand GLAND’s product portfolio and market reach, potentially boosting future revenue streams for shareholders.",
+   "upside": "The partnership may open new revenue channels through innovative medicines.",
+   "downside": "The investment’s success depends on JTW Therapeutics’ product development and market performance, which could fall short of expectations.",
+   "watch": [
+    "Progress of the planned additional $8 million investment",
+    "Development and regulatory approval of JTW Therapeutics’ products",
+    "Impact of the partnership on GLAND’s financial statements"
+   ],
+   "about": "Gland Pharma Ltd. is a healthcare company listed on the NSE.",
+   "basis": "0d7a379730fe",
+   "items": 1,
+   "updated": "2026-12-29T15:17+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "HFCL": {
    "summary": "HFCL Ltd. has announced that it expects to surpass its profit guidance for the current period.",
