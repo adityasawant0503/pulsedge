@@ -317,6 +317,19 @@ ROUTINE = re.compile(r"74\s*\(5\)|trading window|closure of trading|investor mee
                      r"intimation of (board meeting|record date)|copy of newspaper", re.I)
 SIGNAL = re.compile(r"order|contract|acquisition|merger|results?|profit|guidance|usfda|warning letter|"
                     r"downgrade|upgrade|pledge|resign|fraud|penalty|block deal|bulk deal|stake", re.I)
+# classify_rules() only: more events that move a share price, and notices that sound like one but rarely do.
+# When no AI has read a headline it is Watch only if it has such an event; just naming a listed company is not enough.
+EVENT = re.compile(r"buy-?back|bonus (issue|shares?)|stock split|demerger|delist|insolvency|\bdefault(s|ed)?\b|cyber|"
+                   r"\bsebi (issues|warns|bars|bans|imposes|probe)|received from sebi|investigat|\braids?\b|search operation|"
+                   r"\b(appoints?|names|quits|steps down|removes)\b.{0,60}\b(ceo|managing director|chief executive)\b|"
+                   r"capital expenditure|\bcapex\b|capacity (expansion|addition|enhancement)|\bto supply\b|"
+                   r"show.?cause|tax (demand|notice|penalty)|clarification on (a |the )?news|receives? (\w+ )?approval|biosimilar|"
+                   r"explosion|\baccident\b|\bfire\b|incident at|shut ?down|investment (round|of)\b|"
+                   r"fund ?rais|\bqip\b|rights issue|preferential (issue|allotment)|"
+                   r"\b(shares?|stock)\b.{0,90}\b[1-9]\d(\.\d+)?\s?(%|per cent)", re.I | re.S)      # a move of 10% or more
+MINOR = re.compile(r"sought clarification from .{0,120}\bregulation 33\b|monetary penalty of (₹|rs\.?)\s?[\d.,]+ lakh|"
+                   r"\bto consider .{0,30}\bresults?\b|allotment of securities", re.I | re.S)
+NOT_ORDERS = re.compile(r"\bin order (to|that)\b|\b\w+order\w*|\border(ly|ed by)\b", re.I)
 
 
 GH_MODELS_URL = "https://models.github.ai/inference/chat/completions"
@@ -503,19 +516,20 @@ def classify_rules(batch, universe):
             continue
         tk = [{"symbol": s, "direction": "up"} for s in match_tickers(text, universe)]
         routine = bool(ROUTINE.search(text))
-        signal = bool(SIGNAL.search(text))
-        # without AI, only stock-specific news or clear signals are worth a look
-        noteworthy = not routine and (tk or signal)
+        noteworthy = not routine and not MINOR.search(text) and bool(
+            SIGNAL.search(NOT_ORDERS.sub(" ", text)) or EVENT.search(text))
         out[n] = {
             "i": n, "section": b["section_hint"], "call": "watch" if noteworthy else "ignore",
             "horizon": "swing", "direction": "mixed", "tickers": tk, "sectors": [],
-            "impact": 45 if noteworthy and signal else 25 if noteworthy else 8, "confidence": 30,
-            "category": "Routine filing" if routine else b["section_hint"].title() if noteworthy else "No listed-stock impact",
+            "impact": 45 if noteworthy else 15 if tk and not routine else 8, "confidence": 30,
+            "category": "Routine filing" if routine else b["section_hint"].title() if noteworthy
+            else "Low importance" if tk else "No listed-stock impact",
             "action": "Read the source before acting" if noteworthy else "No action",
             "reason": ["Keyword rules (AI classification is off)"], "risks": [],
             "plain": "",
             "why": ("A routine notice that companies must file. It rarely affects the share price." if routine
                     else "It names a listed company or a kind of event that often moves share prices." if noteworthy
+                    else "It names a listed company, but nothing in it usually moves a share price." if tk
                     else "No listed company is clearly affected."),
             "check": "Open the source and read what the company actually said." if noteworthy else "",
         }
@@ -807,16 +821,16 @@ def main():
         log(f"dry run: {len(classified)} items classified, nothing written")
         return
 
-    # merge into feed.json (newest first, last KEEP_DAYS days, at most 300)
+    # merge into feed.json (newest first, last KEEP_DAYS days, about 400)
     feed_path = os.path.join(DATA, "feed.json")
     feed = load_json(feed_path, {"items": []})
     cutoff = NOW - timedelta(days=KEEP_DAYS)
     old = [x for x in feed.get("items", []) if not x.get("sample") and parse_time(x.get("time", "")) and parse_time(x["time"]) > cutoff]
-    # keep every flagged item (watch/act, deals) for KEEP_DAYS; routine "ignore" items fill up to 300 in total,
+    # keep every flagged item (watch/act, deals) for KEEP_DAYS; "ignore" items fill up to 400 in total,
     # otherwise the flood of routine NSE filings pushes yesterday's important items out within hours
     pool = sorted(classified + old, key=lambda x: x["time"], reverse=True)
     flagged = [x for x in pool if x.get("call") != "ignore"][:400]
-    routine = [x for x in pool if x.get("call") == "ignore"][:max(100, 300 - len(flagged))]
+    routine = [x for x in pool if x.get("call") == "ignore"][:max(100, 400 - len(flagged))]
     items = sorted(flagged + routine, key=lambda x: x["time"], reverse=True)
     today = [x for x in items if x["time"][:10] == NOW.strftime("%Y-%m-%d")]
     calls = {c: sum(1 for x in today if x["call"] == c) for c in ("buy", "sell", "watch", "ignore")}
