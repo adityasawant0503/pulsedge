@@ -150,7 +150,7 @@
   // ---------- UI ----------
   // colours and type come from the page's own tokens (assets/site.css)
   var css=""+
-  ".pe-gate{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top,0px)) 16px max(16px,env(safe-area-inset-bottom,0px));background:rgba(0,0,0,.62);opacity:0;transition:opacity 180ms ease-out}"+
+  ".pe-gate{position:fixed;inset:0;width:auto!important;max-width:none!important;margin:0!important;z-index:50;display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top,0px)) 16px max(16px,env(safe-area-inset-bottom,0px));background:rgba(0,0,0,.62);opacity:0;transition:opacity 180ms ease-out}"+
   ".pe-gate.in{opacity:1}.pe-gate.out{opacity:0;transition:opacity 140ms ease-in}"+
   ".pe-card{width:min(480px,100%);max-height:calc(100dvh - 32px);overflow:auto;background:var(--bg);color:var(--ink);border-radius:8px;padding:32px;font:400 17px/1.5 var(--font)}"+
   ".pe-k{font:600 16px/1.4 var(--font);color:var(--mute);margin:0 0 6px}"+
