@@ -41,7 +41,7 @@ ALSO = {"sbi": "SBIN", "l&t": "LT", "airtel": "BHARTIARTL", "zomato": "ETERNAL",
         "tata power renewable energy": "TATAPOWER", "iifl home finance": "IIFL", "iifl samasta finance": "IIFL",
         "idbi capital markets & securities": "IDBI", "jm financial services": "JMFINANCIL",
         "signature global": "SIGNATURE", "voda idea": "IDEA",
-        "power grid corporation": "POWERGRID", "power grid corp": "POWERGRID",
+        "power grid corporation": "POWERGRID", "power grid corp": "POWERGRID", "jio financial": "JIOFIN",
         "dr reddy": "DRREDDY", "dr reddy laboratories": "DRREDDY", "divi": "DIVISLAB", "divi lab": "DIVISLAB", "divi laboratories": "DIVISLAB"}
 _cache = {}
 
