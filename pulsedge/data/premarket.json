@@ -1,18 +1,18 @@
 {
  "date": "2026-12-29",
- "updated": "2026-12-29T08:47:16+05:30",
+ "updated": "2026-12-29T08:48:16+05:30",
  "writer": "live",
- "data_as_of": "2026-12-29T08:47:17+05:30",
+ "data_as_of": "2026-12-29T08:48:17+05:30",
  "market": {
   "status": "Open",
   "open": true,
   "message": "Normal Market has Closed",
   "as_of": "2026-12-28T15:40:00+05:30"
  },
- "sentiment": "Neutral",
+ "sentiment": "Mildly bearish",
  "breadth": {
   "up": 1,
-  "down": 1
+  "down": 2
  },
  "checklist": [
   {
@@ -26,11 +26,11 @@
     "Nifty 50 last close 25,390.65 (+0.44%)",
     "Implied open near 25,412",
     "Against Nifty futures' last close 25,368.8",
-    "TradingView (GIFT Nifty) against NSE's last close · live · as of 08:47 IST"
+    "TradingView (GIFT Nifty) against NSE's last close · live · as of 08:48 IST"
    ],
    "quality": "realtime",
    "src": "TradingView (GIFT Nifty) against NSE's last close",
-   "as_of": "2026-12-29T08:47:17+05:30"
+   "as_of": "2026-12-29T08:48:17+05:30"
   },
   {
    "title": "US close - Dow/S&P/Nasdaq direction",
@@ -48,23 +48,23 @@
    ],
    "quality": "final",
    "src": "TradingView (US futures 10 min delayed)",
-   "as_of": "2026-12-29T08:47:17+05:30"
+   "as_of": "2026-12-29T08:48:17+05:30"
   },
   {
    "title": "Asian markets live - Nikkei, Hang Seng",
    "label": "Asia",
    "dir": "up",
    "value": "Asia higher",
-   "sub": "Nikkei +1.03% · Hang Seng +1.05%",
+   "sub": "Nikkei +1.03% · Hang Seng +1.06%",
    "group": "global",
    "detail": [
     "Nikkei 60,563.61 +1.03%",
-    "Hang Seng 22,617.96 +1.05%",
-    "TradingView · live · as of 08:47 IST"
+    "Hang Seng 22,620.78 +1.06%",
+    "TradingView · live · as of 08:48 IST"
    ],
    "quality": "realtime",
    "src": "TradingView",
-   "as_of": "2026-12-29T08:47:17+05:30"
+   "as_of": "2026-12-29T08:48:17+05:30"
   },
   {
    "title": "DXY + USDINR move",
@@ -76,25 +76,26 @@
    "detail": [
     "DXY 106.45 +0.03%",
     "USD/INR 93.480 +0.59%",
-    "TradingView · live · as of 08:47 IST"
+    "TradingView · live · as of 08:48 IST"
    ],
    "quality": "realtime",
    "src": "TradingView",
-   "as_of": "2026-12-29T08:47:17+05:30"
+   "as_of": "2026-12-29T08:48:17+05:30"
   },
   {
    "title": "Brent crude level",
    "label": "Brent crude",
-   "dir": "flat",
-   "value": "$88.86 +0.99%",
-   "sub": "",
+   "dir": "down",
+   "value": "$88.91 +1.05%",
+   "sub": "Rising crude hurts OMCs, paints and aviation",
    "group": "global",
    "detail": [
-    "TradingView · delayed 10 min · as of 08:47 IST"
+    "Rising crude hurts India (OMCs, paints, aviation); helps upstream",
+    "TradingView · delayed 10 min · as of 08:48 IST"
    ],
    "quality": "delayed_10m",
    "src": "TradingView",
-   "as_of": "2026-12-29T08:47:17+05:30"
+   "as_of": "2026-12-29T08:48:17+05:30"
   },
   {
    "title": "India VIX",
@@ -168,11 +169,11 @@
     "Smallcap 100 -0.38%",
     "Last session (2026-12-28): FII net +₹1,298 cr · DII net −₹442 cr",
     "FII index futures: 23.7% long (was 23.4% on 2026-12-24)",
-    "NSE (breadth, sectors); NSE/NSDL end-of-day flows · age unknown · as of 08:47 IST"
+    "NSE (breadth, sectors); NSE/NSDL end-of-day flows · age unknown · as of 08:48 IST"
    ],
    "quality": "stale",
    "src": "NSE (breadth, sectors); NSE/NSDL end-of-day flows",
-   "as_of": "2026-12-29T08:47:17+05:30"
+   "as_of": "2026-12-29T08:48:17+05:30"
   },
   {
    "title": "Today's calendar",
@@ -192,9 +193,10 @@
    "as_of": "2026-12-29"
   }
  ],
- "summary": "Neutral setup. GIFT Nifty: flat start indicated (+22 pts); NASDAQ closed 0.38% lower; IT may open soft.",
+ "summary": "Mildly bearish setup. GIFT Nifty: flat start indicated (+22 pts); Brent up 1.05% — pressure on OMCs, paints and aviation.",
  "global_cues": [
   "GIFT Nifty: flat start indicated (+22 pts)",
+  "Brent up 1.05% — pressure on OMCs, paints and aviation",
   "NASDAQ closed 0.38% lower; IT may open soft",
   "Nikkei up, Hang Seng up"
  ],
@@ -213,11 +215,19 @@
  ],
  "sector_tags": [
   {
+   "label": "Upstream oil",
+   "tone": "positive"
+  },
+  {
+   "label": "OMCs",
+   "tone": "negative"
+  },
+  {
    "label": "IT",
    "tone": "watch"
   }
  ],
- "key_risk": "",
+ "key_risk": "A further crude spike would hit OMCs and widen the INR move",
  "also": [
   {
    "name": "BANK NIFTY",
@@ -226,28 +236,28 @@
   },
   {
    "name": "S&P FUT",
-   "value": "7,479",
+   "value": "7,478",
    "change": -0.02
   },
   {
    "name": "NASDAQ FUT",
-   "value": "28,205",
+   "value": "28,204",
    "change": 0.07
   },
   {
    "name": "KOSPI",
-   "value": "5,228",
-   "change": 1.73
+   "value": "5,227",
+   "change": 1.71
   },
   {
    "name": "WTI",
-   "value": "80.77",
-   "change": 1.1
+   "value": "80.79",
+   "change": 1.13
   },
   {
    "name": "GOLD",
-   "value": "3,607",
-   "change": 0.37
+   "value": "3,608",
+   "change": 0.39
   },
   {
    "name": "US 10Y",
@@ -300,7 +310,7 @@
     "low": 25383,
     "quality": "realtime",
     "src": "TradingView",
-    "as_of": "2026-12-29T08:47:17+05:30"
+    "as_of": "2026-12-29T08:48:17+05:30"
    },
    "niftyfut": {
     "v": 25368.8,
@@ -311,40 +321,40 @@
     "low": 25210,
     "quality": "delayed_15m",
     "src": "TradingView",
-    "as_of": "2026-12-29T08:47:17+05:30"
+    "as_of": "2026-12-29T08:48:17+05:30"
    },
    "es": {
-    "v": 7479.5,
-    "chg_pct": -0.01,
+    "v": 7478.5,
+    "chg_pct": -0.023,
     "prev": null,
     "open": 7483,
     "high": 7485.75,
     "low": 7467,
     "quality": "delayed_10m",
     "src": "TradingView",
-    "as_of": "2026-12-29T08:47:17+05:30"
+    "as_of": "2026-12-29T08:48:17+05:30"
    },
    "nq": {
-    "v": 28205.25,
-    "chg_pct": 0.073,
+    "v": 28203.75,
+    "chg_pct": 0.067,
     "prev": null,
     "open": 28210.75,
     "high": 28238.5,
     "low": 28130.25,
     "quality": "delayed_10m",
     "src": "TradingView",
-    "as_of": "2026-12-29T08:47:17+05:30"
+    "as_of": "2026-12-29T08:48:17+05:30"
    },
    "us30cfd": {
-    "v": 50503.9,
-    "chg_pct": -0.066,
+    "v": 50502.9,
+    "chg_pct": -0.068,
     "prev": null,
     "open": 50527.1,
     "high": 50545.4,
     "low": 50429.6,
     "quality": "realtime",
     "src": "TradingView",
-    "as_of": "2026-12-29T08:47:17+05:30"
+    "as_of": "2026-12-29T08:48:17+05:30"
    },
    "nikkei": {
     "v": 60563.61,
@@ -355,18 +365,18 @@
     "low": 60290.57,
     "quality": "realtime",
     "src": "TradingView",
-    "as_of": "2026-12-29T08:47:17+05:30"
+    "as_of": "2026-12-29T08:48:17+05:30"
    },
    "hangseng": {
-    "v": 22616.38,
-    "chg_pct": 1.04,
+    "v": 22615.2,
+    "chg_pct": 1.035,
     "prev": null,
     "open": 22552.16,
     "high": 22642.25,
     "low": 22524.09,
     "quality": "realtime",
     "src": "TradingView",
-    "as_of": "2026-12-29T08:47:17+05:30"
+    "as_of": "2026-12-29T08:48:17+05:30"
    },
    "usdinr": {
     "v": 93.48,
@@ -377,29 +387,29 @@
     "low": 92.88,
     "quality": "realtime",
     "src": "TradingView",
-    "as_of": "2026-12-29T08:47:17+05:30"
+    "as_of": "2026-12-29T08:48:17+05:30"
    },
    "dxy": {
-    "v": 106.451,
-    "chg_pct": 0.029,
+    "v": 106.453,
+    "chg_pct": 0.031,
     "prev": null,
     "open": 106.359,
     "high": 106.459,
     "low": 106.336,
     "quality": "realtime",
     "src": "TradingView",
-    "as_of": "2026-12-29T08:47:17+05:30"
+    "as_of": "2026-12-29T08:48:17+05:30"
    },
    "brent": {
-    "v": 88.86,
-    "chg_pct": 0.989,
+    "v": 88.91,
+    "chg_pct": 1.046,
     "prev": null,
     "open": 88.1,
     "high": 88.98,
     "low": 88.06,
     "quality": "delayed_10m",
     "src": "TradingView",
-    "as_of": "2026-12-29T08:47:17+05:30"
+    "as_of": "2026-12-29T08:48:17+05:30"
    }
   },
   "levels": {
