@@ -1,7 +1,83 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T13:44:12+05:30",
+ "updated": "2026-12-29T13:44:42+05:30",
  "items": [
+  {
+   "id": "1e8e9b0c42bcd172",
+   "time": "2026-12-29T13:43:26+05:30",
+   "headline": "Stock to buy: Timken India shares gain 9% in a year; Can the small-cap stock gain momentum? Expert view, target price",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/stock-to-buy-timken-india-shares-gain-9-in-a-year-can-the-small-cap-stock-gain-momentum-expert-view-target-price-11798530227836.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "TIMKEN",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Capital Goods"
+   ],
+   "impact": 40,
+   "confidence": 60,
+   "category": "Brokerage Recommendation",
+   "action": "Watch for follow-through above recent resistance levels.",
+   "reason": [
+    "Brokerage highlighted improving technical indicators and strong results."
+   ],
+   "risks": [
+    "Brokerage targets can sometimes lag price action."
+   ],
+   "plain": "A brokerage firm suggests this engineering stock could see more gains after positive technical signs and strong results.",
+   "why": "Analyst reports can attract short-term buyer attention, but you should check the underlying business numbers yourself.",
+   "check": "Look at the company's recent quarterly earnings report for actual revenue growth.",
+   "original": "Timken shares rose more than 2% after Monarch Networth Capital highlighted improving technical indicators and strong quarterly results. The brokerage suggested an accumulation range of ₹3,080–3,160, targets of ₹3,500–3,800 over three to four months, and a closing-basis stop-loss below ₹2,680.",
+   "latency": 76.7,
+   "lane": "fast",
+   "quotes": {
+    "TIMKEN": {
+     "px": 3262.0,
+     "prev": 3196.0,
+     "move": 2.07,
+     "at": "2026-12-29T13:44:42+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "46a5e3fd813de90b",
+   "time": "2026-12-29T13:41:19+05:30",
+   "headline": "Cyient DLM shares have crashed over 35% in the past three trading sessions…lets understand why and what lies ahead.",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-have-crashed-over-35-in-the-past-three-trading-sessions-lets-understand-why-and-what-lies-ahead-11798531183202.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Technology"
+   ],
+   "impact": 50,
+   "confidence": 70,
+   "category": "Guidance Update",
+   "action": "",
+   "reason": [
+    "Second guidance disappointment and supply constraints hurt sentiment."
+   ],
+   "risks": [
+    "High valuations leave little room for execution errors."
+   ],
+   "plain": "A manufacturing services company saw its shares drop sharply following another disappointing future earnings outlook.",
+   "why": "Missing growth targets usually causes investors to re-evaluate the stock's high valuation.",
+   "check": "",
+   "original": "A second FY27 guidance disappointment sent Cyient DLM shares sharply lower, as supply constraints undermined revenue and margin expectations. High valuation, weakening margins and management turnover amplified the decline. The recovery thesis now depends on improved execution in Q4 FY27 and Q1 FY28.",
+   "latency": 203.7,
+   "lane": "fast"
+  },
   {
    "id": "ef1b586bab050133",
    "time": "2026-12-29T13:41:08+05:30",
@@ -2303,60 +2379,6 @@
    "check": "",
    "original": "Tribhovandas Bhimji Zaveri Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 52.9,
-   "lane": "fast"
-  },
-  {
-   "id": "2d3f25156c092a84",
-   "time": "2026-12-29T12:07:37+05:30",
-   "headline": "Gold vs silver price prediction 2027: Which precious metal to buy for higher returns? Rate forecast by experts",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/commodities/gold-vs-silver-price-prediction-2027-which-precious-metal-to-buy-for-higher-returns-rate-forecast-by-experts-11798518440402.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "positional",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 90,
-   "category": "Commodities",
-   "action": "",
-   "reason": [
-    "Opinion-based long-term price predictions without immediate stock catalysts."
-   ],
-   "risks": [],
-   "plain": "Experts share long-term price predictions for gold and silver over the next few years.",
-   "why": "General commodity forecasts do not directly impact specific listed company stocks today.",
-   "check": "",
-   "original": "Gold vs silver price prediction 2027: Experts believe gold and silver prices are expected to remain sideways to positive througout the year",
-   "latency": 110.0,
-   "lane": "fast"
-  },
-  {
-   "id": "d70ddc7e01f44f94",
-   "time": "2026-12-29T12:07:07+05:30",
-   "headline": "Hirect Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/HIRECT_29122026120639_Intimation_Letter.pdf",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Corporate Governance",
-   "action": "",
-   "reason": [
-    "Routine trading window closure filing."
-   ],
-   "risks": [],
-   "plain": "A company announced a temporary closure of its trading window for insiders.",
-   "why": "This is a standard regulatory compliance filing that happens every quarter and contains no new business information.",
-   "check": "",
-   "original": "Hirect Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 140.0,
    "lane": "fast"
   }
  ]
