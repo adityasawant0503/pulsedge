@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T11:39:49+05:30",
+ "updated": "2026-12-29T11:40:22+05:30",
  "items": [
+  {
+   "id": "31bb8d2228155ef0",
+   "time": "2026-12-29T11:39:01+05:30",
+   "headline": "101% return in 6 months: Divi’s Laboratories shares hit 52-week high - What's fuelling the pharma stock rally? Outlook",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/101-return-in-6-months-divi-s-laboratories-shares-hit-52-week-high-whats-fuelling-the-pharma-stock-rally-outlook-11798522093441.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "DIVISLAB",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Divi’s Laboratories shares hit a fresh 52-week high after rising nearly 3% in Tuesday trading. The stock has gained about 101% in six months, supported by optimism around the CDMO sector, recent results, peptide expansion and demand for complex medicines such as GLP-1 drugs.",
+   "latency": 81.4,
+   "lane": "fast",
+   "quotes": {
+    "DIVISLAB": {
+     "px": 13277.0,
+     "prev": 12954.0,
+     "move": 2.49,
+     "at": "2026-12-29T11:40:22+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "10a9c55510c7a404",
    "time": "2026-12-29T11:38:41+05:30",
@@ -2373,35 +2414,6 @@
    "why": "Standard compliance report that does not affect stock prices.",
    "check": "",
    "original": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI FTIF - Sr XXXVI - I (1574 D) - DP-IDCWPO as on December 28, 2026 is Rs. 12.6639. |SUBJECT: Declaration of NAV",
-   "latency": 114.2,
-   "lane": "fast"
-  },
-  {
-   "id": "80610180ff90c15c",
-   "time": "2026-12-29T10:16:00+05:30",
-   "headline": "UTI Mutual Fund - UTI FTIF - Sr XXXVI - I (1574 D) - RP-IDCWPO",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financial Services"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "NAV Disclosure",
-   "action": "",
-   "reason": [
-    "Routine disclosure of NAV."
-   ],
-   "risks": [],
-   "plain": "The regular plan option of a fixed term fund announced its NAV.",
-   "why": "Routine operational update; safe to skip.",
-   "check": "",
-   "original": "UTI Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of UTI Mutual Fund - UTI FTIF - Sr XXXVI - I (1574 D) - RP-IDCWPO as on December 28, 2026 is Rs. 12.4722. |SUBJECT: Declaration of NAV",
    "latency": 114.2,
    "lane": "fast"
   }
