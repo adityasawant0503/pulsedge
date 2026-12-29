@@ -27,7 +27,8 @@
   var PLANS={trial7:"Free trial",trial14:"Extended trial",monthly:"Pro",yearly:"Pro yearly",complete:"Complete",report:"Portfolio Report",founding:"Founding member",desk:"Partner seat",comp:"Guest access",owner:"Owner"};
   // Fallback when data/calendar.json can't be read; keep in step with it.
   var HOLIDAYS=["2026-01-15","2026-01-26","2026-03-03","2026-03-26","2026-03-31","2026-04-03","2026-04-14","2026-05-01",
-    "2026-05-28","2026-06-26","2026-09-14","2026-10-02","2026-11-10","2026-11-24","2026-12-25"];
+    "2026-05-28","2026-06-26","2026-09-14","2026-10-02","2026-11-10","2026-11-24","2026-12-25",
+    "2027-01-26","2027-03-10","2027-03-22","2027-03-26","2027-04-14","2027-04-15","2027-04-19","2027-05-17","2027-06-16","2027-10-29"];
 
   function store(k,v){try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){return null}}
   function getJson(u){return fetch(u,{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(u);return r.json()})}
