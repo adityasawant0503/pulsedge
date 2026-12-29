@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-29T10:45+05:30",
+ "updated": "2026-12-29T11:00+05:30",
  "nifty50": {
   "updated": "2026-12-28",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged that IIFL said tax allegations are unlikely to lead to a penalty, easing legal risk. Cyient’s shares fell sharply after a revenue downgrade, highlighting earnings pressure. Several firms, including Bandhan Bank, Info Edge and Naukri, reported cyber security incidents, raising reputational concerns. Sector indices showed IT and Realty gaining, while Media lagged.",
+  "summary": "Cyient DLM shares fell 42% in three days after the company cut its revenue forecast, wiping out significant market value. IIFL Jain stated that tax allegations against it are unlikely to result in a penalty, while Blackstone plans to fund its capital raise. Bandhan Bank reported a cybersecurity incident, which could impact its reputation and lead to legal issues. Tata Consumer management indicated no margin expansion in Q3, missing earlier guidance.",
   "themes": [
-   "Legal and regulatory risk easing for IIFL",
-   "Earnings volatility and corporate actions affecting share prices",
-   "Cybersecurity incidents impacting banks and tech companies"
+   "Earnings warnings and revenue cuts causing sharp stock drops",
+   "Corporate acquisitions and expansion plans in manufacturing and tech",
+   "Regulatory and security risks affecting financial institutions"
   ],
   "watch": [
-   "Monitor Cyient’s upcoming results for signs of earnings recovery",
-   "Track Titagarh Rail Systems’ progress toward its 1,000‑wagon‑per‑month target",
-   "Watch Union Bank of India’s $1 billion infrastructure bond sale and its effect on the bank’s balance sheet"
+   "Upcoming earnings results for Cyient DLM to confirm the extent of the revenue miss",
+   "Regulatory approval status for IIFL Jain's capital raise",
+   "Potential legal liabilities or fines for Bandhan Bank following the cyber incident"
   ],
   "date": "2026-12-29",
-  "basis": "f5a749491403",
-  "updated": "2026-12-29T10:15+05:30",
-  "model": "openai/gpt-oss-120b",
-  "items": 11
+  "basis": "47d5e01a2c04",
+  "updated": "2026-12-29T11:00+05:30",
+  "model": "qwen/qwen3.8-27b",
+  "items": 21
  },
  "stocks": {
   "IIFL": {
@@ -361,6 +361,22 @@
    "updated": "2026-12-28T19:33+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "TATACONSUM": {
+   "summary": "Tata Consumer Products management recently gave weak commentary and stated there will be no profit margin expansion in the third quarter. This is a change from their earlier guidance of a 50 to 70 basis point expansion, where a basis point is one-hundredth of a percentage point. Meanwhile, its sector index rose slightly in the last session but fell over five sessions.",
+   "why": "This matters because management changed its outlook on profit margins, which shows how company expectations can shift.",
+   "upside": "",
+   "downside": "The company might struggle to grow its profit margins as originally expected.",
+   "watch": [
+    "Q3 results and actual margin numbers",
+    "Further updates from management commentary",
+    "Movement in the FMCG sector index"
+   ],
+   "about": "Tata Consumer Products Ltd. is a fast-moving consumer goods company that is part of India's Nifty 50 index.",
+   "basis": "236bd29f9c3c",
+   "items": 2,
+   "updated": "2026-12-29T11:00+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "CUPID": {
    "summary": "Cupid Ltd. saw its shares jump about 5% after news of a futures‑and‑options (F&O) entry, but the stock also experienced an 8% drop recently, leaving it still up roughly 260% for the year. The stock’s price is showing strong volatility while the broader FMCG index has been mixed, gaining 0.3% in the last session but falling 2.8% over the past five sessions.",
    "why": "Shareholders see large price swings that can affect the value of their holdings, especially as the sector’s recent weakness may add pressure.",
@@ -502,6 +518,22 @@
    "items": 2,
    "updated": "2026-12-29T08:45+05:30",
    "model": "qwen/qwen3.8-27b"
+  },
+  "IREDA": {
+   "summary": "IREDA shares rose 4% today after a 15% drop earlier in the year. The stock is showing a short‑term rebound in the current trading session.",
+   "why": "The price movement reflects changing investor sentiment toward the company, which can affect the value of shares held by investors.",
+   "upside": "If the rally continues, the share price could recover further.",
+   "downside": "The price could reverse if market sentiment turns negative.",
+   "watch": [
+    "Next trading session price action for IREDA",
+    "Performance of the Financials sector index",
+    "Any new corporate announcements or regulatory updates"
+   ],
+   "about": "",
+   "basis": "8f38f6014249",
+   "items": 1,
+   "updated": "2026-12-29T11:00+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "BELRISE": {
    "summary": "Belrise Industries Ltd. surged 24% over six days, reaching a new high on a backdrop of a healthy outlook. The rally has drawn attention from market watchers.",
