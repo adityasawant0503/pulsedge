@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>try{var t=localStorage.getItem("th");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<title>Your PulsEdge page</title>
+<meta name="description" content="The news on your own shares, explained in plain words.">
+<meta property="og:site_name" content="PulsEdge">
+<meta property="og:title" content="Your PulsEdge page">
+<meta property="og:description" content="The news on your own shares, explained in plain words.">
+<meta property="og:image" content="https://adityasawant0503.github.io/pulsedge/assets/share.jpg?v=2">
+<meta name="theme-color" content="#2b10ff">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,100..800&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/personal.css">
+<style>
+.pg h1{max-width:15ch}
+.sh{border-top:2px solid var(--ink)}
+.sh details{border-bottom:1px solid var(--line)}
+.sh summary{display:grid;grid-template-columns:minmax(0,1.5fr) 124px 100px 88px 88px 18px;gap:16px;align-items:center;padding:13px 0 11px;cursor:pointer;list-style:none}
+.sh summary::-webkit-details-marker{display:none}
+.sh summary::after{content:"";width:9px;height:9px;border:solid var(--ink);border-width:0 2px 2px 0;transform:rotate(45deg) translate(-2px,-2px);justify-self:center;transition:transform 140ms}
+.sh details[open] summary::after{transform:rotate(225deg) translate(-2px,-2px)}
+.sh .nm b{font-weight:600;display:block;line-height:1.3}.sh .nm span,.sh .k span{font-size:15.5px;color:var(--mute);display:block;line-height:1.35}
+.sh .k{text-align:right;font-variant-numeric:tabular-nums lining-nums}.sh .k b{font-weight:600}
+.in2{padding:6px 0 30px}.in2>p{max-width:66ch;margin-bottom:16px}
+@media (max-width:760px){.sh summary{grid-template-columns:minmax(0,1fr) 84px 14px;gap:4px 12px}.sh summary .spark,.sh .k.p{display:none}.sh .k.c{grid-column:1/3;text-align:left;grid-row:2}.sh .k.c b,.sh .k.c span{display:inline}.sh .k.c span::before{content:" "}}
+.side>section+section{margin-top:48px}.side .btn{margin-top:14px}
+.act{border-top:1px solid var(--line);margin-top:clamp(44px,4.6vw,68px);padding-top:22px}.act button{border:0;background:none;padding:0;font-weight:600;text-decoration:underline;text-underline-offset:.25em}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top">
+  <div class="in bar">
+    <a class="logo" href="index.html" aria-label="PulsEdge home"><svg viewBox="160 114 368 472" aria-hidden="true"><path d="M313 150 333 142V134L370 124 387 133V152L403 166V190L385 200 400 212V250L381 268V304L404 320 419 309V300L452 285 468 293V305L484 302 500 310V335L518 342 514 390 484 399 466 391V382L411 356V418L428 430V450L444 458V478L462 490V565L426 575 389 558V535L372 527V478L355 466V396L336 392V464L313 471V508L279 519 238 502V478L218 466 222 412 245 402V390L262 386V374L282 371V360L303 352 285 338V312L313 304 190 263V238L170 228V205L205 190 222 196 250 186 288 206V232L306 240V262L328 276V232L311 218Z"/></svg>PulsEdge</a>
+    <div class="tools">
+      <button class="thm" id="thm" type="button" aria-label="Switch to dark mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" hidden><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
+      
+    </div>
+  </div>
+</header>
+<main class="pg" id="main">
+<div id="empty" hidden><h1>No page here yet.</h1><p class="lead">Open the link we made for you, or set up your page in three minutes.</p><p style="margin-top:26px"><a class="btn" href="onboard.html">Set up my page</a></p></div>
+<div id="page" hidden>
+  <h1 id="hi"></h1>
+  <p class="lead" id="sum"></p>
+  <div class="two part">
+    <div>
+      <section id="bigs"><h2 id="bigh">The big stories</h2><div id="big"></div></section>
+      <section class="part"><h2>Your shares</h2><p class="mute" id="asof" style="margin-bottom:14px"></p><div class="sh" id="sh"></div></section>
+      <section class="part" id="fol" hidden><h2>Industries you follow</h2><div id="ind"></div></section>
+    </div>
+    <div class="side">
+      <section><h2>Dates coming up</h2><ul class="dl" id="dl"></ul></section>
+      <section><h2>Your next call</h2><p id="call"></p><a class="btn noprint" id="ask" target="_blank" rel="noopener">Ask us on WhatsApp</a></section>
+    </div>
+  </div>
+  <div class="act row noprint" style="gap:28px"><button id="chg" type="button">Change my answers</button><button id="pr" type="button">Print or save as PDF</button><button id="fg" type="button">Remove this page from my device</button></div>
+</div>
+<p class="say err" id="fail" role="alert"></p>
+</main>
+<footer class="foot thin">
+  <div class="in"><div class="law" style="margin:0;padding:0;border:0"><p>Educational information only. PulsEdge is not registered with SEBI as an investment adviser or research analyst.</p><p>PulsEdge, Bengaluru, India. <a href="privacy.html">Privacy</a>, <a href="terms.html">terms</a> and <a href="disclosures.html">disclosures</a>.</p></div></div>
+</footer>
+<script src="assets/theme.js"></script>
+<script src="assets/calm.js"></script>
+<script src="assets/personal.js"></script>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)},c=PE.fromUrl(location.hash)||(location.hash?null:PE.clean(PE.get("pe_me")));
+  if(!c){$("empty").hidden=false;return}
+  PE.put("pe_me",c);if(!location.hash)history.replaceState(null,"","#c="+PE.enc(c));
+  document.title=c.n+"'s PulsEdge page";
+  $("chg").addEventListener("click",function(){location.href="onboard.html#c="+PE.enc(c)});
+  $("pr").addEventListener("click",function(){print()});
+  $("fg").addEventListener("click",function(){PE.put("pe_me",null);location.href="onboard.html"});
+  function story(r,sym,name){
+    var d=PE.el("div","st"),b=PE.el("b"),u=PE.link(r),h=name?PE.titled(r,sym):PE.head(r,sym),m=PE.after(sym,r.t),mv=[];
+    if(r.b&&!name)b.append(PE.el("span","bigd"));
+    if(u){var a=PE.el("a",null,h);a.href=u;a.target="_blank";a.rel="noopener";b.append(a)}else b.append(h);
+    d.append(b);if(r.w)d.append(PE.el("p",null,r.w));
+    if(m.on!=null)mv.push(PE.pct(m.on)+" that day");if(m.since!=null)mv.push(PE.pct(m.since)+" since");
+    d.append(PE.el("small",null,PE.nice(r.t)+", "+r.src+(mv.length?". The share: "+mv.join(", "):"")));return d;
+  }
+  function chart(box,sym){
+    var s=PE.stats(sym),i0=s.px.findIndex(function(v){return v!=null}),px=s.px.slice(i0),days=PE.days.slice(i0),dots=[],by={};
+    PE.news([sym],{from:days[0]}).forEach(function(r){var m=PE.after(sym,r.t).day;var i=days.indexOf(m);if(i>=0&&(!by[i]||(r.b&&!by[i].b)))by[i]=r});
+    Object.keys(by).forEach(function(i){dots.push({i:+i,tip:PE.head(by[i],sym).slice(0,110)})});
+    PE.lines(box,{x:days.map(function(d){return PE.nice(d)}),long:days.map(PE.long),lines:[{name:"Close",end:PE.rs(px[px.length-1]),v:px,color:"var(--ink)"}],dots:dots,right:72,fmt:PE.rs,axis:function(v){return "₹"+v.toLocaleString("en-IN")},label:PE.name(sym)+" closing prices, with a dot on days it was in the news"});
+  }
+  PE.load().then(function(){
+    c.s=c.s.filter(function(s){return PE.d.s[s]});
+    if(!c.s.length){$("empty").hidden=false;return}
+    $("page").hidden=false;
+    var all=PE.news(c.s),big=all.filter(function(r){return r.b}),dates=PE.dates(c.s,45),mine=function(r){return r.s.filter(function(s){return c.s.indexOf(s)>=0})[0]};
+    $("hi").textContent="Your shares, "+c.n+".";
+    $("sum").textContent="You follow "+PE.n(c.s.length,"company","companies")+". They were in the news "+PE.n(all.length,"time")+" in the last 30 days"+(big.length?", and "+big.length+(big.length===1?" of those was":" of those were")+" big.":", and none of it was big.");
+    var top=PE.few(big.concat(c.big?[]:all.filter(function(r){return !r.b})),c.s,2).slice(0,8);
+    if(!top.length)$("big").append(PE.el("p","mute","Nothing big on your shares in the last 30 days."));
+    if(!c.big)$("bigh").textContent="Latest, biggest first";
+    top.forEach(function(r){$("big").append(story(r,mine(r),true))});
+    $("asof").textContent="Closing prices on "+PE.long(PE.asOf())+", and the change over 30 days. Open one for its chart and stories.";
+    c.s.slice().sort(function(a,b){return PE.news([b]).length-PE.news([a]).length||(PE.name(a)<PE.name(b)?-1:1)}).forEach(function(s){
+      var t=PE.stats(s),nw=PE.news([s]),d=PE.el("details"),h=PE.el("summary"),nm=PE.el("div","nm"),k=function(cl,a,b,x){var e=PE.el("div","k "+cl),q=PE.el("b",x||null,a);e.append(q);if(b)e.append(PE.el("span",null,b));return e};
+      nm.append(PE.el("b",null,PE.name(s)),PE.el("span",null,PE.sector(s)));
+      h.append(nm,PE.spark(t.px),k("p",PE.rs(t.last)),k("m",PE.pct(t.mon),null,PE.cls(t.mon)),k("c",nw.length||"No",nw.length===1?"story":"stories"));
+      var b=PE.el("div","in2");d.append(h,b);$("sh").append(d);
+      d.addEventListener("toggle",function(){
+        if(!d.open||b.firstChild)return;
+        var l=[];
+        if(t.mon!=null){l.push(PE.moved(t.mon)+" since "+PE.nice(t.from)+".");
+          if(t.nifty!=null)l.push("The Nifty 50 index: "+PE.pct(t.nifty)+".");
+          if(t.sector!=null)l.push("A typical company in "+PE.sector(s)+": "+PE.pct(t.sector)+".")}
+        if(t.usual!=null)l.push("On a usual day this share moves "+t.usual.toFixed(1)+"%. Since "+PE.nice(PE.days[0])+" it has closed between "+PE.rs(t.lo)+" and "+PE.rs(t.hi)+".");
+        var box=PE.el("div");b.append(PE.el("p",null,l.join(" ")),box,PE.el("p","mute","Closing price. A blue dot marks a day it was in the news."));chart(box,s);
+        nw.slice(0,8).forEach(function(r){b.append(story(r,s))});if(!nw.length)b.append(PE.el("p","mute","No stories in the last 30 days."));
+      });
+    });
+    PE.onresize(function(){document.querySelectorAll(".sh details").forEach(function(d,i){var x=d.querySelector(".lc");if(x&&d.open)chart(x,d.dataset.s)})});
+    document.querySelectorAll(".sh details").forEach(function(d,i){d.dataset.s=c.s.slice().sort(function(a,b){return PE.news([b]).length-PE.news([a]).length||(PE.name(a)<PE.name(b)?-1:1)})[i]});
+    if(!dates.length)$("dl").append(PE.el("li",null,"Nothing announced for the next 45 days."));
+    dates.slice(0,9).forEach(function(e){var li=PE.el("li"),x=PE.el("span");x.append(PE.name(e.s),PE.el("span",null,PE.what(e)));li.append(PE.el("b",null,PE.nice(e.d)),x);$("dl").append(li)});
+    var nx=PE.nextCall(c);$("call").textContent="Around "+PE.long(nx)+", in the "+(c.when||"evening").toLowerCase()+(c.how==="Email"?". We'll email you first":", on "+(c.how==="Phone"?"the phone":c.how||"WhatsApp"))+". We'll go through the month's news and the dates ahead."+(c.q?" You asked about: "+c.q.replace(/[.?!]+$/,"")+".":"");
+    $("ask").href=PE.wa("Hi, it's "+c.n+". I have a question about my shares: ");
+    if(c.f.length){
+      var syms=Object.keys(PE.d.s).filter(function(s){return c.f.indexOf(PE.sector(s))>=0&&c.s.indexOf(s)<0}),got=PE.few(PE.news(syms,{big:true}),syms,1).slice(0,6);
+      $("fol").hidden=false;got.forEach(function(r){$("ind").append(story(r,r.s.filter(function(s){return syms.indexOf(s)>=0})[0],true))});
+      if(!got.length)$("ind").append(PE.el("p","mute","No big stories in the last 30 days."));
+    }
+    document.body.dataset.ready="1";
+  }).catch(function(e){console.error(e);$("fail").textContent="The news didn't load. Check your connection and open the page again."});
+})();
+</script>
+</body>
+</html>

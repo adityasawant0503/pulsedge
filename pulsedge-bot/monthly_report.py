@@ -29,6 +29,8 @@ import sys
 from calendar import monthrange
 from datetime import date, datetime, timedelta, timezone
 
+import corporate_actions as ca
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 REPO = os.path.normpath(os.path.join(HERE, ".."))
@@ -194,7 +196,7 @@ def span(dates, start, end):
 
 
 def price_moves(start, end):
-    closes = load(os.path.join(HERE, "state", "closes.json"), {}).get("sessions", {})
+    closes = ca.adjusted(load(os.path.join(HERE, "state", "closes.json"), {}).get("sessions", {}))
     a, b = span(sorted(closes), start, end)
     if not a:
         return {}, None, None

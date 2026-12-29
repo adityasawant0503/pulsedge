@@ -38,6 +38,8 @@ import urllib.request
 import zipfile
 from datetime import date, datetime, timedelta, timezone
 
+import corporate_actions as ca
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "..", "pulsedge", "data")
 STATE = os.path.join(HERE, "state")
@@ -240,8 +242,9 @@ def entry_session(t, days):
     return j if j < len(days) else None
 
 
-def score(track, closes):
-    sessions = closes.get("sessions", {})
+def score(track, sessions, traded):
+    """sessions: closes that can be compared across splits and bonuses (corporate_actions.py); traded: the closes as they
+    were on the day, for the price saved with an alert."""
     days = sorted(sessions)
     for c in track["calls"]:
         for k in ("entry_date", "entry", "r1", "r5", "hit1", "hit5", "news_day", "after_alert"):   # recomputed each run
@@ -260,7 +263,9 @@ def score(track, closes):
         if before:
             c["news_day"] = round((entry / before - 1) * 100, 2)
         if c.get("alert_px"):
-            c["after_alert"] = round((entry / c["alert_px"] - 1) * 100, 2)
+            px = traded[days[i]].get(c["symbol"])
+            if px and 0.6 < px / c["alert_px"] < 1.9:                     # not across a split or bonus
+                c["after_alert"] = round((px / c["alert_px"] - 1) * 100, 2)
         for n, k in ((1, "r1"), (5, "r5")):
             if i + n < len(days):
                 px = sessions[days[i + n]].get(c["symbol"])
@@ -360,8 +365,7 @@ STRATEGIES = [
 ]
 
 
-def paper_book(calls, closes):
-    sessions = closes.get("sessions", {})
+def paper_book(calls, sessions):
     days = sorted(sessions)
     out = []
     for st in STRATEGIES:
@@ -411,20 +415,23 @@ def main():
     wanted = {s.get("symbol") for s in universe.get("stocks", []) if isinstance(s, dict)} | {c["symbol"] for c in track["calls"]}
     added = refresh_closes(closes, wanted)
     wrong = mark_wrong_company(track)
-    score(track, closes)
+    splits = ca.refresh(closes["sessions"], dry)
+    sessions = ca.adjusted(closes["sessions"], splits)
+    score(track, sessions, closes["sessions"])
     track["calls"].sort(key=lambda c: c["time"], reverse=True)
     out = {
         "updated": NOW.isoformat(timespec="seconds"),
         "summary": summarise(track["calls"]),
         "method": "Entry is the first NSE close after the news reached readers (15 minutes after it came out); 1D and "
                   "5D are the closes 1 and 5 sessions later. Only AI calls with an up/down direction count towards the "
-                  "hit rate; calls filed under the wrong company are marked and don't count.",
+                  "hit rate; calls filed under the wrong company are marked and don't count. "
+                  "Prices are adjusted for share splits and bonus issues.",
         "source": "NSE end-of-day bhavcopy",
         "cohorts": cohort_book(track["calls"]),
         "calls": track["calls"],
     }
     # the owner's paper log keeps the trades its fixed rules made at the time, wrong company or not
-    paper = paper_book([{**c, "scored": c.get("was_scored", c["scored"])} for c in track["calls"]], closes)
+    paper = paper_book([{**c, "scored": c.get("was_scored", c["scored"])} for c in track["calls"]], sessions)
     log(f"track: {new} new calls, {wrong} marked wrong company, {added} new sessions, {len(closes.get('sessions', {}))} sessions stored")
     log("summary: " + json.dumps(out["summary"]))
     log("paper: " + "; ".join(f"{s['id']} {json.dumps(s['summary'])}" for s in paper["strategies"]))

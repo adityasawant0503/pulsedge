@@ -354,9 +354,11 @@ def update(dry=False, force=False):
         stocks, status = a + r, {**s1, **s2, "economic-calendar": s3}
         for k, v in status.items():
             log(f"  {k}: {v}")
-    # one event per stock, day and family (a board meeting, an ex-date); the API's wording wins over the RSS feed's,
+    # one event per stock, day and family (a board meeting, an ex-date for a dividend, a bonus, a split...: a company can
+    # split its shares and issue a bonus on one day); the API's wording wins over the RSS feed's,
     # and anything found earlier stays unless NSE now has it under another wording
-    fam = lambda e: "ex" if e["k"] == "ex" else "bm"  # noqa: E731
+    kind = lambda t: next((w for w in ("bonus", "split", "demerger", "rights", "buy") if w in t.lower()), "dividend")  # noqa: E731
+    fam = lambda e: "ex " + kind(e["t"]) if e["k"] == "ex" else "bm"  # noqa: E731
     merged = {}
     for e in stocks + [e for e in old.get("events", []) if e.get("s")]:
         key = (e["d"], e["s"], fam(e))
