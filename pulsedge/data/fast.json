@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T17:10:42+05:30",
+ "updated": "2026-12-29T17:12:41+05:30",
  "items": [
+  {
+   "id": "9caacd3b30466d09",
+   "time": "2026-12-29T17:11:59+05:30",
+   "headline": "Bank of Maharashtra",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/MAHABANK_29122026170612_Letterto_SE_Appointment_of_auditors.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "MAHABANK",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Bank of Maharashtra has informed the Exchange regarding Change in Auditors of the company. |SUBJECT: Change in Auditors",
+   "latency": 42.1,
+   "lane": "fast"
+  },
   {
    "id": "33f1ca110076fd71",
    "time": "2026-12-29T17:10:04+05:30",
@@ -2280,34 +2312,6 @@
    "check": "",
    "original": "Trading Window |SUBJECT: Trading Window",
    "latency": 93.5,
-   "lane": "fast"
-  },
-  {
-   "id": "96177b8f119797af",
-   "time": "2026-12-29T16:07:40+05:30",
-   "headline": "Paushak Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_27143_WebXMLFile_20261229_160739542.xml",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Corporate Governance",
-   "action": "",
-   "reason": [
-    "Routine trading window closure intimation.",
-    "No material financial or operational impact."
-   ],
-   "risks": [],
-   "plain": "The company temporarily barred its insiders from trading shares, which is a standard procedure before financial results.",
-   "why": "This is a routine administrative compliance rule to prevent insider trading and does not affect the company's business operations or profits.",
-   "check": "",
-   "original": "PAUSHAK LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-   "latency": 50.6,
    "lane": "fast"
   }
  ]
