@@ -20,6 +20,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,100..800&display=swap">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/personal.css">
+<script src="assets/firm.js" data-me></script>
 <style>
 .pg h1{max-width:15ch}
 .sh{border-top:2px solid var(--ink)}
@@ -28,10 +29,11 @@
 .sh summary::-webkit-details-marker{display:none}
 .sh summary::after{content:"";width:9px;height:9px;border:solid var(--ink);border-width:0 2px 2px 0;transform:rotate(45deg) translate(-2px,-2px);justify-self:center;transition:transform 140ms}
 .sh details[open] summary::after{transform:rotate(225deg) translate(-2px,-2px)}
+.sh .wy{grid-column:1/-1;grid-row:2;margin:-2px 0 3px}
 .sh .nm b{font-weight:600;display:block;line-height:1.3}.sh .nm span,.sh .k span{font-size:15.5px;color:var(--mute);display:block;line-height:1.35}
 .sh .k{text-align:right;font-variant-numeric:tabular-nums lining-nums}.sh .k b{font-weight:600}
 .in2{padding:6px 0 30px}.in2>p{max-width:66ch;margin-bottom:16px}
-@media (max-width:760px){.sh summary{grid-template-columns:minmax(0,1fr) 84px 14px;gap:4px 12px}.sh summary .spark,.sh .k.p{display:none}.sh .k.c{grid-column:1/3;text-align:left;grid-row:2}.sh .k.c b,.sh .k.c span{display:inline}.sh .k.c span::before{content:" "}}
+@media (max-width:760px){.sh summary{grid-template-columns:minmax(0,1fr) 84px 14px;gap:4px 12px}.sh summary .spark,.sh .k.p{display:none}.sh .k.c{grid-column:1/3;text-align:left;grid-row:2}.sh .k.c b,.sh .k.c span{display:inline}.sh .k.c span::before{content:" "}.sh .wy{grid-row:3}}
 .side>section+section{margin-top:48px}.side .btn{margin-top:14px}
 .act{border-top:1px solid var(--line);margin-top:clamp(44px,4.6vw,68px);padding-top:22px}.act button{border:0;background:none;padding:0;font-weight:600;text-decoration:underline;text-underline-offset:.25em}
 </style>
@@ -55,7 +57,7 @@
   <div class="two part">
     <div>
       <section id="bigs"><h2 id="bigh">The big stories</h2><div id="big"></div></section>
-      <section class="part"><h2>Your shares</h2><p class="mute" id="asof" style="margin-bottom:14px"></p><div class="sh" id="sh"></div></section>
+      <section class="part" id="shs"><h2>Your shares</h2><p class="mute" id="asof" style="margin-bottom:14px"></p><div class="sh" id="sh"></div></section>
       <section class="part" id="fol" hidden><h2>Industries you follow</h2><div id="ind"></div></section>
     </div>
     <div class="side">
@@ -77,11 +79,11 @@
 (function(){
   var $=function(i){return document.getElementById(i)},c=PE.fromUrl(location.hash)||(location.hash?null:PE.clean(PE.get("pe_me")));
   if(!c){$("empty").hidden=false;return}
-  PE.put("pe_me",c);if(!location.hash)history.replaceState(null,"","#c="+PE.enc(c));
+  if(!FM.trial)PE.put("pe_me",c);if(!location.hash)history.replaceState(null,"",PE.hash(c));
   document.title=c.n+"'s PulsEdge page";
-  $("chg").addEventListener("click",function(){location.href="onboard.html#c="+PE.enc(c)});
+  $("chg").addEventListener("click",function(){location.href="onboard.html"+PE.hash(c)});
   $("pr").addEventListener("click",function(){print()});
-  $("fg").addEventListener("click",function(){PE.put("pe_me",null);location.href="onboard.html"});
+  $("fg").addEventListener("click",function(){PE.put("pe_me",null);location.href=FM.link("onboard.html")});
   function story(r,sym,name){
     var d=PE.el("div","st"),b=PE.el("b"),u=PE.link(r),h=name?PE.titled(r,sym):PE.head(r,sym),m=PE.after(sym,r.t),mv=[];
     if(r.b&&!name)b.append(PE.el("span","bigd"));
@@ -100,6 +102,11 @@
     c.s=c.s.filter(function(s){return PE.d.s[s]});
     if(!c.s.length){$("empty").hidden=false;return}
     $("page").hidden=false;
+    var firm=PE.firm;
+    if(firm){                              // the adviser version opens on the shares; the big stories come after
+      document.title=c.n+"'s page, "+firm.name;$("ask").textContent="Message your adviser";
+      $("shs").classList.remove("part");$("bigs").classList.add("part");$("bigs").before($("shs"));
+    }
     var all=PE.news(c.s),big=all.filter(function(r){return r.b}),dates=PE.dates(c.s,45),mine=function(r){return r.s.filter(function(s){return c.s.indexOf(s)>=0})[0]};
     $("hi").textContent="Your shares, "+c.n+".";
     $("sum").textContent="You follow "+PE.n(c.s.length,"company","companies")+". They were in the news "+PE.n(all.length,"time")+" in the last 30 days"+(big.length?", and "+big.length+(big.length===1?" of those was":" of those were")+" big.":", and none of it was big.");
@@ -107,11 +114,11 @@
     if(!top.length)$("big").append(PE.el("p","mute","Nothing big on your shares in the last 30 days."));
     if(!c.big)$("bigh").textContent="Latest, biggest first";
     top.forEach(function(r){$("big").append(story(r,mine(r),true))});
-    $("asof").textContent="Closing prices on "+PE.long(PE.asOf())+", and the change over 30 days. Open one for its chart and stories.";
+    $("asof").textContent="Closing prices on "+PE.long(PE.asOf())+", and the change over 30 days next to a typical company in the same industry. The news is from those 30 days and may not be the reason for the move. Open one for its chart and stories.";
     c.s.slice().sort(function(a,b){return PE.news([b]).length-PE.news([a]).length||(PE.name(a)<PE.name(b)?-1:1)}).forEach(function(s){
       var t=PE.stats(s),nw=PE.news([s]),d=PE.el("details"),h=PE.el("summary"),nm=PE.el("div","nm"),k=function(cl,a,b,x){var e=PE.el("div","k "+cl),q=PE.el("b",x||null,a);e.append(q);if(b)e.append(PE.el("span",null,b));return e};
       nm.append(PE.el("b",null,PE.name(s)),PE.el("span",null,PE.sector(s)));
-      h.append(nm,PE.spark(t.px),k("p",PE.rs(t.last)),k("m",PE.pct(t.mon),null,PE.cls(t.mon)),k("c",nw.length||"No",nw.length===1?"story":"stories"));
+      h.append(nm,PE.spark(t.px),k("p",PE.rs(t.last)),k("m",PE.pct(t.mon),null,PE.cls(t.mon)),k("c",nw.length||"No",nw.length===1?"story":"stories"));var wy=PE.why(s);if(wy)h.append(PE.el("p","wy",wy));
       var b=PE.el("div","in2");d.append(h,b);$("sh").append(d);
       d.addEventListener("toggle",function(){
         if(!d.open||b.firstChild)return;
@@ -128,7 +135,7 @@
     document.querySelectorAll(".sh details").forEach(function(d,i){d.dataset.s=c.s.slice().sort(function(a,b){return PE.news([b]).length-PE.news([a]).length||(PE.name(a)<PE.name(b)?-1:1)})[i]});
     if(!dates.length)$("dl").append(PE.el("li",null,"Nothing announced for the next 45 days."));
     dates.slice(0,9).forEach(function(e){var li=PE.el("li"),x=PE.el("span");x.append(PE.name(e.s),PE.el("span",null,PE.what(e)));li.append(PE.el("b",null,PE.nice(e.d)),x);$("dl").append(li)});
-    var nx=PE.nextCall(c);$("call").textContent="Around "+PE.long(nx)+", in the "+(c.when||"evening").toLowerCase()+(c.how==="Email"?". We'll email you first":", on "+(c.how==="Phone"?"the phone":c.how||"WhatsApp"))+". We'll go through the month's news and the dates ahead."+(c.q?" You asked about: "+c.q.replace(/[.?!]+$/,"")+".":"");
+    var nx=PE.nextCall(c);$("call").textContent="Around "+PE.long(nx)+", in the "+(c.when||"evening").toLowerCase()+(c.how==="Email"?(firm?". They'll email you first":". We'll email you first"):", on "+(c.how==="Phone"?"the phone":c.how||"WhatsApp"))+". "+(firm?"Your adviser will":"We'll")+" go through the month's news and the dates ahead."+(c.q?" You asked about: "+c.q.replace(/[.?!]+$/,"")+".":"");
     $("ask").href=PE.wa("Hi, it's "+c.n+". I have a question about my shares: ");
     if(c.f.length){
       var syms=Object.keys(PE.d.s).filter(function(s){return c.f.indexOf(PE.sector(s))>=0&&c.s.indexOf(s)<0}),got=PE.few(PE.news(syms,{big:true}),syms,1).slice(0,6);

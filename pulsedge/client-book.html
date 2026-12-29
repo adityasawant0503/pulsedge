@@ -20,6 +20,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,100..800&display=swap">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/personal.css">
+<script src="assets/firm.js"></script>
 <style>
 .hd{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between;align-items:end}.hd h1{margin:0}
 .cl{border-top:2px solid var(--ink);margin-top:20px}
@@ -37,9 +38,9 @@ dialog form{display:grid;gap:18px}dialog .pair{display:grid;grid-template-column
 .sheet{max-width:900px}.sheet h1{margin-bottom:8px}
 .sheet .part{margin-top:34px}.sheet h2{font-size:24px}
 .facts{border-top:2px solid var(--ink)}.facts li{padding:10px 0 8px;border-bottom:1px solid var(--line);line-height:1.45}
-.sheet .st b{font-size:17px}.lines{border-top:1px solid var(--line)}.lines i{display:block;height:34px;border-bottom:1px solid var(--line)}
-.rules{display:grid;grid-template-columns:1fr 1fr;gap:28px;background:var(--soft);padding:20px 24px 18px;border-radius:8px}.rules ul{list-style:disc;padding-left:20px}.rules li{margin:5px 0;line-height:1.42}@media (max-width:640px){.rules{grid-template-columns:1fr}}
-@media print{.sheet .part{margin-top:18pt}.sheet h1{font-size:26pt}.sheet h2{font-size:14pt;margin-bottom:6pt}.st{padding:6pt 0 5pt}.st b,.sheet .st b,.tb,.facts li{font-size:10.5pt}.st small,.tb th{font-size:9.5pt}.tb td{padding:5pt 10pt 4pt 0}.rules{padding:10pt 14pt;font-size:10pt;grid-template-columns:1fr 1fr}.lines i{height:24pt}.row{display:none}}
+.sheet .st b{font-size:17px}.hw td{border-bottom:0;padding-bottom:1px}.wr td{padding-top:0}.wr .wy{font-size:16.5px;position:sticky;left:0;max-width:min(74ch,calc(100vw - 2*var(--gut)))}.lines{border-top:1px solid var(--line)}.lines i{display:block;height:34px;border-bottom:1px solid var(--line)}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:28px;background:var(--soft);padding:20px 24px 18px;border-radius:8px}.rules.one{grid-template-columns:1fr;gap:0}.rules ul{list-style:disc;padding-left:20px}.rules li{margin:5px 0;line-height:1.42}@media (max-width:640px){.rules{grid-template-columns:1fr}}
+@media print{.sheet .part{margin-top:18pt}.sheet h1{font-size:26pt}.sheet h2{font-size:14pt;margin-bottom:6pt}.st{padding:6pt 0 5pt}.st b,.sheet .st b,.tb,.facts li{font-size:10.5pt}.st small,.tb th{font-size:9.5pt}.tb td{padding:5pt 10pt 4pt 0}.hw td{padding-bottom:0}.wr td{padding-top:0}.wr .wy{font-size:9.5pt;max-width:none;position:static}.hw{break-after:avoid}.rules{padding:10pt 14pt;font-size:10pt;grid-template-columns:1fr 1fr}.lines i{height:24pt}.row{display:none}}
 </style>
 </head>
 <body>
@@ -64,7 +65,7 @@ dialog form{display:grid;gap:18px}dialog .pair{display:grid;grid-template-column
   <div class="hd"><div><h1>Client book.</h1><p class="lead" id="lead" style="margin-top:14px"></p></div></div>
   <ul class="cl" id="cl"></ul>
   <div class="adds part">
-    <section><h2>Add a client</h2><p class="mute" style="margin-bottom:14px">When someone finishes the setup form, WhatsApp sends you their link. Paste it here.</p>
+    <section><h2>Add a client</h2><p class="mute" style="margin-bottom:14px" id="ap">When someone finishes the setup form, WhatsApp sends you their link. Paste it here.</p>
       <form id="af" class="f"><label for="al" class="sr">Client's link</label><input type="text" id="al" placeholder="Paste the link" autocomplete="off"><div><button class="btn sm" type="submit">Add client</button></div><p class="say" id="as" role="status"></p></form></section>
     <section><h2>Invite someone</h2><p class="mute" style="margin-bottom:14px">Send the setup form, or fill it in together on your first call.</p>
       <div class="row"><a class="btn sm line" id="inv" target="_blank" rel="noopener">Send the form on WhatsApp</a></div></section>
@@ -78,7 +79,7 @@ dialog form{display:grid;gap:18px}dialog .pair{display:grid;grid-template-column
   <h2 id="dgh"></h2>
   <div class="pair"><div class="f"><label for="ph">WhatsApp number</label><input type="tel" id="ph" autocomplete="off"></div><div class="f"><label for="paid">Paid until</label><input type="date" id="paid"></div></div>
   <div class="pair"><div class="f"><label for="lc">Last call</label><input type="date" id="lc"></div></div>
-  <div class="f"><label for="nt">Your notes</label><small>What they asked, and what you promised to look up. Don't write down their income, goals or what they plan to invest.</small><textarea id="nt" maxlength="1500"></textarea></div>
+  <div class="f"><label for="nt">Your notes</label><small id="nh">What they asked, and what you promised to look up. Don't write down their income, goals or what they plan to invest.</small><textarea id="nt" maxlength="1500"></textarea></div>
   <div class="row"><button class="btn sm" id="sv" value="save">Save</button><button class="btn sm line" value="no" formnovalidate>Cancel</button><button class="lk" id="rm" type="button" style="margin-left:auto">Remove this client</button></div>
 </form></dialog>
 <p class="say err" id="fail" role="alert"></p>
@@ -92,16 +93,18 @@ dialog form{display:grid;gap:18px}dialog .pair{display:grid;grid-template-column
 <script src="assets/personal.js"></script>
 <script>
 (function(){
-  var $=function(i){return document.getElementById(i)},KEY="pe_clients",SAMPLE=[
+  var $=function(i){return document.getElementById(i)},KEY="pe_clients"+(FM.id?"_"+FM.id:""),SAVED=KEY+"_saved",SAMPLE=[
     {c:{id:"sample1",n:"Asha (sample)",s:["TCS","TATASTEEL","HDFCBANK","RELIANCE","TECHM","SUNPHARMA","MARUTI"],f:["Power"],big:1,how:"WhatsApp",when:"Evening",wk:2,q:"What a buyback is",on:"2026-12-01"},phone:"",paid:"",last:"",notes:""},
     {c:{id:"sample2",n:"Ravi (sample)",s:["ITC","LT","ICICIBANK","NTPC","TITAN"],f:[],how:"Phone",when:"Morning",wk:1,q:"",on:"2026-12-01"},phone:"",paid:"",last:"",notes:""}],demo=false;
-  function all(){return demo?SAMPLE:PE.get(KEY,[]).map(function(x){x.c=PE.clean(x.c);return x}).filter(function(x){return x.c})}
+  function ours(c){if(c){if(FM.id)c.fm=FM.id;else delete c.fm}return c}
+  function go(h){location.hash=(FM.id?"f="+FM.id+(h?"&":""):"")+(h||"")}
+  function all(){return demo?SAMPLE:PE.get(KEY,[]).map(function(x){x.c=ours(PE.clean(x.c));return x}).filter(function(x){return x.c})}
   function save(l){if(!PE.put(KEY,l)){$("as").textContent="This browser didn't let us save. Private windows and full storage do that.";$("as").className="say err";return false}return true}
   function find(id){return all().filter(function(x){return x.c.id===id})[0]}
   function btn(t,cls){var b=PE.el("button",cls||"btn sm line",t);b.type="button";return b}
 
   function book(){
-    $("sheet").hidden=true;$("book").hidden=false;document.title="PulsEdge client book";
+    $("sheet").hidden=true;$("book").hidden=false;document.title=(PE.firm?PE.firm.name:"PulsEdge")+" client book";
     var l=all().map(function(x){x.next=PE.nextCall(x.c,x.last);return x}).sort(function(a,b){return a.next<b.next?-1:1}),t=PE.today(),soon=l.filter(function(x){return x.next<=PE.add(t,7)}).length;
     $("lead").textContent=demo?"These are made-up clients with real news, for practising and for showing people.":l.length?PE.n(l.length,"client")+". "+(soon?PE.n(soon,"call")+" due in the next 7 days.":"No calls due in the next 7 days."):"No clients yet. Add your first one below, or look at the samples.";
     var u=$("cl");u.textContent="";u.hidden=!l.length;
@@ -112,10 +115,10 @@ dialog form{display:grid;gap:18px}dialog .pair{display:grid;grid-template-column
       if(x.paid){var ds=Math.round((new Date(x.paid)-new Date(t))/864e5);if(ds<=30)b.append(PE.el("span",ds<0?"late":null,ds<0?"Plan ended "+PE.nice(x.paid):"Renews "+PE.nice(x.paid)))}
       n.append(PE.el("span",null,"This week: "+(wk.length?PE.n(wk.length,"story","stories")+(big?", "+big+" big":""):"no news")),PE.el("span",null,d.length?"Next date: "+PE.name(d[0].s)+", "+PE.nice(d[0].d):"No dates in the next 10 days"));
       var s=btn("Call sheet","btn sm"),w=PE.el("a","btn sm line","WhatsApp update"),e=btn("Edit"),o=PE.el("a","btn sm line","Their page");
-      s.addEventListener("click",function(){location.hash="sheet="+c.id});w.href=PE.wa(PE.message(c),x.phone?PE.phone(x.phone):" ").replace("wa.me/ ?","wa.me/?");w.target="_blank";w.rel="noopener";o.href=PE.url(c);o.target="_blank";
+      s.addEventListener("click",function(){go("sheet="+c.id)});w.href=PE.wa(PE.message(c),x.phone?PE.phone(x.phone):" ").replace("wa.me/ ?","wa.me/?");w.target="_blank";w.rel="noopener";o.href=PE.url(c);o.target="_blank";
       e.addEventListener("click",function(){edit(c.id)});r.append(s,w,o);if(!demo)r.append(e);li.append(a,b,n,r);u.append(li);
     });
-    var bk=PE.get("pe_clients_saved",null);$("bk").textContent=bk?"You last saved a copy on "+PE.nice(bk)+". Save one after every change, and keep it somewhere private.":"Save a copy to your computer or phone, so you don't lose the list with this browser.";
+    var bk=PE.get(SAVED,null);$("bk").textContent=bk?"You last saved a copy on "+PE.nice(bk)+". Save one after every change, and keep it somewhere private.":"Save a copy to your computer or phone, so you don't lose the list with this browser.";
     $("smp").textContent=demo?"Back to my clients":"Show sample clients";
   }
 
@@ -124,7 +127,7 @@ dialog form{display:grid;gap:18px}dialog .pair{display:grid;grid-template-column
     c.s.forEach(function(s){st[s]=PE.stats(s)});
     function sec(title,cls){var e=PE.el("section","part"+(cls?" "+cls:""));e.append(PE.el("h2",null,title));h.append(e);return e}
     var bar=PE.el("div","row noprint"),bk=btn("All clients"),pr=btn("Print or save as PDF","btn sm"),dn=btn("Mark call as done");bar.style.marginBottom="28px";
-    bk.addEventListener("click",function(){location.hash=""});pr.addEventListener("click",function(){print()});
+    bk.addEventListener("click",function(){go("")});pr.addEventListener("click",function(){print()});
     dn.addEventListener("click",function(){var l=all();l.forEach(function(y){if(y.c.id===c.id)y.last=t});if(save(l)){dn.textContent="Done. Next call "+PE.nice(PE.nextCall(c,t));dn.disabled=true}});
     bar.append(pr);if(!demo)bar.append(dn);bar.append(bk);h.append(bar);
     h.append(PE.el("h1",null,"Call with "+c.n),PE.el("p","mute",PE.nice(from)+" to "+PE.nice(t,{day:"numeric",month:"long",year:"numeric"})+". "+(c.when||"Evening")+", "+(c.how||"WhatsApp")+(x.phone?", "+x.phone:"")+". Closing prices of "+PE.nice(PE.asOf())+"."));
@@ -140,8 +143,9 @@ dialog form{display:grid;gap:18px}dialog .pair{display:grid;grid-template-column
     if(x.notes)ul.append(PE.el("li",null,"From your notes: "+x.notes));
     S.append(ul);
     S=sec("Share by share");var w=PE.el("div","scr"),tb=PE.el("table","tb"),tr=PE.el("tr");["Share","Close","30 days","Its industry","Usual day","Stories"].forEach(function(k,i){tr.append(PE.el("th",i?"r":null,k))});var th=PE.el("thead");th.append(tr);var bd=PE.el("tbody");
-    c.s.forEach(function(s){var z=st[s]||{},r=PE.el("tr");r.append(PE.el("td",null,PE.name(s)),PE.el("td","r",PE.rs(z.last)),PE.el("td","r "+PE.cls(z.mon),PE.pct(z.mon)),PE.el("td","r",z.sector==null?"":PE.pct(z.sector)),PE.el("td","r",z.usual==null?"":z.usual.toFixed(1)+"%"),PE.el("td","r",String(PE.news([s]).length)));bd.append(r)});
-    tb.append(th,bd);w.append(tb);S.append(w,PE.el("p","mute","Its industry: the middle company in the same NSE industry over the same 30 days. Usual day: how far the share moves on an average day, up or down."));
+    c.s.forEach(function(s){var z=st[s]||{},r=PE.el("tr");r.append(PE.el("td",null,PE.name(s)),PE.el("td","r",PE.rs(z.last)),PE.el("td","r "+PE.cls(z.mon),PE.pct(z.mon)),PE.el("td","r",z.sector==null?"":PE.pct(z.sector)),PE.el("td","r",z.usual==null?"":z.usual.toFixed(1)+"%"),PE.el("td","r",String(PE.news([s]).length)));bd.append(r);
+      var y=PE.why(s);if(y){var q=PE.el("tr","wr"),yd=PE.el("td");yd.colSpan=6;yd.append(PE.el("p","wy",y));q.append(yd);r.className="hw";bd.append(q)}});
+    tb.append(th,bd);w.append(tb);S.append(w,PE.el("p","mute","Its industry: the middle company in the same NSE industry over the same 30 days. Usual day: how far the share moves on an average day, up or down. The news under each share is from the same 30 days and may not be the reason for the move."));
     S=sec("What happened");var any=0;
     c.s.forEach(function(s){PE.news([s]).sort(function(a,b){return (b.b||0)-(a.b||0)||(b.m||0)-(a.m||0)}).slice(0,2).forEach(function(r){any++;
       var d=PE.el("div","st"),m=PE.after(s,r.t);d.append(PE.el("b",null,PE.titled(r,s)));if(r.w)d.append(PE.el("p",null,r.w));
@@ -151,6 +155,9 @@ dialog form{display:grid;gap:18px}dialog .pair{display:grid;grid-template-column
     if(dates.length)S.append(ul);else S.append(PE.el("p","mute","Nothing announced for the next 45 days."));
     S=sec("Ask before you finish");ul=PE.el("ul","facts");["Is any share missing from your list, or one you want taken off?","Was any story hard to follow?","Are we sending too much, too little or about right?","What should we explain next time?"].forEach(function(q){ul.append(PE.el("li",null,q))});S.append(ul);
     S=sec("Notes");var ln=PE.el("div","lines");for(var i=0;i<5;i++)ln.append(PE.el("i"));S.append(ln);
+    if(PE.firm){          // a registered firm gives its own advice, so its sheet says where the facts end instead of what not to say
+      S=PE.el("section","rules one part");S.append(PE.el("h3",null,"What this sheet is"),PE.el("p",null,"Facts and news from PulsEdge, with no recommendation in them. Any advice on the call is "+PE.firm.name+"\u2019s own, given and recorded the way your firm does it."));h.append(S);
+      document.body.dataset.sheet=c.id;scrollTo(0,0);return}
     var R=PE.el("section","rules part"),a=PE.el("div"),b=PE.el("div");
     a.append(PE.el("h3",null,"You can"));b.append(PE.el("h3",null,"Leave out"));
     var ua=PE.el("ul"),ub=PE.el("ul");["Say what happened, and when","Explain what a word or a filing means","Say how the share and its industry moved","Tell them which dates are coming"].forEach(function(q){ua.append(PE.el("li",null,q))});
@@ -172,10 +179,12 @@ dialog form{display:grid;gap:18px}dialog .pair{display:grid;grid-template-column
   }
   function route(){var m=/sheet=([\w-]+)/.exec(location.hash),x;if(m){if(/^sample/.test(m[1]))demo=true;x=find(m[1])}x?sheet(x):book()}
 
-  $("af").addEventListener("submit",function(e){e.preventDefault();var c=PE.fromUrl($("al").value);if(!c){$("as").textContent="That doesn't look like a client's link. It should contain my-page.html#c= and a long code.";$("as").className="say err";return}add(c)});
-  $("inv").href="https://wa.me/?text="+encodeURIComponent("Here's the form to set up your PulsEdge page. It takes about three minutes: "+new URL("onboard.html",location.href).href.split("#")[0]);
+  $("af").addEventListener("submit",function(e){e.preventDefault();var c=ours(PE.fromUrl($("al").value));if(!c){$("as").textContent="That doesn't look like a client's link. It should contain my-page.html#c= and a long code.";$("as").className="say err";return}add(c)});
+  function words(){$("inv").href="https://wa.me/?text="+encodeURIComponent("Here's the form to set up your "+(PE.firm?"":"PulsEdge ")+"page"+(PE.firm?" with "+PE.firm.name:"")+". It takes about three minutes: "+new URL(FM.link("onboard.html"),location.href.split("#")[0]).href);
+    if(PE.firm){$("ap").textContent="When someone finishes the setup form, WhatsApp sends "+PE.firm.name+" their link. Paste it here.";$("nh").textContent="What they asked, and what you promised to look up."}
+    SAMPLE.forEach(function(x){ours(x.c)})}
   $("smp").addEventListener("click",function(){demo=!demo;book();scrollTo(0,0)});
-  $("ex").addEventListener("click",function(){var a=PE.el("a");a.href=URL.createObjectURL(new Blob([JSON.stringify({pulsedge:"client book",saved:PE.today(),clients:PE.get(KEY,[])},null,1)],{type:"application/json"}));a.download="pulsedge-clients-"+PE.today()+".json";a.click();PE.put("pe_clients_saved",PE.today());book()});
+  $("ex").addEventListener("click",function(){var a=PE.el("a");a.href=URL.createObjectURL(new Blob([JSON.stringify({pulsedge:"client book",saved:PE.today(),clients:PE.get(KEY,[])},null,1)],{type:"application/json"}));a.download=(FM.id||"pulsedge")+"-clients-"+PE.today()+".json";a.click();PE.put(SAVED,PE.today());book()});
   $("im").addEventListener("click",function(){$("fi").click()});
   $("fi").addEventListener("change",function(){var f=this.files[0];if(!f)return;f.text().then(function(t){
     var j=JSON.parse(t),l=PE.get(KEY,[]),n=0;if(!Array.isArray(j.clients))throw 0;
@@ -183,7 +192,7 @@ dialog form{display:grid;gap:18px}dialog .pair{display:grid;grid-template-column
     if(save(l)){demo=false;book();$("bs").textContent="Opened "+PE.n(n,"client")+".";$("bs").className="say ok"}
   }).catch(function(){$("bs").textContent="That file isn't a client book copy.";$("bs").className="say err"});this.value=""});
   addEventListener("hashchange",route);
-  PE.load().then(function(){route();document.body.dataset.ready="1"}).catch(function(e){console.error(e);$("fail").textContent="The news didn't load. Check your connection and open the page again."});
+  PE.load().then(function(){words();route();document.body.dataset.ready="1"}).catch(function(e){console.error(e);$("fail").textContent="The news didn't load. Check your connection and open the page again."});
 })();
 </script>
 </body>

@@ -20,6 +20,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,100..800&display=swap">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/personal.css">
+<script src="assets/firm.js"></script>
 <style>
 .fm{display:grid;gap:clamp(34px,3.6vw,48px);max-width:720px;margin-top:40px}
 .mine{display:grid;margin-top:12px;border-top:2px solid var(--ink)}
@@ -45,7 +46,7 @@
 <main class="pg" id="main">
 <div id="ask">
   <h1>Set up your page.</h1>
-  <p class="lead">Tell us which shares you own. We'll watch the news on them, explain it in plain words, and go through it with you on a call once a month.</p>
+  <p class="lead" id="ld">Tell us which shares you own. We'll watch the news on them, explain it in plain words, and go through it with you on a call once a month.</p>
   <form class="fm" id="fm" novalidate>
     <div class="f"><label for="n">Your first name</label><input type="text" id="n" maxlength="40" autocomplete="given-name"></div>
     <div class="f"><b>Shares you own, or want to follow</b><small>Names only. We don't need to know how many you have or what they're worth.</small><div id="pick"></div><ul class="mine" id="mine" hidden></ul></div>
@@ -59,15 +60,15 @@
       <div class="f"><label for="wk">Monthly call</label><select id="wk"><option value="1">First week of the month</option><option value="2">Second week</option><option value="3">Third week</option><option value="4">Fourth week</option></select></div>
     </div>
     <div class="f"><label for="q">What would you like us to explain first?</label><small>Optional. A word, a company or a piece of news. Please don't write account numbers or amounts.</small><textarea id="q" maxlength="240"></textarea></div>
-    <div><label class="ck"><input type="checkbox" id="ok1"><span>I understand PulsEdge gives me news and explanations. It doesn't advise me on what to buy, sell or hold.</span></label>
-      <label class="ck"><input type="checkbox" id="ok2"><span>PulsEdge may keep these answers to run my page and my calls. I can ask for them to be deleted at any time. <a href="privacy.html">Privacy</a></span></label></div>
+    <div><label class="ck"><input type="checkbox" id="ok1"><span id="k1">I understand PulsEdge gives me news and explanations. It doesn't advise me on what to buy, sell or hold.</span></label>
+      <label class="ck"><input type="checkbox" id="ok2"><span id="k2">PulsEdge may keep these answers to run my page and my calls. I can ask for them to be deleted at any time. <a href="privacy.html">Privacy</a></span></label></div>
     <div><button class="btn" type="submit">Make my page</button><p class="say" id="say" role="status"></p></div>
   </form>
 </div>
 <div id="done" hidden>
   <h1 id="dh" tabindex="-1"></h1>
   <ul class="nxt">
-    <li><h3>Send us your answers</h3><p>This opens WhatsApp with your page's link already written. Press send, and we'll set up your first call.</p><a class="btn" id="send" target="_blank" rel="noopener">Send on WhatsApp</a></li>
+    <li><h3 id="sh3">Send us your answers</h3><p id="sp">This opens WhatsApp with your page's link already written. Press send, and we'll set up your first call.</p><a class="btn" id="send" target="_blank" rel="noopener">Send on WhatsApp</a></li>
     <li><h3>Open your page</h3><p>Save it to your home screen or bookmarks. The link holds your list, so only share it with people you trust.</p><div class="row"><a class="btn line" id="open">Open my page</a><button class="btn line" id="copy" type="button">Copy the link</button></div><p class="say" id="csay" role="status"></p></li>
   </ul>
   <p style="margin-top:22px"><button class="tl" id="back" type="button" style="border:0;background:none;padding:0">Change my answers</button></p>
@@ -82,7 +83,14 @@
 <script src="assets/personal.js"></script>
 <script>
 (function(){
-  var $=function(i){return document.getElementById(i)},mine=[],names={},old=PE.fromUrl(location.hash),who=old;
+  var $=function(i){return document.getElementById(i)},mine=[],names={},old=PE.fromUrl(location.hash),who=old,firm=null;
+  FM.ready.then(function(f){
+    firm=f;if(!f)return;document.title="Set up your page, "+f.name;
+    $("ld").textContent="Tell "+f.name+" which shares you own. You'll get a page with the news on them in plain words, and your adviser will go through it with you on a call once a month.";
+    $("k1").textContent="I understand this page gives me news and explanations from PulsEdge. The page doesn't advise me on what to buy, sell or hold.";
+    $("k2").textContent=f.name+" may keep these answers to run my page and my calls. I can ask them to delete the answers at any time.";
+    $("sh3").textContent="Send your answers to "+f.name;$("sp").textContent="This opens WhatsApp with your page's link already written. Press send, and your adviser will set up your first call.";
+  });
   function draw(){
     var u=$("mine");u.textContent="";u.hidden=!mine.length;
     mine.forEach(function(s){
@@ -111,11 +119,11 @@
     if(!$("ok1").checked)return err("Please tick the first box to go on.",$("ok1"));
     if(!$("ok2").checked)return err("Please tick the second box, so we can keep your answers.",$("ok2"));
     $("say").textContent="";
-    who=PE.clean({id:who&&who.id,on:who&&who.on,n:n,s:mine,f:Array.prototype.map.call(document.querySelectorAll("[name=sec]:checked"),function(i){return i.value}),big:document.querySelector("[name=big]:checked").value==="1"?1:0,
+    who=PE.clean({fm:FM.id,id:who&&who.id,on:who&&who.on,n:n,s:mine,f:Array.prototype.map.call(document.querySelectorAll("[name=sec]:checked"),function(i){return i.value}),big:document.querySelector("[name=big]:checked").value==="1"?1:0,
       how:$("how").value,when:$("when").value,wk:+$("wk").value,q:$("q").value});
     var url=PE.url(who);
     $("dh").textContent="Your page is ready, "+who.n+".";$("open").href=url;
-    $("send").href=PE.wa("Hi PulsEdge, I'm "+who.n+". I've set up my page with "+PE.n(who.s.length,"share")+". Here it is:\n"+url);
+    $("send").href=PE.wa("Hi "+(firm?firm.name:"PulsEdge")+", I'm "+who.n+". I've set up my page with "+PE.n(who.s.length,"share")+". Here it is:\n"+url);
     $("ask").hidden=true;$("done").hidden=false;scrollTo(0,0);$("dh").focus();
   });
   $("back").addEventListener("click",function(){$("done").hidden=true;$("ask").hidden=false;scrollTo(0,0)});
