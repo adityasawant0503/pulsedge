@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T12:58:15+05:30",
+ "updated": "2026-12-29T12:58:41+05:30",
  "items": [
+  {
+   "id": "013e8a942a5799e3",
+   "time": "2026-12-29T12:57:44+05:30",
+   "headline": "Small-cap IT stock under ₹50 jumps after this acquisition update; do you own?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/smallcap-it-stock-under-rs-50-jumps-after-this-acquisition-update-do-you-own-11798527733036.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "IT"
+   ],
+   "impact": 20,
+   "confidence": 50,
+   "category": "Market Update",
+   "action": "",
+   "reason": [
+    "Report about a share price that has already moved.",
+    "No specific listed candidate symbol provided."
+   ],
+   "risks": [
+    "Chasing stocks after a sudden jump can lead to short-term pullbacks."
+   ],
+   "plain": "An affordable technology stock rose after sharing news about a company purchase.",
+   "why": "It is safe to skip because reading about price jumps after they happen rarely helps you make good investment choices.",
+   "check": "",
+   "original": "Small-cap stock under ₹50: IT share today opened with an upside gap at ₹13.05 per share and touched an intraday high of ₹13.61 per share, logging 7% rise against previous close of ₹12.73",
+   "latency": 57.4,
+   "lane": "fast"
+  },
   {
    "id": "66ef50956e59658d",
    "time": "2026-12-29T12:56:41+05:30",
@@ -2372,38 +2404,6 @@
    "why": "A routine notice that companies must file. It rarely affects the share price.",
    "check": "",
    "original": "ICICI Prudential Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of ICICI Prudential Mutual Fund - ICICI Prudential Nifty Next 50 ETF as on December 28, 2026 is Rs. 75.8399. |SUBJECT: Declaration of NAV",
-   "latency": 114.2,
-   "lane": "fast"
-  },
-  {
-   "id": "8fef0e8d587a99e6",
-   "time": "2026-12-29T12:02:00+05:30",
-   "headline": "ICICI Prudential Mutual Fund - ICICI Prudential BSE Power ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "ICICIAMC",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "POWERIETF : ICICI Prudential Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of ICICI Prudential Mutual Fund - ICICI Prudential BSE Power ETF as on December 28, 2026 is Rs. 69.6984. |SUBJECT: Declaration of NAV",
    "latency": 114.2,
    "lane": "fast"
   }
