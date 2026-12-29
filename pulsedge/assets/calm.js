@@ -8,6 +8,7 @@ window.calm=(function(){
     if(l.length<16||up.length/l.length<.7)return h;
     var t=h.replace(/[A-Z][A-Z&']*[A-Z]|[A-Z]/g,function(w,i){
       var b=h.charAt(i-1),n=h.slice(i+w.length);
+      if(w.length>3&&/S$/.test(w)&&KEEP[w.slice(0,-1)]&&!(syms&&syms[w]))return w.slice(0,-1)+"s";      // PPAS is PPAs
       if(/[0-9]/.test(b)||/^-?[0-9]/.test(n)||KEEP[w]||(syms&&syms[w]&&w.length>2))return w;
       return w.toLowerCase();
     });

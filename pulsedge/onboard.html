@@ -29,6 +29,16 @@
 .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}@media (max-width:560px){.cols{grid-template-columns:1fr}}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}@media (max-width:560px){.pair{grid-template-columns:1fr}}
 .spk-s input{border-radius:var(--r)!important;border:1.5px solid var(--ink)!important;min-height:50px;font-size:18px!important;padding-left:40px!important}.spk-h{font-size:15.5px!important;line-height:1.45}
+.stp{display:grid;gap:clamp(30px,3.2vw,42px)}.stp[hidden]{display:none}
+.bars{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;max-width:720px;margin-bottom:26px}.bars i{height:4px;border-radius:2px;background:var(--line)}.bars i.on{background:var(--acc)}
+.mine li{grid-template-columns:auto minmax(0,1fr) auto}.mine .sr1{width:44px;height:44px;padding:0;display:grid;place-items:center;margin-left:-8px;text-decoration:none}
+.sr1 svg{width:26px;height:26px;fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linejoin:round}.sr1[aria-pressed=true] svg{fill:var(--acc);stroke:var(--acc)}
+.ck b{display:block;font-weight:600}.ck small{display:block;font-size:15.5px;line-height:1.45;color:var(--mute)}
+.big3{display:grid;gap:10px}.big3 .ck{border:1.5px solid var(--line);border-radius:8px;padding:15px 18px 13px}.big3 .ck:has(input:checked){border-color:var(--ink)}
+.eg{display:block;margin-top:8px;padding-left:13px;border-left:3px solid var(--line);font-size:16.5px;line-height:1.45;color:var(--ink2)}
+.go{display:flex;align-items:center;gap:14px}.go .n{margin-left:auto;color:var(--mute);font-size:16.5px}
+.wl{max-width:640px;margin-top:30px}.pair .f{align-content:start}
+.ind summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;font-weight:600;font-size:18px;padding:6px 0}.ind summary::-webkit-details-marker{display:none}.ind summary svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2.4;transition:transform .15s}.ind[open] summary svg{transform:rotate(180deg)}
 #done h1{max-width:14ch}.nxt{max-width:640px}.nxt li{padding:20px 0 18px;border-bottom:1px solid var(--line)}.nxt{border-top:2px solid var(--ink);margin-top:32px}.nxt p{margin:0 0 14px;color:var(--ink2)}
 </style>
 </head>
@@ -45,28 +55,48 @@
 </header>
 <main class="pg" id="main">
 <div id="ask">
-  <h1>Set up your page.</h1>
-  <p class="lead" id="ld">Tell us which shares you own. We'll watch the news on them, explain it in plain words, and go through it with you on a call once a month.</p>
+  <div class="bars" id="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <h1 id="h" tabindex="-1">Set up your page.</h1>
+  <p class="lead" id="ld">Tell us which shares you own. We'll watch the news on them, explain it your way, and go through it with you on a call once a month.</p>
   <form class="fm" id="fm" novalidate>
-    <div class="f"><label for="n">Your first name</label><input type="text" id="n" maxlength="40" autocomplete="given-name"></div>
-    <div class="f"><b>Shares you own, or want to follow</b><small>Names only. We don't need to know how many you have or what they're worth.</small><div id="pick"></div><ul class="mine" id="mine" hidden></ul></div>
-    <fieldset><legend>Industries you're curious about</legend><small class="hint">Optional. You'll see the big stories from these too.</small><div class="cols" id="sec" style="margin-top:8px"></div></fieldset>
-    <fieldset><legend>How much news would you like?</legend>
-      <label class="ck"><input type="radio" name="big" value="1" checked><span>Only the big stories</span></label>
-      <label class="ck"><input type="radio" name="big" value="0"><span>Everything on my shares</span></label></fieldset>
-    <div class="pair">
-      <div class="f"><label for="how">How should we reach you?</label><select id="how"><option>WhatsApp</option><option>Phone</option><option>Email</option></select></div>
-      <div class="f"><label for="when">Best time of day</label><select id="when"><option>Morning</option><option>Afternoon</option><option selected>Evening</option></select></div>
-      <div class="f"><label for="wk">Monthly call</label><select id="wk"><option value="1">First week of the month</option><option value="2">Second week</option><option value="3">Third week</option><option value="4">Fourth week</option></select></div>
+    <div class="stp">
+      <div class="f"><label for="n">Your first name</label><input type="text" id="n" maxlength="40" autocomplete="given-name"></div>
+      <div class="f"><b>Shares you own, or want to follow</b><small>Names only. We don't need to know how many you have or what they're worth.</small><div id="pick"></div>
+        <p class="hint" id="sth" hidden style="margin-top:14px">Tap the star on up to three that matter most to you. They'll come first on your page, in your messages and on your calls.</p><ul class="mine" id="mine" hidden></ul></div>
     </div>
-    <div class="f"><label for="q">What would you like us to explain first?</label><small>Optional. A word, a company or a piece of news. Please don't write account numbers or amounts.</small><textarea id="q" maxlength="240"></textarea></div>
-    <div><label class="ck"><input type="checkbox" id="ok1"><span id="k1">I understand PulsEdge gives me news and explanations. It doesn't advise me on what to buy, sell or hold.</span></label>
-      <label class="ck"><input type="checkbox" id="ok2"><span id="k2">PulsEdge may keep these answers to run my page and my calls. I can ask for them to be deleted at any time. <a href="privacy.html">Privacy</a></span></label></div>
-    <div><button class="btn" type="submit">Make my page</button><p class="say" id="say" role="status"></p></div>
+    <div class="stp" hidden>
+      <fieldset><legend>What should come first?</legend><small class="hint">Tick as many as you like. A big story on your shares always shows, whatever you pick.</small><div id="kinds" style="margin-top:8px"></div></fieldset>
+      <fieldset><legend>How much news would you like?</legend>
+        <label class="ck"><input type="radio" name="big" value="1" checked><span>Only the big stories</span></label>
+        <label class="ck"><input type="radio" name="big" value="0"><span>Small stories too<small>Of the kinds you ticked, or every kind if you ticked none.</small></span></label>
+        <label class="ck" style="margin-top:6px"><input type="checkbox" id="x"><span>Leave out stories that only say a price went up or down</span></label></fieldset>
+      <details class="ind" id="ind"><summary>Industries you're curious about<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 5.5L8 11l5.5-5.5"/></svg></summary><small class="hint">Optional. You'll see the big stories from these too.</small><div class="cols" id="sec" style="margin-top:8px"></div></details>
+    </div>
+    <div class="stp" hidden>
+      <fieldset><legend class="sr">How should we explain the news?</legend><div class="big3">
+        <label class="ck"><input type="radio" name="lv" value="0"><span><b>Explain the market words too</b><span class="eg">The company will consider a buyback on 14 January. It would pay cash to owners who sell their shares back.<br>Buyback: a company buying its own shares back from the people who own them.</span></span></label>
+        <label class="ck"><input type="radio" name="lv" value="1" checked><span><b>Plain English, but skip the basics</b><span class="eg">The company will consider a buyback on 14 January. It would pay cash to owners who sell their shares back.</span></span></label>
+        <label class="ck"><input type="radio" name="lv" value="2"><span><b>Just the headline and the numbers</b><span class="eg">The company will consider a buyback on 14 January.</span></span></label></div></fieldset>
+      <div class="f"><label for="q">What would you like us to explain first?</label><small>Optional. A word, a company or a piece of news. Please don't write account numbers or amounts.</small><textarea id="q" maxlength="240"></textarea></div>
+    </div>
+    <div class="stp" hidden>
+      <div class="pair">
+        <div class="f"><label for="how">How should we reach you?</label><select id="how"><option>WhatsApp</option><option>Phone</option><option>Email</option></select></div>
+        <div class="f"><label for="wk">Monthly call</label><select id="wk"><option value="1">First week of the month</option><option value="2">Second week</option><option value="3">Third week</option><option value="4">Fourth week</option></select></div>
+        <div class="f"><label for="when">Best time of day</label><select id="when"><option>Morning</option><option>Afternoon</option><option selected>Evening</option></select></div>
+        <div class="f"><label for="lg">Language for calls</label><select id="lg"></select><small>We'll match it when we can. The page is in English.</small></div>
+        <div class="f"><label for="wd">Weekly message on WhatsApp</label><select id="wd"><option value="5">Friday</option><option value="7">Sunday</option><option value="1">Monday</option><option value="0">No weekly message</option></select></div>
+        <div class="f"><label for="mv">Point out a share that moves</label><select id="mv"><option value="5">5% or more in a week</option><option value="10">10% or more in a week</option><option value="0">Don't point out moves</option></select><small>On your page and in your weekly message.</small></div>
+      </div>
+      <div><label class="ck"><input type="checkbox" id="ok1"><span id="k1">I understand PulsEdge gives me news and explanations. It doesn't advise me on what to buy, sell or hold.</span></label>
+        <label class="ck"><input type="checkbox" id="ok2"><span id="k2">PulsEdge may keep these answers to run my page and my calls. I can ask for them to be deleted at any time. <a href="privacy.html">Privacy</a></span></label></div>
+    </div>
+    <div><div class="go"><button class="btn" type="submit" id="nx">Next</button><button class="btn line" type="button" id="bk" hidden>Back</button><span class="n" id="cnt">Step 1 of 4</span></div><p class="say" id="say" role="status"></p></div>
   </form>
 </div>
 <div id="done" hidden>
   <h1 id="dh" tabindex="-1"></h1>
+  <ul class="wl" id="wys"></ul>
   <ul class="nxt">
     <li><h3 id="sh3">Send us your answers</h3><p id="sp">This opens WhatsApp with your page's link already written. Press send, and we'll set up your first call.</p><a class="btn" id="send" target="_blank" rel="noopener">Send on WhatsApp</a></li>
     <li><h3>Open your page</h3><p>Save it to your home screen or bookmarks. The link holds your list, so only share it with people you trust.</p><div class="row"><a class="btn line" id="open">Open my page</a><button class="btn line" id="copy" type="button">Copy the link</button></div><p class="say" id="csay" role="status"></p></li>
@@ -83,18 +113,36 @@
 <script src="assets/personal.js"></script>
 <script>
 (function(){
-  var $=function(i){return document.getElementById(i)},mine=[],names={},old=PE.fromUrl(location.hash),who=old,firm=null;
+  var $=function(i){return document.getElementById(i)},mine=[],top=[],names={},step=0,old=PE.fromUrl(location.hash),who=old,firm=null;
   FM.ready.then(function(f){
     firm=f;if(!f)return;document.title="Set up your page, "+f.name;
-    $("ld").textContent="Tell "+f.name+" which shares you own. You'll get a page with the news on them in plain words, and your adviser will go through it with you on a call once a month.";
+    LEAD[0]="Tell "+f.name+" which shares you own. You'll get a page with the news on them, explained your way, and your adviser will go through it with you on a call once a month.";show(step,true);
     $("k1").textContent="I understand this page gives me news and explanations from PulsEdge. The page doesn't advise me on what to buy, sell or hold.";
     $("k2").textContent=f.name+" may keep these answers to run my page and my calls. I can ask them to delete the answers at any time.";
     $("sh3").textContent="Send your answers to "+f.name;$("sp").textContent="This opens WhatsApp with your page's link already written. Press send, and your adviser will set up your first call.";
   });
+  var LEAD=[$("ld").textContent,"We'll use this to sort the news before it reaches you.","Pick the one that reads best to you. You can change it at any time.","Your calls and messages fit around you."],steps=document.querySelectorAll(".stp");
+  function head(i){var n=$("n").value.trim();return ["Set up your page.","What would you like to hear about"+(n?", "+n:"")+"?","How should we explain the news?","When should we reach you?"][i]}
+  // one step at a time; the browser's Back button goes back a step instead of leaving the form
+  function show(i,quiet){
+    step=i;Array.prototype.forEach.call(steps,function(e,k){e.hidden=k!==i});Array.prototype.forEach.call($("bars").children,function(e,k){e.className=k<=i?"on":""});
+    $("h").textContent=head(i);$("ld").textContent=LEAD[i];$("bk").hidden=!i;$("nx").textContent=i<3?"Next":"Make my page";$("cnt").textContent="Step "+(i+1)+" of 4";$("say").textContent="";
+    $("done").hidden=true;$("ask").hidden=false;if(!quiet){scrollTo(0,0);$("h").focus({preventScroll:true})}
+  }
+  addEventListener("popstate",function(e){show(Math.min(3,(e.state&&e.state.step)||0))});
+  function star(s){
+    var b=PE.el("button","sr1"),on=top.indexOf(s)>=0;b.type="button";b.setAttribute("aria-pressed",on);b.setAttribute("aria-label",((names[s]||{}).name||s)+" matters most to me");
+    var g=PE.svg("svg",{viewBox:"0 0 24 24","aria-hidden":"true"});g.append(PE.svg("path",{d:"M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1L3.2 9.6l6.1-.8z"}));b.append(g);
+    b.addEventListener("click",function(){
+      if(on)top=top.filter(function(x){return x!==s});else if(top.length>2)return err("You've starred three. Tap one of those stars first to free it.");else top.push(s);
+      $("say").textContent="";draw();var again=$("mine").querySelectorAll(".sr1")[mine.indexOf(s)];if(again)again.focus()});
+    return b;
+  }
   function draw(){
-    var u=$("mine");u.textContent="";u.hidden=!mine.length;
+    top=top.filter(function(s){return mine.indexOf(s)>=0});
+    var u=$("mine");u.textContent="";u.hidden=!mine.length;$("sth").hidden=mine.length<2;
     mine.forEach(function(s){
-      var li=PE.el("li"),d=PE.el("div"),b=PE.el("button",null,"Remove"),st=names[s]||{};
+      var li=PE.el("li"),d=PE.el("div"),b=PE.el("button",null,"Remove"),st=names[s]||{};if(mine.length>1)li.append(star(s));else li.style.gridTemplateColumns="minmax(0,1fr) auto";
       d.append(PE.el("b",null,(st.name||s).replace(/\s+(Limited|Ltd\.?)$/,"")),PE.el("span",null,st.sector||""));
       b.type="button";b.setAttribute("aria-label","Remove "+(st.name||s));b.addEventListener("click",function(){mine=mine.filter(function(x){return x!==s});draw()});
       li.append(d,b);u.append(li);
@@ -103,30 +151,38 @@
   var pk=PulsePick.create({instant:true,held:function(s){return mine.indexOf(s)>=0},label:"Search for a share",hint:"Type part of a company's name and choose it from the list. We cover the 500 largest companies on NSE.",
     onAdd:function(it){it.forEach(function(x){if(mine.indexOf(x.s)<0&&mine.length<60)mine.push(x.s)});draw()}});
   $("pick").append(pk.el);
+  PE.KINDS.forEach(function(k){var l=PE.el("label","ck"),i=PE.el("input"),t=PE.el("span");i.type="checkbox";i.name="kind";i.value=k.id;i.checked=!!(old&&old.k&&old.k.indexOf(k.id)>=0);t.append(PE.el("b",null,k.n),PE.el("small",null,k.d));l.append(i,t);$("kinds").append(l)});
+  PE.LANGS.forEach(function(x){$("lg").append(PE.el("option",null,x))});
   PulsePick.universe().then(function(l){
     var sec={};l.forEach(function(s){names[s.symbol]=s;sec[s.sector]=(sec[s.sector]||0)+1});
     Object.keys(sec).filter(function(k){return k&&sec[k]>5}).sort().forEach(function(k){
       var lb=PE.el("label","ck"),i=PE.el("input");i.type="checkbox";i.value=k;i.name="sec";i.checked=!!(old&&old.f.indexOf(k)>=0);lb.append(i,PE.el("span",null,k));$("sec").append(lb)});
-    draw();
+    draw();show(step,true);
   });
-  if(old){$("n").value=old.n;mine=old.s.slice();$("how").value=old.how||"WhatsApp";$("when").value=old.when||"Evening";$("wk").value=old.wk;$("q").value=old.q;document.querySelector('[name=big][value="'+(old.big?1:0)+'"]').checked=true}
+  if(old){$("ind").open=!!old.f.length;$("n").value=old.n;mine=old.s.slice();top=(old.top||[]).slice();$("x").checked=!!old.x;$("lg").value=old.lg||"English";if(old.lv!=null){document.querySelector('[name=lv][value="'+old.lv+'"]').checked=true;$("mv").value=String(old.mv||0)}if(old.wd!=null)$("wd").value=String(old.wd);$("how").value=old.how||"WhatsApp";$("when").value=old.when||"Evening";$("wk").value=old.wk;$("q").value=old.q;document.querySelector('[name=big][value="'+(old.big?1:0)+'"]').checked=true}
   function err(t,e){$("say").textContent=t;$("say").className="say err";if(e){e.focus();e.scrollIntoView({block:"center"})}}
   $("fm").addEventListener("submit",function(ev){
     ev.preventDefault();
     var n=$("n").value.trim();
-    if(!n)return err("Enter your first name.",$("n"));
-    if(!mine.length)return err("Add at least one share.",pk.input);
+    if(step===0){
+      if(!n)return err("Enter your first name.",$("n"));
+      if(!mine.length)return err("Add at least one share.",pk.input);
+    }
+    if(step<3){history.pushState({step:step+1},"");return show(step+1)}
     if(!$("ok1").checked)return err("Please tick the first box to go on.",$("ok1"));
     if(!$("ok2").checked)return err("Please tick the second box, so we can keep your answers.",$("ok2"));
     $("say").textContent="";
     who=PE.clean({fm:FM.id,id:who&&who.id,on:who&&who.on,n:n,s:mine,f:Array.prototype.map.call(document.querySelectorAll("[name=sec]:checked"),function(i){return i.value}),big:document.querySelector("[name=big]:checked").value==="1"?1:0,
-      how:$("how").value,when:$("when").value,wk:+$("wk").value,q:$("q").value});
+      how:$("how").value,when:$("when").value,wk:+$("wk").value,q:$("q").value,
+      top:top,k:Array.prototype.map.call(document.querySelectorAll("[name=kind]:checked"),function(i){return i.value}),x:$("x").checked?1:0,lv:+document.querySelector("[name=lv]:checked").value,mv:+$("mv").value,wd:+$("wd").value,lg:$("lg").value});
     var url=PE.url(who);
-    $("dh").textContent="Your page is ready, "+who.n+".";$("open").href=url;
+    $("dh").textContent="Your page is ready, "+who.n+".";$("open").href=url;$("wys").textContent="";
+    PE.ways(who,function(s){return ((names[s]||{}).name||s).replace(/\s+(Limited|Ltd\.?)$/,"")}).forEach(function(w){var li=PE.el("li");li.append(PE.el("b",null,w[0]),PE.el("span",null,w[1]));$("wys").append(li)});
     $("send").href=PE.wa("Hi "+(firm?firm.name:"PulsEdge")+", I'm "+who.n+". I've set up my page with "+PE.n(who.s.length,"share")+". Here it is:\n"+url);
-    $("ask").hidden=true;$("done").hidden=false;scrollTo(0,0);$("dh").focus();
+    history.pushState({step:3},"");$("ask").hidden=true;$("done").hidden=false;scrollTo(0,0);$("dh").focus();
   });
-  $("back").addEventListener("click",function(){$("done").hidden=true;$("ask").hidden=false;scrollTo(0,0)});
+  $("back").addEventListener("click",function(){history.pushState({step:0},"");show(0)});
+  $("bk").addEventListener("click",function(){history.back()});if(history.state&&history.state.step)history.replaceState(null,"");
   $("copy").addEventListener("click",function(){navigator.clipboard.writeText($("open").href).then(function(){$("csay").textContent="Copied.";$("csay").className="say ok"},function(){$("csay").textContent="Couldn't copy. Open the page and copy its address."})});
 })();
 </script>

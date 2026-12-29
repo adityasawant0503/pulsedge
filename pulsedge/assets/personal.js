@@ -12,9 +12,25 @@ window.PE=(function(){
   P.get=function(k,d){try{var v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}};
   P.put=function(k,v){try{if(v==null)localStorage.removeItem(k);else localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}};
 
+  // ---------- what a client can choose ----------
+  P.KINDS=[
+    {id:"results",w:"results",n:"Results and profits",d:"How much the company sold and earned.",r:/\b(results?|earnings|(net )?profits?|pat|revenue|ebitda|q[1-4]|quarterly|margins?|guidance|sales (up|rise|fall|grow|jump|drop)\w*)\b/i},
+    {id:"payout",w:"dividends",n:"Dividends, bonus shares and buybacks",d:"Money or shares coming to owners.",r:/\b(dividends?|bonus|stock split|share split|sub-?division|buy-?\s?backs?|record date|ex-?date|rights issue)\b/i},
+    {id:"deals",w:"new orders and deals",n:"New orders and deals",d:"Work won, companies bought, partners signed.",r:/\b(orders?|contracts?|bags?|letters? of (award|intent)|loi|loa|acqui\w+|merge\w*|demerge\w*|amalgamation|stakes?|joint venture|jv|partner\w*|tie-?up|takeover|(block|bulk) deals?|agreement|mou)\b/i},
+    {id:"rules",w:"new rules and court cases",n:"Government, courts and regulators",d:"New rules, taxes, approvals and fines.",r:/\b(rbi|sebi|gst|tax(es)?|penalt\w+|fine[sd]?|courts?|tribunal|nclt|probe|regulat\w+|licen[cs]es?|approv\w+|usfda|govt|government|ministry|tariffs?|policy|ban(s|ned)?)\b/i},
+    {id:"people",w:"changes at the top",n:"Changes at the top",d:"New chief executives, founders buying or selling.",r:/\b(ceo|cfo|md|chair\w*|managing director|directors?|kmp|resign\w*|appoint\w*|steps? down|promoters?|founders?)\b/i}
+  ];
+  P.LANGS=["English","Hindi","Kannada","Marathi","Tamil","Telugu","Malayalam","Gujarati","Bengali","Punjabi"];
+  P.WD={1:"Monday",5:"Friday",7:"Sunday"};
+  P.dow=function(d){return dt(d).getDay()||7};
+
   // ---------- the link ----------
   // n name, s shares, f sectors followed, big 1 = big news only, how WhatsApp|Phone|Email, when, wk week of the month
   // for the call, q what they want explained, id, on the date they joined
+  // Their own way of having it: top up to three shares that matter most, k kinds of news they want first (KINDS), x 1 = no
+  // stories that only say a price moved, lv how much to explain (0 market words too, 1 plain English, 2 headlines only),
+  // mv point out weekly moves of this many % or more, wd weekday of the weekly message (0 none), lg language for calls.
+  // Links made before these questions existed have no lv, and their pages stay as they were.
   P.enc=function(c){
     var b=new TextEncoder().encode(JSON.stringify(c,function(k,v){return k==="fm"?undefined:v})),s="";b.forEach(function(x){s+=String.fromCharCode(x)});
     return btoa(s).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
@@ -32,6 +48,10 @@ window.PE=(function(){
     if(!c||typeof c!=="object")return null;
     var out={id:str(c.id,16).replace(/[^\w-]/g,"")||P.id(),n:str(c.n,40),s:list(c.s,60,20),f:list(c.f,20,60),how:str(c.how,12),when:str(c.when,12),wk:Math.min(4,Math.max(1,+c.wk||1)),q:str(c.q,240),on:/^\d{4}-\d\d-\d\d$/.test(c.on)?c.on:P.today()};
     if(c.big)out.big=1;
+    var top=list(c.top,3,20).filter(function(s){return out.s.indexOf(s)>=0}),k=list(c.k,9,12).filter(function(x){return P.KINDS.some(function(z){return z.id===x})});
+    if(top.length)out.top=top;if(k.length)out.k=k;if(c.x)out.x=1;
+    if([0,1,2].indexOf(c.lv)>=0)out.lv=c.lv;if([5,10].indexOf(c.mv)>=0)out.mv=c.mv;if([0,1,5,7].indexOf(c.wd)>=0)out.wd=c.wd;
+    if(P.LANGS.indexOf(c.lg)>0)out.lg=c.lg;
     if(/^[a-z0-9][a-z0-9-]{1,39}$/.test(c.fm||""))out.fm=c.fm;
     return out.n&&out.s.length?out:null;
   };
@@ -108,6 +128,90 @@ window.PE=(function(){
   P.news=function(syms,o){
     o=o||{};var from=o.from||P.add(P.today(),-30);
     return P.d.news.filter(function(r){return r.t.slice(0,10)>=from&&(!o.big||r.b)&&r.s.some(function(s){return syms.indexOf(s)>=0})});
+  };
+  // ---------- the client's own way ----------
+  // the legal wording every filing carries says nothing about what kind of news it is
+  function core(h){return h.replace(/\bboard of directors\b|\b(under|pursuant to|in terms of|as per) (the )?(sebi|regulations?|securities and)\b.*$|\bsebi \(.*$|\bregulations? \d+.*$|\bsecurities and exchange board\b.*$/gi," ")}
+  P.kind=function(r){var h=core(r.h);return P.KINDS.filter(function(k){return k.r.test(h)}).map(function(k){return k.id})};
+  // a newspaper headline about nothing but a price: no reason given, and no other kind of news in it
+  function bare(r){
+    return r.src!=="RedBox Global India"&&PRICE.test(r.h)&&/\d ?%|new (high|peak|low)|52-week|gainers|losers/i.test(r.h)&&!P.kind(r).length
+      &&!/\b(as|after|following|on|amid|due to|post|since) (?!(huge|heavy|high)\b)|\b(sales|offtake|output|production|volumes? (rise|fall|up|down)|gold|crude|deal|plans?|hike|duty)\b/i.test(r.h);
+  }
+  function own(c,r){return r.s.filter(function(s){return c.s.indexOf(s)>=0})}
+  function rank(c,r){return ((c.top||[]).some(function(s){return r.s.indexOf(s)>=0})?2:0)+((c.k||[]).length&&P.kind(r).some(function(k){return c.k.indexOf(k)>=0})?1:0)}
+  // the stories this client asked for, theirs first. A big story stays in whatever kinds they picked; only one that says
+  // nothing but "the price moved" goes, when they asked for that.
+  P.fit=function(c,list){
+    return list.filter(function(r){return !(c.x&&bare(r))&&(r.b||!(c.k||[]).length||P.kind(r).some(function(k){return c.k.indexOf(k)>=0}))})
+      .map(function(r,i){return {r:r,i:i,v:rank(c,r)}}).sort(function(a,b){return b.v-a.v||a.i-b.i}).map(function(x){return x.r});
+  };
+  P.starred=function(c,s){return (c.top||[]).indexOf(s)>=0};
+  P.order=function(c){return c.s.slice().sort(function(a,b){return P.starred(c,b)-P.starred(c,a)||P.news([b]).length-P.news([a]).length||(P.name(a)<P.name(b)?-1:1)})};
+  P.jumps=function(c){return c.mv?c.s.map(function(s){return {s:s,v:(P.stats(s)||{}).wk}}).filter(function(x){return x.v!=null&&Math.abs(x.v)>=c.mv}).sort(function(a,b){return Math.abs(b.v)-Math.abs(a.v)}):[]};
+  // their choices in a few words each, for their page, the call sheet and the last step of the form
+  P.ways=function(c,name){
+    if(c.lv==null)return [];
+    var l=[],nm=name||P.name,k=(c.k||[]).map(function(id){return P.KINDS.filter(function(z){return z.id===id})[0].w});
+    if((c.top||[]).length)l.push(["Comes first",P.join(c.top.map(nm))]);
+    k=k.length>2||!/ and /.test(k.join())?P.join(k):k.join(", and ");
+    l.push(["News",(c.big?"Only the big stories"+(k?". First: "+k:""):k?"Big stories, and small ones about "+k:"Every story, big and small")+(c.x?". No stories that only say a price moved":"")]);
+    l.push(["Explaining",["Market words explained","Plain English, without the basics","Headlines and numbers only"][c.lv]]);
+    if(c.mv)l.push(["Price moves","Point out "+c.mv+"% or more in a week"]);
+    if(c.wd!=null)l.push(["Weekly message",c.wd?P.WD[c.wd]:"None"]);
+    if(c.lg)l.push(["Calls in",c.lg]);
+    return l;
+  };
+  // market words, said simply. d may be a function of the match.
+  P.WORDS=[
+    [/\bbuy-?\s?backs?\b/i,"Buyback","A company buying its own shares back from the people who own them."],
+    [/\brecord date\b/i,"Record date","The day a company checks who owns its shares. Owners on that day get the dividend or bonus."],
+    [/\bex-?(date|dividend)\b/i,"Ex-date","From this day, someone who buys the share doesn't get the coming dividend or bonus."],
+    [/\bdividends?\b/i,"Dividend","Cash a company pays to the people who own its shares, out of its profits."],
+    [/\bbonus (issue|shares?)\b/i,"Bonus shares","Extra shares given to owners at no cost. The price drops to match, so the total is worth the same that day."],
+    [/\b(stock|share) split|sub-?division\b/i,"Stock split","Each share is cut into smaller ones. There are more shares at a lower price, worth the same in total."],
+    [/\brights issue\b/i,"Rights issue","New shares offered first to people who already own some, usually below the market price."],
+    [/\bQIP\b|qualified institution/i,"QIP","A company raising money by selling new shares to large investors such as mutual funds."],
+    [/\bpreferential (issue|allotment|basis)\b/i,"Preferential issue","New shares sold to a few chosen investors at a set price."],
+    [/\bIPO\b/,"IPO","A company selling its shares to the public for the first time."],
+    [/\bOFS\b|\boffer for sale\b/i,"Offer for sale","An existing owner, often a founder or the government, selling shares through the stock exchange."],
+    [/\bblock deals?\b/i,"Block deal","One very large trade between two parties, done in a separate window on the exchange."],
+    [/\bbulk deals?\b/i,"Bulk deal","One investor trading more than 0.5% of a company's shares in a day. The exchange publishes the name."],
+    [/\bpledg\w+\b/i,"Pledge","Shares given to a lender as security for a loan."],
+    [/\bpromoters?\b/i,"Promoter","The founders or controlling owners of a company."],
+    [/\bdemerge\w*\b/i,"Demerger","One company splitting into two or more. Owners usually get shares in each."],
+    [/\b(merger|merges?|amalgamation)\b/i,"Merger","Two companies joining into one."],
+    [/\bacqui(re|res|red|ring|sition|sitions)\b/i,"Acquisition","One company buying another, or a part of it."],
+    [/\bjoint venture\b|\bJV\b/i,"Joint venture","A business that two companies set up and own together."],
+    [/\bstakes?\b/i,"Stake","The part of a company that someone owns."],
+    [/\border book\b/i,"Order book","Work a company has won and hasn't finished yet."],
+    [/\bletters? of (intent|award|acceptance)\b|\bLO[IA]\b/i,"Letter of intent or award","A customer saying in writing that the company has the work, before the full contract."],
+    [/\bEBITDA\b/i,"EBITDA","Profit before interest, tax and the wearing out of machines and buildings."],
+    [/\bmargins?\b/i,"Margin","How much of each rupee of sales is left as profit."],
+    [/\bnet profit\b|\bPAT\b/,"Net profit","What is left after every cost and tax."],
+    [/\b(revenue|turnover)\b/i,"Revenue","Everything a company earned from sales, before its costs."],
+    [/\bguidance\b/i,"Guidance","What a company says it expects to sell or earn in the months ahead."],
+    [/\bQ[1-4]\b/i,"Q1 to Q4","The four quarters of the financial year. Q1 is April to June and Q4 is January to March."],
+    [/\bFY ?(?:20)?(\d\d)\b/i,function(m){return "FY"+m[1]},function(m){return "The financial year that ends in March 20"+m[1]+"."}],
+    [/\bNCDs?\b|\bdebentures?\b/i,"Debenture","A loan investors give a company, paid back with interest on a fixed date."],
+    [/\bbonds?\b/i,"Bond","A loan investors give a company or a government, paid back with interest."],
+    [/\bcommercial papers?\b/i,"Commercial paper","A loan to a company for less than a year."],
+    [/\bNPAs?\b|\bbad loans?\b/i,"NPA","A loan that hasn't been repaid on time for 90 days or more."],
+    [/\bUSFDA\b|\bUS FDA\b/i,"USFDA","The US medicines regulator. A medicine needs its approval to be sold there."],
+    [/\bPPAs?\b/i,"PPA","A power purchase agreement: a long contract to sell electricity at a set price."],
+    [/\bGST\b/,"GST","The tax on most things sold in India."],
+    [/\bNCLT\b/,"NCLT","The tribunal that handles company mergers and bankruptcies."],
+    [/\bSEBI\b/i,"SEBI","The regulator of India's share market."],
+    [/\brepo rate\b/i,"Repo rate","The interest rate at which the RBI lends to banks."],
+    [/\bcapex\b|\bcapital expenditure\b/i,"Capex","Money spent on things that last, such as factories and machines."],
+    [/\bvaluations?\b/i,"Valuation","How expensive a share is next to what the company earns."],
+    [/\b(FIIs?|FPIs?)\b/,"FII","Foreign funds that invest in Indian shares."],
+    [/\bESOPs?\b/i,"ESOP","Shares a company gives or sells cheaply to its staff."],
+    [/\bsubsidiar(y|ies)\b/i,"Subsidiary","A company owned by another company."]
+  ];
+  // the market words in a text, in the order they appear: [{t, d}]
+  P.words=function(text){
+    return P.WORDS.map(function(w){var m=w[0].exec(text||"");return m?{at:m.index,t:typeof w[1]==="function"?w[1](m):w[1],d:typeof w[2]==="function"?w[2](m):w[2]}:null}).filter(Boolean).sort(function(a,b){return a.at-b.at});
   };
   P.few=function(list,syms,k){var n={};return list.filter(function(r){var s=r.s.filter(function(x){return syms.indexOf(x)>=0})[0];n[s]=(n[s]||0)+1;return n[s]<=k})};
   P.dates=function(syms,n){
@@ -257,11 +361,14 @@ window.PE=(function(){
   P.join=function(a){return a.length<2?a.join(""):a.slice(0,-1).join(", ")+" and "+a[a.length-1]};
   P.WEEK=["","first","second","third","fourth"];
   P.NOTE="News and explanations only, not investment advice.";
-  P.message=function(c,o){
-    var big=P.news(c.s,{from:P.add(P.today(),-7),big:false}).sort(function(a,b){return (b.b||0)-(a.b||0)||!!b.w-!!a.w||(b.m||0)-(a.m||0)});big=P.few(big,c.s,1).slice(0,3);var up=P.dates(c.s,10).slice(0,3),l=["Hi "+c.n+", this week on your shares:",""];
-    if(!big.length)l.push("Nothing new worth your time this week.");
-    big.forEach(function(r){var sy=r.s.filter(function(x){return c.s.indexOf(x)>=0})[0];l.push("• "+P.titled(r,sy)+" ("+P.nice(r.t)+")")});
-    if(up.length){l.push("","Coming up:");up.forEach(function(e){l.push("• "+P.nice(e.d)+": "+P.name(e.s)+", "+e.t.replace(/^Ex-date: /,"ex-date for ").replace(/ \(board meeting\)/,"").replace(/^Results$/,"results"))})}
+  P.message=function(c){
+    var from=P.add(P.today(),-7),l=["Hi "+c.n+", this week on your shares:",""],up=P.dates(c.s,10).slice(0,3),jp=P.jumps(c).slice(0,3),said=null;
+    var got=P.fit(c,P.news(c.s,{from:from}).sort(function(a,b){return (b.b||0)-(a.b||0)||!!b.w-!!a.w||(b.m||0)-(a.m||0)}));got=P.few(got,c.s,1).slice(0,3);
+    if(!got.length)l.push("Nothing new worth your time this week.");
+    got.forEach(function(r){var h=P.titled(r,own(c,r)[0]);l.push("\u2022 "+h+" ("+P.nice(r.t)+")");if(c.lv===0&&!said)said=P.words(h)[0]});
+    if(said)l.push("",said.t+": "+said.d.charAt(0).toLowerCase()+said.d.slice(1));
+    if(jp.length)l.push("","Moved "+c.mv+"% or more in a week: "+jp.map(function(x){return P.name(x.s)+" "+P.pct(x.v)}).join(", ")+".");
+    if(up.length){l.push("","Coming up:");up.forEach(function(e){l.push("\u2022 "+P.nice(e.d)+": "+P.name(e.s)+", "+e.t.replace(/^Ex-date: /,"ex-date for ").replace(/ \(board meeting\)/,"").replace(/^Results$/,"results"))})}
     l.push("","Your page: "+P.url(c),"",P.NOTE);return l.join("\n");
   };
   return P;
