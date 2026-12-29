@@ -24,6 +24,8 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
+from companies import match_tickers, wrong_tags
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "..", "pulsedge", "data")
 STATE = os.path.join(HERE, "state", "seen.json")
@@ -216,19 +218,6 @@ def load_universe():
     return []
 
 
-def match_tickers(text, universe):
-    """Cheap name match used by the rule fallback and to cross-check Claude."""
-    t = " " + re.sub(r"[^a-z0-9& ]", " ", text.lower()) + " "
-    hits = []
-    for s in universe:
-        name = re.sub(r"\b(limited|ltd|india|industries|corporation|company|co)\b", "", s["name"].lower())
-        name = re.sub(r"[^a-z0-9& ]", " ", name).strip()
-        sym = s["symbol"].lower()
-        if (len(name) > 3 and f" {name} " in t) or (len(sym) > 2 and f" {sym} " in t):
-            hits.append(s["symbol"])
-    return hits[:6]
-
-
 # ---------------------------------------------------------------- classification
 SCHEMA = {
     "type": "object",
@@ -401,7 +390,7 @@ def classify_compat(batch, universe, url, key, model):
     rows = []
     for n, b in enumerate(batch):
         text = b["headline"] + " " + b["summary"]
-        cands = match_tickers(text, universe)
+        cands = match_tickers(text, universe, b["headline"])
         rows.append(f"{n}. [{b['source']}] {b['headline']}" + (f" — {b['summary'][:160]}" if b["summary"] else "")
                     + (f"  (candidate NSE symbols: {', '.join(cands)})" if cands else "  (no listed company named)"))
     guide = GUIDE.split("NSE universe")[0] + (
@@ -514,7 +503,7 @@ def classify_rules(batch, universe):
                 "check": "See how these sectors open in the morning." if names else "",
             }
             continue
-        tk = [{"symbol": s, "direction": "up"} for s in match_tickers(text, universe)]
+        tk = [{"symbol": s, "direction": "up"} for s in match_tickers(text, universe, b["headline"])]
         routine = bool(ROUTINE.search(text))
         noteworthy = not routine and not MINOR.search(text) and bool(
             SIGNAL.search(NOT_ORDERS.sub(" ", text)) or EVENT.search(text))
@@ -555,6 +544,19 @@ LIVE_BLOG = re.compile(r"\blive\b[: ]|live updates|live blog|highlights", re.I)
 ROUNDUP = re.compile(r"(?i:\b(top (gainers|losers)|stocks? to (buy|watch)|buzzing stocks|stocks? in (focus|news)|hot stocks|"
                      r"stock market today|market (wrap|close|today))\b)"
                      r"|(\b[A-Z][\w'’&.-]*(\s[A-Z][\w'’&.-]*){0,2},\s*){2,}[A-Z]")
+
+
+WATCH_MIN = 40          # a Watch the AI itself scored below this, out of 100, is Ignore
+
+
+def set_aside(x):
+    """Watch is for news worth keeping an eye on: an item the AI marked Watch but scored as unimportant becomes Ignore.
+    The keyword rules (classify_rules) have a bar of their own, and reported trades (flows.py) aren't scored by the AI."""
+    if x.get("call") == "watch" and x.get("kind") != "deal" and (x.get("impact") or 0) < WATCH_MIN \
+            and not any("eyword rules" in r for r in x.get("reason") or []):
+        x["call"] = "ignore"
+        x["reason"] = [f"Low importance: {x.get('impact') or 0} out of 100"] + list(x.get("reason") or [])[:2]
+    return x
 
 
 def temper(x):
@@ -680,7 +682,7 @@ def to_item(it, r, known):
         if not r.get("sectors"):
             r["sectors"] = global_themes(it["headline"] + " " + it["summary"])[1]
     tickers = [t for t in r["tickers"] if t["symbol"].upper() in known]
-    return temper({
+    return set_aside(temper({
         "id": it["key"], "time": it["time"].isoformat(timespec="seconds"), "headline": it["headline"],
         "source": it["source"], "url": it["url"] if it["url"].startswith("http") else "",
         "section": r["section"], "call": r["call"], "horizon": r["horizon"], "direction": r["direction"],
@@ -690,7 +692,7 @@ def to_item(it, r, known):
         # the same item in everyday words, for the terminal's Simple view
         "plain": str(r.get("plain") or "")[:220], "why": str(r.get("why") or "")[:260], "check": str(r.get("check") or "")[:200],
         "original": it["summary"][:300] or it["headline"],
-    })
+    }))
 
 
 def main():
@@ -826,6 +828,13 @@ def main():
     feed = load_json(feed_path, {"items": []})
     cutoff = NOW - timedelta(days=KEEP_DAYS)
     old = [x for x in feed.get("items", []) if not x.get("sample") and parse_time(x.get("time", "")) and parse_time(x["time"]) > cutoff]
+    # today's rules apply to items already in the feed too, so a better rule tidies them on the next run
+    for x in old:
+        bad = wrong_tags(x.get("headline", "") + " " + x.get("original", ""), [t["symbol"] for t in x.get("tickers") or []], universe,
+                         x.get("headline", "")) if x.get("kind") != "deal" else []
+        if bad:
+            x["tickers"] = [t for t in x["tickers"] if t["symbol"] not in bad]
+        set_aside(x)
     # keep every flagged item (watch/act, deals) for KEEP_DAYS; "ignore" items fill up to 400 in total,
     # otherwise the flood of routine NSE filings pushes yesterday's important items out within hours
     pool = sorted(classified + old, key=lambda x: x["time"], reverse=True)

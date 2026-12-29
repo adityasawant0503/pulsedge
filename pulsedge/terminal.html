@@ -1476,10 +1476,13 @@ document.getElementById("fb").onclick=function(){if(window.PulseAccess)PulseAcce
   function nameWords(st){return st._w||(st._w=norm(st.name).split(" ").filter(function(w){return w&&w!=="india"}))}
   function shortName(n){return String(n).replace(/\s+(Ltd\.?|Limited)$/i,"")}
   // an item is about a stock when the AI tagged its symbol, or the headline names the company
+  var COMMON=/^(engineers|cements|container|shipping|urban|granules|graphite|eternal|inox|minda)$/;
+  var OTHER="paints? |paper |sugar |aluminium |oil |power |energy |solar |wind |infra|finance |capital |polymers? |realty |housing |dlm |securities |foundation ";
   function about(x,st){
     if(x.tickers.some(function(m){return m.symbol===st.symbol}))return true;
     var w=nameWords(st);if(!w.length)return false;
-    if(w.length===1)return w[0].length>=5&&hay(x).indexOf(" "+w[0]+" ")>=0;
+    // a one-word name must not be an everyday word ("Engineers India") or the start of another company's ("Emami Paper")
+    if(w.length===1)return w[0].length>=5&&!COMMON.test(w[0])&&new RegExp(" "+w[0]+" (?!"+OTHER+")").test(hay(x));
     return hay(x).indexOf(" "+w[0]+" "+(w[1].length<=5?w[1]+" ":w[1].slice(0,5)))>=0;
   }
   function dayOf(d){return d.toLocaleDateString("en-CA",{timeZone:"Asia/Kolkata"})}
