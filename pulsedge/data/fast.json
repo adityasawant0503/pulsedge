@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T09:24:17+05:30",
+ "updated": "2026-12-29T09:25:17+05:30",
  "items": [
   {
    "id": "ee3d104532cbeb6a",
@@ -220,6 +220,39 @@
    "check": "",
    "original": "Four Nifty500 stocks, including Yes Bank, eClerx Services, PG Electroplast and Emami, gained over 1.5% and closed above their respective 200-day moving averages on December 28, according to StockEdge's technical scan data. The breakout signals a potential improvement in their long-term price trends.",
    "latency": 1934.0,
+   "lane": "fast"
+  },
+  {
+   "id": "fc89f31315116334",
+   "time": "2026-12-29T07:54:04+05:30",
+   "headline": "Stock Market LIVE: Sensex down 100 pts, Nifty below 25,400; realty & IT shares weigh",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Realty",
+    "IT"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "market_colour",
+   "action": "Monitor sector-specific volume to see if the dip is broad-based or isolated.",
+   "reason": [
+    "General market live blog with no specific company news.",
+    "Broad market movement without new fundamental information."
+   ],
+   "risks": [
+    "Market sentiment could shift rapidly.",
+    "Sector-specific issues may not be visible in broad indices."
+   ],
+   "plain": "The main stock market indexes fell slightly today, with real estate and technology stocks dragging the score down.",
+   "why": "This is just a general update on how the market is doing right now, not news about any specific company's performance.",
+   "check": "",
+   "original": "Sensex Today | Stock Market LIVE Updates Tuesday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.25 per cent and 0.03 per cent, respectively",
    "lane": "fast"
   },
   {
@@ -2252,33 +2285,6 @@
    "check": "",
    "original": "BEW Engineering Limited has informed the Exchange about Agreements |SUBJECT: Agreements",
    "latency": 38.2,
-   "lane": "fast"
-  },
-  {
-   "id": "d6bd0f3468cbd436",
-   "time": "2026-12-28T18:50:07+05:30",
-   "headline": "Raj Consumer Care Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/ROML_28122026184937_Closure_of_Trading_Window.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Raj Consumer Care Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 72.2,
    "lane": "fast"
   }
  ]
