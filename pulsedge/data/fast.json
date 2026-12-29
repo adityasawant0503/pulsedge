@@ -1,7 +1,35 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T13:15:10+05:30",
+ "updated": "2026-12-29T13:16:10+05:30",
  "items": [
+  {
+   "id": "5cacb9caec69ccff",
+   "time": "2026-12-29T13:15:20+05:30",
+   "headline": "Welspun Living Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/WELSPUNIND_29122026131209_ClosureOfTradingWindow_signed.pdf",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Regulatory",
+   "action": "",
+   "reason": [
+    "Routine trading window closure intimation.",
+    "No price-sensitive business information provided."
+   ],
+   "risks": [],
+   "plain": "The company announced a temporary pause on trading for its insiders.",
+   "why": "This is a standard administrative rule and does not affect the actual business value or share price.",
+   "check": "",
+   "original": "Welspun Living Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+   "latency": 50.6,
+   "lane": "fast"
+  },
   {
    "id": "ac391577040366d1",
    "time": "2026-12-29T13:13:58+05:30",
@@ -2334,38 +2362,6 @@
    "why": "It names a listed company, but nothing in it usually moves a share price.",
    "check": "",
    "original": "CASHIETF : ICICI Prudential Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of ICICI Prudential MF-ICICI Prudential BSE Liquid Rate ETF-Growth as on December 28, 2026 is Rs. 1096.0695. |SUBJECT: Declaration of NAV",
-   "latency": 144.5,
-   "lane": "fast"
-  },
-  {
-   "id": "36176a035a661c00",
-   "time": "2026-12-29T12:02:00+05:30",
-   "headline": "ICICI Prudential Nifty India Consumption ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "ICICIAMC",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "ICICI Prudential Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of ICICI Prudential Mutual Fund - ICICI Prudential Consumption ETF as on December 28, 2026 is Rs. 126.4672. |SUBJECT: Declaration of NAV",
    "latency": 144.5,
    "lane": "fast"
   }
