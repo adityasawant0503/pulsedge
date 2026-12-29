@@ -1,7 +1,37 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T09:31:17+05:30",
+ "updated": "2026-12-29T09:38:17+05:30",
  "items": [
+  {
+   "id": "2ee14b325e02f1c2",
+   "time": "2026-12-29T09:32:29+05:30",
+   "headline": "US stock market today: Xerox share price jumps 35% despite Wall Street sell-off; rises 220% in 7 sessions",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-today-xerox-share-price-jumps-35-despite-wall-street-sell-off-rises-220-in-7-sessions-11798514908415.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "US Markets"
+   ],
+   "impact": 0,
+   "confidence": 0,
+   "category": "Global Markets",
+   "action": "No action required for Indian listed stocks.",
+   "reason": [
+    "News concerns a US-listed company (Xerox).",
+    "No direct impact on NSE-listed entities."
+   ],
+   "risks": [],
+   "plain": "A US company's stock price rose sharply while other US stocks fell.",
+   "why": "This event happens in the US market and does not directly change the value of Indian companies.",
+   "check": "",
+   "original": "US stock market today: Xerox share price today opened with an upside gap at $1.39 per stock and finished at $1.77 per share, recording over 35% rise against previous close of $1.31 per share",
+   "latency": 199.4,
+   "lane": "fast"
+  },
   {
    "id": "e65fd224053c0802",
    "time": "2026-12-29T09:29:33+05:30",
@@ -130,6 +160,53 @@
    "lane": "fast"
   },
   {
+   "id": "fe9dad6e71a48c56",
+   "time": "2026-12-29T09:21:01+05:30",
+   "headline": "Union Bank of India eyes $1 billion infrastructure bond sale, bankers say",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/union-bank-of-india-eyes-1-billion-infrastructure-bond-sale-bankers-say/articleshow/137126908.cms",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "UNIONBANK",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 40,
+   "confidence": 60,
+   "category": "Corporate Action",
+   "action": "Monitor bond issuance details and interest rate environment for potential impact on bank funding costs.",
+   "reason": [
+    "Large infrastructure bond issuance indicates active capital raising.",
+    "May affect short-term liquidity and funding mix for the bank."
+   ],
+   "risks": [
+    "Higher debt levels could pressure margins if rates rise.",
+    "Market reception of the bond pricing is uncertain."
+   ],
+   "plain": "A major bank is planning to sell large bonds to raise money for infrastructure projects.",
+   "why": "It shows the bank is actively raising funds, which can affect its financial health and stock price.",
+   "check": "Look for news on how investors react to the bond pricing.",
+   "original": "Union Bank of India is preparing to raise 100 billion rupees through infrastructure bonds next month, building on a previous 70-billion-rupee issue that offered a 7.94% annual coupon. The longer-term instruments help banks fund projects over matching tenures. Indian Bank and State Bank of India have",
+   "latency": 948.0,
+   "lane": "fast",
+   "quotes": {
+    "UNIONBANK": {
+     "px": 195.31,
+     "prev": 196.9,
+     "move": -0.81,
+     "at": "2026-12-29T09:36:49+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
    "id": "bf2ca91d4e74848a",
    "time": "2026-12-29T09:12:50+05:30",
    "headline": "MIC Electronics Limited",
@@ -155,6 +232,46 @@
    "check": "",
    "original": "MIC Electronics Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 27.8,
+   "lane": "fast"
+  },
+  {
+   "id": "5b1ed19e70bf1010",
+   "time": "2026-12-29T08:58:03+05:30",
+   "headline": "Syrma SGS Technology among 6 stocks closing above VWAP",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/syrma-sgs-technology-among-6-stocks-closing-above-vwap/slideshow/137126854.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "SYRMA",
+     "direction": "up"
+    },
+    {
+     "symbol": "TENNIND",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "IT Services",
+    "Auto Components"
+   ],
+   "impact": 10,
+   "confidence": 80,
+   "category": "Market Colour",
+   "action": "No specific action required as this is a routine daily market summary.",
+   "reason": [
+    "Closing above VWAP is a common intraday technical observation.",
+    "No new fundamental information is provided."
+   ],
+   "risks": [],
+   "plain": "A few stocks ended the day trading higher than their average price.",
+   "why": "This is a normal daily market update with no new news to change your view.",
+   "check": "",
+   "original": "Six Nifty500 stocks, including Syrma SGS Technology, Tenneco Clean Air India and eClerx Services, closed over 1.5% above their respective volume-weighted average prices (VWAPs) on December 28, according to StockEdge technical scan data. The scan highlights stocks that ended the session above their v",
+   "latency": 2326.0,
    "lane": "fast"
   },
   {
@@ -321,6 +438,67 @@
    "why": "This is just a general update on how the market is doing right now, not news about any specific company's performance.",
    "check": "",
    "original": "Sensex Today | Stock Market LIVE Updates Tuesday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.25 per cent and 0.03 per cent, respectively",
+   "lane": "fast"
+  },
+  {
+   "id": "3facb26db328abba",
+   "time": "2026-12-29T07:03:06+05:30",
+   "headline": "Stock Market Live Updates: Sensex trades choppy, Nifty above 25,350; HUL, BEL slip 1% each",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "news",
+   "action": "",
+   "reason": [],
+   "risks": [],
+   "plain": "The market update said the main index stayed above 25,350 and a couple of stocks fell about 1%.",
+   "why": "It's just a brief market snapshot, not a specific event affecting any company's fundamentals.",
+   "check": "",
+   "original": "Stock Market Live Updates: Sensex trades choppy, Nifty above 25,350; HUL, BEL slip 1% each",
+   "lane": "fast"
+  },
+  {
+   "id": "1c14e3460cda8d39",
+   "time": "2026-12-29T07:03:06+05:30",
+   "headline": "Stock Market Live Updates: Sensex falls over 100 pts, Nifty below 25,350; HUL, BEL slip 1% each",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "BEL",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Defense",
+    "FMCG"
+   ],
+   "impact": 15,
+   "confidence": 80,
+   "category": "Market Colour",
+   "action": "No specific action required as this is a general market decline report.",
+   "reason": [
+    "General market fall without specific company news.",
+    "BEL's slip is part of broader market sentiment."
+   ],
+   "risks": [
+    "Broader market weakness could continue."
+   ],
+   "plain": "The overall stock market went down slightly today, affecting many companies.",
+   "why": "This is a general market move, not specific bad news about the company itself.",
+   "check": "",
+   "original": "Stock Market Live Updates: Sensex falls over 100 pts, Nifty below 25,350; HUL, BEL slip 1% each",
    "lane": "fast"
   },
   {
@@ -2154,151 +2332,6 @@
    "check": "",
    "original": "TARC Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 83.1,
-   "lane": "fast"
-  },
-  {
-   "id": "a051704f16c7d012",
-   "time": "2026-12-28T18:55:45+05:30",
-   "headline": "Jainam Ferro Alloys (I) Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/JAINAM_28122026185416_NSEJFALREG30SOLARPLANTMEHRUMKALA28122026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "No listed-stock impact",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "No listed company is clearly affected.",
-   "check": "",
-   "original": "Jainam Ferro Alloys (I) Limited has informed the Exchange about Commencement of commercial production/operations |SUBJECT: Commencement of commercial production/operations",
-   "latency": 64.7,
-   "lane": "fast"
-  },
-  {
-   "id": "bcc838d9cbc433ea",
-   "time": "2026-12-28T18:54:12+05:30",
-   "headline": "Eros International Media Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_3606_WebXMLFile_20261228_185410957.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "EROS INTERNATIONAL MEDIA LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-   "latency": 68.1,
-   "lane": "fast"
-  },
-  {
-   "id": "32de874ee50dedbe",
-   "time": "2026-12-28T18:53:26+05:30",
-   "headline": "Zydus Wellness Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/ZYDUSWELL_28122026185213_SEintimationtradingwindow281226.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "ZYDUSWELL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Zydus Wellness Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 54.4,
-   "lane": "fast"
-  },
-  {
-   "id": "09a99c848b70a011",
-   "time": "2026-12-28T18:52:01+05:30",
-   "headline": "AU Small Finance Bank Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/AUBANK_28122026184904_Q3Window_closure_Intimation.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "AUBANK",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "AU Small Finance Bank Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 79.4,
-   "lane": "fast"
-  },
-  {
-   "id": "45bbe19432745976",
-   "time": "2026-12-28T18:51:47+05:30",
-   "headline": "IFGL Refractories Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/IFGLEXPOR_28122026185134_Disclosure_signed.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "IFGL Refractories Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 33.5,
    "lane": "fast"
   }
  ]
