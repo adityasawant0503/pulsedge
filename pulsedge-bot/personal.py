@@ -7,7 +7,7 @@ a client's shares against this file in the client's own browser.
 
 The stories are facts, not calls: no Act or Watch labels, no arrows, and an explanation that reads like advice is left out.
 
-  python personal.py [--dry-run]
+  python personal.py [--dry-run] [--force]
 """
 import argparse
 import json
@@ -29,6 +29,7 @@ PER_STOCK = 12
 BIG = 70              # impact from here is shown as big news
 # a story about more companies than this is a round-up, not news on one of them
 MAX_NAMES = 3
+EVERY_HOURS = 2       # new stories wait this long, so the file isn't committed every few minutes; new closes don't wait
 # wording that tells a reader what to do or what a price will do
 ADVICE = re.compile(r"attractive|undervalued|overvalued|upside|downside|\bbuy(?:ing|ers)?\b(?! back)|\bsell(?:ing)?\b|should|lift the (?:stock|share)|"
                     r"(?:push|raise|boost|lower|lift|hurt|drag|pressur)\w* (?:the |its |their )?(?:stock|share)s?(?: price)?|good time|expect the stock|rally|re-?rat|"
@@ -131,12 +132,19 @@ def build():
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--force", action="store_true", help="write even if the file is less than EVERY_HOURS old")
     a = ap.parse_args()
     new, old = build(), mr.load(OUT, {})
     same = {k: v for k, v in old.items() if k != "updated"} == json.loads(json.dumps(new))
     with_news = len({s for r in new["news"] for s in r["s"]})
     print(f"personal pages: {len(new['s'])} companies on {len(new['days'])} sessions, {len(new['news'])} stories on {with_news} of them"
           f"{' (no change)' if same else ''}{' [dry run]' if a.dry_run else ''}")
+    try:
+        fresh = datetime.now(mr.IST) - datetime.fromisoformat(old["updated"]) < timedelta(hours=EVERY_HOURS)
+    except (KeyError, ValueError):
+        fresh = False
+    if fresh and old.get("days") == new["days"] and not a.force:
+        return
     if not same and not a.dry_run:
         new["updated"] = datetime.now(mr.IST).isoformat(timespec="minutes")
         with open(OUT, "w", encoding="utf-8") as fh:
