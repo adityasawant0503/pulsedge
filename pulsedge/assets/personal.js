@@ -20,6 +20,7 @@ window.PE=(function(){
     {id:"rules",w:"new rules and court cases",n:"Government, courts and regulators",d:"New rules, taxes, approvals and fines.",r:/\b(rbi|sebi|gst|tax(es)?|penalt\w+|fine[sd]?|courts?|tribunal|nclt|probe|regulat\w+|licen[cs]es?|approv\w+|usfda|govt|government|ministry|tariffs?|policy|ban(s|ned)?)\b/i},
     {id:"people",w:"changes at the top",n:"Changes at the top",d:"New chief executives, founders buying or selling.",r:/\b(ceo|cfo|md|chair\w*|managing director|directors?|kmp|resign\w*|appoint\w*|steps? down|promoters?|founders?)\b/i}
   ];
+  P.CALLS=["English","Hindi","Marathi"];     // the languages PulsEdge itself takes calls in; a firm's form offers all of these:
   P.LANGS=["English","Hindi","Kannada","Marathi","Tamil","Telugu","Malayalam","Gujarati","Bengali","Punjabi"];
   P.WD={1:"Monday",5:"Friday",7:"Sunday"};
   P.dow=function(d){return dt(d).getDay()||7};
