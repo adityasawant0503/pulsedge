@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T11:08:18+05:30",
+ "updated": "2026-12-29T11:08:50+05:30",
  "items": [
   {
    "id": "bf747c5a760b4b19",
@@ -345,6 +345,38 @@
    "check": "",
    "original": "INDIAN TERRAIN FASHIONS LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 52.8,
+   "lane": "fast"
+  },
+  {
+   "id": "2e155adc71fd4d92",
+   "time": "2026-12-29T10:55:19+05:30",
+   "headline": "Premier Explosives rallies 13% on securing defence orders worth ₹375 crore",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/premier-explosives-rallies-13-on-securing-defence-orders-worth-375-crore-126122900217_1.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "Defense"
+   ],
+   "impact": 50,
+   "confidence": 70,
+   "category": "Orders",
+   "action": "",
+   "reason": [
+    "Shares already rallied significantly after the news.",
+    "No direct symbol candidate provided from the allowed list."
+   ],
+   "risks": [
+    "Price may face profit booking after a sharp rally."
+   ],
+   "plain": "An explosive maker's shares surged after winning large defense contracts.",
+   "why": "Big orders can boost future revenue, but buying after a massive rally carries high risk.",
+   "check": "",
+   "original": "Premier Explosives saw huge trading volume with a combined 7.79 million equity shares-representing 14.5% of the company's total equity-changing hands on the NSE and BSE till 10:09 AM on Tuesday.",
+   "latency": 811.3,
    "lane": "fast"
   },
   {
@@ -2135,6 +2167,37 @@
    }
   },
   {
+   "id": "2ce5e5653d4ad5db",
+   "time": "2026-12-29T09:59:58+05:30",
+   "headline": "Ola Electric shares soar 7% as NSE announces inclusion in F&O segment",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/ola-electric-shares-jump-nearly-7-as-nse-announces-entry-into-f-o-segment-126122900142_1.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "Auto"
+   ],
+   "impact": 60,
+   "confidence": 80,
+   "category": "Derivatives",
+   "action": "Watch for increased volatility as futures and options inclusion approaches.",
+   "reason": [
+    "Inclusion in the F&O segment typically increases liquidity and trader interest.",
+    "No direct symbol candidate provided from the allowed list."
+   ],
+   "risks": [
+    "F&O inclusion can sometimes lead to high speculative volatility."
+   ],
+   "plain": "An electric vehicle maker's shares rose after being added to the derivatives trading segment.",
+   "why": "Joining the futures and options segment often brings more institutional participation and trading volume.",
+   "check": "Observe how trading volumes change in the cash market ahead of the effective date.",
+   "original": "Ola Electric shares gained nearly 7 per cent on Tuesday as NSE announced plans to introduce F&O contracts on the stock from January 27, 2027.",
+   "lane": "fast"
+  },
+  {
    "id": "5dbf44abe3002288",
    "time": "2026-12-29T09:59:56+05:30",
    "headline": "Ola Electric shares jump nearly 7% as NSE announces entry into F&O segment",
@@ -2409,70 +2472,6 @@
    "check": "",
    "original": "Ten Nifty Microcap 250 stocks delivered triple-digit gains in 2026, beating broader benchmarks. Sigma Advanced Systems led with a 403.67% rise, reflecting its defence, aerospace and technology services presence. Shilpa Medicare, Diamond Power Infrastructure and Aeroflex Industries advanced 197.45%, ",
    "latency": 1126.9,
-   "lane": "fast"
-  },
-  {
-   "id": "2ee14b325e02f1c2",
-   "time": "2026-12-29T09:32:29+05:30",
-   "headline": "US stock market today: Xerox share price jumps 35% despite Wall Street sell-off; rises 220% in 7 sessions",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-today-xerox-share-price-jumps-35-despite-wall-street-sell-off-rises-220-in-7-sessions-11798514908415.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "US Markets"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Global Markets",
-   "action": "No action required for Indian listed stocks.",
-   "reason": [
-    "News concerns a US-listed company (Xerox).",
-    "No direct impact on NSE-listed entities."
-   ],
-   "risks": [],
-   "plain": "A US company's stock price rose sharply while other US stocks fell.",
-   "why": "This event happens in the US market and does not directly change the value of Indian companies.",
-   "check": "",
-   "original": "US stock market today: Xerox share price today opened with an upside gap at $1.39 per stock and finished at $1.77 per share, recording over 35% rise against previous close of $1.31 per share",
-   "latency": 199.4,
-   "lane": "fast"
-  },
-  {
-   "id": "e65fd224053c0802",
-   "time": "2026-12-29T09:29:33+05:30",
-   "headline": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-   "source": "CNBC World Markets",
-   "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-   "section": "global",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Energy",
-    "Shipping"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Geopolitics",
-   "action": "Monitor global oil prices for sustained spikes that might affect Indian import costs.",
-   "reason": [
-    "No specific Indian listed company is named.",
-    "Geopolitical tension is a broad macro factor, not a direct stock-specific event."
-   ],
-   "risks": [
-    "Potential oil price volatility.",
-    "Market sentiment shifts due to geopolitical uncertainty."
-   ],
-   "plain": "US and Iran are arguing about control of a key oil shipping route.",
-   "why": "This is a global political issue that does not directly change the business of any specific Indian company today.",
-   "check": "",
-   "original": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
-   "latency": 104.1,
    "lane": "fast"
   }
  ]
