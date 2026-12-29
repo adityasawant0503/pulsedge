@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T12:02:24+05:30",
+ "updated": "2026-12-29T12:03:23+05:30",
  "items": [
   {
    "id": "af0b49377d5a2529",
@@ -324,6 +324,50 @@
    "check": "",
    "original": "Ashoka Buildcon Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 53.8,
+   "lane": "fast"
+  },
+  {
+   "id": "c75a84716029b7cf",
+   "time": "2026-12-29T11:48:56+05:30",
+   "headline": "NSE, Jio Platforms among 50 stocks to see lock-in expiries in January. Do you own any?",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-jio-platforms-among-50-stocks-to-see-lock-in-expiries-in-january-do-you-own-any/slideshow/137130271.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "HDBFS",
+     "direction": "up"
+    },
+    {
+     "symbol": "ANTHEM",
+     "direction": "up"
+    },
+    {
+     "symbol": "NUVAMA",
+     "direction": "up"
+    },
+    {
+     "symbol": "SBIN",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 15,
+   "confidence": 30,
+   "category": "Low importance",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company, but nothing in it usually moves a share price.",
+   "check": "",
+   "original": "Nuvama estimates about 50 Indian stocks will see pre-listing shareholder lock-ins expire in January 2027. Through March, 149 stocks are projected to unlock shares worth more than $100 billion. January names include SBI Funds Management, HDB Financial Services, Anthem Biosciences, Jio Platforms and N",
+   "latency": 867.9,
    "lane": "fast"
   },
   {
@@ -2410,36 +2454,6 @@
    "why": "Routine updates on fund values are procedural requirements and do not change the underlying investment value.",
    "check": "",
    "original": "GOLDBND : Bandhan AMC Limited has informed the Exchange that the Net Asset Value (per unit) of Bandhan Mutual Fund - Bandhan Gold ETF as on December 28, 2026 is Rs. 124.1001. |SUBJECT: Declaration of NAV",
-   "latency": 140.0,
-   "lane": "fast"
-  },
-  {
-   "id": "611c4074a854ce8e",
-   "time": "2026-12-29T10:16:00+05:30",
-   "headline": "Bandhan Nifty 50 ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financial Services"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Corporate Disclosure",
-   "action": "",
-   "reason": [
-    "Routine NAV filing for an index exchange-traded fund.",
-    "No direct impact on listed equities."
-   ],
-   "risks": [],
-   "plain": "An index-based exchange-traded fund released its routine daily net asset value details.",
-   "why": "Standard regulatory disclosures of fund values do not impact stock prices.",
-   "check": "",
-   "original": "Bandhan AMC Limited has informed the Exchange that the Net Asset Value (per unit) of IDFC Mutual Fund - IDFC Nifty ETF as on December 28, 2026 is Rs. 281.0781. |SUBJECT: Declaration of NAV",
    "latency": 140.0,
    "lane": "fast"
   }
