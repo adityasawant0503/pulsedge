@@ -121,6 +121,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
     <p class="note" style="margin-top:0">Two kinds of Act verdict looked stronger in our early data. A pattern found by looking back proves little, so we wrote the rules down on 15 Dec 2026 and count only verdicts made after that. A rate appears here only once 50 next-day results are in, whatever it turns out to be.</p>
     <div class="tiles" id="cohort-tiles"></div>
   </section>
+  <p class="note" id="wrongnote" hidden></p>
   <p class="note" id="note">A verdict is a hit when the stock closed the way the verdict said at the next NSE close after the news reached readers; the size of the move isn't counted. Act is the only verdict that says to act, so it leads; Watch means "keep an eye on it" and is counted in the line above for completeness. "Since 20 Nov" is when the stricter Act checks and today's way of measuring took effect; the all-Act figure includes the earlier, looser rules. Small samples swing a lot: read the ± as the range the true rate could plausibly sit in. Most of a news move happens before anyone can act on it, so these figures are lower than a measure from before the news would show. That is the honest version.</p>
 
   <div class="hbar">
@@ -165,7 +166,9 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
   function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
   function pct(v){if(v==null)return '<span class="dim">pending</span>';return '<span class="'+(v>0?"pos":v<0?"neg":"dim")+'">'+(v>0?"+":"")+v.toFixed(2)+'%</span>'}
   function day(t){var d=new Date(t);return d.toLocaleDateString("en-IN",{day:"numeric",month:"short",timeZone:"Asia/Kolkata"})+" "+d.toLocaleTimeString("en-IN",{hour:"2-digit",minute:"2-digit",hour12:false,timeZone:"Asia/Kolkata"})}
+  var DASH='<span class="dim">–</span>';
   function result(c){
+    if(c.wrong)return '<span class="tag">Wrong company, not scored</span>';
     if(!c.scored)return '<span class="tag">not scored</span>';
     var h=c.hit5!=null?c.hit5:c.hit1;if(h==null)return '<span class="tag">open</span>';
     return '<span class="tag '+(h?"hit":"miss")+'">'+(h?"Right":"Wrong")+(c.hit5!=null?", 5 days":", 1 day")+'</span>';
@@ -179,7 +182,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
       var dir=c.dir==="up"?"▲ Up":c.dir==="down"?"▼ Down":"Either way";
       return '<tr><td class="c-date">'+day(c.time)+'</td><td class="sym">'+esc(c.symbol)+'</td><td><span class="tag">'+dir+(c.call==="watch"?", Watch":"")+'</span></td>'+
         '<td class="n c-entry">'+(c.entry?c.entry.toLocaleString("en-IN",{maximumFractionDigits:2}):'<span class="dim">–</span>')+'</td>'+
-        '<td class="n c-r1" data-l="1D">'+pct(c.r1)+'</td><td class="n c-r5" data-l="5D">'+pct(c.r5)+'</td><td class="c-res">'+result(c)+'</td>'+
+        '<td class="n c-r1" data-l="1D">'+(c.wrong?DASH:pct(c.r1))+'</td><td class="n c-r5" data-l="5D">'+(c.wrong?DASH:pct(c.r5))+'</td><td class="c-res">'+result(c)+'</td>'+
         '<td class="c-hl"><span class="hl">'+(c.url?'<a href="'+esc(c.url)+'" target="_blank" rel="noopener">'+esc(clean(c.headline))+'</a>':esc(clean(c.headline)))+'</span></td></tr>';
     }).join("");
     $("more").hidden=calls.length<=max;$("more").textContent="Show 60 more of "+calls.length.toLocaleString("en-IN");
@@ -191,7 +194,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
     var sc=rows.filter(function(c){return c["hit"+h]!=null}),n=sc.length,hits=sc.filter(function(c){return c["hit"+h]}).length,z=1.96,p=n?hits/n:0;
     return {n:n,hits:hits,rate:n?Math.round(p*100):null,pm:n?Math.round(z*Math.sqrt(p*(1-p)/n+z*z/(4*n*n))/(1+z*z/n)*100):0};
   }
-  function move(rows){var v=rows.filter(function(c){return c.r1!=null}).map(function(c){return c.r1*(c.dir==="down"?-1:1)});return v.length?v.reduce(function(a,b){return a+b},0)/v.length:null}
+  function move(rows){var v=rows.filter(function(c){return c.r1!=null&&!c.wrong}).map(function(c){return c.r1*(c.dir==="down"?-1:1)});return v.length?v.reduce(function(a,b){return a+b},0)/v.length:null}
   function show(id,st){$(id).textContent=st.rate!=null?st.rate+"%":"–"}
   function tiles(){
     var all=data.calls||[],act=all.filter(isAct),cur=act.filter(function(c){return c.time.slice(0,10)>=CUT});
@@ -203,6 +206,8 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
     $("t-mv").textContent=mv!=null?(mv>0?"+":"")+mv.toFixed(2)+"%":"–";$("t-mvs").textContent="avg next-day move in the called direction, Act since 20 Nov";
     var s=data.summary||{},d1=s.d1||{},d5=s.d5||{},extra=c5.n>=20?" Five days later, Act verdicts since 20 Nov: "+c5.rate+"% ("+c5.hits+" of "+c5.n+").":" Five-day results for Act verdicts since 20 Nov are still building ("+c5.n+" scored).";
     $("allnote").textContent="All verdicts, Watch included: "+(d1.hit_rate!=null?d1.hit_rate+"% next day ("+d1.hits+" of "+d1.scored+")":"–")+(d5.hit_rate!=null?", "+d5.hit_rate+"% at five days ("+d5.hits+" of "+d5.scored+")":"")+"."+extra;
+    var wr=all.filter(function(c){return c.wrong}).length,wa=act.filter(function(c){return c.wrong}).length;
+    if(wr){$("wrongnote").hidden=false;$("wrongnote").textContent="On 29 December 2026 we checked every verdict against its full story. "+wa+" of "+act.length+" Act verdicts, and "+wr.toLocaleString("en-IN")+" of "+all.length.toLocaleString("en-IN")+" verdicts in all, had been filed under the wrong company: Indigo Paints news under IndiGo, for example, or oil price news under Oil India. They stay in the list below, marked, and count in none of the percentages, whichever way the price went. The matching has since been corrected. The same check found that verdicts from 9 to 12 November were being measured from the 13 November price; they are now measured from the right day."}
     var co=data.cohorts||[];
     if(co.length){
       $("cohorts").hidden=false;

@@ -20,6 +20,10 @@ traded and made the calls look far better than anyone could have done (61% vs ab
 
 paper_book() keeps the paper-trading log (data/paper.json): rules fixed on 20 Nov 2026, trades from then on.
 
+state/wrong_company.json lists the calls filed under the wrong company ("Indigo Paints" news under IndiGo), found on
+29 Dec 2026 by running companies.wrong_tags() over the full text of every call, whatever its result. They stay on the
+page, marked "wrong company", and count in no percentage. The list is fixed: it isn't added to as results come in.
+
 A call counts towards the hit rate only when the AI gave the stock a direction (up/down).
 Keyword-rule calls have no real direction, so they show the price move but are never scored.
 """
@@ -39,11 +43,13 @@ DATA = os.path.join(HERE, "..", "pulsedge", "data")
 STATE = os.path.join(HERE, "state")
 CLOSES = os.path.join(STATE, "closes.json")
 TRACK = os.path.join(DATA, "track.json")
+WRONG = os.path.join(STATE, "wrong_company.json")
 IST = timezone(timedelta(hours=5, minutes=30))
 NOW = datetime.now(IST)
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 
-KEEP_SESSIONS = 30     # closes kept per symbol: enough for 5D on calls up to ~5 weeks old
+KEEP_SESSIONS = 100    # closes kept per symbol: must reach back past KEEP_DAYS, because every call is re-scored on each run
+                       # (30 was too few: by late December the calls of 9-12 Nov were measured from the 13 Nov close)
 KEEP_DAYS = 120        # calls kept on the page
 LOOKBACK_DAYS = 14     # how far back to fill missing bhavcopies
 TRACKED_CALLS = {"watch", "act", "buy", "sell"}
@@ -201,6 +207,15 @@ def add_calls(track, feed):
     return new
 
 
+def mark_wrong_company(track):
+    """Marks the calls in state/wrong_company.json; "scored" is off, so no rate counts them. Returns how many."""
+    bad = {tuple(x) for x in load(WRONG, {}).get("calls", [])}
+    for c in track["calls"]:
+        if (c["id"], c["symbol"]) in bad and not c.get("wrong"):
+            c["wrong"], c["was_scored"], c["scored"] = True, c["scored"], False
+    return sum(bool(c.get("wrong")) for c in track["calls"])
+
+
 READ_DELAY = timedelta(minutes=15)     # the news run's cadence: by then the item is in the terminal
 
 
@@ -216,9 +231,12 @@ def closed_by(t, days):
 
 
 def entry_session(t, days):
-    """Index of the first session that closed after the news reached readers (t + READ_DELAY)."""
+    """Index of the first session that closed after the news reached readers (t + READ_DELAY); None when the stored
+    prices don't reach back to the news, so an old call is never measured from a later day."""
     i = closed_by(t + READ_DELAY, days)
-    j = 0 if i is None else i + 1
+    if i is None:
+        return None
+    j = i + 1
     return j if j < len(days) else None
 
 
@@ -268,6 +286,7 @@ def summarise(calls):
     return {
         "calls": len(calls),
         "scored_calls": sum(c["scored"] for c in calls),
+        "wrong_company": sum(bool(c.get("wrong")) for c in calls),
         "d1": rate(1), "d5": rate(5),
         "avg_abs_move_1d": round(sum(moved) / len(moved), 2) if moved else None,
         # how much of the move had already happened by the entry: on the news day, and from the alert to that close
@@ -391,6 +410,7 @@ def main():
     track["calls"] = [c for c in track["calls"] if c["time"] >= cutoff]
     wanted = {s.get("symbol") for s in universe.get("stocks", []) if isinstance(s, dict)} | {c["symbol"] for c in track["calls"]}
     added = refresh_closes(closes, wanted)
+    wrong = mark_wrong_company(track)
     score(track, closes)
     track["calls"].sort(key=lambda c: c["time"], reverse=True)
     out = {
@@ -398,13 +418,14 @@ def main():
         "summary": summarise(track["calls"]),
         "method": "Entry is the first NSE close after the news reached readers (15 minutes after it came out); 1D and "
                   "5D are the closes 1 and 5 sessions later. Only AI calls with an up/down direction count towards the "
-                  "hit rate.",
+                  "hit rate; calls filed under the wrong company are marked and don't count.",
         "source": "NSE end-of-day bhavcopy",
         "cohorts": cohort_book(track["calls"]),
         "calls": track["calls"],
     }
-    paper = paper_book(track["calls"], closes)
-    log(f"track: {new} new calls, {added} new sessions, {len(closes.get('sessions', {}))} sessions stored")
+    # the owner's paper log keeps the trades its fixed rules made at the time, wrong company or not
+    paper = paper_book([{**c, "scored": c.get("was_scored", c["scored"])} for c in track["calls"]], closes)
+    log(f"track: {new} new calls, {wrong} marked wrong company, {added} new sessions, {len(closes.get('sessions', {}))} sessions stored")
     log("summary: " + json.dumps(out["summary"]))
     log("paper: " + "; ".join(f"{s['id']} {json.dumps(s['summary'])}" for s in paper["strategies"]))
     if dry:

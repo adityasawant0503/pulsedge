@@ -12,7 +12,8 @@ DROP = re.compile(r"\b(limited|ltd|india|industries|corporation|company|co)\b")
 END = re.compile(r"(\s+(limited|ltd|company|co|corporation|corp|india))+$")
 # well-known names that contain a listed company's name but are not it
 OTHERS = ["reserve bank of india", "central bank of india", "south indian bank", "indian banks association", "supreme court",
-          "oil and gas", "new india assurance", "government of india", "cyient dlm", "tata motors pv", "tata motors passenger"]
+          "oil and gas", "new india assurance", "government of india", "cyient dlm", "tata motors pv", "tata motors passenger",
+          "embassy developments", "embassy one"]
 # everyday words, and the exchanges: these need "Ltd", "shares", "Industries" and so on right after them
 EVERYDAY = {"oil", "coal", "idea", "clean", "solar", "supreme", "urban", "engineers", "cements", "page", "pi", "rec",
             "inox", "godrej", "aarti", "minda", "balkrishna", "graphite", "persistent", "signature", "choice", "sci",
@@ -20,18 +21,25 @@ EVERYDAY = {"oil", "coal", "idea", "clean", "solar", "supreme", "urban", "engine
 # two-word names that are also ordinary phrases: every word must be capitalised, outside all-capitals wire lines
 PHRASES = {"global health", "power finance", "prime focus", "blue star", "black box", "data patterns"}
 AFTER = r"(?= (?:ltd|limited|industries|india|corporation|shares?|stock|q[1-4]|s (?:shares?|q[1-4])) )"
-# the exchanges are in every other headline; these words after the name mean the listed company itself
+# BSE and MCX are listed companies and also the place things trade: "on BSE", "BSE 500", "NSE, BSE holidays" and
+# "MCX gold" are the place; anything else ("BSE gets Sebi's approval", "Angel One, BSE fall 6%") is the company
 EXCHANGES = {"bse", "mcx"}
-EXCHANGE_AFTER = AFTER[:-3] + r"|and other (?:\w+ )?(?:\w+ )?stocks|overhauls|hikes|revises|launches|reports|posts) )"
+PLACE_BEFORE = (r"(?:(?<= add on)|(?<= bullish on)|(?<! on)(?<! nse)(?<! nse and)(?<! nse or)(?<! nse vs)(?<! nse xx)(?<! from)"
+                r"(?<! the)(?<! direct)(?<! against)(?<! a)(?<! for)(?<! prudential)(?<! life)(?<! edelweiss)(?<! zerodha))")
+PLACE_AFTER = (r"(?! (?:\d|xx nse|and nse|or nse|nse|sensex|midcap|smallcap|largemid|top \d|total|liquid|sme|main|filing|listing|listed|"
+               r"trading|traders|holiday|muhurat|bulk|gold|silver|copper|crude|natural|rates?|prices?|bullion (?!index)) ?)")
 # "Emami Paper Mills", "IDBI Trusteeship": the next word makes it another company
 OTHER_FIRM = (r"(?! (?:paints?|paper|sugar|trusteeship|infrastructure|infra|engineering|finance|fincorp|capital|power|energy|cements?|"
               r"hotels|pharma\w*|foods?|chemicals?|motors|steels?|textiles?|fashion|realty|housing|insurance|life|securities|amc|"
               r"mutual|prudential|foundation|trust|drugs|aluminium|oil|solar|polymers?|wind|wiring|dlm|gilts|enviro|agro\w*|consumer|properties|logistics|terminals|auto|electricals?|"
               r"polymers?|plastics?|retail|spinning|lifesciences|laboratories|technologies|projects|ventures|bank|petro\w*) )")
 FILING = re.compile(r"^\s*(?:the exchange (?:had|has) sought clarification from\s+)?(.{2,90}?)"
-                    r"(?:\s*:\s|\s[-–]\s|\s+(?:has|have) (?:informed|submitted|intimated)\b|\s+(?=with respect to|for the quarter))", re.I)
+                    r"(?:\s*:(?:\s|(?=[A-Z₹]))|\s[-–]\s|\s+(?:has|have) (?:informed|submitted|intimated)\b|\s+(?=with respect to|for the quarter))", re.I)
 # everyday names that differ from the registered one
 ALSO = {"sbi": "SBIN", "l&t": "LT", "airtel": "BHARTIARTL", "zomato": "ETERNAL", "vedanta aluminium": "VAML",
+        # arms that aren't listed themselves: their news is the parent's
+        "tata power renewable energy": "TATAPOWER", "iifl home finance": "IIFL", "iifl samasta finance": "IIFL",
+        "idbi capital markets & securities": "IDBI", "jm financial services": "JMFINANCIL",
         "signature global": "SIGNATURE", "voda idea": "IDEA",
         "dr reddy": "DRREDDY", "dr reddy laboratories": "DRREDDY", "divi": "DIVISLAB", "divi lab": "DIVISLAB", "divi laboratories": "DIVISLAB"}
 _cache = {}
@@ -62,7 +70,7 @@ def names(universe):
 
         def tail(p, sym):
             if p in EXCHANGES:
-                return EXCHANGE_AFTER
+                return PLACE_AFTER
             if p in EVERYDAY:
                 return AFTER
             if not sym:
@@ -71,7 +79,8 @@ def names(universe):
             more = full[sym][len(p) + 1:].split() if full[sym].startswith(p + " ") else []
             return f"(?:(?= {re.escape(more[0][:5])})|{OTHER_FIRM})" if more else OTHER_FIRM
         _cache.clear()
-        _cache[key] = ([(p, sym, re.compile(" " + re.escape(p) + tail(p, sym) + "(?= )")) for p, sym in order], full)
+        _cache[key] = ([(p, sym, re.compile((PLACE_BEFORE if p in EXCHANGES else "") + " " + re.escape(p) + tail(p, sym) + "(?= )"))
+                        for p, sym in order], full)
     return _cache[key]
 
 
