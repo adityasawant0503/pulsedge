@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>try{var t=localStorage.getItem("th");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<title>PulsEdge with your firm's name on it</title>
+<meta name="description" content="Type your firm's name, add your logo and see the pages your advisers and clients would use.">
+<meta property="og:site_name" content="PulsEdge">
+<meta property="og:title" content="PulsEdge with your firm's name on it">
+<meta property="og:description" content="Type your firm's name, add your logo and see the pages your advisers and clients would use.">
+<meta property="og:image" content="https://adityasawant0503.github.io/pulsedge/assets/share.jpg?v=3">
+<meta name="theme-color" content="#2b10ff">
+<link rel="icon" type="image/png" href="assets/favicon.png?v=3">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,100..800&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/personal.css">
+<script src="assets/firm.js"></script>
+<style>
+.pg h1{max-width:15ch}
+.fz{display:grid;grid-template-columns:minmax(0,1fr) 414px;gap:clamp(36px,6vw,104px);align-items:start}
+.fm{display:grid;gap:30px;max-width:600px}
+.sho{position:sticky;top:96px}.sho p{margin-top:12px;font-size:16px}
+.ph{border:12px solid #000;box-shadow:0 0 0 1.5px var(--line);border-radius:44px;overflow:hidden;background:var(--bg);height:min(740px,calc(100vh - 170px));min-height:480px}
+.ph iframe{display:block;width:100%;height:100%;border:0}
+@media (max-width:920px){.fz{grid-template-columns:minmax(0,1fr)}.sho{position:static;max-width:414px;width:100%}.ph{height:640px}}
+.pg input[type=color]{width:120px;height:50px;padding:5px;background:var(--fld);border:1.5px solid var(--ink);border-radius:var(--r);cursor:pointer}
+.lk{border:0;background:none;padding:6px 0;font-weight:600;text-decoration:underline;text-underline-offset:.22em}
+.lnk{border-top:2px solid var(--ink);max-width:860px}.lnk li{display:grid;grid-template-columns:180px minmax(0,1fr);gap:4px 24px;padding:14px 0 12px;border-bottom:1px solid var(--line)}
+.lnk a{font-weight:600;justify-self:start}.lnk span{color:var(--ink2)}@media (max-width:620px){.lnk li{grid-template-columns:1fr}}
+.wide{max-width:66ch}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top">
+  <div class="in bar">
+    <a class="logo" href="index.html" aria-label="PulsEdge home"><svg viewBox="0 0 75.8 100" aria-hidden="true"><path d="M54.14 6.25L54.14 6.24L54.13 6.25L43.31 0.00L32.49 6.25L32.48 6.24L32.48 6.25L32.46 6.26L32.48 6.27L32.48 31.23L21.67 24.99L10.85 31.24L10.83 31.23L10.83 31.25L10.82 31.25L10.83 31.26L10.83 43.76L21.64 50.00L0.02 62.48L0.01 62.47L0.01 62.48L0.00 62.49L0.01 62.50L0.01 74.99L10.83 81.24L10.83 81.26L10.85 81.25L10.86 81.26L10.86 81.24L32.48 68.76L32.48 93.74L43.30 99.99L43.30 100.00L43.31 99.99L43.32 100.00L43.32 99.99L54.14 93.74L54.14 68.76L64.94 74.99L64.94 75.01L64.95 75.00L64.97 75.01L64.97 74.99L75.79 68.75L75.79 56.25L75.80 56.24L75.79 56.24L75.79 56.22L75.77 56.23L54.14 43.74L54.14 6.27L54.16 6.26Z" opacity=".45"/><path d="M32.49 43.75L10.85 31.25L10.85 43.75L21.67 50.00ZM32.49 43.75L43.31 50.00L43.31 12.51L32.49 6.26ZM43.31 50.00L43.31 62.49L64.95 74.99L64.95 62.49ZM43.31 62.49L32.49 68.74L32.49 93.73L43.31 99.98ZM0.02 74.99L10.85 81.24L10.85 68.74L0.02 62.49Z" opacity=".46"/><path d="M32.49 43.75L0.02 62.49L10.85 68.74L43.31 50.00ZM32.49 43.75L32.49 31.25L21.67 25.01L10.85 31.25ZM43.31 50.00L64.95 62.49L75.77 56.24L54.13 43.75ZM43.31 12.51L54.13 6.26L43.31 0.01L32.49 6.26Z"/></svg>PulsEdge</a>
+    <div class="tools">
+      <button class="thm" id="thm" type="button" aria-label="Switch to dark mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" hidden><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
+      
+    </div>
+  </div>
+</header>
+<main class="pg" id="main">
+<h1>See it with your firm&#8217;s name.</h1>
+<p class="lead">Type your details and add your logo. As you go, the sample phone shows the page your clients would get.</p>
+<div class="fz part">
+  <form class="fm" id="ff" novalidate>
+    <div class="f"><label for="n">Your firm&#8217;s name</label><input type="text" id="n" maxlength="48" autocomplete="organization"></div>
+    <div class="f"><b id="ll">Logo</b><small>PNG, JPG or SVG. It isn&#8217;t uploaded anywhere; it stays in this browser.</small>
+      <div class="row"><button class="btn sm line" id="lb" type="button">Choose a logo</button><button class="lk" id="lx" type="button" hidden>Remove it</button></div><input type="file" id="lf" accept="image/png,image/jpeg,image/svg+xml,image/webp" aria-labelledby="ll" hidden>
+      <label class="ck" id="nw" hidden><input type="checkbox" id="nm"><span>The logo already shows our name</span></label><p class="say" id="ls" role="status"></p></div>
+    <div class="f"><label for="col">Your colour</label><small id="ch">We take it from your logo. Change it if it&#8217;s not the right one.</small><input type="color" id="col" value="#14532d"></div>
+    <div class="f"><label for="wa">WhatsApp number for your clients</label><small>&#8220;Message your adviser&#8221; opens a chat with this number.</small><input type="tel" id="wa" autocomplete="tel" placeholder="98765 43210"></div>
+    <div class="f"><label for="rg">SEBI registration</label><small>Optional. It goes at the foot of every page.</small><input type="text" id="rg" maxlength="140" placeholder="SEBI-registered investment adviser, INA000000000"></div>
+    <div class="f"><label for="st">Website</label><small>Optional. Your logo links to it.</small><input type="text" id="st" inputmode="url" maxlength="200" placeholder="https://"></div>
+  </form>
+  <div class="sho">
+    <div class="ph"><iframe id="fr" title="Your clients' page, with your firm's name"></iframe></div>
+    <p class="mute">Sample client, real news and prices.</p>
+  </div>
+</div>
+<section class="part">
+  <h2>Look around as your firm</h2>
+  <ul class="lnk">
+    <li><a id="o1" target="_blank" rel="noopener">Client book</a><span>Your list of clients, with calls due and this week&#8217;s news on each</span></li>
+    <li><a id="o2" target="_blank" rel="noopener">Call sheet</a><span>What moved, what happened and which dates are coming, on one printed sheet</span></li>
+    <li><a id="o3" target="_blank" rel="noopener">Client&#8217;s page</a><span>What your client opens on their phone</span></li>
+    <li><a id="o4" target="_blank" rel="noopener">Setup form</a><span>Three minutes for a new client. Their answers go to your WhatsApp</span></li>
+  </ul>
+</section>
+<section class="part" id="on">
+  <h2>Use it with your clients</h2>
+  <p class="wide">Save your details as a small file and send it to us on WhatsApp. We switch your pages on and send back your links. Your clients&#8217; pages say that the news comes from PulsEdge, and that the advice is yours.</p>
+  <div class="row" style="margin-top:18px"><button class="btn" id="sv" type="button">Save our details</button><a class="btn line" id="sd" target="_blank" rel="noopener">Message PulsEdge on WhatsApp</a></div>
+  <p class="say" id="ss" role="status"></p>
+</section>
+</main>
+<footer class="foot thin">
+  <div class="in"><div class="law" style="margin:0;padding:0;border:0"><p>Educational information only. PulsEdge is not registered with SEBI as an investment adviser or research analyst.</p><p>PulsEdge, Bengaluru, India. <a href="privacy.html">Privacy</a>, <a href="terms.html">terms</a> and <a href="disclosures.html">disclosures</a>.</p></div></div>
+</footer>
+<script src="assets/theme.js"></script>
+<script src="assets/personal.js"></script>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)},f=FM.clean(PE.get("pe_firm",null),true)||{},pic={logo:f.logo||"",icon:f.icon||"",bare:!!f.bare},t,
+    ASHA={fm:"preview",id:"s1",n:"Asha",s:["TATASTEEL","HDFCBANK","RELIANCE","SUNPHARMA","MARUTI","TCS"],f:[],big:1,how:"WhatsApp",when:"Evening",wk:2,q:"What a buyback is",on:"2026-12-01"};
+  if(f.name&&f.name!=="Your Firm")$("n").value=f.name;if(f.color)$("col").value=f.color;if(f.wa)$("wa").value=f.wa;$("rg").value=f.reg||"";$("st").value=f.site||"";$("nm").checked=!!f.named;
+
+  function now(){
+    var site=$("st").value.trim();if(site&&!/^https?:/i.test(site))site="https://"+site;
+    return {name:$("n").value.trim()||"Your Firm",wa:PE.phone($("wa").value),color:$("col").value,logo:pic.logo,icon:pic.icon,bare:pic.bare,named:!!pic.logo&&$("nm").checked,reg:$("rg").value.trim(),site:site.replace(/^http:/i,"https:")};
+  }
+  function code(n){return n.toLowerCase().replace(/&/g," and ").replace(/\b(private|pvt|limited|ltd|llp)\b\.?/g," ").normalize("NFD").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,32).replace(/-+$/,"")}
+  function draw(){
+    $("nw").hidden=$("lx").hidden=!pic.logo;$("lb").textContent=pic.logo?"Change the logo":"Choose a logo";
+    clearTimeout(t);t=setTimeout(function(){PE.put("pe_firm",now());$("fr").contentWindow.location.reload()},350);
+  }
+  PE.put("pe_firm",now());$("nw").hidden=$("lx").hidden=!pic.logo;if(pic.logo)$("lb").textContent="Change the logo";
+  $("fr").src=PE.url(ASHA);
+  $("o1").href="client-book.html#f=preview";$("o2").href="client-book.html#f=preview&sheet=sample1";$("o3").href=PE.url(ASHA);$("o4").href="onboard.html#f=preview";
+  $("sd").href=PE.wa("Hi PulsEdge, I'd like the adviser version for our firm. Here are our details (attach the file you saved).");
+  $("ff").addEventListener("input",function(e){if(e.target.type!=="file")draw()});$("ff").addEventListener("submit",function(e){e.preventDefault()});
+
+  // ---------- the logo: trimmed, made small, and its main colour picked out ----------
+  function shape(img){
+    var w=img.naturalWidth||600,h=img.naturalHeight||300,k=Math.min(1,900/Math.max(w,h));if(w<300&&h<300)k=Math.min(4,600/Math.max(w,h));
+    var c=document.createElement("canvas"),x=c.getContext("2d",{willReadFrequently:true});c.width=Math.max(1,Math.round(w*k));c.height=Math.max(1,Math.round(h*k));x.drawImage(img,0,0,c.width,c.height);
+    var d=x.getImageData(0,0,c.width,c.height).data,W=c.width,H=c.height,i,a,seen=0,clear=0,white=0,bins={},px,py;
+    for(i=0;i<d.length;i+=4){a=d[i+3];if(a<128){clear++;continue}seen++;if(d[i]>228&&d[i+1]>228&&d[i+2]>228){white++;continue}
+      var hi=Math.max(d[i],d[i+1],d[i+2]),lo=Math.min(d[i],d[i+1],d[i+2]);if(hi-lo>46&&hi>50){var q=(d[i]>>4)+"."+(d[i+1]>>4)+"."+(d[i+2]>>4),b=bins[q]||(bins[q]=[0,0,0,0]);b[0]++;b[1]+=d[i];b[2]+=d[i+1];b[3]+=d[i+2]}}
+    var bare=clear>W*H*.03&&white>seen*.6,L=W,R=-1,T=H,B=-1;
+    for(py=0;py<H;py++)for(px=0;px<W;px++){i=(py*W+px)*4;if(d[i+3]<40||(!bare&&d[i]>244&&d[i+1]>244&&d[i+2]>244))continue;if(px<L)L=px;if(px>R)R=px;if(py<T)T=py;if(py>B)B=py}
+    if(R<0)throw new Error("blank");
+    function out(ow,oh,pad,bg){var o=document.createElement("canvas"),y=o.getContext("2d"),s=Math.min((ow-2*pad)/(R-L+1),(oh-2*pad)/(B-T+1)),cw=(R-L+1)*s,ch=(B-T+1)*s;
+      if(bg){o.width=ow;o.height=oh;y.fillStyle=bg;y.fillRect(0,0,ow,oh)}else{o.width=Math.max(1,Math.round(cw));o.height=Math.max(1,Math.round(ch))}
+      y.imageSmoothingQuality="high";y.drawImage(c,L,T,R-L+1,B-T+1,(o.width-cw)/2,(o.height-ch)/2,cw,ch);var u=o.toDataURL("image/png");return u.length>3e5?o.toDataURL("image/webp",.86):u}
+    var best=Object.keys(bins).map(function(q){return bins[q]}).sort(function(a,b){return b[0]-a[0]})[0],col="";
+    if(best&&best[0]>seen*.01)col="#"+[1,2,3].map(function(z){return ("0"+Math.round(best[z]/best[0]).toString(16)).slice(-2)}).join("");
+    return {bare:bare,color:col,wide:(R-L+1)/(B-T+1),logo:out(560,112,0,""),icon:function(bg){return out(180,180,22,bg)}};
+  }
+  function bad(m){$("ls").textContent=m;$("ls").className="say err"}
+  $("lb").addEventListener("click",function(){$("lf").click()});
+  $("lx").addEventListener("click",function(){pic={logo:"",icon:"",bare:false};$("nm").checked=false;$("ls").textContent="";draw()});
+  $("lf").addEventListener("change",function(){
+    var file=this.files[0];this.value="";if(!file)return;if(file.size>8e6)return bad("That file is over 8 MB. Choose a smaller one.");
+    var u=URL.createObjectURL(file),img=new Image();
+    img.onload=function(){try{var r=shape(img);if(r.color)$("col").value=r.color;pic={logo:r.logo,bare:r.bare,icon:r.icon(r.bare?$("col").value:"#ffffff")};$("nm").checked=r.wide>2.6;$("ls").textContent="";draw()}catch(e){console.error(e);bad("We couldn't read that picture. Try a PNG or JPG.")}URL.revokeObjectURL(u)};
+    img.onerror=function(){bad("We couldn't open that file. Try a PNG or JPG.");URL.revokeObjectURL(u)};img.src=u;
+  });
+
+  $("sv").addEventListener("click",function(){
+    var v=now(),k=code(v.name),s=$("ss");s.className="say err";
+    if(!$("n").value.trim()||k.length<2){s.textContent="Enter your firm's name first.";$("n").focus();return}
+    if(!FM.clean(v)){s.textContent="Enter the WhatsApp number your clients should message.";$("wa").focus();return}
+    var o={};Object.keys(v).forEach(function(q){if(v[q])o[q]=v[q]});
+    var a=PE.el("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(o,null,1)+"\n"],{type:"application/json"}));a.download=k+".json";a.click();
+    s.textContent="Saved as "+k+".json. Now send that file to us on WhatsApp.";s.className="say ok";
+  });
+})();
+</script>
+</body>
+</html>

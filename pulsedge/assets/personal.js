@@ -7,6 +7,7 @@
 window.PE=(function(){
   "use strict";
   var P={WA:"918073708940"},data=null;
+  P.firm=null;if(window.FM)FM.ready.then(function(f){if(f){P.firm=f;P.WA=f.wa}});
   P.el=function(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
   P.get=function(k,d){try{var v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}};
   P.put=function(k,v){try{if(v==null)localStorage.removeItem(k);else localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}};
@@ -15,7 +16,7 @@ window.PE=(function(){
   // n name, s shares, f sectors followed, big 1 = big news only, how WhatsApp|Phone|Email, when, wk week of the month
   // for the call, q what they want explained, id, on the date they joined
   P.enc=function(c){
-    var b=new TextEncoder().encode(JSON.stringify(c)),s="";b.forEach(function(x){s+=String.fromCharCode(x)});
+    var b=new TextEncoder().encode(JSON.stringify(c,function(k,v){return k==="fm"?undefined:v})),s="";b.forEach(function(x){s+=String.fromCharCode(x)});
     return btoa(s).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
   };
   P.dec=function(t){
@@ -31,11 +32,14 @@ window.PE=(function(){
     if(!c||typeof c!=="object")return null;
     var out={id:str(c.id,16).replace(/[^\w-]/g,"")||P.id(),n:str(c.n,40),s:list(c.s,60,20),f:list(c.f,20,60),how:str(c.how,12),when:str(c.when,12),wk:Math.min(4,Math.max(1,+c.wk||1)),q:str(c.q,240),on:/^\d{4}-\d\d-\d\d$/.test(c.on)?c.on:P.today()};
     if(c.big)out.big=1;
+    if(/^[a-z0-9][a-z0-9-]{1,39}$/.test(c.fm||""))out.fm=c.fm;
     return out.n&&out.s.length?out:null;
   };
   P.id=function(){var a=new Uint8Array(6);crypto.getRandomValues(a);return Array.prototype.map.call(a,function(x){return ("0"+x.toString(16)).slice(-2)}).join("")};
-  P.url=function(c){return new URL("my-page.html",location.href).href.split("#")[0]+"#c="+P.enc(c)};
-  P.fromUrl=function(u){var m=/[#&]c=([A-Za-z0-9_-]+)/.exec(String(u||""));return m?P.dec(m[1]):null};
+  // fm, the adviser firm's code (see firm.js), stays outside the coded part: #f=firm&c=...
+  P.hash=function(c){return "#"+(c.fm?"f="+c.fm+"&":"")+"c="+P.enc(c)};
+  P.url=function(c){return new URL("my-page.html",location.href).href.split("#")[0]+P.hash(c)};
+  P.fromUrl=function(u){u=String(u||"");var m=/[#&]c=([A-Za-z0-9_-]+)/.exec(u),f=/[#&]f=([a-z0-9][a-z0-9-]{1,39})(?=&|$)/.exec(u),c=m?P.dec(m[1]):null;if(c&&f)c.fm=f[1];return c};
   P.wa=function(text,phone){return "https://wa.me/"+(phone||P.WA)+"?text="+encodeURIComponent(text)};
   P.phone=function(p){var d=String(p||"").replace(/\D/g,"").replace(/^0+/,"");return d.length===10?"91"+d:d.length>10&&d.length<16?d:""};
 
@@ -69,9 +73,11 @@ window.PE=(function(){
   P.load=function(){
     if(data)return data;
     function j(u){return fetch(u,{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(u);return r.json()})}
-    return data=Promise.all([j("data/stocks.json"),j("data/events.json").catch(function(){return {events:[]}})]).then(function(r){
+    return data=Promise.all([j("data/stocks.json"),j("data/events.json").catch(function(){return {events:[]}}),window.FM?FM.ready:null]).then(function(r){
       P.d=r[0];P.ev=(r[1].events||[]).filter(function(e){return e.s});P.days=P.d.days;
       P.keep={};Object.keys(P.d.s).forEach(function(k){P.keep[k]=1});
+      var cap={},low={};P.d.news.forEach(function(r){(r.w||"").replace(/([a-z,’']\s+)([A-Za-z][a-z]{2,})\b/g,function(_,a,x){var k=x.toLowerCase();if(x===k)low[k]=1;else cap[k]=x;return _})});
+      Object.keys(cap).forEach(function(k){if(!low[k]&&!PLACES[k]&&!COMMON.test(k))PLACES[k]=cap[k]});
       return P;
     });
   };
@@ -109,14 +115,17 @@ window.PE=(function(){
     return P.ev.filter(function(e){return syms.indexOf(e.s)>=0&&e.d>=a&&e.d<=b}).sort(function(x,y){return x.d<y.d?-1:x.d>y.d?1:x.s<y.s?-1:1});
   };
   P.what=function(e){var t=e.t.replace(/^Ex-date: /,"").replace(/ \(board meeting\)/,"");return e.k==="ex"?t.replace(" - "," of ")+", for those who own the share before this date":t};
-  var PLACES={};"India Indian Gujarat Maharashtra Rajasthan Karnataka Telangana Kerala Odisha Punjab Haryana Bihar Assam Mumbai Delhi Bengaluru Chennai Hyderabad Kolkata Pune Ahmedabad Kanpur Goa Bangladesh Japan China Russia Russian Venezuela Venezuelan Europe European Germany France Singapore Dubai America American Africa Vietnam Korea Trump Middle East January February March April June July August September October November December".split(" ").forEach(function(x){if(x!=="Middle"&&x!=="East")PLACES[x.toLowerCase()]=x});
+  var PLACES={};"India Indian Gujarat Maharashtra Rajasthan Karnataka Telangana Kerala Odisha Punjab Haryana Bihar Assam Mumbai Delhi Bengaluru Chennai Hyderabad Kolkata Pune Ahmedabad Kanpur Goa Bangladesh Japan China Russia Russian Venezuela Venezuelan Europe European Germany France Singapore Dubai America American Africa Vietnam Korea Trump Andhra Pradesh Uttar Madhya Himachal Uttarakhand Jharkhand Chhattisgarh Tamil Nadu Trivandrum Kochi Jaipur Lucknow Noida Gurugram Nagpur Surat Vadodara Indore Coimbatore Visakhapatnam Nicobar Saudi Arabia Arabian Israel Canada Australia Brazil Asian Austria Sweden Mexico Nepal Nagar Middle East January February March April June July August September October November December".split(" ").forEach(function(x){if(x!=="Middle"&&x!=="East")PLACES[x.toLowerCase()]=x});
+  var COMMON=/^(energy|steel|banks?|technolog|housing|financ|power|industr|green|infra|cement|motors?|pharma|health|life|insurance|capital|foods?|chemical|defen[cs]e|board|government|company|exchange|services?|global|solar|electric|logistics|digital|retail|realty|hotels?|airport|oil|gas|metals?|mining|auto|products?|consumer|international|national|products|investors?|shares?|promoters?)/;
   // a headline without the capitals, and without repeating the company's own name in front
   P.head=function(r,sym){
     var h=window.calm?calm(r.h,P.keep):r.h;
     if(h!==r.h){          // it was all capitals: give names and places theirs back
-      var w={};r.s.concat(sym||[]).forEach(function(x){P.name(x).split(" ").forEach(function(y){if(y.length>2)w[y.toLowerCase()]=y})});
+      var w={};r.s.concat(sym||[]).forEach(function(x){P.name(x).split(" ").forEach(function(y){if(y.length>2&&!COMMON.test(y.toLowerCase()))w[y.toLowerCase()]=y})});
       h=h.replace(/[A-Za-z]{3,}/g,function(x){var k=x.toLowerCase();return w[k]&&(x!==k||w[k]!==x)?w[k]:PLACES[k]||x})
-        .replace(/\b(jan|feb|mar|apr|jun|jul|aug|sept?|oct|nov|dec)(?= \d)/g,function(x){return x.charAt(0).toUpperCase()+x.slice(1)}).replace(/\bIT(?= (?:is|was|has|had|will|may|can|would|says)\b)/g,"it");
+        .replace(/\b(jan|feb|mar|apr|jun|jul|aug|sept?|oct|nov|dec)(?=\.? \d)/g,function(x){return x.charAt(0).toUpperCase()+x.slice(1)}).replace(/\bIT(?= (?:is|was|has|had|will|may|can|would|says)\b)/g,"it");
+      P.names=P.names||Object.keys(P.d.s).map(function(k){return P.name(k)}).filter(function(n){return n.length>6}).map(function(n){return [n.toLowerCase(),n]});
+      var L=h.toLowerCase();P.names.forEach(function(n){var i=L.indexOf(n[0]);if(i>=0)h=h.slice(0,i)+n[1]+h.slice(i+n[1].length)});
     }
     var m=/^([^:]{2,70}):\s+(.{12,})$/.exec(h);
     if(m&&sym){
@@ -127,6 +136,62 @@ window.PE=(function(){
   };
   // "Maruti Suzuki India: price rise from January", but not "Maruti Suzuki India: Maruti Suzuki shares fall"
   P.titled=function(r,sym){var h=P.head(r,sym),f=P.name(sym).split(" ")[0].toLowerCase();return h.toLowerCase().indexOf(f)===0?h:P.name(sym)+": "+h};
+  // ---------- why it moved ----------
+  // One line of facts under a share: how it moved next to its industry, and the one story worth naming. It never says the
+  // story caused the move, and when there is nothing worth naming it says that too.
+  // Left out: guesses and opinions, tips, round-ups, price talk with no reason given, stories mainly about another company,
+  // and paperwork.
+  var TALK=/\?|\b(target|rating|upgrades?|downgrades?|brokerages?|analysts?|technical|chart|breakout|multibagger|buy or sell|should|stocks? to|top picks?|gainers|losers|sensex|nifty|new high|52-week|record high|all-time|market cap|streak|penny|smallcap stock|midcap stock|high-growth|attractive|outlook|valuation|experts?|what's|what investors|here's|why|bullish|bearish|undervalued|rebound|dream run|could|likely|might|may|big development|how news|tomorrow|share price|said to|reportedly|sources|as per|seen|expects?|estimates? of|will continue|interview|in focus|negative|positive|note by|capital -|commentary|turned up|power growth|impact:)\b|[(][-+]ve/i,
+    PAPER=/newspaper|trading window|analysts?\/|investor (meet|presentation|call)|earnings call|certificate|duplicate share|\besop|\besps|allotment of|credit rating|record of|general updates?|press release$|postal ballot|scrutini[sz]er|voting result|compliance|reg(ulation)?\.? ?\d+|book closure|board meeting|intimation of|shareholders? meeting|change in |appointment|resignation|cessation|\bsub: |sast|disclosure|business updates?|action\(s\)|strikes\/|amalgamation|updates?$/i,
+    STIFF=/^(the (board|notice|sanction|company|exchange)|this is|that |pursuant|pronouncement|revocation|we |in terms|with reference|dear|announcement|completion of the)/i,
+    PRICE=/\b(rises?|falls?|jumps?|surges?|slips?|drops?|tanks?|plunges?|climbs?|gains?|soars?|rall(y|ies)|zooms?|crash(es)?|sinks?|slumps?|dips?|vaults?|shares? (are )?(up|down))\b/i,
+    SET=[[/^Acquisition$/i,"Told NSE about an acquisition"],[/^Bagging\/Receiving of orders/i,"Told NSE it won an order"],[/^Acquisition \(including/i,"Told NSE about an acquisition"]];
+  function person(n){
+    n=n.replace(/\b(Private|Pvt|Limited|Ltd)\b\.?/gi,"").replace(/\s+/g," ").trim().replace(/[A-Za-z&.']+/g,function(w){return /^(LLP|LLC|LIC|SBI|HDFC|ICICI|UTI|HSBC|UBS|BNP|DSP|NSE|BSE|I{1,3}|IV|VI{0,2}|XV|PTE|NV|AG|SA|PLC|JP|GQG|ETF|US|UK)$/.test(w)?w:w.charAt(0).toUpperCase()+w.slice(1).toLowerCase()});
+    var w=n.split(" "),k=w.indexOf(w[0],1);return (k>1?w.slice(0,k):w.slice(0,6)).join(" ");       // "Goldman Sachs Trust II Goldman Sachs GQG..." is said once
+  }
+  function one(r,sym){
+    var d=/^(?:Bulk|Block) deal: (.+?) (sold|bought) .*\((₹[^)]+)\)$/.exec(r.h),h,cut;
+    if(d)return person(d[1])+" "+d[2]+" shares worth "+d[3].replace(/ cr$/," crore");
+    h=P.head(r,sym);var pre=/^([^:]{2,60}):\s+(.+)$/.exec(h);if(pre&&h.toLowerCase().indexOf(P.name(sym).toLowerCase())===0)h=pre[2];
+    h=h.replace(/^(press\s+|release\b[\s:\-\u2013]*)+/i,"");for(var i=0;i<SET.length;i++)if(SET[i][0].test(h))return SET[i][1];
+    cut=r.src==="NSE Announcements"&&r.h.length>=105&&!/[.!)'"]$/.test(r.h);                         // the exchange's own titles stop mid-word
+    h=h.split(/\s*(?:;|\|)\s*/)[0].replace(/^.{3,60}? has informed the (stock )?exchanges? (regarding|about|that) /i,"").replace(/^['"\u2018\u201c]+|['"\u2019\u201d.\u2026\s]+$/g,"")
+      .replace(/\b(rs\.?|inr) ?(?=\d)/gi,"₹").replace(/(\d) ?cr\b\.?/gi,"$1 crore").replace(/(\d) ?mln\b/gi,"$1 million").replace(/\(?\byoy\b\)?/gi,"from a year earlier").replace(/\bgoi\b/gi,"the government").replace(/\s+-ve\b/g,"");
+    if(h.length>120){h=h.slice(0,120);cut=true}
+    if(cut)h=h.replace(/[,:(]?\s+\S*$/,"")+"\u2026";
+    return h.charAt(0).toUpperCase()+h.slice(1);
+  }
+  P.story=function(sym){
+    var st=P.stats(sym),nm=P.name(sym).toLowerCase().replace(/[^a-z0-9& ]+/g," ").trim().split(" "),key=nm[0].length>3||nm.length<2?nm[0]:nm.slice(0,2).join(" "),dir=st.mon>0?1:-1,best=null;
+    function ours(t){t=t.toLowerCase();var a=t.indexOf(key),b=t.indexOf(sym.toLowerCase());return a<0?b:b<0?a:Math.min(a,b)}
+    P.news([sym]).forEach(function(r){
+      var deal=/^(Bulk|Block) deal:/.test(r.h),pre=/^([^:]{2,60}):\s/.exec(r.h),priced=!deal&&PRICE.test(r.h),at=ours(r.h),txt;
+      if((r.m||0)<55||r.s.length>2||(!deal&&(TALK.test(r.src==="RedBox Global India"?r.h.split(/;|\|/)[0]:r.h)||PAPER.test(r.h))))return;
+      if(deal?!r.b:at<0||at>40||(pre&&ours(pre[1])<0))return;
+      txt=one(r,sym);if(priced&&(at>r.h.search(PRICE)||!/\b(as|after|following|on) (?!huge|heavy|high|shares)/i.test(txt)))return;
+      if(STIFF.test(txt)||txt.split(" ").length<4)return;
+      var m=P.after(sym,r.t),day=m.on!=null&&st.usual?Math.max(-1.5,Math.min(3,m.on*dir/st.usual)):0,v=r.m+day*8-(priced?6:0)-(deal?12:0)-(r.s.length>1?8:0);
+      if(!best||v>best.v)best={v:v,r:r,say:txt};
+    });
+    return best;
+  };
+  P.why=function(sym){
+    var t=P.stats(sym);if(!t||t.mon==null)return "";
+    var a=t.mon,b=t.sector,who="its industry",near=.75,l;
+    if(b==null){b=t.nifty;who="the Nifty 50"}
+    function side(v){return Math.abs(v)<near?0:v>0?1:-1}
+    var x=side(a),y=b==null?null:side(b),verb=x>0?"Rose":"Fell",num=P.pct(b);
+    if(y==null)l=x?verb+" "+Math.abs(a).toFixed(1)+"%.":"Little changed.";
+    else if(!x)l=y?"Little changed while "+who+" "+(y>0?"rose ":"fell ")+Math.abs(b).toFixed(1)+"%.":"Little changed, like "+who+".";
+    else if(!y)l=verb+" while "+who+" was little changed.";
+    else if(x!==y)l=verb+" while "+who+" "+(y>0?"rose ":"fell ")+Math.abs(b).toFixed(1)+"%.";
+    else if(Math.abs(a-b)<=1.5)l="Moved with "+who+" ("+num+").";
+    else l=verb+(Math.abs(a)>Math.abs(b)?" more than ":" less than ")+who+" ("+num+").";
+    var s=P.story(sym),all=P.news([sym]),k=all.length;
+    if(s)return l+" In the news on "+P.nice(s.r.t)+": "+s.say.replace(/[.]$/,"")+(/\u2026$/.test(s.say)?"":".");
+    return l+(!k?" Not in the news.":" In the news "+(k===1?"once":k===2?"twice":k+" times")+(all.some(function(r){return r.b})?".":", nothing big."));
+  };
   P.link=function(r){return /^https?:\/\//.test(r.u||"")?r.u:""};
 
   // ---------- charts ----------
