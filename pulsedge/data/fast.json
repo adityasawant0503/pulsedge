@@ -1,7 +1,32 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T10:07:20+05:30",
+ "updated": "2026-12-29T10:09:48+05:30",
  "items": [
+  {
+   "id": "ec3b5135c6883fc0",
+   "time": "2026-12-29T10:08:45+05:30",
+   "headline": "GFL Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_198_WebXMLFile_20261229_100844319.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 0,
+   "category": "regulatory",
+   "action": "",
+   "reason": [],
+   "risks": [],
+   "plain": "The company announced a temporary trading restriction for its shares.",
+   "why": "It’s a routine filing that doesn’t affect the company’s fundamentals, so it can be ignored.",
+   "check": "",
+   "original": "GFL LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+   "latency": 63.1,
+   "lane": "fast"
+  },
   {
    "id": "4aebec880dd06ae1",
    "time": "2026-12-29T10:03:28+05:30",
@@ -2344,46 +2369,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "Sungarner Energies Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
    "latency": 33.7,
-   "lane": "fast"
-  },
-  {
-   "id": "c8e8b0c9f59a1f7f",
-   "time": "2026-12-28T19:08:18+05:30",
-   "headline": "Vedanta Oil and Gas Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/VOGL1_28122026190641_FinalSE.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "OIL",
-     "direction": "up"
-    },
-    {
-     "symbol": "VEDL",
-     "direction": "up"
-    },
-    {
-     "symbol": "VOGL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Vedanta Oil and Gas Limited has informed the Exchange regarding Resignation of Mr Arpit Mundra as Chief Financial Officer of the company w.e.f. December 28, 2026. |SUBJECT: Resignation",
-   "latency": 61.7,
    "lane": "fast"
   }
  ]
