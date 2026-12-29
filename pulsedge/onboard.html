@@ -84,7 +84,7 @@
         <div class="f"><label for="how">How should we reach you?</label><select id="how"><option>WhatsApp</option><option>Phone</option><option>Email</option></select></div>
         <div class="f"><label for="wk">Monthly call</label><select id="wk"><option value="1">First week of the month</option><option value="2">Second week</option><option value="3">Third week</option><option value="4">Fourth week</option></select></div>
         <div class="f"><label for="when">Best time of day</label><select id="when"><option>Morning</option><option>Afternoon</option><option selected>Evening</option></select></div>
-        <div class="f"><label for="lg">Language for calls</label><select id="lg"></select><small>We'll match it when we can. The page is in English.</small></div>
+        <div class="f"><label for="lg">Language for calls</label><select id="lg"></select><small id="lgn">Your page stays in English.</small></div>
         <div class="f"><label for="wd">Weekly message on WhatsApp</label><select id="wd"><option value="5">Friday</option><option value="7">Sunday</option><option value="1">Monday</option><option value="0">No weekly message</option></select></div>
         <div class="f"><label for="mv">Point out a share that moves</label><select id="mv"><option value="5">5% or more in a week</option><option value="10">10% or more in a week</option><option value="0">Don't point out moves</option></select><small>On your page and in your weekly message.</small></div>
       </div>
@@ -152,7 +152,7 @@
     onAdd:function(it){it.forEach(function(x){if(mine.indexOf(x.s)<0&&mine.length<60)mine.push(x.s)});draw()}});
   $("pick").append(pk.el);
   PE.KINDS.forEach(function(k){var l=PE.el("label","ck"),i=PE.el("input"),t=PE.el("span");i.type="checkbox";i.name="kind";i.value=k.id;i.checked=!!(old&&old.k&&old.k.indexOf(k.id)>=0);t.append(PE.el("b",null,k.n),PE.el("small",null,k.d));l.append(i,t);$("kinds").append(l)});
-  PE.LANGS.forEach(function(x){$("lg").append(PE.el("option",null,x))});
+  (FM.id?PE.LANGS:PE.LANGS.filter(function(x){return PE.CALLS.indexOf(x)>=0||old&&old.lg===x})).forEach(function(x){$("lg").append(PE.el("option",null,x))});
   PulsePick.universe().then(function(l){
     var sec={};l.forEach(function(s){names[s.symbol]=s;sec[s.sector]=(sec[s.sector]||0)+1});
     Object.keys(sec).filter(function(k){return k&&sec[k]>5}).sort().forEach(function(k){

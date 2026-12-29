@@ -297,7 +297,7 @@ def classify_claude(batch, universe):
     return {r["i"]: r for r in json.loads(text)["items"]}
 
 
-ROUTINE = re.compile(r"74\s*\(5\)|trading window|closure of trading|investor meet|analyst meet|appeal no|"
+ROUTINE = re.compile(r"74\s*\(5\)|list of creditors|trading window|closure of trading|investor meet|analyst meet|appeal no|"
                      r"recovery certificate|notice of demand|prohibitory order|attachment order|settlement order|"
                      r"adjudication order|summons|in the matter of|board meeting to be held|postal ballot|"
                      r"shareholders? meeting|record date|redemption|payment of interest|mutual fund|\bisif\b|"
@@ -335,7 +335,7 @@ GROQ_MODELS = ["llama-3.3-70b-versatile", "llama-3.1-8b-instant"]
 GH_MODELS = ["openai/gpt-4.1-mini", "openai/gpt-4o-mini"]
 
 # Filings that are never news. They are set aside by rule, so the AI's free quota goes on headlines that might matter.
-PREFILTER = re.compile(r"74\s*\(5\)|trading window|loss of share|duplicate share|newspaper (publication|advertisement)|"
+PREFILTER = re.compile(r"74\s*\(5\)|list of creditors|trading window|loss of share|duplicate share|newspaper (publication|advertisement)|"
                        r"copy of newspaper|compliance certificate|appeal no|recovery certificate|notice of demand|"
                        r"investor meet|analyst meet", re.I)
 
