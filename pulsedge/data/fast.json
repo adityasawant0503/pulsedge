@@ -1,7 +1,37 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T14:30:22+05:30",
+ "updated": "2026-12-29T14:31:59+05:30",
  "items": [
+  {
+   "id": "f915c9d96c1cb618",
+   "time": "2026-12-29T14:30:00+05:30",
+   "headline": "Bonus shares, stock split: Up 180% in 2026! Multibagger stock hits new high rising 10% after announcement of record date",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/bonus-shares-stock-split-up-180-in-2026-multibagger-stock-hits-new-high-rising-10-after-announcement-of-record-date-11798532121677.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Corporate Action",
+   "action": "",
+   "reason": [
+    "Reports on historical price moves and already announced corporate actions.",
+    "No direct new material information provided."
+   ],
+   "risks": [
+    "Price has already moved significantly."
+   ],
+   "plain": "A stock jumped after announcing important dates for bonus shares and a stock split.",
+   "why": "It is safe to skip because the news describes past price movements rather than new business developments.",
+   "check": "",
+   "original": "Multibagger stock today opened with an upside gap at ₹829 and touched record high of 914.70 on the NSE, logging 12% rise against the previous close of ₹816.25",
+   "latency": 119.2,
+   "lane": "fast"
+  },
   {
    "id": "a6695ea84d3f18a3",
    "time": "2026-12-29T14:28:56+05:30",
@@ -1117,6 +1147,42 @@
    "lane": "fast"
   },
   {
+   "id": "c6dd845eb2c329f1",
+   "time": "2026-12-29T13:29:56+05:30",
+   "headline": "The Federal Bank Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_309_WebXMLFile_20261229_132955227.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "FEDERALBNK",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Financials"
+   ],
+   "impact": 20,
+   "confidence": 60,
+   "category": "Capital Raising",
+   "action": "Watch for clarity on the size and purpose of the capital raise.",
+   "reason": [
+    "Routine filing regarding security allotment and capital alteration.",
+    "Needs more details on funding size and impact."
+   ],
+   "risks": [
+    "Dilution of existing shares if equity is expanded."
+   ],
+   "plain": "A bank announced routine details about allotting new securities and altering its capital structure.",
+   "why": "Capital raising can change the number of shares available, which affects future earnings per share calculations.",
+   "check": "Read the official filing details to see how much capital was raised.",
+   "original": "The Federal Bank Limited has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
+   "lane": "fast"
+  },
+  {
    "id": "8eb44930cf0fffd2",
    "time": "2026-12-29T13:29:27+05:30",
    "headline": "Bajaj Healthcare shares rally 10% to 52-week high on high volumes",
@@ -1778,6 +1844,37 @@
    "lane": "fast"
   },
   {
+   "id": "826440303eb7002b",
+   "time": "2026-12-29T12:59:44+05:30",
+   "headline": "Shalimar Paints Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/SHALPAINTS_29122026125921_BSENSEReclassificationJindal.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Materials"
+   ],
+   "impact": 15,
+   "confidence": 70,
+   "category": "Shareholding",
+   "action": "",
+   "reason": [
+    "Request for promoter reclassification to public category.",
+    "Administrative corporate change with limited immediate financial impact."
+   ],
+   "risks": [
+    "Change in promoter holding dynamics."
+   ],
+   "plain": "A paint company received a request from a promoter group to change their status to public shareholders.",
+   "why": "Promoter reclassification changes the breakdown of public versus insider holdings but does not directly alter day-to-day business operations.",
+   "check": "Check the shareholding pattern update in the next quarter.",
+   "original": "Shalimar Paints Limited has informed the Exchange about receipt of request from Jindal Group for reclassification from Promoter/Promoter Group to Public Category |SUBJECT: General Updates",
+   "lane": "fast"
+  },
+  {
    "id": "42b4c61377b8211c",
    "time": "2026-12-29T12:59:03+05:30",
    "headline": "Urban Company Limited",
@@ -2355,87 +2452,6 @@
    "check": "",
    "original": "GLOBE ENTERPRISES (INDIA) LIMITED has informed the Exchange about execution of Exclusive Dedicated Job Work Agreement |SUBJECT: General Updates",
    "latency": 32.9,
-   "lane": "fast"
-  },
-  {
-   "id": "74d536a47fa2172c",
-   "time": "2026-12-29T12:42:15+05:30",
-   "headline": "Indo Amines Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/INDOAMINES_29122026124151_IndoClosureLetter31stDec26.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Indo Amines Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 24.2,
-   "lane": "fast"
-  },
-  {
-   "id": "cb0106733a8ee2f5",
-   "time": "2026-12-29T12:41:42+05:30",
-   "headline": "eClerx Services Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/ECLERX_29122026124117_BSENSE29122026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "eClerx Services Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 57.2,
-   "lane": "fast"
-  },
-  {
-   "id": "92bff8afc3e7e290",
-   "time": "2026-12-29T12:41:21+05:30",
-   "headline": "Suraj Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/SURAJLTD_29122026124110_Closure_of_Trading_Window.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Suraj Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 78.2,
    "lane": "fast"
   }
  ]
