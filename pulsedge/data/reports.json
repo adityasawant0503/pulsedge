@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-29T16:02+05:30",
+ "updated": "2026-12-29T17:01+05:30",
  "nifty50": {
   "updated": "2026-12-28",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged major corporate updates on Tuesday, including large defence and technology export orders alongside financial distress disclosures from other firms. Banking and infrastructure sectors drew attention amid policy discussions and new funding lines, while individual companies navigated cyber security issues and strong tourism demand. Sector performance showed mild gains in IT, Realty, and Banks, while Media faced the steepest drop.",
+  "summary": "Solar Industries received a 3,400 crore defence export order, which could boost sales if delivered. Future Consumer disclosed its creditor list, signalling possible liquidation. IIFL said tax allegations unlikely to lead to penalties, while Aimtron secured 68 crore orders in AI and smart energy. Cyient shares fell 42% after a revenue cut, and other companies saw mixed moves: HUDCO got new loan funding, Ola Electric entered the F&O segment, and Bandhan Bank faced a cyber incident.",
   "themes": [
-   "New business and defence export orders boosting company prospects",
-   "Corporate developments ranging from insolvency proceedings to cyber security issues",
-   "Sector updates across banking, tourism, and infrastructure"
+   "Export orders and contracts",
+   "Financial distress and regulatory actions",
+   "Market volatility and sector movements"
   ],
   "watch": [
-   "Execution of large defence and tech orders by Solar Industries and Aimtron",
-   "Cyient's upcoming results following its recent share price drop",
-   "Bandhan Bank's handling of its reported cyber security incident"
+   "Future Consumer’s insolvency status",
+   "Cyient’s upcoming earnings",
+   "Bandhan Bank’s cyber security resolution"
   ],
   "date": "2026-12-29",
-  "basis": "f64fc7aa0dd6",
-  "updated": "2026-12-29T16:02+05:30",
-  "model": "gemini-flash-lite-latest",
-  "items": 89
+  "basis": "26ac6b6e1937",
+  "updated": "2026-12-29T17:01+05:30",
+  "model": "openai/gpt-oss-20b",
+  "items": 103
  },
  "stocks": {
   "SOLARINDS": {
@@ -361,6 +361,22 @@
    "updated": "2026-12-29T08:40+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "GESHIP": {
+   "summary": "Great Eastern Shipping Co. Ltd. (GESHIP) has released an update on the business activities of its offshore subsidiary and announced contracts to acquire two new multi‑purpose platform supply vessels to be built in India, with delivery scheduled for the first half of FY 2029‑30.",
+   "why": "These developments could affect the company’s future revenue and earnings by adding capacity and service offerings.",
+   "upside": "The new vessels may increase future cargo capacity and earnings once they become operational.",
+   "downside": "The delivery is scheduled far in the future, so there is no immediate impact and industry headwinds could offset gains.",
+   "watch": [
+    "Delivery schedule of the new vessels in FY 2029‑30",
+    "Performance of the offshore subsidiary",
+    "Industry headwinds affecting shipping"
+   ],
+   "about": "Great Eastern Shipping Co. Ltd. is a shipping company.",
+   "basis": "e1bd589c902e",
+   "items": 2,
+   "updated": "2026-12-29T17:01+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
   "INDHOTEL": {
    "summary": "Indian Hotels reported near‑90% occupancy in its Goa properties with higher room rates than last year and expects demand to continue outpacing supply in 2027.",
    "why": "Higher occupancy and pricing suggest stronger earnings potential for shareholders.",
@@ -376,6 +392,22 @@
    "items": 1,
    "updated": "2026-12-29T09:45+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "INDIGO": {
+   "summary": "IndiGo reported an increase in domestic air travel numbers for December, indicating more passengers are flying within India. A brokerage firm recently updated its view on the company, though PulsEdge does not repeat specific investment ratings or price targets.",
+   "why": "Higher passenger numbers generally mean more revenue for the airline, which supports the overall health of the business that shareholders own a part of.",
+   "upside": "Continued growth in domestic travel could lead to higher income for the airline.",
+   "downside": "Rising fuel costs or changes in government rules could reduce the money earned from the extra passengers.",
+   "watch": [
+    "Future trends in domestic passenger numbers",
+    "Changes in fuel prices",
+    "New regulations affecting the aviation sector"
+   ],
+   "about": "InterGlobe Aviation Ltd. is an Indian airline company listed on the stock exchange.",
+   "basis": "a5ac3cc0f6c2",
+   "items": 2,
+   "updated": "2026-12-29T12:01+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "HDFCBANK": {
    "summary": "HDFC Bank is facing a US class‑action lawsuit alleging it misled investors about state‑linked payments. The bank’s share price has ended a 12‑year winning streak after a 26% rebound from the year’s low. A cyber‑security incident also hit some of its services.",
@@ -440,6 +472,22 @@
    "items": 2,
    "updated": "2026-12-28T15:31+05:30",
    "model": "openai/gpt-oss-120b"
+  },
+  "MOTHERSON": {
+   "summary": "Samvardhana Motherson International Ltd. (MOTHERSON) has announced an update to its acquisition/scheme/sale/disposal XBRL, indicating a change in organization or ownership.",
+   "why": "This matters because it could affect the company’s debt or the value of each shareholder’s stake.",
+   "upside": "",
+   "downside": "Potential dilution of existing shareholders.",
+   "watch": [
+    "Details of the acquisition/scheme/sale/disposal update",
+    "Any changes in the company’s debt levels",
+    "Impact on share ownership structure"
+   ],
+   "about": "The company operates in the automobile and auto components sector.",
+   "basis": "ab78223409aa",
+   "items": 1,
+   "updated": "2026-12-29T17:01+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "LLOYDSME": {
    "summary": "Lloyds Metals and Energy announced an update on its planned acquisition of a majority stake in Thriveni Earthmovers, investing an additional ₹606.76 crore to bring its holding to 71.69%. Details are still pending and the deal may not close.",
@@ -535,22 +583,6 @@
    "basis": "68581a52f3ca",
    "items": 2,
    "updated": "2026-12-29T14:01+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
-  "INDIGO": {
-   "summary": "IndiGo reported an increase in domestic air travel numbers for December, indicating more passengers are flying within India. A brokerage firm recently updated its view on the company, though PulsEdge does not repeat specific investment ratings or price targets.",
-   "why": "Higher passenger numbers generally mean more revenue for the airline, which supports the overall health of the business that shareholders own a part of.",
-   "upside": "Continued growth in domestic travel could lead to higher income for the airline.",
-   "downside": "Rising fuel costs or changes in government rules could reduce the money earned from the extra passengers.",
-   "watch": [
-    "Future trends in domestic passenger numbers",
-    "Changes in fuel prices",
-    "New regulations affecting the aviation sector"
-   ],
-   "about": "InterGlobe Aviation Ltd. is an Indian airline company listed on the stock exchange.",
-   "basis": "a5ac3cc0f6c2",
-   "items": 2,
-   "updated": "2026-12-29T12:01+05:30",
    "model": "qwen/qwen3.8-27b"
   },
   "DIVISLAB": {
