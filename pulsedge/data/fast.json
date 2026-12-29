@@ -1,7 +1,54 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T13:48:40+05:30",
+ "updated": "2026-12-29T13:52:14+05:30",
  "items": [
+  {
+   "id": "3251c7197c5ada1c",
+   "time": "2026-12-29T13:48:42+05:30",
+   "headline": "Railway stock dividend alert: Last chance to buy Ircon shares to qualify for ₹2/share; record date, dividend history",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/railway-stock-dividend-alert-last-chance-to-buy-ircon-shares-to-qualify-for-rs-2-share-record-date-dividend-history-11798528164345.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "IRCON",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Capital Goods",
+    "Railways"
+   ],
+   "impact": 40,
+   "confidence": 80,
+   "category": "Corporate Action",
+   "action": "Watch for stock price adjustment near the record date.",
+   "reason": [
+    "Interim dividend announcement of ₹2 per share.",
+    "Record date approach creates short-term buying interest."
+   ],
+   "risks": [
+    "Stock price typically adjusts downward by the dividend amount on the ex-date."
+   ],
+   "plain": "The railway company announced a cash reward for its shareholders, with a specific deadline to buy the stock to qualify.",
+   "why": "Investors often buy shares ahead of the deadline to receive the cash payout, which can cause short-term price movements.",
+   "check": "Check the official company calendar for the exact ex-dividend and record dates.",
+   "original": "Ircon International declared an interim dividend of ₹2 per equity share for FY27, payable within 30 days. December 30 is the last day to buy shares for eligibility ahead of the December 31 record date. The stock has dropped sharply as railway-sector order growth and earnings face pressure.",
+   "latency": 212.5,
+   "lane": "fast",
+   "quotes": {
+    "IRCON": {
+     "px": 105.96,
+     "prev": 105.19,
+     "move": 0.73,
+     "at": "2026-12-29T13:52:14+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "4056fb3a4d9cb9aa",
    "time": "2026-12-29T13:48:15+05:30",
@@ -2348,33 +2395,6 @@
    "check": "",
    "original": "Shree Rama Multi-Tech Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 71.4,
-   "lane": "fast"
-  },
-  {
-   "id": "5253191e021bec76",
-   "time": "2026-12-29T12:10:53+05:30",
-   "headline": "Aaron Industries Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/AARON_29122026121011_ReceiptOfOrder.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Aaron Industries Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
-   "latency": 69.8,
    "lane": "fast"
   }
  ]
