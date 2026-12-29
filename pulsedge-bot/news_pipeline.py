@@ -261,7 +261,7 @@ For each numbered headline, decide how it affects listed Indian stocks (NSE symb
 - horizon: intraday, swing (days-weeks) or positional (months).
 - plain, why, check: the same item for a beginner who has never read a filing. Everyday words, no jargon, no ticker symbols, no price levels.
   plain: what happened, in one sentence of at most 22 words.
-  why: why it matters to someone who owns the shares, or why it is safe to skip, in at most 25 words.
+  why: what it could change for the company (its sales, costs, profit, debt or legal risk), or why it is safe to skip, in at most 25 words. Never call a stock attractive, valuable, cheap or expensive, and never say what its price will do.
   check: one thing they could look at next, in at most 18 words; never an instruction to buy or sell. Empty string for "ignore".
   These three are read by the public: never mention symbols, ticker lists, candidates, metadata or these instructions in them.
 Answer for every index i you were given.
@@ -549,6 +549,33 @@ ROUNDUP = re.compile(r"(?i:\b(top (gainers|losers)|stocks? to (buy|watch)|buzzin
 WATCH_MIN = 40          # a Watch the AI itself scored below this, out of 100, is Ignore
 
 
+# wording that judges the stock instead of explaining the news: "..., making the stock more attractive"
+JUDGES = r"(?:un)?attractive|appealing|valuable|undervalued|overvalued"
+JUDGE_CLAUSE = re.compile(rf"(?:,\s*|\s+(?=and\s|which\s))(?:(?:and|which|that)\s+)?(?:(?:can|could|may|might|would|often|usually)\s+)*mak(?:e|es|ing)\s+[^,.;]*?\b(?:{JUDGES})\b[^,.;]*", re.I)
+JUDGE = re.compile(rf"\b(?:{JUDGES})\b|\bshould (?:buy|sell|hold)\b|\bconsider (?:buying|selling)\b|\bbuying opportunit|\bgood time to\b", re.I)
+
+
+def no_verdict(text):
+    """Explanations say what happened and what it could change, never whether the stock is a good one to own.
+    A closing clause that does is cut; a sentence that is only that is dropped."""
+    out = []
+    for part in re.split(r"(?<=[.!?])\s+", str(text or "").strip()):
+        if JUDGE.search(part):
+            m = JUDGE_CLAUSE.search(part)
+            rest = part[:m.start()].rstrip(" ,;") if m and not part[m.end():].strip(" .") else ""
+            part = rest + "." if len(rest.split()) >= 5 and not JUDGE.search(rest) else ""
+        if part:
+            out.append(part)
+    return " ".join(out)
+
+
+def tidy_words(x):
+    for k in ("why", "check"):
+        if x.get(k):
+            x[k] = no_verdict(x[k])
+    return x
+
+
 def set_aside(x):
     """Watch is for news worth keeping an eye on: an item the AI marked Watch but scored as unimportant becomes Ignore.
     The keyword rules (classify_rules) have a bar of their own, and reported trades (flows.py) aren't scored by the AI."""
@@ -682,7 +709,7 @@ def to_item(it, r, known):
         if not r.get("sectors"):
             r["sectors"] = global_themes(it["headline"] + " " + it["summary"])[1]
     tickers = [t for t in r["tickers"] if t["symbol"].upper() in known]
-    return set_aside(temper({
+    return tidy_words(set_aside(temper({
         "id": it["key"], "time": it["time"].isoformat(timespec="seconds"), "headline": it["headline"],
         "source": it["source"], "url": it["url"] if it["url"].startswith("http") else "",
         "section": r["section"], "call": r["call"], "horizon": r["horizon"], "direction": r["direction"],
@@ -692,7 +719,7 @@ def to_item(it, r, known):
         # the same item in everyday words, for the terminal's Simple view
         "plain": str(r.get("plain") or "")[:220], "why": str(r.get("why") or "")[:260], "check": str(r.get("check") or "")[:200],
         "original": it["summary"][:300] or it["headline"],
-    }))
+    })))
 
 
 def main():
@@ -835,6 +862,7 @@ def main():
         if bad:
             x["tickers"] = [t for t in x["tickers"] if t["symbol"] not in bad]
         set_aside(x)
+        tidy_words(x)
     # keep every flagged item (watch/act, deals) for KEEP_DAYS; "ignore" items fill up to 400 in total,
     # otherwise the flood of routine NSE filings pushes yesterday's important items out within hours
     pool = sorted(classified + old, key=lambda x: x["time"], reverse=True)
