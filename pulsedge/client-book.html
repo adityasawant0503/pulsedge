@@ -38,9 +38,9 @@ dialog form{display:grid;gap:18px}dialog .pair{display:grid;grid-template-column
 .sheet{max-width:900px}.sheet h1{margin-bottom:8px}
 .sheet .part{margin-top:34px}.sheet h2{font-size:24px}
 .facts{border-top:2px solid var(--ink)}.facts li{padding:10px 0 8px;border-bottom:1px solid var(--line);line-height:1.45}
-.sheet .st b{font-size:17px}.hw td{border-bottom:0;padding-bottom:1px}.wr td{padding-top:0}.wr .wy{font-size:16.5px;position:sticky;left:0;max-width:min(74ch,calc(100vw - 2*var(--gut)))}.lines{border-top:1px solid var(--line)}.lines i{display:block;height:34px;border-bottom:1px solid var(--line)}
+.sheet .st b{font-size:17px}.hw td{border-bottom:0;padding-bottom:1px}.wr td{padding-top:0}.wr .wy{font-size:16.5px;position:sticky;left:0;max-width:min(74ch,calc(100vw - 2*var(--gut)))}.nws b{display:block;line-height:1.4}.lines{border-top:1px solid var(--line)}.lines i{display:block;height:34px;border-bottom:1px solid var(--line)}
 .rules{display:grid;grid-template-columns:1fr 1fr;gap:28px;background:var(--soft);padding:20px 24px 18px;border-radius:8px}.rules.one{grid-template-columns:1fr;gap:0}.rules ul{list-style:disc;padding-left:20px}.rules li{margin:5px 0;line-height:1.42}@media (max-width:640px){.rules{grid-template-columns:1fr}}
-@media print{.sheet .part{margin-top:18pt}.sheet h1{font-size:26pt}.sheet h2{font-size:14pt;margin-bottom:6pt}.st{padding:6pt 0 5pt}.st b,.sheet .st b,.tb,.facts li{font-size:10.5pt}.st small,.tb th{font-size:9.5pt}.tb td{padding:5pt 10pt 4pt 0}.hw td{padding-bottom:0}.wr td{padding-top:0}.wr .wy{font-size:9.5pt;max-width:none;position:static}.hw{break-after:avoid}.rules{padding:10pt 14pt;font-size:10pt;grid-template-columns:1fr 1fr}.lines i{height:24pt}.row{display:none}}
+@media print{.wl li{padding:5pt 0 4pt;font-size:10.5pt;grid-template-columns:100pt 1fr;break-inside:avoid}.sheet .part{margin-top:18pt}.sheet h1{font-size:26pt}.sheet h2{font-size:14pt;margin-bottom:6pt}.st{padding:6pt 0 5pt}.st b,.sheet .st b,.tb,.facts li{font-size:10.5pt}.st small,.tb th{font-size:9.5pt}.tb td{padding:5pt 10pt 4pt 0}.hw td{padding-bottom:0}.wr td{padding-top:0}.wr .wy{font-size:9.5pt;max-width:none;position:static}.hw{break-after:avoid}.rules{padding:10pt 14pt;font-size:10pt;grid-template-columns:1fr 1fr}.lines i{height:24pt}.row{display:none}}
 </style>
 </head>
 <body>
@@ -94,8 +94,8 @@ dialog form{display:grid;gap:18px}dialog .pair{display:grid;grid-template-column
 <script>
 (function(){
   var $=function(i){return document.getElementById(i)},KEY="pe_clients"+(FM.id?"_"+FM.id:""),SAVED=KEY+"_saved",SAMPLE=[
-    {c:{id:"sample1",n:"Asha (sample)",s:["TCS","TATASTEEL","HDFCBANK","RELIANCE","TECHM","SUNPHARMA","MARUTI"],f:["Power"],big:1,how:"WhatsApp",when:"Evening",wk:2,q:"What a buyback is",on:"2026-12-01"},phone:"",paid:"",last:"",notes:""},
-    {c:{id:"sample2",n:"Ravi (sample)",s:["ITC","LT","ICICIBANK","NTPC","TITAN"],f:[],how:"Phone",when:"Morning",wk:1,q:"",on:"2026-12-01"},phone:"",paid:"",last:"",notes:""}],demo=false;
+    {c:{id:"sample1",n:"Asha (sample)",s:["TCS","TATASTEEL","HDFCBANK","RELIANCE","TECHM","SUNPHARMA","MARUTI"],f:["Power"],big:1,top:["TCS","RELIANCE"],k:["results","payout"],x:1,lv:0,mv:5,wd:5,lg:"Hindi",how:"WhatsApp",when:"Evening",wk:2,q:"What a buyback is",on:"2026-12-01"},phone:"",paid:"",last:"",notes:""},
+    {c:{id:"sample2",n:"Ravi (sample)",s:["ITC","LT","ICICIBANK","NTPC","TITAN"],f:[],top:["TITAN"],k:["deals"],lv:2,mv:10,wd:1,how:"Phone",when:"Morning",wk:1,q:"",on:"2026-12-01"},phone:"",paid:"",last:"",notes:""}],demo=false;
   function ours(c){if(c){if(FM.id)c.fm=FM.id;else delete c.fm}return c}
   function go(h){location.hash=(FM.id?"f="+FM.id+(h?"&":""):"")+(h||"")}
   function all(){return demo?SAMPLE:PE.get(KEY,[]).map(function(x){x.c=ours(PE.clean(x.c));return x}).filter(function(x){return x.c})}
@@ -103,19 +103,23 @@ dialog form{display:grid;gap:18px}dialog .pair{display:grid;grid-template-column
   function find(id){return all().filter(function(x){return x.c.id===id})[0]}
   function btn(t,cls){var b=PE.el("button",cls||"btn sm line",t);b.type="button";return b}
 
+  // today is the weekday they picked, and today's message hasn't been opened yet
+  function weekly(x){return x.c.wd&&x.c.wd===PE.dow(PE.today())&&x.sent!==PE.today()}
   function book(){
     $("sheet").hidden=true;$("book").hidden=false;document.title=(PE.firm?PE.firm.name:"PulsEdge")+" client book";
-    var l=all().map(function(x){x.next=PE.nextCall(x.c,x.last);return x}).sort(function(a,b){return a.next<b.next?-1:1}),t=PE.today(),soon=l.filter(function(x){return x.next<=PE.add(t,7)}).length;
-    $("lead").textContent=demo?"These are made-up clients with real news, for practising and for showing people.":l.length?PE.n(l.length,"client")+". "+(soon?PE.n(soon,"call")+" due in the next 7 days.":"No calls due in the next 7 days."):"No clients yet. Add your first one below, or look at the samples.";
+    var l=all().map(function(x){x.next=PE.nextCall(x.c,x.last);return x}).sort(function(a,b){return a.next<b.next?-1:1}),t=PE.today(),soon=l.filter(function(x){return x.next<=PE.add(t,7)}).length,due=l.filter(function(x){return weekly(x)}).length;
+    $("lead").textContent=demo?"These are made-up clients with real news, for practising and for showing people.":l.length?PE.n(l.length,"client")+". "+(soon?PE.n(soon,"call")+" due in the next 7 days.":"No calls due in the next 7 days.")+(due?" "+PE.n(due,"weekly message")+" to send today.":""):"No clients yet. Add your first one below, or look at the samples.";
     var u=$("cl");u.textContent="";u.hidden=!l.length;
     l.forEach(function(x){
       var c=x.c,li=PE.el("li"),a=PE.el("div"),b=PE.el("div"),n=PE.el("div","nws"),r=PE.el("div","row"),wk=PE.news(c.s,{from:PE.add(t,-7)}),big=wk.filter(function(z){return z.b}).length,d=PE.dates(c.s,10);
       a.append(PE.el("h3",null,c.n),PE.el("span",null,PE.n(c.s.length,"share")+(x.phone?", "+x.phone:"")));
-      b.append(PE.el("b",null,"Call: "+PE.nice(x.next)),PE.el("span",x.next<t?"late":null,x.next<t?"Overdue. ":""),PE.el("span",null,(c.when||"Evening")+", "+(c.how||"WhatsApp")));
+      b.append(PE.el("b",null,"Call: "+PE.nice(x.next)),PE.el("span",x.next<t?"late":null,x.next<t?"Overdue. ":""),PE.el("span",null,(c.when||"Evening")+", "+(c.how||"WhatsApp")+(c.lg?", in "+c.lg:"")));
       if(x.paid){var ds=Math.round((new Date(x.paid)-new Date(t))/864e5);if(ds<=30)b.append(PE.el("span",ds<0?"late":null,ds<0?"Plan ended "+PE.nice(x.paid):"Renews "+PE.nice(x.paid)))}
+      var jp=PE.jumps(c);if(jp.length)n.append(PE.el("b",null,PE.join(jp.slice(0,2).map(function(z){return PE.name(z.s)+" "+PE.pct(z.v)}))+" in a week"),PE.el("span",null,"They asked to hear about moves of "+c.mv+"% or more"));
+      if(c.wd)n.append(PE.el(weekly(x)?"b":"span",null,weekly(x)?"Weekly message due today":x.sent===t?"Weekly message opened today":"Weekly message on "+PE.WD[c.wd]+"s"));
       n.append(PE.el("span",null,"This week: "+(wk.length?PE.n(wk.length,"story","stories")+(big?", "+big+" big":""):"no news")),PE.el("span",null,d.length?"Next date: "+PE.name(d[0].s)+", "+PE.nice(d[0].d):"No dates in the next 10 days"));
       var s=btn("Call sheet","btn sm"),w=PE.el("a","btn sm line","WhatsApp update"),e=btn("Edit"),o=PE.el("a","btn sm line","Their page");
-      s.addEventListener("click",function(){go("sheet="+c.id)});w.href=PE.wa(PE.message(c),x.phone?PE.phone(x.phone):" ").replace("wa.me/ ?","wa.me/?");w.target="_blank";w.rel="noopener";o.href=PE.url(c);o.target="_blank";
+      s.addEventListener("click",function(){go("sheet="+c.id)});w.href=PE.wa(PE.message(c),x.phone?PE.phone(x.phone):" ").replace("wa.me/ ?","wa.me/?");w.target="_blank";w.rel="noopener";if(!demo)w.addEventListener("click",function(){var l=all();l.forEach(function(y){if(y.c.id===c.id)y.sent=t});save(l);setTimeout(book,300)});o.href=PE.url(c);o.target="_blank";
       e.addEventListener("click",function(){edit(c.id)});r.append(s,w,o);if(!demo)r.append(e);li.append(a,b,n,r);u.append(li);
     });
     var bk=PE.get(SAVED,null);$("bk").textContent=bk?"You last saved a copy on "+PE.nice(bk)+". Save one after every change, and keep it somewhere private.":"Save a copy to your computer or phone, so you don't lose the list with this browser.";
@@ -131,29 +135,33 @@ dialog form{display:grid;gap:18px}dialog .pair{display:grid;grid-template-column
     dn.addEventListener("click",function(){var l=all();l.forEach(function(y){if(y.c.id===c.id)y.last=t});if(save(l)){dn.textContent="Done. Next call "+PE.nice(PE.nextCall(c,t));dn.disabled=true}});
     bar.append(pr);if(!demo)bar.append(dn);bar.append(bk);h.append(bar);
     h.append(PE.el("h1",null,"Call with "+c.n),PE.el("p","mute",PE.nice(from)+" to "+PE.nice(t,{day:"numeric",month:"long",year:"numeric"})+". "+(c.when||"Evening")+", "+(c.how||"WhatsApp")+(x.phone?", "+x.phone:"")+". Closing prices of "+PE.nice(PE.asOf())+"."));
+    var ways=PE.ways(c);if(ways.length){S=sec("How "+c.n.replace(/ \(sample\)$/,"")+" likes it");var wl=PE.el("ul","wl");ways.forEach(function(z){var li=PE.el("li");li.append(PE.el("b",null,z[0]),PE.el("span",null,z[1]));wl.append(li)});S.append(wl)}
     // the opening: facts only
     S=sec("Start with these");var ul=PE.el("ul","facts"),mv=c.s.filter(function(s){return st[s]&&st[s].mon!=null}).sort(function(a,b){return st[b].mon-st[a].mon}),nf=mv.length?st[mv[0]].nifty:null,dates=PE.dates(c.s,45);
     if(mv.length){var up=mv[0],dw=mv[mv.length-1];
       ul.append(PE.el("li",null,PE.n(mv.filter(function(s){return st[s].mon>.05}).length,"share")+" of "+mv.length+" rose in 30 days."+(nf!=null?" The Nifty 50 went "+(nf<0?"down ":"up ")+Math.abs(nf).toFixed(1)+"%.":"")));
       if(mv.length>1)ul.append(PE.el("li",null,"Biggest moves: "+PE.name(up)+" "+PE.pct(st[up].mon)+", "+PE.name(dw)+" "+PE.pct(st[dw].mon)+"."))}
-    var bg=PE.few(nw.filter(function(r){return r.b}).sort(function(a,b){return (b.m||0)-(a.m||0)}),c.s,1).slice(0,2);
+    var jp=PE.jumps(c);if(jp.length)ul.append(PE.el("li",null,"Moved "+c.mv+"% or more in the last week, which they asked to hear about: "+PE.join(jp.map(function(z){return PE.name(z.s)+" "+PE.pct(z.v)}))+"."));
+    var bg=PE.few(PE.fit(c,nw.filter(function(r){return r.b}).sort(function(a,b){return (b.m||0)-(a.m||0)})),c.s,1).slice(0,2);
     bg.forEach(function(r){var s=r.s.filter(function(z){return c.s.indexOf(z)>=0})[0];ul.append(PE.el("li",null,"Big story, "+PE.nice(r.t)+": "+PE.titled(r,s).replace(/[.]+$/,"")+"."))});
     if(dates.length)ul.append(PE.el("li",null,"Next date: "+PE.nice(dates[0].d)+", "+PE.name(dates[0].s)+", "+PE.what(dates[0]).toLowerCase()+"."));
-    if(c.q)ul.append(PE.el("li",null,"They asked you to explain: "+c.q));
+    if(c.q)ul.append(PE.el("li",null,"They asked you to explain: "+c.q.replace(/[.]+$/,"")+(/[?!]$/.test(c.q)?"":".")+PE.words(c.q).slice(0,1).map(function(z){return " "+z.t+": "+z.d}).join("")));
     if(x.notes)ul.append(PE.el("li",null,"From your notes: "+x.notes));
     S.append(ul);
     S=sec("Share by share");var w=PE.el("div","scr"),tb=PE.el("table","tb"),tr=PE.el("tr");["Share","Close","30 days","Its industry","Usual day","Stories"].forEach(function(k,i){tr.append(PE.el("th",i?"r":null,k))});var th=PE.el("thead");th.append(tr);var bd=PE.el("tbody");
-    c.s.forEach(function(s){var z=st[s]||{},r=PE.el("tr");r.append(PE.el("td",null,PE.name(s)),PE.el("td","r",PE.rs(z.last)),PE.el("td","r "+PE.cls(z.mon),PE.pct(z.mon)),PE.el("td","r",z.sector==null?"":PE.pct(z.sector)),PE.el("td","r",z.usual==null?"":z.usual.toFixed(1)+"%"),PE.el("td","r",String(PE.news([s]).length)));bd.append(r);
+    var order=PE.order(c),words={};
+    order.forEach(function(s){var z=st[s]||{},r=PE.el("tr");r.append(PE.el("td",null,PE.name(s)+(PE.starred(c,s)?" (starred)":"")),PE.el("td","r",PE.rs(z.last)),PE.el("td","r "+PE.cls(z.mon),PE.pct(z.mon)),PE.el("td","r",z.sector==null?"":PE.pct(z.sector)),PE.el("td","r",z.usual==null?"":z.usual.toFixed(1)+"%"),PE.el("td","r",String(PE.news([s]).length)));bd.append(r);
       var y=PE.why(s);if(y){var q=PE.el("tr","wr"),yd=PE.el("td");yd.colSpan=6;yd.append(PE.el("p","wy",y));q.append(yd);r.className="hw";bd.append(q)}});
     tb.append(th,bd);w.append(tb);S.append(w,PE.el("p","mute","Its industry: the middle company in the same NSE industry over the same 30 days. Usual day: how far the share moves on an average day, up or down. The news under each share is from the same 30 days and may not be the reason for the move."));
     S=sec("What happened");var any=0;
-    c.s.forEach(function(s){PE.news([s]).sort(function(a,b){return (b.b||0)-(a.b||0)||(b.m||0)-(a.m||0)}).slice(0,2).forEach(function(r){any++;
+    order.forEach(function(s){PE.fit(c,PE.news([s]).sort(function(a,b){return (b.b||0)-(a.b||0)||(b.m||0)-(a.m||0)})).slice(0,2).forEach(function(r){any++;PE.words(PE.head(r,s)+". "+(r.w||"")).forEach(function(z){words[z.t]=z.d});
       var d=PE.el("div","st"),m=PE.after(s,r.t);d.append(PE.el("b",null,PE.titled(r,s)));if(r.w)d.append(PE.el("p",null,r.w));
       d.append(PE.el("small",null,PE.nice(r.t)+", "+r.src+(m.on!=null?". The share: "+PE.pct(m.on)+" that day"+(m.since!=null?", "+PE.pct(m.since)+" since":""):"")));S.append(d)})});
     if(!any)S.append(PE.el("p","mute","No stories on these shares in the last 30 days."));
     S=sec("Dates ahead");ul=PE.el("ul","dl");dates.slice(0,10).forEach(function(e){var li=PE.el("li"),q=PE.el("span");q.append(PE.name(e.s),PE.el("span",null,PE.what(e)));li.append(PE.el("b",null,PE.nice(e.d)),q);ul.append(li)});
     if(dates.length)S.append(ul);else S.append(PE.el("p","mute","Nothing announced for the next 45 days."));
-    S=sec("Ask before you finish");ul=PE.el("ul","facts");["Is any share missing from your list, or one you want taken off?","Was any story hard to follow?","Are we sending too much, too little or about right?","What should we explain next time?"].forEach(function(q){ul.append(PE.el("li",null,q))});S.append(ul);
+    if(c.lv===0&&Object.keys(words).length){S=sec("Words to explain");ul=PE.el("ul","wl");Object.keys(words).slice(0,8).forEach(function(z){var li=PE.el("li");li.append(PE.el("b",null,z),PE.el("span",null,words[z]));ul.append(li)});S.append(ul)}
+    S=sec("Ask before you finish");ul=PE.el("ul","facts");["Is any share missing from your list, or one you want taken off?",(c.top||[]).length?PE.join(c.top.map(PE.name))+" come"+(c.top.length===1?"s":"")+" first for you. Is that still right?":"Which two or three shares matter most to you?",c.lv===0?"Which word still isn't clear?":"Was any story hard to follow?","Are we sending too much, too little or about right?","What should we explain next time?"].forEach(function(q){ul.append(PE.el("li",null,q))});S.append(ul);
     S=sec("Notes");var ln=PE.el("div","lines");for(var i=0;i<5;i++)ln.append(PE.el("i"));S.append(ln);
     if(PE.firm){          // a registered firm gives its own advice, so its sheet says where the facts end instead of what not to say
       S=PE.el("section","rules one part");S.append(PE.el("h3",null,"What this sheet is"),PE.el("p",null,"Facts and news from PulsEdge, with no recommendation in them. Any advice on the call is "+PE.firm.name+"\u2019s own, given and recorded the way your firm does it."));h.append(S);

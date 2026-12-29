@@ -90,7 +90,7 @@
 <script>
 (function(){
   var $=function(i){return document.getElementById(i)},f=FM.clean(PE.get("pe_firm",null),true)||{},pic={logo:f.logo||"",icon:f.icon||"",bare:!!f.bare},t,
-    ASHA={fm:"preview",id:"s1",n:"Asha",s:["TATASTEEL","HDFCBANK","RELIANCE","SUNPHARMA","MARUTI","TCS"],f:[],big:1,how:"WhatsApp",when:"Evening",wk:2,q:"What a buyback is",on:"2026-12-01"};
+    ASHA={fm:"preview",id:"s1",n:"Asha",s:["TATASTEEL","HDFCBANK","RELIANCE","SUNPHARMA","MARUTI","TCS"],top:["MARUTI","TCS"],k:["results","payout"],lv:0,mv:5,wd:5,f:[],big:1,how:"WhatsApp",when:"Evening",wk:2,q:"What a buyback is",on:"2026-12-01"};
   if(f.name&&f.name!=="Your Firm")$("n").value=f.name;if(f.color)$("col").value=f.color;if(f.wa)$("wa").value=f.wa;$("rg").value=f.reg||"";$("st").value=f.site||"";$("nm").checked=!!f.named;
 
   function now(){
