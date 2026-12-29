@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-29T11:32:38+05:30",
+ "updated": "2026-12-29T11:46:36+05:30",
  "summary": {
-  "calls": 6098,
+  "calls": 6100,
   "scored_calls": 2961,
   "wrong_company": 1005,
   "d1": {
-   "scored": 2777,
-   "hits": 1262,
+   "scored": 2770,
+   "hits": 1257,
    "hit_rate": 45,
    "avg_return": -0.07
   },
   "d5": {
-   "scored": 2401,
-   "hits": 1072,
+   "scored": 2394,
+   "hits": 1068,
    "hit_rate": 45,
-   "avg_return": -0.37
+   "avg_return": -0.32
   },
   "avg_abs_move_1d": 1.59,
-  "news_day_move": 0.94,
+  "news_day_move": 0.92,
   "after_alert_move": {
-   "n": 1250,
+   "n": 1246,
    "avg": 0.19
   },
   "since": "2026-10-26"
  },
- "method": "Entry is the first NSE close after the news reached readers (15 minutes after it came out); 1D and 5D are the closes 1 and 5 sessions later. Only AI calls with an up/down direction count towards the hit rate; calls filed under the wrong company are marked and don't count.",
+ "method": "Entry is the first NSE close after the news reached readers (15 minutes after it came out); 1D and 5D are the closes 1 and 5 sessions later. Only AI calls with an up/down direction count towards the hit rate; calls filed under the wrong company are marked and don't count. Prices are adjusted for share splits and bonus issues.",
  "source": "NSE end-of-day bhavcopy",
  "cohorts": [
   {
@@ -71,6 +71,36 @@
   }
  ],
  "calls": [
+  {
+   "id": "31bb8d2228155ef0",
+   "symbol": "DIVISLAB",
+   "time": "2026-12-29T11:39:01+05:30",
+   "call": "watch",
+   "dir": null,
+   "scored": false,
+   "source": "Mint Markets",
+   "headline": "101% return in 6 months: Divi’s Laboratories shares hit 52-week high - What's fuelling the pharma stock rally? Outlook",
+   "url": "https://www.livemint.com/market/stock-market-news/101-return-in-6-months-divi-s-laboratories-shares-hit-52-week-high-whats-fuelling-the-pharma-stock-rally-outlook-11798522093441.html",
+   "alert_px": 13277.0,
+   "alert_move": 2.49,
+   "alert_at": "2026-12-29T11:40:22+05:30",
+   "alert_delay": 900
+  },
+  {
+   "id": "8a0b0a0792a69ea8",
+   "symbol": "USHAMART",
+   "time": "2026-12-29T11:36:08+05:30",
+   "call": "watch",
+   "dir": null,
+   "scored": false,
+   "source": "RedBox Global India",
+   "headline": "USHA MARTIN: CO ENTERS INTO AGREEMENT TO ACQUIRE 100% STAKE IN USHA MARTIN EDUCATION AND SOLUTIONS LIMITED; TRANSACTION VALUE AT ₹100 CRORE; AIMS TO ENHANCE EDU",
+   "url": "https://t.me/Indiaredboxglobal/12461",
+   "alert_px": 429.2,
+   "alert_move": -0.16,
+   "alert_at": "2026-12-29T11:37:17+05:30",
+   "alert_delay": 900
+  },
   {
    "id": "bd5d9dbfa088ac0e",
    "symbol": "USHAMART",
@@ -8975,7 +9005,6 @@
    "alert_delay": 900,
    "entry_date": "2026-12-23",
    "entry": 3270.0,
-   "news_day": -94.03,
    "after_alert": 5.14,
    "r1": -11.31
   },
@@ -14698,11 +14727,7 @@
    "alert_move": -4.54,
    "alert_at": "2026-12-21T14:34:44+05:30",
    "alert_delay": 900,
-   "entry_date": "2026-12-21",
-   "entry": 56600.0,
-   "news_day": -4.23,
-   "after_alert": 0.33,
-   "r1": -3.3
+   "entry_date": "2026-12-21"
   },
   {
    "id": "ca705c6107196d56",
@@ -19209,14 +19234,7 @@
    "alert_move": 1.77,
    "alert_at": "2026-12-18T15:15:37+05:30",
    "alert_delay": 900,
-   "entry_date": "2026-12-18",
-   "entry": 59100.0,
-   "news_day": 1.98,
-   "after_alert": 0.21,
-   "r1": -4.23,
-   "hit1": false,
-   "r5": -95.32,
-   "hit5": false
+   "entry_date": "2026-12-18"
   },
   {
    "id": "1cc4c990d2c2cb69",
@@ -30601,12 +30619,7 @@
    "alert_move": 0.91,
    "alert_at": "2026-12-15T11:57:33+05:30",
    "alert_delay": 900,
-   "entry_date": "2026-12-15",
-   "entry": 58000.0,
-   "news_day": 0.52,
-   "after_alert": -0.39,
-   "r1": 0.17,
-   "r5": -5.63
+   "entry_date": "2026-12-15"
   },
   {
    "id": "507cccd73984703b",
@@ -44264,13 +44277,7 @@
    "source": "ET Markets",
    "headline": "Bank of India among 10 stocks hitting 52-week highs; stock rallies up to 25% in a month",
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-among-10-stocks-hitting-52-week-highs-stock-rallies-up-to-25-in-a-month/slideshow/136593019.cms",
-   "entry_date": "2026-12-10",
-   "entry": 56820.0,
-   "news_day": -0.14,
-   "r1": 0.14,
-   "hit1": true,
-   "r5": 1.99,
-   "hit5": true
+   "entry_date": "2026-12-10"
   },
   {
    "id": "78958afd41e9be94",
@@ -48049,11 +48056,7 @@
    "source": "NSE Announcements",
    "headline": "BOSCH HOME COMFORT INDIA LIMITED",
    "url": "https://nsearchives.nseindia.in/corporate/JCHAC_08122026161640_20261208-RM_Resignation.pdf",
-   "entry_date": "2026-12-09",
-   "entry": 56900.0,
-   "news_day": 0.75,
-   "r1": -0.14,
-   "r5": 2.11
+   "entry_date": "2026-12-09"
   },
   {
    "id": "60c2127b0949ad97",
@@ -48067,11 +48070,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/JCHAC_08122026161640_20261208-RM_Resignation.pdf",
    "wrong": true,
    "was_scored": true,
-   "entry_date": "2026-12-09",
-   "entry": 56900.0,
-   "news_day": 0.75,
-   "r1": -0.14,
-   "r5": 2.11
+   "entry_date": "2026-12-09"
   },
   {
    "id": "458f1f2cba6b1d5d",
@@ -60897,7 +60896,7 @@
    "headline": "CHOICE INTERNATIONAL: CO TO ACQUIRE 4.77% STAKE IN ORBIS FINANCIAL FOR ₹118.22 CR; TO BECOME PROMOTER AND NOMINATE MAJORITY OF ORBIS BOARD",
    "url": "https://t.me/Indiaredboxglobal/10516",
    "entry_date": "2026-12-02",
-   "entry": 766.4,
+   "entry": 383.2,
    "news_day": -0.84,
    "r1": 0.69,
    "hit1": true,
@@ -60915,7 +60914,7 @@
    "headline": "Choice International Limited: Choice International Limited has informed the Exchange regarding Acquisition (including agreement to acquire) |SUBJECT: Acquisitio",
    "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_20116_WebXMLFile_20261201_191026944.xml",
    "entry_date": "2026-12-02",
-   "entry": 766.4,
+   "entry": 383.2,
    "news_day": -0.84,
    "r1": 0.69,
    "hit1": true,
@@ -62019,14 +62018,7 @@
    "alert_move": 1.19,
    "alert_at": "2026-12-01T14:17:50+05:30",
    "alert_delay": 900,
-   "entry_date": "2026-12-01",
-   "entry": 53800.0,
-   "news_day": 1.32,
-   "after_alert": 0.13,
-   "r1": 0.02,
-   "hit1": true,
-   "r5": 4.97,
-   "hit5": true
+   "entry_date": "2026-12-01"
   },
   {
    "id": "bcd9c259aa65a7cb",
@@ -65918,13 +65910,7 @@
    "source": "Mint Markets",
    "headline": "Bosch stock split, bonus issue 2026: Stock hits all-time high today | Here's record date, returns and other key details",
    "url": "https://www.livemint.com/market/stock-market-news/bosch-stock-split-bonus-issue-2026-stock-hits-all-time-high-today-heres-record-date-returns-and-other-key-details-11796036416033.html",
-   "entry_date": "2026-12-01",
-   "entry": 53800.0,
-   "news_day": 1.32,
-   "r1": 0.02,
-   "hit1": true,
-   "r5": 4.97,
-   "hit5": true
+   "entry_date": "2026-12-01"
   },
   {
    "id": "3cfaf22f051b10cd",
@@ -67345,7 +67331,7 @@
    "alert_delay": 900,
    "entry_date": "2026-11-30",
    "entry": 950.5,
-   "news_day": -47.6,
+   "news_day": 4.8,
    "after_alert": 3.53,
    "r1": -2.74,
    "hit1": true,
@@ -67527,14 +67513,7 @@
    "alert_move": 8.42,
    "alert_at": "2026-11-30T12:25:52+05:30",
    "alert_delay": 900,
-   "entry_date": "2026-11-30",
-   "entry": 53100.0,
-   "news_day": 7.99,
-   "after_alert": -0.39,
-   "r1": 1.32,
-   "hit1": true,
-   "r5": 6.03,
-   "hit5": true
+   "entry_date": "2026-11-30"
   },
   {
    "id": "f4b75482b5c7c512",
@@ -69689,14 +69668,7 @@
    "alert_move": 0.75,
    "alert_at": "2026-11-27T15:01:09+05:30",
    "alert_delay": 900,
-   "entry_date": "2026-11-27",
-   "entry": 49170.0,
-   "news_day": 0.7,
-   "after_alert": -0.05,
-   "r1": 7.99,
-   "hit1": true,
-   "r5": 9.81,
-   "hit5": true
+   "entry_date": "2026-11-27"
   },
   {
    "id": "52adae7a09ec90d2",
@@ -76994,12 +76966,12 @@
    "headline": "Tech Mahindra bonus issue record date out! Get 1 extra share for every share held- Check eligibility, ratio, returns",
    "url": "https://www.livemint.com/market/stock-market-news/tech-mahindra-bonus-issue-record-date-out-get-1-extra-share-for-every-share-held-check-eligibility-ratio-returns-11795435897518.html",
    "entry_date": "2026-11-25",
-   "entry": 1801.2,
+   "entry": 900.6,
    "news_day": 1.33,
    "r1": 2.97,
    "hit1": true,
-   "r5": -49.67,
-   "hit5": false
+   "r5": 0.66,
+   "hit5": true
   },
   {
    "id": "fbc71a6c4b597879",
@@ -92817,13 +92789,7 @@
    "source": "NSE Announcements",
    "headline": "Bosch Limited: Bosch Limited has informed the Exchange about Incorporation of JV |SUBJECT: General Updates",
    "url": "https://nsearchives.nseindia.com/corporate/BOSCHLTD2024_12112026142023_Letter2SE12112026.pdf",
-   "entry_date": "2026-11-12",
-   "entry": 50500.0,
-   "news_day": 0.02,
-   "r1": -2.2,
-   "hit1": false,
-   "r5": -2.18,
-   "hit5": false
+   "entry_date": "2026-11-12"
   },
   {
    "id": "e8f8628be0e56354",
@@ -93778,7 +93744,7 @@
    "headline": "Tech Mahindra Share Price Live Updates: Tech Mahindra's Financial Snapshot",
    "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tech-mahindra-share-price-today-live-updates-12-nov-2026/liveblog/135754851.cms",
    "entry_date": "2026-11-12",
-   "entry": 1774.0,
+   "entry": 887.0,
    "news_day": -0.81,
    "r1": -0.56,
    "r5": -2.87
@@ -101080,7 +101046,7 @@
    "headline": "Tech Mahindra Limited: TECH MAHINDRA LIMITED has informed the Exchange regarding Acquisition (including agreement to acquire) |SUBJECT: Acquisition (including a",
    "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_2421_WebXMLFile_20261106_135936842.xml",
    "entry_date": "2026-11-06",
-   "entry": 1831.0,
+   "entry": 915.5,
    "news_day": 0.46,
    "r1": -1.42,
    "r5": -2.98
@@ -101096,7 +101062,7 @@
    "headline": "Tech Mahindra Limited: Tech Mahindra Limited has informed the Exchange about Acquisition |SUBJECT: Acquisition",
    "url": "https://nsearchives.nseindia.com/corporate/Apekshakhemka_06112026135439_Pininfarina__SE_Intimation_of_commitment_to_Tender_Final_S.pdf",
    "entry_date": "2026-11-06",
-   "entry": 1831.0,
+   "entry": 915.5,
    "news_day": 0.46,
    "r1": -1.42,
    "r5": -2.98
@@ -101861,11 +101827,7 @@
    "source": "Mint Markets",
    "headline": "168% rally in 3 yrs: After ₹270 dividend, auto ancillary stock to consider bonus, stock split - Do you own?",
    "url": "https://www.livemint.com/market/stock-market-news/168-rally-in-3-yrs-after-rs-270-dividend-auto-ancillary-stock-to-consider-bonus-stock-split-do-you-own-11793867159176.html",
-   "entry_date": "2026-11-06",
-   "entry": 50700.0,
-   "news_day": -3.38,
-   "r1": -2.27,
-   "r5": -3.76
+   "entry_date": "2026-11-06"
   },
   {
    "id": "8ff4b4a92350d963",
@@ -104999,11 +104961,7 @@
    "source": "ET Markets",
    "headline": "Indian Hotels Company among 6 stocks that hit 52-week highs and rallied up to 16% in a month",
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/indian-hotels-company-among-6-stocks-that-hit-52-week-highs-and-rallied-up-to-16-in-a-month/slideshow/135499922.cms",
-   "entry_date": "2026-11-04",
-   "entry": 50925.0,
-   "news_day": 2.58,
-   "r1": 3.04,
-   "r5": -0.83
+   "entry_date": "2026-11-04"
   },
   {
    "id": "83851b44886a2a98",
@@ -105764,7 +105722,7 @@
    "headline": "Diwali 2026 Muhurat Trading Samvat 2083 stocks with up to 35% gain: HDFC AMC, SBI, Tech Mahindra, 3 more by Anand Rathi",
    "url": "https://www.livemint.com/market/stock-market-news/diwali-2026-muhurat-trading-samvat-2083-stocks-with-up-to-35-gain-hdfc-amc-sbi-tech-mahindra-3-more-by-anand-rathi-11793691071592.html",
    "entry_date": "2026-11-03",
-   "entry": 1789.1,
+   "entry": 894.55,
    "news_day": 0.12,
    "r1": -0.34,
    "r5": -0.03
