@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-29T14:49:10+05:30",
+ "updated": "2026-12-29T14:49:42+05:30",
  "items": [
   {
    "id": "4c2d9dd60c876169",
@@ -27,6 +27,38 @@
    "check": "",
    "original": "Trading Window |SUBJECT: Trading Window",
    "latency": 108.2,
+   "lane": "fast"
+  },
+  {
+   "id": "2a6c92af47ef812a",
+   "time": "2026-12-29T14:47:00+05:30",
+   "headline": "F&O trading: BSE to charge 15% additional exposure margin on 22 futures and options stocks from January 1 | List",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/fo-trading-bse-to-charge-15-additional-exposure-margin-on-22-futures-and-options-stocks-from-january-1-list-11798535162376.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BSE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 15,
+   "confidence": 30,
+   "category": "Low importance",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company, but nothing in it usually moves a share price.",
+   "check": "",
+   "original": "BSE Clearing Limited (BSECL), a wholly owned subsidiary of BSE Limited, has announced to levy additional exposure margin of 15% on 22 futures and options (F&amp;O) stocks, effective from January 1, 2027.&nbsp;",
+   "latency": 162.0,
    "lane": "fast"
   },
   {
@@ -2407,33 +2439,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "5cbfe92af96b5a69",
-   "time": "2026-12-29T13:03:24+05:30",
-   "headline": "VA Tech Wabag Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_3630_WebXMLFile_20261229_130323275.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "VA TECH WABAG LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-   "latency": 76.6,
-   "lane": "fast"
   }
  ]
 }
