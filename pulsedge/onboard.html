@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>try{var t=localStorage.getItem("th");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<title>Set up your PulsEdge page</title>
+<meta name="description" content="Tell us which shares you own and how you like to be contacted. Three minutes.">
+<meta property="og:site_name" content="PulsEdge">
+<meta property="og:title" content="Set up your PulsEdge page">
+<meta property="og:description" content="Tell us which shares you own and how you like to be contacted. Three minutes.">
+<meta property="og:image" content="https://adityasawant0503.github.io/pulsedge/assets/share.jpg?v=2">
+<meta name="theme-color" content="#2b10ff">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,100..800&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/personal.css">
+<style>
+.fm{display:grid;gap:clamp(34px,3.6vw,48px);max-width:720px;margin-top:40px}
+.mine{display:grid;margin-top:12px;border-top:2px solid var(--ink)}
+.mine li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:8px 0 6px;border-bottom:1px solid var(--line)}
+.mine li span{display:block;font-size:15.5px;color:var(--mute)}.mine button{border:0;background:none;padding:8px 4px;font-weight:600;text-decoration:underline;text-underline-offset:.2em}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}@media (max-width:560px){.cols{grid-template-columns:1fr}}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}@media (max-width:560px){.pair{grid-template-columns:1fr}}
+.spk-s input{border-radius:var(--r)!important;border:1.5px solid var(--ink)!important;min-height:50px;font-size:18px!important;padding-left:40px!important}.spk-h{font-size:15.5px!important;line-height:1.45}
+#done h1{max-width:14ch}.nxt{max-width:640px}.nxt li{padding:20px 0 18px;border-bottom:1px solid var(--line)}.nxt{border-top:2px solid var(--ink);margin-top:32px}.nxt p{margin:0 0 14px;color:var(--ink2)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top">
+  <div class="in bar">
+    <a class="logo" href="index.html" aria-label="PulsEdge home"><svg viewBox="160 114 368 472" aria-hidden="true"><path d="M313 150 333 142V134L370 124 387 133V152L403 166V190L385 200 400 212V250L381 268V304L404 320 419 309V300L452 285 468 293V305L484 302 500 310V335L518 342 514 390 484 399 466 391V382L411 356V418L428 430V450L444 458V478L462 490V565L426 575 389 558V535L372 527V478L355 466V396L336 392V464L313 471V508L279 519 238 502V478L218 466 222 412 245 402V390L262 386V374L282 371V360L303 352 285 338V312L313 304 190 263V238L170 228V205L205 190 222 196 250 186 288 206V232L306 240V262L328 276V232L311 218Z"/></svg>PulsEdge</a>
+    <div class="tools">
+      <button class="thm" id="thm" type="button" aria-label="Switch to dark mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" hidden><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
+      
+    </div>
+  </div>
+</header>
+<main class="pg" id="main">
+<div id="ask">
+  <h1>Set up your page.</h1>
+  <p class="lead">Tell us which shares you own. We'll watch the news on them, explain it in plain words, and go through it with you on a call once a month.</p>
+  <form class="fm" id="fm" novalidate>
+    <div class="f"><label for="n">Your first name</label><input type="text" id="n" maxlength="40" autocomplete="given-name"></div>
+    <div class="f"><b>Shares you own, or want to follow</b><small>Names only. We don't need to know how many you have or what they're worth.</small><div id="pick"></div><ul class="mine" id="mine" hidden></ul></div>
+    <fieldset><legend>Industries you're curious about</legend><small class="hint">Optional. You'll see the big stories from these too.</small><div class="cols" id="sec" style="margin-top:8px"></div></fieldset>
+    <fieldset><legend>How much news would you like?</legend>
+      <label class="ck"><input type="radio" name="big" value="1" checked><span>Only the big stories</span></label>
+      <label class="ck"><input type="radio" name="big" value="0"><span>Everything on my shares</span></label></fieldset>
+    <div class="pair">
+      <div class="f"><label for="how">How should we reach you?</label><select id="how"><option>WhatsApp</option><option>Phone</option><option>Email</option></select></div>
+      <div class="f"><label for="when">Best time of day</label><select id="when"><option>Morning</option><option>Afternoon</option><option selected>Evening</option></select></div>
+      <div class="f"><label for="wk">Monthly call</label><select id="wk"><option value="1">First week of the month</option><option value="2">Second week</option><option value="3">Third week</option><option value="4">Fourth week</option></select></div>
+    </div>
+    <div class="f"><label for="q">What would you like us to explain first?</label><small>Optional. A word, a company or a piece of news. Please don't write account numbers or amounts.</small><textarea id="q" maxlength="240"></textarea></div>
+    <div><label class="ck"><input type="checkbox" id="ok1"><span>I understand PulsEdge gives me news and explanations. It doesn't advise me on what to buy, sell or hold.</span></label>
+      <label class="ck"><input type="checkbox" id="ok2"><span>PulsEdge may keep these answers to run my page and my calls. I can ask for them to be deleted at any time. <a href="privacy.html">Privacy</a></span></label></div>
+    <div><button class="btn" type="submit">Make my page</button><p class="say" id="say" role="status"></p></div>
+  </form>
+</div>
+<div id="done" hidden>
+  <h1 id="dh" tabindex="-1"></h1>
+  <ul class="nxt">
+    <li><h3>Send us your answers</h3><p>This opens WhatsApp with your page's link already written. Press send, and we'll set up your first call.</p><a class="btn" id="send" target="_blank" rel="noopener">Send on WhatsApp</a></li>
+    <li><h3>Open your page</h3><p>Save it to your home screen or bookmarks. The link holds your list, so only share it with people you trust.</p><div class="row"><a class="btn line" id="open">Open my page</a><button class="btn line" id="copy" type="button">Copy the link</button></div><p class="say" id="csay" role="status"></p></li>
+  </ul>
+  <p style="margin-top:22px"><button class="tl" id="back" type="button" style="border:0;background:none;padding:0">Change my answers</button></p>
+</div>
+</main>
+<footer class="foot thin">
+  <div class="in"><div class="law" style="margin:0;padding:0;border:0"><p>Educational information only. PulsEdge is not registered with SEBI as an investment adviser or research analyst.</p><p>PulsEdge, Bengaluru, India. <a href="privacy.html">Privacy</a>, <a href="terms.html">terms</a> and <a href="disclosures.html">disclosures</a>.</p></div></div>
+</footer>
+<script src="assets/theme.js"></script>
+<script src="assets/stockpick.js"></script>
+<script src="assets/calm.js"></script>
+<script src="assets/personal.js"></script>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)},mine=[],names={},old=PE.fromUrl(location.hash),who=old;
+  function draw(){
+    var u=$("mine");u.textContent="";u.hidden=!mine.length;
+    mine.forEach(function(s){
+      var li=PE.el("li"),d=PE.el("div"),b=PE.el("button",null,"Remove"),st=names[s]||{};
+      d.append(PE.el("b",null,(st.name||s).replace(/\s+(Limited|Ltd\.?)$/,"")),PE.el("span",null,st.sector||""));
+      b.type="button";b.setAttribute("aria-label","Remove "+(st.name||s));b.addEventListener("click",function(){mine=mine.filter(function(x){return x!==s});draw()});
+      li.append(d,b);u.append(li);
+    });
+  }
+  var pk=PulsePick.create({instant:true,held:function(s){return mine.indexOf(s)>=0},label:"Search for a share",hint:"Type part of a company's name and choose it from the list. We cover the 500 largest companies on NSE.",
+    onAdd:function(it){it.forEach(function(x){if(mine.indexOf(x.s)<0&&mine.length<60)mine.push(x.s)});draw()}});
+  $("pick").append(pk.el);
+  PulsePick.universe().then(function(l){
+    var sec={};l.forEach(function(s){names[s.symbol]=s;sec[s.sector]=(sec[s.sector]||0)+1});
+    Object.keys(sec).filter(function(k){return k&&sec[k]>5}).sort().forEach(function(k){
+      var lb=PE.el("label","ck"),i=PE.el("input");i.type="checkbox";i.value=k;i.name="sec";i.checked=!!(old&&old.f.indexOf(k)>=0);lb.append(i,PE.el("span",null,k));$("sec").append(lb)});
+    draw();
+  });
+  if(old){$("n").value=old.n;mine=old.s.slice();$("how").value=old.how||"WhatsApp";$("when").value=old.when||"Evening";$("wk").value=old.wk;$("q").value=old.q;document.querySelector('[name=big][value="'+(old.big?1:0)+'"]').checked=true}
+  function err(t,e){$("say").textContent=t;$("say").className="say err";if(e){e.focus();e.scrollIntoView({block:"center"})}}
+  $("fm").addEventListener("submit",function(ev){
+    ev.preventDefault();
+    var n=$("n").value.trim();
+    if(!n)return err("Enter your first name.",$("n"));
+    if(!mine.length)return err("Add at least one share.",pk.input);
+    if(!$("ok1").checked)return err("Please tick the first box to go on.",$("ok1"));
+    if(!$("ok2").checked)return err("Please tick the second box, so we can keep your answers.",$("ok2"));
+    $("say").textContent="";
+    who=PE.clean({id:who&&who.id,on:who&&who.on,n:n,s:mine,f:Array.prototype.map.call(document.querySelectorAll("[name=sec]:checked"),function(i){return i.value}),big:document.querySelector("[name=big]:checked").value==="1"?1:0,
+      how:$("how").value,when:$("when").value,wk:+$("wk").value,q:$("q").value});
+    var url=PE.url(who);
+    $("dh").textContent="Your page is ready, "+who.n+".";$("open").href=url;
+    $("send").href=PE.wa("Hi PulsEdge, I'm "+who.n+". I've set up my page with "+PE.n(who.s.length,"share")+". Here it is:\n"+url);
+    $("ask").hidden=true;$("done").hidden=false;scrollTo(0,0);$("dh").focus();
+  });
+  $("back").addEventListener("click",function(){$("done").hidden=true;$("ask").hidden=false;scrollTo(0,0)});
+  $("copy").addEventListener("click",function(){navigator.clipboard.writeText($("open").href).then(function(){$("csay").textContent="Copied.";$("csay").className="say ok"},function(){$("csay").textContent="Couldn't copy. Open the page and copy its address."})});
+})();
+</script>
+</body>
+</html>

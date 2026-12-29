@@ -7,6 +7,7 @@
 //   var p = PulsePick.create({onAdd: function(items){ ... items = [{s:"SUNPHARMA", q:35}, ...] },
 //                             held: function(sym){ return true if already in the list },   // optional
 //                             list: function(){ return the universe if the page has it },  // optional
+//                             instant: true,                                                // optional: names only, each added as it is picked
 //                             button: "Add to My stocks"});                                 // optional
 //   container.appendChild(p.el);
 window.PulsePick = (function(){
@@ -98,7 +99,7 @@ window.PulsePick = (function(){
     var st=el("ul","spk-st"),row=el("div","spk-r"),go=el("button","spk-go");go.type="button";
     var msg=el("p","spk-m");msg.setAttribute("aria-live","polite");msg.hidden=true;
     var hint=el("p","spk-h",opts.hint||"Type a few letters of the name, the NSE symbol or the ISIN, and pick the right company from the list. You can also paste several lines, like \"Sun Pharma 35\".");
-    row.append(go);root.append(box,st,row,msg,hint);
+    row.append(go);root.append(box,st,row,msg,hint);if(opts.instant)st.hidden=row.hidden=true;
 
     function say(t,err){msg.textContent=t||"";msg.className="spk-m"+(err?" err":"");msg.hidden=!t}
     function isHeld(s){return !!(opts.held&&opts.held(s))}
@@ -120,6 +121,7 @@ window.PulsePick = (function(){
       if(sel>=0)inp.setAttribute("aria-activedescendant",id+"-o"+sel);else inp.removeAttribute("aria-activedescendant");
     }
     function stage(stk,q,focusQty){
+      if(opts.instant){if(!isHeld(stk.symbol))opts.onAdd([{s:stk.symbol,q:null}]);inp.focus();return}
       var ex=staged.filter(function(x){return x.st.symbol===stk.symbol})[0];
       if(ex){if(q)ex.q=q}else staged.push(ex={st:stk,q:q||null});
       draw();
@@ -173,7 +175,7 @@ window.PulsePick = (function(){
       e.preventDefault();
       var bad=[],good=0;
       t.split(/[\r\n;]+/).forEach(function(line){if(!line.trim())return;var r=fromLine(getList(),line);if(r){stage(r.st,r.q,false);good++}else bad.push(line.trim().slice(0,30))});
-      say((good?"Picked "+good+". ":"")+(bad.length?"Couldn't match: "+bad.slice(0,5).join(", ")+(bad.length>5?" and "+(bad.length-5)+" more":"")+". Search for those one at a time.":"Check the quantities, then add."),!!bad.length);
+      say((good?"Picked "+good+". ":"")+(bad.length?"Couldn't match: "+bad.slice(0,5).join(", ")+(bad.length>5?" and "+(bad.length-5)+" more":"")+". Search for those one at a time.":opts.instant?"":"Check the quantities, then add."),!!bad.length);
     });
     draw();
     return {el:root,input:inp,focus:function(){inp.focus()},redraw:draw,staged:function(){return staged.length}};

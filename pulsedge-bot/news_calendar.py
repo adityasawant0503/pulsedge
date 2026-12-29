@@ -22,6 +22,7 @@ from datetime import datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import corporate_actions as ca  # noqa: E402  (closes that can be compared across splits and bonuses)
 import monthly_report as mr  # noqa: E402  (news filters, history reader, headline clean-up)
 from companies import wrong_tags  # noqa: E402
 from news_pipeline import load_universe  # noqa: E402
@@ -146,8 +147,10 @@ def add_prices(m, closes, flows):
     for s in syms:
         xs = []
         for d in sessions:
-            p = (closes.get(d) or {}).get(s)
-            xs.append(round(float(p), 2) if isinstance(p, (int, float)) and p > 0 else old.get(d, {}).get(s))
+            have = closes.get(d) or {}
+            p = have.get(s)
+            # a None that is there on purpose: a price from before a split or bonus whose ratio isn't known
+            xs.append(round(float(p), 2) if isinstance(p, (int, float)) and p > 0 else None if s in have else old.get(d, {}).get(s))
         if any(p is not None for p in xs):
             m["px"][s] = xs
     m["nifty"] = [((ih.get(d) or {}).get("Nifty 50") or [None])[0] or old_n.get(d) for d in sessions]
@@ -194,7 +197,7 @@ def save_index(closes, dry):
 
 
 def context():
-    closes = mr.load(CLOSES, {}).get("sessions", {})
+    closes = ca.adjusted(mr.load(CLOSES, {}).get("sessions", {}))
     flows = mr.load(os.path.join(mr.DATA, "flows.json"), {})
     names = {s["symbol"]: s.get("name", s["symbol"]) for s in mr.load(os.path.join(mr.DATA, "universe.json"), {}).get("stocks", [])}
     return closes, flows, names
@@ -232,6 +235,10 @@ def main():
         for month in sorted(months):
             if month >= "2026-11":                                # the news history starts in November 2026
                 build(month, feed, a.dry_run)
+        # earlier months: a split or bonus since then changes the prices their stories are compared with
+        for f in sorted(os.listdir(OUT)) if os.path.isdir(OUT) else []:
+            if re.fullmatch(r"\d{4}-\d\d\.json", f) and f[:7] not in months and set(load_month(f[:7])["px"]) & set(ca.load(ca.STATE, {})):
+                build(f[:7], [], a.dry_run)
     save_index(context()[0], a.dry_run)
 
 

@@ -32,7 +32,7 @@ PLACE_AFTER = (r"(?! (?:\d|xx nse|and nse|or nse|nse|sensex|midcap|smallcap|larg
 OTHER_FIRM = (r"(?! (?:paints?|paper|sugar|trusteeship|infrastructure|infra|engineering|finance|fincorp|capital|power|energy|cements?|"
               r"hotels|pharma\w*|foods?|chemicals?|motors|steels?|textiles?|fashion|realty|housing|insurance|life|securities|amc|"
               r"mutual|prudential|foundation|trust|drugs|aluminium|oil|solar|polymers?|wind|wiring|dlm|gilts|enviro|agro\w*|consumer|properties|logistics|terminals|auto|electricals?|"
-              r"polymers?|plastics?|retail|spinning|lifesciences|laboratories|technologies|projects|ventures|bank|petro\w*) )")
+              r"polymers?|plastics?|retail|spinning|lifesciences|laboratories|technologies|projects|ventures|bank|petro\w*|invit|reit) )")
 FILING = re.compile(r"^\s*(?:the exchange (?:had|has) sought clarification from\s+)?(.{2,90}?)"
                     r"(?:\s*:(?:\s|(?=[A-Z₹]))|\s[-–]\s|\s+(?:has|have) (?:informed|submitted|intimated)\b|\s+(?=with respect to|for the quarter))", re.I)
 # everyday names that differ from the registered one
@@ -41,6 +41,7 @@ ALSO = {"sbi": "SBIN", "l&t": "LT", "airtel": "BHARTIARTL", "zomato": "ETERNAL",
         "tata power renewable energy": "TATAPOWER", "iifl home finance": "IIFL", "iifl samasta finance": "IIFL",
         "idbi capital markets & securities": "IDBI", "jm financial services": "JMFINANCIL",
         "signature global": "SIGNATURE", "voda idea": "IDEA",
+        "power grid corporation": "POWERGRID", "power grid corp": "POWERGRID", "jio financial": "JIOFIN",
         "dr reddy": "DRREDDY", "dr reddy laboratories": "DRREDDY", "divi": "DIVISLAB", "divi lab": "DIVISLAB", "divi laboratories": "DIVISLAB"}
 _cache = {}
 
