@@ -1,7 +1,105 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-30T09:48:56+05:30",
+ "updated": "2026-12-30T09:54:55+05:30",
  "items": [
+  {
+   "id": "24b3bb39a0d19b39",
+   "time": "2026-12-30T09:54:22+05:30",
+   "headline": "NBFCs: Manappuram, Muthoot, Shriram Finance And Cholamandalam In Focus On Asset Quality Concerns",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/12528",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "MUTHOOTFIN",
+     "direction": "down"
+    },
+    {
+     "symbol": "SHRIRAMFIN",
+     "direction": "down"
+    },
+    {
+     "symbol": "MANAPPURAM",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "NBFC",
+    "Financials"
+   ],
+   "impact": 65,
+   "confidence": 70,
+   "category": "Asset Quality",
+   "action": "Monitor upcoming quarterly results for provisions and loan growth trends.",
+   "reason": [
+    "Sharp rise in 90+ DPD for gold loans indicates rising credit risk.",
+    "Falling gold prices are suppressing loan growth and collateral value."
+   ],
+   "risks": [
+    "Potential for higher loan loss provisions in upcoming quarters.",
+    "Slower loan book growth due to market conditions."
+   ],
+   "plain": "Borrowers are taking longer to repay gold loans, and the value of the gold backing these loans is dropping.",
+   "why": "This increases the chance that lenders will lose money on bad loans and may slow down their ability to lend new money.",
+   "check": "Look at the next quarterly report to see how much money the company set aside for bad loans.",
+   "original": "Gold loan 90+ DPD for NBFCs rose sharply to 3.5% in November 2026 from 1.1% in October 2026 . Falling gold prices are weighing on gold loan growth, with November growth at just 1.1% MoM , the slowest in several months. Commercial vehicle (CV) loan 90+ DPD increased 50 bps MoM to 8.3% , the highest l",
+   "latency": 33.8,
+   "lane": "fast",
+   "quotes": {
+    "MUTHOOTFIN": {
+     "px": 2470.3,
+     "prev": 2490.4,
+     "move": -0.81,
+     "at": "2026-12-30T09:54:55+05:30",
+     "delay": 900
+    },
+    "SHRIRAMFIN": {
+     "px": 854.95,
+     "prev": 852.6,
+     "move": 0.28,
+     "at": "2026-12-30T09:54:55+05:30",
+     "delay": 900
+    },
+    "MANAPPURAM": {
+     "px": 250.3,
+     "prev": 250.25,
+     "move": 0.02,
+     "at": "2026-12-30T09:54:55+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "ac916638166ee540",
+   "time": "2026-12-30T09:53:41+05:30",
+   "headline": "Sundram Fasteners Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_123_WebXMLFile_20261230_095340856.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Routine Filing",
+   "action": "No specific action required for this routine update.",
+   "reason": [
+    "Standard regulatory filing regarding trading window closure.",
+    "No new financial or operational information provided."
+   ],
+   "risks": [],
+   "plain": "The company submitted a standard form to the stock exchange confirming that a specific period for buying or selling shares has ended.",
+   "why": "This is a routine administrative task required by law and does not change the company's business, sales, or financial health.",
+   "check": "",
+   "original": "SUNDRAM FASTENERS LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+   "latency": 74.8,
+   "lane": "fast"
+  },
   {
    "id": "15caed98c6041898",
    "time": "2026-12-30T09:47:00+05:30",
@@ -2435,73 +2533,6 @@
    "check": "",
    "original": "US markets today: Coinbase, Strategy, MARA Holdings, Robinhood Markets and other crypto-related stocks traded lower on Tuesday, extending the sector's recent losses.",
    "latency": 291.2,
-   "lane": "fast"
-  },
-  {
-   "id": "7c67a7c12486bb45",
-   "time": "2026-12-30T07:39:55+05:30",
-   "headline": "Dollar perched near 22-month high ahead of Fed minutes",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-perched-near-22-month-high-ahead-of-fed-minutes/articleshow/137155878.cms",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "macro"
-   ],
-   "impact": 10,
-   "confidence": 50,
-   "category": "currency",
-   "action": "Monitor currency-linked importers if the dollar sustains gains.",
-   "reason": [
-    "Dollar strength is a macro factor, not company-specific.",
-    "No direct listed stock impact mentioned."
-   ],
-   "risks": [
-    "Import costs may rise for Indian companies.",
-    "Exporters may benefit from a weaker rupee."
-   ],
-   "plain": "The US dollar is strong because people expect interest rates to stay high.",
-   "why": "A strong dollar can make imported goods costlier for Indian businesses, affecting their profits.",
-   "check": "Look at how the rupee moves against the dollar today.",
-   "original": "The dollar hovered near a 22-month high as traders awaited Fed minutes and anticipated rate hikes. The euro fell 9.5%, while the dollar index stayed on track for a 9% annual gain. Treasury yields rose as investors priced in January increases and more tightening next year. The yen neared a five-month",
-   "latency": 1099.0,
-   "lane": "fast"
-  },
-  {
-   "id": "b02ee5855f2430f7",
-   "time": "2026-12-30T07:38:06+05:30",
-   "headline": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "energy",
-    "aviation"
-   ],
-   "impact": 15,
-   "confidence": 60,
-   "category": "commodities",
-   "action": "Watch oil-sensitive sectors like aviation and paints for volatility.",
-   "reason": [
-    "Oil price dip is a macro commodity move.",
-    "No specific Indian company named."
-   ],
-   "risks": [
-    "Geopolitical risks could reverse oil price trends.",
-    "High oil prices hurt aviation and transport margins."
-   ],
-   "plain": "Oil prices went down a bit even though there were attacks in the Middle East.",
-   "why": "Lower oil prices can reduce fuel costs for Indian companies, potentially helping their profits.",
-   "check": "Check the current price of crude oil and how it affects fuel costs.",
-   "original": "Oil prices fell as traders digested an 8.5-million-barrel increase in US crude inventories reported by the American Petroleum Institute and awaited the Energy Information Administration’s data. Brent dropped 0.84% to $88.62 per barrel, while West Texas Intermediate slid 0.60% to $78.46. Meanwhile, H",
-   "latency": 1208.0,
    "lane": "fast"
   }
  ]
