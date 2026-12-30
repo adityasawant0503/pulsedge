@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-30T10:41:25+05:30",
+ "updated": "2026-12-30T10:41:54+05:30",
  "items": [
   {
    "id": "1233899c7971a982",
@@ -27,6 +27,46 @@
    "check": "",
    "original": "MOLD-TEK TECHNOLOGIES LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 88.3,
+   "lane": "fast"
+  },
+  {
+   "id": "a80d43c2421d69c7",
+   "time": "2026-12-30T10:38:45+05:30",
+   "headline": "PSU dividend stock alert: Indian Oil record date today; IRCON, RVNL set deadlines for Dec 31 - Amount, stock returns",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/psu-dividend-stock-alert-indian-oil-record-date-today-ircon-rvnl-set-deadlines-for-dec-31-amount-stock-returns-11798607008786.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "IRCON",
+     "direction": "up"
+    },
+    {
+     "symbol": "IOC",
+     "direction": "up"
+    },
+    {
+     "symbol": "RVNL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Indian Oil, IRCON International and RVNL announced interim dividends of ₹3, ₹2 and ₹1 per share, respectively. Their record dates are December 30 for Indian Oil and December 31 for IRCON and RVNL. All three stocks were lower over the past year, according to the report.",
+   "latency": 189.7,
    "lane": "fast"
   },
   {
@@ -2312,33 +2352,6 @@
    "why": "A routine notice that companies must file. It rarely affects the share price.",
    "check": "",
    "original": "MOGOLD : Motilal Oswal Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Motilal Oswal Mutual Fund - Motilal Oswal Gold ETF as on December 29, 2026 is Rs. 122.86. |SUBJECT: Declaration of NAV",
-   "latency": 924.1,
-   "lane": "fast"
-  },
-  {
-   "id": "cce12cc9a13b0605",
-   "time": "2026-12-30T09:47:00+05:30",
-   "headline": "Motilal Oswal Mutual Fund - Motilal Oswal Nifty REITs & Realty ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "MOREIT : Motilal Oswal Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Motilal Oswal Mutual Fund - Motilal Oswal Nifty REITs & Realty ETF as on December 29, 2026 is Rs. 9.91. |SUBJECT: Declaration of NAV",
    "latency": 924.1,
    "lane": "fast"
   }
