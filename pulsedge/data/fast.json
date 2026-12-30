@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-30T11:51:25+05:30",
+ "updated": "2026-12-30T11:52:55+05:30",
  "items": [
+  {
+   "id": "a3784c3518ba95eb",
+   "time": "2026-12-30T11:51:50+05:30",
+   "headline": "Dr. Reddy's Laboratories Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/AIATOP_251_WebXMLFile_20261230_115148460.xml",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "DRREDDY",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Dr. Reddy's Laboratories Limited has informed the Exchange about Action(s) taken or orders passed (sub-para 20) |SUBJECT: Actions initiated/taken or orders passed-XBRL",
+   "latency": 65.2,
+   "lane": "fast",
+   "quotes": {
+    "DRREDDY": {
+     "px": 1341.5,
+     "prev": 1358.0,
+     "move": -1.22,
+     "at": "2026-12-30T11:52:55+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "7fb45d50af29e178",
    "time": "2026-12-30T11:50:51+05:30",
@@ -2372,47 +2413,6 @@
    "original": "SUPREET CHEMICALS: CO LISTS AT 153 RUPEES VS ISSUE PRICE SET OF 142 PER SHARE ON NSE",
    "latency": 16.6,
    "lane": "fast"
-  },
-  {
-   "id": "425c04a7540d1140",
-   "time": "2026-12-30T10:02:43+05:30",
-   "headline": "IRFC GST notice tax demand cut to ₹50,000 from ₹397 crore; stock rises 3%: Buy, sell or hold before Budget 2027?",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/irfc-gst-notice-tax-demand-cut-to-rs-50-000-from-rs-397-crore-stock-rises-3-buy-sell-or-hold-before-budget-2027-11798604684174.html",
-   "section": "trading",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "IRFC",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "Trading",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "IRFC share price surged 3% as the railway company's GST notice tax demand was slashed to ₹50,000 from ₹397 crore. Meanwhile, experts have recommended staying away from IRFC and other railways stocks before Budget 2027.",
-   "latency": 312.3,
-   "lane": "fast",
-   "quotes": {
-    "IRFC": {
-     "px": 75.89,
-     "prev": 75.42,
-     "move": 0.62,
-     "at": "2026-12-30T10:07:55+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
