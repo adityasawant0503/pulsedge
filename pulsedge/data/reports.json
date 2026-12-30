@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-30T08:30+05:30",
+ "updated": "2026-12-30T09:16+05:30",
  "nifty50": {
   "updated": "2026-12-28",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "Seven new stocks, including Groww and Lenskart, started trading in the futures and options segment today. This allows traders to bet on price moves, which may increase trading activity and volatility for these companies. In the previous session, Pharma and Healthcare sectors were the strongest, while PSU Banks and Media were the weakest. Foreign investors slightly reduced their long positions in index futures.",
+  "summary": "Adani Ports announced a plan to raise $10 billion by 2030 to expand its global logistics network. Ashok Leyland confirmed the completion of a merger involving its finance arm. Several new companies, including Groww and Lenskart, joined the futures and options market today. Foreign investors slightly reduced their long positions in index futures.",
   "themes": [
-   "New stocks joined the derivatives market",
-   "Pharma and Healthcare led gains",
-   "Banking and Media sectors lagged"
+   "Major infrastructure and corporate expansion plans",
+   "Corporate restructuring through mergers",
+   "Expansion of derivatives trading to new stocks"
   ],
   "watch": [
-   "Volatility in newly listed F&O stocks",
-   "Trends in Pharma and Healthcare sectors",
-   "Changes in foreign fund positions"
+   "Execution risks in Adani Ports' large funding plan",
+   "Integration challenges for Ashok Leyland post-merger",
+   "Potential volatility in newly listed F&O stocks"
   ],
   "date": "2026-12-30",
-  "basis": "3bcd5438a332",
-  "updated": "2026-12-30T08:30+05:30",
+  "basis": "674c709c0026",
+  "updated": "2026-12-30T09:16+05:30",
   "model": "qwen/qwen3.8-27b",
-  "items": 1
+  "items": 5
  },
  "stocks": {
   "SOLARINDS": {
@@ -138,6 +138,22 @@
    "items": 8,
    "updated": "2026-12-29T08:40+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "ADANIPORTS": {
+   "summary": "Adani Ports plans to raise $10 billion by 2030 to expand its port infrastructure and build a global logistics business. The company intends to use this money for new projects and acquisitions.",
+   "why": "This large investment could help the company grow its earnings over time, which is important for long-term shareholders. However, raising such a large amount of money also increases the company's debt and the risk that plans might not go as expected.",
+   "upside": "Successful expansion could lead to higher future profits and a stronger position in the global logistics market.",
+   "downside": "Delays in building the projects or problems with government rules could hurt the company's performance.",
+   "watch": [
+    "How much of the $10 billion is raised through debt versus other sources",
+    "Progress on specific port expansion projects",
+    "Any changes in government regulations affecting port operations"
+   ],
+   "about": "Adani Ports operates port infrastructure and special economic zones in India.",
+   "basis": "f47b0d20fb47",
+   "items": 1,
+   "updated": "2026-12-30T09:16+05:30",
+   "model": "qwen/qwen3.8-27b"
   },
   "OLECTRA": {
    "summary": "Olectra Greentech won an ₹800 crore order for 700 electric buses, pushing shares up about 8%. The deal is expected to boost sales and profit.",
@@ -249,6 +265,22 @@
    "items": 3,
    "updated": "2026-12-28T10:15+05:30",
    "model": "qwen/qwen3.8-27b"
+  },
+  "ASHOKLEY": {
+   "summary": "Ashok Leyland has completed the merger of its finance subsidiary, Hinduja Leyland Finance, with NDL Ventures. The move could change the company's balance sheet and earnings, but the exact effect is still unclear.",
+   "why": "Shareholders need to know if the merger will improve earnings or create integration risks that could affect returns.",
+   "upside": "If the merged finance arm operates more efficiently, it could boost earnings and cash flow.",
+   "downside": "Integration challenges or execution problems could offset any benefits and strain results.",
+   "watch": [
+    "Progress of finance arm integration",
+    "Impact on Ashok Leyland's balance sheet and earnings",
+    "Any further announcements on operational synergies"
+   ],
+   "about": "Ashok Leyland manufactures commercial vehicles such as trucks and buses.",
+   "basis": "e0e8d00c610b",
+   "items": 2,
+   "updated": "2026-12-30T09:16+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "SBIN": {
    "summary": "State Bank of India is in focus as analysts highlight a government plan to raise the foreign investment limit in public sector banks. This move could bring in more foreign capital, though the policy change might be delayed or not approved.",
@@ -391,6 +423,22 @@
    "updated": "2026-12-29T08:40+05:30",
    "model": "openai/gpt-oss-120b"
   },
+  "INDHOTEL": {
+   "summary": "Indian Hotels Co. Ltd. is planning to add about 3,800 luxury rooms by 2027 and is reporting near‑90% occupancy in its Goa hotels with higher rates than last year.",
+   "why": "The expansion and strong occupancy could lift revenue and earnings for shareholders, but depend on sustained demand and smooth project execution.",
+   "upside": "If the new premium rooms are completed on schedule and attract guests, revenue and earnings could improve.",
+   "downside": "Construction delays, regulatory hurdles, or a tourism slowdown could hurt the expected benefits.",
+   "watch": [
+    "Progress on the 3,800 luxury rooms rollout",
+    "Occupancy and rate trends in other key markets",
+    "Tourism demand and regulatory developments"
+   ],
+   "about": "Indian Hotels Co. Ltd. operates hotels and resorts across India.",
+   "basis": "0caf9d929d9e",
+   "items": 2,
+   "updated": "2026-12-30T09:16+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "GESHIP": {
    "summary": "Great Eastern Shipping Co. Ltd. (GESHIP) has released an update on the business activities of its offshore subsidiary and announced contracts to acquire two new multi‑purpose platform supply vessels to be built in India, with delivery scheduled for the first half of FY 2029‑30.",
    "why": "These developments could affect the company’s future revenue and earnings by adding capacity and service offerings.",
@@ -406,22 +454,6 @@
    "items": 2,
    "updated": "2026-12-29T17:01+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "INDHOTEL": {
-   "summary": "Indian Hotels reported near‑90% occupancy in its Goa properties with higher room rates than last year and expects demand to continue outpacing supply in 2027.",
-   "why": "Higher occupancy and pricing suggest stronger earnings potential for shareholders.",
-   "upside": "If demand keeps outpacing supply, earnings could improve further.",
-   "downside": "A tourism slowdown could reduce demand, hurting occupancy and rates.",
-   "watch": [
-    "Occupancy trends in other key markets",
-    "Changes in room rates and pricing power",
-    "Overall tourism demand indicators for 2027"
-   ],
-   "about": "Indian Hotels Co. Ltd. operates hotels and resorts across India.",
-   "basis": "beeeff92b98f",
-   "items": 1,
-   "updated": "2026-12-29T09:45+05:30",
-   "model": "openai/gpt-oss-120b"
   },
   "PWL": {
    "summary": "Physicswallah Ltd. is working on acquiring SmartSchool Education Limited and has provided answers to questions about the deal. At the same time, the Uttar Pradesh government selected the company to establish tech-integrated learning spaces in Noida.",
@@ -835,6 +867,54 @@
    "basis": "8dcaae8edbed",
    "items": 2,
    "updated": "2026-12-29T08:45+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "LEMONTREE": {
+   "summary": "Lemon Tree Hotels is part of a broader industry trend where Indian hotel chains are adding about 3,800 luxury rooms by 2027. These new rooms are planned for metro cities and leisure destinations.",
+   "why": "Expanding the luxury segment could increase future revenue and earnings for the company. This matters to shareholders as it may impact the long-term value of their investment.",
+   "upside": "More premium rooms could lead to higher future income for the hotel chain.",
+   "downside": "Construction or regulatory delays could slow down the expansion plans.",
+   "watch": [
+    "Progress on adding new luxury rooms",
+    "Any delays in construction or regulations",
+    "Overall growth in the Indian hotel sector"
+   ],
+   "about": "Lemon Tree Hotels is a company in the Consumer Services sector that operates hotels.",
+   "basis": "2f0f185fb0dd",
+   "items": 1,
+   "updated": "2026-12-30T09:16+05:30",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "ITCHOTELS": {
+   "summary": "ITC Hotels is part of an industry push to add about 3,800 luxury rooms by 2027, expanding its premium offering. The plan could lift future revenue if the new rooms are completed on schedule.",
+   "why": "Shareholders could see higher earnings from the added premium rooms, but the outcome depends on execution.",
+   "upside": "Successful rollout of the new luxury rooms could boost revenue and earnings.",
+   "downside": "Construction or regulatory delays could slow the expansion and limit expected benefits.",
+   "watch": [
+    "Progress on luxury room construction",
+    "Regulatory approvals for new hotels",
+    "Competitive moves by other Indian hotel chains"
+   ],
+   "about": "ITC Hotels operates a chain of hotels across India, offering upscale accommodation and related services.",
+   "basis": "2f0f185fb0dd",
+   "items": 1,
+   "updated": "2026-12-30T09:16+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "EIHOTEL": {
+   "summary": "Indian hotel chains, including EIH Ltd., plan to add about 3,800 luxury rooms by 2027. These new rooms will be located in metro cities and leisure destinations.",
+   "why": "More premium rooms could help the company earn more money in the future if the new properties are built and opened on time.",
+   "upside": "The expansion into the luxury segment may boost future revenue and earnings for the company.",
+   "downside": "Construction or regulatory delays could prevent the new rooms from being added as planned.",
+   "watch": [
+    "Updates on construction progress for the new luxury rooms",
+    "Any regulatory approvals or delays mentioned in news",
+    "General news about the Indian hotel industry's luxury segment"
+   ],
+   "about": "EIH Ltd. is a company in the Consumer Services sector that operates hotels.",
+   "basis": "2f0f185fb0dd",
+   "items": 1,
+   "updated": "2026-12-30T09:16+05:30",
    "model": "qwen/qwen3.8-27b"
   },
   "CLEANMAX": {
