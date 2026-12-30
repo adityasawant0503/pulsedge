@@ -1,7 +1,74 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-30T07:41:14+05:30",
+ "updated": "2026-12-30T07:58:13+05:30",
  "items": [
+  {
+   "id": "7c67a7c12486bb45",
+   "time": "2026-12-30T07:39:55+05:30",
+   "headline": "Dollar perched near 22-month high ahead of Fed minutes",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-perched-near-22-month-high-ahead-of-fed-minutes/articleshow/137155878.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "macro"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "currency",
+   "action": "Monitor currency-linked importers if the dollar sustains gains.",
+   "reason": [
+    "Dollar strength is a macro factor, not company-specific.",
+    "No direct listed stock impact mentioned."
+   ],
+   "risks": [
+    "Import costs may rise for Indian companies.",
+    "Exporters may benefit from a weaker rupee."
+   ],
+   "plain": "The US dollar is strong because people expect interest rates to stay high.",
+   "why": "A strong dollar can make imported goods costlier for Indian businesses, affecting their profits.",
+   "check": "Look at how the rupee moves against the dollar today.",
+   "original": "The dollar hovered near a 22-month high as traders awaited Fed minutes and anticipated rate hikes. The euro fell 9.5%, while the dollar index stayed on track for a 9% annual gain. Treasury yields rose as investors priced in January increases and more tightening next year. The yen neared a five-month",
+   "latency": 1099.0,
+   "lane": "fast"
+  },
+  {
+   "id": "b02ee5855f2430f7",
+   "time": "2026-12-30T07:38:06+05:30",
+   "headline": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "energy",
+    "aviation"
+   ],
+   "impact": 15,
+   "confidence": 60,
+   "category": "commodities",
+   "action": "Watch oil-sensitive sectors like aviation and paints for volatility.",
+   "reason": [
+    "Oil price dip is a macro commodity move.",
+    "No specific Indian company named."
+   ],
+   "risks": [
+    "Geopolitical risks could reverse oil price trends.",
+    "High oil prices hurt aviation and transport margins."
+   ],
+   "plain": "Oil prices went down a bit even though there were attacks in the Middle East.",
+   "why": "Lower oil prices can reduce fuel costs for Indian companies, potentially helping their profits.",
+   "check": "Check the current price of crude oil and how it affects fuel costs.",
+   "original": "Oil prices fell as traders digested an 8.5-million-barrel increase in US crude inventories reported by the American Petroleum Institute and awaited the Energy Information Administration’s data. Brent dropped 0.84% to $88.62 per barrel, while West Texas Intermediate slid 0.60% to $78.46. Meanwhile, H",
+   "latency": 1208.0,
+   "lane": "fast"
+  },
   {
    "id": "0315d30f38d7a626",
    "time": "2026-12-30T07:33:06+05:30",
@@ -34,6 +101,39 @@
    "check": "",
    "original": "Gold prices steadied in Asian trading after falling more than 1%, as investors awaited Federal Reserve meeting minutes. Spot bullion was nearly unchanged, while February US futures slipped and gold remained headed for another monthly decline. Prices were down over 17% this year and more than 36% bel",
    "latency": 488.6,
+   "lane": "fast"
+  },
+  {
+   "id": "efbd50331633ea1d",
+   "time": "2026-12-30T07:03:58+05:30",
+   "headline": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade lower",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/liveblog/137155562.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "market"
+   ],
+   "impact": 5,
+   "confidence": 40,
+   "category": "market_open",
+   "action": "Observe the first 15 minutes of trading for confirmation of the positive start.",
+   "reason": [
+    "GIFT Nifty signal is a pre-market indicator, not a confirmed move.",
+    "No specific stock impact."
+   ],
+   "risks": [
+    "Asian market weakness could dampen Indian market sentiment.",
+    "Pre-market signals can change quickly."
+   ],
+   "plain": "Early trading signals suggest the Indian stock market might start higher today.",
+   "why": "A positive start can boost investor confidence, but it is not guaranteed to last.",
+   "check": "Watch the opening price of the Nifty 50 index in the first few minutes.",
+   "original": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade lower",
+   "latency": 3256.0,
    "lane": "fast"
   },
   {
@@ -2238,92 +2338,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "Saatvik Green Energy Limited has informed the Exchange about Capacity addition |SUBJECT: Capacity addition",
    "latency": 50.8,
-   "lane": "fast"
-  },
-  {
-   "id": "648a7a6f640c9514",
-   "time": "2026-12-29T18:34:19+05:30",
-   "headline": "Treasury yields rise as investors look ahead to Fed minutes",
-   "source": "CNBC World Markets",
-   "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-   "section": "global",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Banks",
-    "IT",
-    "Realty"
-   ],
-   "impact": 35,
-   "confidence": 30,
-   "category": "Global: US rates",
-   "action": "Check how these sectors open",
-   "reason": [
-    "US rates news usually moves Indian Banks, IT, Realty",
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "News about US rates abroad often moves Indian Banks, IT, Realty shares the next day.",
-   "check": "See how these sectors open in the morning.",
-   "original": "Treasury yields rise as investors look ahead to Fed minutes",
-   "latency": 39.2,
-   "lane": "fast"
-  },
-  {
-   "id": "85e9ada34fc2a7d7",
-   "time": "2026-12-29T18:34:01+05:30",
-   "headline": "Interiors & More Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/INTERIORS_29122026182911_Covering_Notice_Final_signed.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Interiors & More Limited has informed the Exchange regarding Notice of Postal Ballot |SUBJECT: Shareholders meeting",
-   "latency": 106.8,
-   "lane": "fast"
-  },
-  {
-   "id": "4c508540bfd79aa5",
-   "time": "2026-12-29T18:33:58+05:30",
-   "headline": "SFC Environmental Technologies Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_24939_WebXMLFile_20261229_183357218.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "SFC ENVIRONMENTAL TECHNOLOGIES LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-   "latency": 109.8,
    "lane": "fast"
   }
  ]
