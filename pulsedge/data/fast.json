@@ -1,7 +1,66 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-30T15:41:35+05:30",
+ "updated": "2026-12-30T15:43:07+05:30",
  "items": [
+  {
+   "id": "cb81581ea7eddd16",
+   "time": "2026-12-30T15:41:46+05:30",
+   "headline": "Keystone Realtors Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_20807_WebXMLFile_20261230_154146137.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "KEYSTONE REALTORS LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+   "latency": 82.0,
+   "lane": "fast"
+  },
+  {
+   "id": "75a5eacefe1e615d",
+   "time": "2026-12-30T15:40:53+05:30",
+   "headline": "Pidilite Industries Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/Nisha_30122026153922_SEIntimationorderMumbai.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "PIDILITIND",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Pidilite Industries Limited has informed the Exchange about Action(s) initiated or orders passed |SUBJECT: Action(s) initiated or orders passed",
+   "latency": 135.0,
+   "lane": "fast"
+  },
   {
    "id": "04ff663d6bfd21a1",
    "time": "2026-12-30T15:39:15+05:30",
@@ -2306,79 +2365,6 @@
    "original": "GOODLUCK INDIA: CO BOARD APPROVES SCHEME OF AMALGAMATION WITH GOODLUCK DEFENCE AND AEROSPACE LIMITED & GOODLUCK GREEN ENERGY LIMITED; SUBJECT TO REGULATORY APPROVALS AND NCLT SANCTION; ENHANCES ENGINEERING AND MANUFACTUR",
    "latency": 92.5,
    "lane": "fast"
-  },
-  {
-   "id": "00df5640eab67ef0",
-   "time": "2026-12-30T13:19:43+05:30",
-   "headline": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-   "source": "CNBC World Markets",
-   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "section": "global",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Banks",
-    "IT",
-    "Realty"
-   ],
-   "impact": 35,
-   "confidence": 30,
-   "category": "Global: US rates",
-   "action": "Check how these sectors open",
-   "reason": [
-    "US rates news usually moves Indian Banks, IT, Realty",
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "News about US rates abroad often moves Indian Banks, IT, Realty shares the next day.",
-   "check": "See how these sectors open in the morning.",
-   "original": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
-   "latency": 119.7,
-   "lane": "fast"
-  },
-  {
-   "id": "93d8df5987a91805",
-   "time": "2026-12-30T13:19:33+05:30",
-   "headline": "SHREE CEMENT LIMITED",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/SHREECEM_30122026131916_NSE_BSE_Demand_order_301226.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "SHREECEM",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "SHREE CEMENT LIMITED has informed the Exchange about that the Company has received GST demand order from the State Tax Officer, Mohali, Punjab. |SUBJECT: General Updates",
-   "latency": 69.4,
-   "lane": "fast",
-   "quotes": {
-    "SHREECEM": {
-     "px": 22245.0,
-     "prev": 22340.0,
-     "move": -0.43,
-     "at": "2026-12-30T13:20:42+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
