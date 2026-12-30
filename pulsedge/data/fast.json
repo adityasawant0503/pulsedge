@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-30T15:13:34+05:30",
+ "updated": "2026-12-30T15:14:05+05:30",
  "items": [
+  {
+   "id": "200988eaf025e0e4",
+   "time": "2026-12-30T15:13:10+05:30",
+   "headline": "Olectra Greentech Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_2007_WebXMLFile_20261230_151310116.xml",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "OLECTRA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Olectra Greentech Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+   "latency": 55.6,
+   "lane": "fast"
+  },
   {
    "id": "c89fcffe3dc0d556",
    "time": "2026-12-30T15:11:44+05:30",
@@ -2381,36 +2413,6 @@
    "why": "Funds regularly publish NAVs for transparency and investor tracking.",
    "check": "",
    "original": "PSUBANK : Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund as on December 29, 2026 is Rs. 91.2312. |SUBJECT: Declaration of NAV",
-   "latency": 1879.1,
-   "lane": "fast"
-  },
-  {
-   "id": "c0798d4296de8046",
-   "time": "2026-12-30T12:48:00+05:30",
-   "headline": "Kotak Mutual Fund - Gold Exchange Traded Fund",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Mutual Funds"
-   ],
-   "impact": 5,
-   "confidence": 90,
-   "category": "NAV Disclosure",
-   "action": "",
-   "reason": [
-    "Routine NAV declaration for a gold ETF.",
-    "No operational impact."
-   ],
-   "risks": [],
-   "plain": "The fund manager published the daily net asset value for the gold exchange-traded fund.",
-   "why": "Regular disclosure helps investors track the fund's performance against gold prices.",
-   "check": "",
-   "original": "GOLD1 : Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Mutual Fund - Gold Exchange Traded Fund as on December 29, 2026 is Rs. 103.4702. |SUBJECT: Declaration of NAV",
    "latency": 1879.1,
    "lane": "fast"
   }
