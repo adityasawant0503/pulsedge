@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-30T11:09:57+05:30",
+ "updated": "2026-12-30T11:11:25+05:30",
  "items": [
   {
    "id": "59f2da1b76b3ab4c",
@@ -45,6 +45,52 @@
      "prev": 1073.8,
      "move": -0.61,
      "at": "2026-12-30T11:09:57+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "54065db3b5a5d90b",
+   "time": "2026-12-30T11:09:18+05:30",
+   "headline": "Power Grid Corporation of India Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/POWERGRID1_30122026110723_GOI_Signed.pdf",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "POWERGRID",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Power"
+   ],
+   "impact": 40,
+   "confidence": 90,
+   "category": "Corporate Action",
+   "action": "Watch for price adjustment on the ex-date matching the corporate action.",
+   "reason": [
+    "Record date announcements determine shareholder eligibility for corporate benefits.",
+    "Typically leads to stock price adjustment on the ex-date."
+   ],
+   "risks": [
+    "Pre-event volatility around the record date."
+   ],
+   "plain": "The power transmission company announced a record date for an upcoming corporate action.",
+   "why": "Record dates determine which shareholders are eligible for benefits like dividends, which can temporarily influence short-term trading interest.",
+   "check": "Check the official exchange notification for the exact nature and date of the corporate action.",
+   "original": "Record Date Updates |SUBJECT: Record Date Updates",
+   "latency": 127.5,
+   "lane": "fast",
+   "quotes": {
+    "POWERGRID": {
+     "px": 269.5,
+     "prev": 266.7,
+     "move": 1.05,
+     "at": "2026-12-30T11:11:25+05:30",
      "delay": 900
     }
    }
@@ -2393,33 +2439,6 @@
    "why": "A routine notice that companies must file. It rarely affects the share price.",
    "check": "",
    "original": "ALPHAETF : Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Mirae Asset Mutual Fund - Mirae Asset Nifty 200 Alpha 30 ETF as on December 29, 2026 is Rs. 25.7291. |SUBJECT: Declaration of NAV",
-   "latency": 2785.6,
-   "lane": "fast"
-  },
-  {
-   "id": "752c0ea20a14c2ae",
-   "time": "2026-12-30T09:47:00+05:30",
-   "headline": "Mirae Asset Mutual Fund - Mirae Asset Nifty PSU Bank ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "BANKPSU : Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Mirae Asset Mutual Fund - Mirae Asset Nifty PSU Bank ETF as on December 29, 2026 is Rs. 92.0027. |SUBJECT: Declaration of NAV",
    "latency": 2785.6,
    "lane": "fast"
   }
