@@ -1,7 +1,89 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-30T13:02:28+05:30",
+ "updated": "2026-12-30T13:03:02+05:30",
  "items": [
+  {
+   "id": "3ad2b2b510172916",
+   "time": "2026-12-30T13:02:00+05:30",
+   "headline": "Kaynes Technology share price crashes 10% to 52-week low; stock down 40% in 2026 | What's weighing on the stock?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/kaynes-technology-share-price-crashes-10-to-52-week-low-stock-down-40-in-2026-whats-weighing-on-the-stock-11798614755967.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "KAYNES",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Technology",
+    "Manufacturing"
+   ],
+   "impact": 65,
+   "confidence": 70,
+   "category": "Market Movement",
+   "action": "Watch for stabilization near long-term support levels before considering any action.",
+   "reason": [
+    "Stock hit a 52-week low due to growth concerns and slowing smart-metering activity.",
+    "Significant downward momentum indicates strong selling pressure."
+   ],
+   "risks": [
+    "Further de-rating if upcoming quarterly earnings fail to address growth slowdowns.",
+    "Broader market volatility could extend losses."
+   ],
+   "plain": "Kaynes Technology shares dropped sharply to a yearly low due to worries about slowing business growth.",
+   "why": "Concerns over future revenue and project execution can cause investors to lower the price they are willing to pay.",
+   "check": "Look at the next quarterly financial report to see if revenue growth is actually slowing down.",
+   "original": "Kaynes Technology shares fell nearly 10% on Wednesday, hitting a 52-week low of ₹2,352.65 amid concerns over business growth, slowing smart-metering activity and weakness in electronics manufacturing stocks. Despite first-half revenue and order-book growth, rising working-capital days.",
+   "latency": 62.4,
+   "lane": "fast",
+   "quotes": {
+    "KAYNES": {
+     "px": 2344.0,
+     "prev": 2584.9,
+     "move": -9.32,
+     "at": "2026-12-30T13:03:02+05:30",
+     "delay": 900
+    }
+   }
+  },
+  {
+   "id": "af720e231c7718ec",
+   "time": "2026-12-30T13:01:46+05:30",
+   "headline": "Surya Roshni Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/SURYAROSNI_30122026130122_Order_30122026.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [],
+   "sectors": [
+    "Manufacturing",
+    "Exports"
+   ],
+   "impact": 50,
+   "confidence": 60,
+   "category": "Order Win",
+   "action": "Watch for execution updates and margin details in future announcements.",
+   "reason": [
+    "Export order from North America valued at over ₹96 crore provides revenue visibility.",
+    "International wins help diversify geographical revenue streams."
+   ],
+   "risks": [
+    "Currency fluctuations and shipping cost increases could impact expected profit margins.",
+    "Execution delays on international projects."
+   ],
+   "plain": "A manufacturing company secured a large export order worth nearly one hundred crore rupees from North America.",
+   "why": "New international orders increase future sales and help the company grow its business abroad.",
+   "check": "Check whether the company maintains its profit margins while delivering these overseas orders.",
+   "original": "Surya Roshni Limited has informed the Exchange about Bagging/Receiving of orders : EXPORT ORDER FROM NORTH AMERICA AMOUNTED TO US$ 10.35 MILLION (INR 96.96 CRORES) AND DOMESTIC ORDER AMOUNTED TO RS.54.85 CRORES (INCLUDING GST) |SUBJECT: Bagging/Receiving of orders/contracts",
+   "latency": 76.4,
+   "lane": "fast"
+  },
   {
    "id": "342eb68114bf767a",
    "time": "2026-12-30T12:58:48+05:30",
@@ -2277,60 +2359,6 @@
    "check": "",
    "original": "Form 1A with Attachment |SUBJECT: Annual Disclosure",
    "latency": 55.8,
-   "lane": "fast"
-  },
-  {
-   "id": "bf37e3e7a03fc2de",
-   "time": "2026-12-30T11:27:51+05:30",
-   "headline": "TIL Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_480_WebXMLFile_20261230_112750776.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "TIL LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-   "latency": 63.9,
-   "lane": "fast"
-  },
-  {
-   "id": "13f632db9b9d15d9",
-   "time": "2026-12-30T11:27:31+05:30",
-   "headline": "Encube Ethicals Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_29034_WebXMLFile_20261230_112730714.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Encube Ethicals Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-   "latency": 28.1,
    "lane": "fast"
   }
  ]
