@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-30T16:36:37+05:30",
+ "updated": "2026-12-30T16:37:09+05:30",
  "items": [
   {
    "id": "b0305fc2df908a11",
@@ -150,6 +150,50 @@
    "check": "",
    "original": "Bagmane Prime Office REIT has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 87.7,
+   "lane": "fast"
+  },
+  {
+   "id": "0a58979436deb2a6",
+   "time": "2026-12-30T16:33:01+05:30",
+   "headline": "Banking Stocks to Buy: Nuvama prefers banks over NBFCs, bets on ICICI Bank, HDFC Bank and Kotak Bank | Here's why",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/banking-stocks-to-buy-nuvama-prefers-banks-over-nbfcs-bets-on-icici-bank-hdfc-bank-and-kotak-bank-heres-why-11798625798939.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "KOTAKBANK",
+     "direction": "up"
+    },
+    {
+     "symbol": "ICICIBANK",
+     "direction": "up"
+    },
+    {
+     "symbol": "HDFCBANK",
+     "direction": "up"
+    },
+    {
+     "symbol": "NUVAMA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 15,
+   "confidence": 30,
+   "category": "Low importance",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company, but nothing in it usually moves a share price.",
+   "check": "",
+   "original": "Nuvama says global investors are showing renewed interest in Indian financial stocks, favouring large private banks over NBFCs. It cites stronger growth, margins, asset quality and valuations. Preferred banks include ICICI Bank, HDFC Bank and Kotak Mahindra Bank.",
+   "latency": 248.0,
    "lane": "fast"
   },
   {
@@ -2279,33 +2323,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "43af2107aeb8a5b9",
-   "time": "2026-12-30T14:54:27+05:30",
-   "headline": "Ind-Swift Laboratories Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/INDSWFTLAB_30122026145005_Intimation_TWC_31122026_.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Ind-Swift Laboratories Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 68.2,
-   "lane": "fast"
   }
  ]
 }
