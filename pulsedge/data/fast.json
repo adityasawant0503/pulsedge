@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-30T13:39:41+05:30",
+ "updated": "2026-12-30T13:40:11+05:30",
  "items": [
   {
    "id": "46dc549e565efa8b",
@@ -28,6 +28,47 @@
    "original": "D.B.Corp Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 42.6,
    "lane": "fast"
+  },
+  {
+   "id": "cc0ac641b9b61efe",
+   "time": "2026-12-30T13:36:26+05:30",
+   "headline": "Jio Platforms shares up 22.6% from IPO price - HDFC Sec sees 18% upside in Reliance Industries arm | Should you buy?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/jio-platforms-shares-up-22-6-from-ipo-price-hdfc-sec-sees-18-upside-in-reliance-industries-arm-should-you-buy-11798614815879.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "RELIANCE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Jio Platforms shares fell 0.83% to ₹1,360 on Wednesday and are down 3.26% over the past month, though they remain 22.6% above their ₹1,119 issue price.&nbsp;",
+   "latency": 225.5,
+   "lane": "fast",
+   "quotes": {
+    "RELIANCE": {
+     "px": 1216.5,
+     "prev": 1221.0,
+     "move": -0.37,
+     "at": "2026-12-30T13:40:11+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "afe79b4644964f73",
@@ -2336,33 +2377,6 @@
    "check": "",
    "original": "Kabra Jewels Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 53.3,
-   "lane": "fast"
-  },
-  {
-   "id": "e6e2ebd6febfab67",
-   "time": "2026-12-30T12:16:54+05:30",
-   "headline": "Last stock split of 2026! This small-cap multibagger stock hits 5% lower circuit on record date | Check ratio, returns",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/stock-split-alert-small-cap-multibagger-stock-hypersoft-technologies-hits-5-lower-circuit-today-check-record-date-11798610453282.html",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Small-cap multibagger stock opened at ₹21.99 apiece on BSE today, as compared to previous close of ₹21.34 on Tuesday and touched an intraday low of ₹20.28 on December 30.",
-   "latency": 240.9,
    "lane": "fast"
   }
  ]
