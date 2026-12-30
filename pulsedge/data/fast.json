@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-30T12:44:23+05:30",
+ "updated": "2026-12-30T12:44:53+05:30",
  "items": [
   {
    "id": "9f768fb29e869a70",
@@ -55,6 +55,47 @@
    "original": "Trading Window |SUBJECT: Trading Window",
    "latency": 85.0,
    "lane": "fast"
+  },
+  {
+   "id": "47c23c01ba33d992",
+   "time": "2026-12-30T12:42:19+05:30",
+   "headline": "DMart…the nation's largest supermarket chain is facing stiff competition from the emerging e-commerce players…",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/dmartthe-nations-largest-supermarket-chain-is-facing-stiff-competition-from-the-emerging-e-commerce-players-11798609406875.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "DMART",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "DMart’s business remains financially strong, but weaker profit growth, declining returns and rising borrowing are challenging its premium valuation. Management expects same-store growth to remain subdued and acknowledges quick-commerce competition.&nbsp;",
+   "latency": 155.0,
+   "lane": "fast",
+   "quotes": {
+    "DMART": {
+     "px": 3464.8,
+     "prev": 3409.5,
+     "move": 1.62,
+     "at": "2026-12-30T12:44:53+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "a2b7856421dd8457",
@@ -2364,33 +2405,6 @@
    "why": "A routine notice that companies must file. It rarely affects the share price.",
    "check": "",
    "original": "BANKCASE : Zerodha CASE Asset Management Private Limited has informed the Exchange that the Net Asset Value (per unit) of Zerodha Fund House - Zerodha BSE Top 10 Banks ETF as on December 29, 2026 is Rs. 116.472. |SUBJECT: Declaration of NAV",
-   "latency": 2666.4,
-   "lane": "fast"
-  },
-  {
-   "id": "6a4ff74434e68b47",
-   "time": "2026-12-30T11:02:00+05:30",
-   "headline": "Zerodha CASE Mutual Fund - Zerodha CASE Nifty 50 ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "NIFTYCASE : Zerodha CASE Asset Management Private Limited has informed the Exchange that the Net Asset Value (per unit) of Zerodha Fund House - Zerodha Nifty 50 ETF as on December 29, 2026 is Rs. 10.173. |SUBJECT: Declaration of NAV",
    "latency": 2666.4,
    "lane": "fast"
   }
