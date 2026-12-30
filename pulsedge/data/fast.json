@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-30T14:59:05+05:30",
+ "updated": "2026-12-30T14:59:36+05:30",
  "items": [
   {
    "id": "b06c766f3c658ef3",
@@ -28,6 +28,47 @@
    "original": "ROBUST HOTELS LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 86.8,
    "lane": "fast"
+  },
+  {
+   "id": "cb25351ee6f57e90",
+   "time": "2026-12-30T14:56:06+05:30",
+   "headline": "Yes Bank shares: How fundraise plan and SMFG stake hike are impacting the stock and what’s next for investors? Decoded",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/yes-bank-shares-how-fundraise-plan-and-smfg-stake-hike-are-impacting-the-stock-and-what-s-next-for-investors-decoded-11798622475657.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "YESBANK",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Yes Bank shares fell about 2% on Wednesday ahead of a board meeting to consider raising capital through equity shares or other eligible securities.&nbsp;",
+   "latency": 210.0,
+   "lane": "fast",
+   "quotes": {
+    "YESBANK": {
+     "px": 20.78,
+     "prev": 21.21,
+     "move": -2.03,
+     "at": "2026-12-30T14:59:36+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "43af2107aeb8a5b9",
@@ -2358,36 +2399,6 @@
    "why": "Regular disclosure for investors.",
    "check": "",
    "original": "ALPHA : Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund - Kotak Nifty Alpha 50 ETF as on December 29, 2026 is Rs. 51.04. |SUBJECT: Declaration of NAV",
-   "latency": 1879.1,
-   "lane": "fast"
-  },
-  {
-   "id": "ac92588356ea9daf",
-   "time": "2026-12-30T12:48:00+05:30",
-   "headline": "Kotak Mahindra Mutual Fund - Kotak Nifty 1D Rate Liquid ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Mutual Funds"
-   ],
-   "impact": 5,
-   "confidence": 90,
-   "category": "NAV Disclosure",
-   "action": "",
-   "reason": [
-    "Routine NAV update.",
-    "Standard filing."
-   ],
-   "risks": [],
-   "plain": "The fund published the updated net asset value for the liquid rate exchange-traded fund.",
-   "why": "Standard daily reporting for liquid funds.",
-   "check": "",
-   "original": "LIQUID1 : Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund - Kotak Nifty 1D Rate Liquid ETF as on December 29, 2026 is Rs. 1139.5545. |SUBJECT: Declaration of NAV",
    "latency": 1879.1,
    "lane": "fast"
   }
