@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-30T17:50:37+05:30",
+ "updated": "2026-12-30T17:51:07+05:30",
  "items": [
   {
    "id": "b9e737ed6e40f9c1",
@@ -956,6 +956,38 @@
    "check": "",
    "original": "Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, please find attached disclosure. |SUBJECT: Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
    "latency": 68.3,
+   "lane": "fast"
+  },
+  {
+   "id": "4b0c2cf29496787c",
+   "time": "2026-12-30T17:13:20+05:30",
+   "headline": "Wall Street looks for clues on next rate hike",
+   "source": "CNBC World Markets",
+   "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
+   "section": "global",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Banks",
+    "IT",
+    "Realty"
+   ],
+   "impact": 35,
+   "confidence": 30,
+   "category": "Global: US rates",
+   "action": "Check how these sectors open",
+   "reason": [
+    "US rates news usually moves Indian Banks, IT, Realty",
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "News about US rates abroad often moves Indian Banks, IT, Realty shares the next day.",
+   "check": "See how these sectors open in the morning.",
+   "original": "Stock futures are hovering above the flatline as the Santa rally loses steam and traders brace for the release of the Federal Reserve minutes.",
+   "latency": 2267.8,
    "lane": "fast"
   },
   {
@@ -2288,33 +2320,6 @@
    "check": "",
    "original": "Amanta Healthcare Limited has informed the Exchange regarding 'Submission of Disclosure under Regulation 7(2) of the SEBI (Prohibition of InsiderTrading) Regulations, 2015 (the Insider Trading Regulations )'. |SUBJECT: Updates",
    "latency": 26.4,
-   "lane": "fast"
-  },
-  {
-   "id": "ef4397b9d806a75b",
-   "time": "2026-12-30T16:28:29+05:30",
-   "headline": "National Housing Bank",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/content/debt/WDM/nhb_30122026162809_twdec26.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Trading Window |SUBJECT: Trading Window",
-   "latency": 133.2,
    "lane": "fast"
   }
  ]
