@@ -1,7 +1,55 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-30T09:54:55+05:30",
+ "updated": "2026-12-30T09:55:55+05:30",
  "items": [
+  {
+   "id": "1ce3455266954b33",
+   "time": "2026-12-30T09:55:11+05:30",
+   "headline": "Dixon Tech share price crashes to lower circuit after scrapping HKC JV; shares down 12% in a week | Is more pain ahead?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/dixon-tech-share-price-crashes-to-lower-circuit-after-scrapping-hkc-jv-shares-down-12-in-a-week-is-more-pain-ahead-11798603100701.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "DIXON",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Electronics",
+    "Consumer Durables"
+   ],
+   "impact": 75,
+   "confidence": 80,
+   "category": "Corporate Action",
+   "action": "Monitor if the stock stabilizes after the initial drop to see if the negative sentiment is fully priced in.",
+   "reason": [
+    "Termination of a major joint venture removes a key growth catalyst.",
+    "The stock has already dropped significantly, indicating strong negative market reaction."
+   ],
+   "risks": [
+    "Further downside if investors reassess the company's growth pipeline.",
+    "Potential loss of market share if the JV was critical for supply chain or technology."
+   ],
+   "plain": "The company cancelled a planned partnership with a foreign firm because the deal terms were not met.",
+   "why": "This removes a planned source of future growth and technology, which may worry investors about the company's expansion plans.",
+   "check": "Look for any official company statement explaining if they have alternative plans for that product line.",
+   "original": "Dixon Technologies shares fell 10% after it mutually terminated a proposed JV with HKC Overseas, citing unfulfilled conditions unlikely to be met by the Dec 2026 deadline. Dixon will pursue the planned display-module and device-assembly businesses independently through its wholly owned subsidiary.",
+   "latency": 44.6,
+   "lane": "fast",
+   "quotes": {
+    "DIXON": {
+     "px": 11217.0,
+     "prev": 12120.0,
+     "move": -7.45,
+     "at": "2026-12-30T09:55:55+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "24b3bb39a0d19b39",
    "time": "2026-12-30T09:54:22+05:30",
@@ -2500,39 +2548,6 @@
    "check": "",
    "original": "ASIFRD : Edelweiss Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Edelweiss Mutual Fund - Altiva Hybrid Long-Short Fund - R P IDCW - P as on December 29, 2026 is Rs. 10.4491. |SUBJECT: Declaration of NAV",
    "latency": 289.1,
-   "lane": "fast"
-  },
-  {
-   "id": "8c64dea48c55d282",
-   "time": "2026-12-30T08:05:52+05:30",
-   "headline": "US markets today: Coinbase, Strategy, MARA Holdings and other crypto stocks fall up to 4% | What's behind the sell-off?",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-coinbase-strategy-mara-holdings-and-other-crypto-stocks-fall-up-to-4-whats-behind-the-selloff-11798596832301.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Crypto",
-    "US Tech"
-   ],
-   "impact": 10,
-   "confidence": 20,
-   "category": "Global Markets",
-   "action": "Monitor global sentiment for potential spillover into Indian crypto-adjacent stocks.",
-   "reason": [
-    "US crypto stocks fell, but no specific Indian listed company is named.",
-    "Impact on Indian markets is indirect and speculative."
-   ],
-   "risks": [
-    "Global risk-off sentiment could briefly affect Indian tech or fintech stocks."
-   ],
-   "plain": "Shares of US companies linked to digital currency dropped in price on Tuesday.",
-   "why": "This is news about American companies. It does not directly change the sales or costs of Indian listed firms.",
-   "check": "",
-   "original": "US markets today: Coinbase, Strategy, MARA Holdings, Robinhood Markets and other crypto-related stocks traded lower on Tuesday, extending the sector's recent losses.",
-   "latency": 291.2,
    "lane": "fast"
   }
  ]
