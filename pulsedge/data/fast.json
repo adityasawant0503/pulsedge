@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-30T15:01:05+05:30",
+ "updated": "2026-12-30T15:02:06+05:30",
  "items": [
+  {
+   "id": "31b417d1265baa77",
+   "time": "2026-12-30T15:01:23+05:30",
+   "headline": "NBCC (India) Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/NBCC_30122026150013_Correction_IntimationHCI.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "NBCC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "NBCC (India) Limited has informed the Exchange regarding 'Intimation dated 22-12-2026 regarding the Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 206.70 Cr. approx. - Correction in the name of Client at serial no. 5'. |SUBJECT: Updates",
+   "latency": 43.0,
+   "lane": "fast",
+   "quotes": {
+    "NBCC": {
+     "px": 68.15,
+     "prev": 70.7,
+     "move": -3.61,
+     "at": "2026-12-30T15:02:06+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "05cb2fd839782382",
    "time": "2026-12-30T14:59:50+05:30",
@@ -42,6 +83,33 @@
      "delay": 900
     }
    }
+  },
+  {
+   "id": "8dda6d060993adae",
+   "time": "2026-12-30T14:59:37+05:30",
+   "headline": "Aditya Birla Sun Life Insurance Company Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/ABSLI_30122026145908_ABSLI.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Trading Window |SUBJECT: Trading Window",
+   "latency": 149.0,
+   "lane": "fast"
   },
   {
    "id": "37c29280f84133a4",
@@ -2352,66 +2420,6 @@
    "why": "Standard operational update for fund investors.",
    "check": "",
    "original": "MSCIINDIA : Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund - Kotak MSCI India ETF as on December 29, 2026 is Rs. 30.551. |SUBJECT: Declaration of NAV",
-   "latency": 1879.1,
-   "lane": "fast"
-  },
-  {
-   "id": "f868b696220fe4c8",
-   "time": "2026-12-30T12:48:00+05:30",
-   "headline": "Kotak Nifty India Consumption ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Mutual Funds"
-   ],
-   "impact": 5,
-   "confidence": 90,
-   "category": "NAV Disclosure",
-   "action": "",
-   "reason": [
-    "Routine NAV update.",
-    "Standard filing."
-   ],
-   "risks": [],
-   "plain": "The fund released the daily net asset value for the consumption theme exchange-traded fund.",
-   "why": "Routine compliance disclosure.",
-   "check": "",
-   "original": "CONS : Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Nifty India Consumption ETF as on December 29, 2026 is Rs. 12.5551. |SUBJECT: Declaration of NAV",
-   "latency": 1879.1,
-   "lane": "fast"
-  },
-  {
-   "id": "61d9286dbe06253d",
-   "time": "2026-12-30T12:48:00+05:30",
-   "headline": "Kotak Mahindra Mutual Fund - Kotak Nifty MNC ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Mutual Funds"
-   ],
-   "impact": 5,
-   "confidence": 90,
-   "category": "NAV Disclosure",
-   "action": "",
-   "reason": [
-    "Routine NAV update.",
-    "Standard filing."
-   ],
-   "risks": [],
-   "plain": "The fund manager updated the daily net asset value for the multinational companies exchange-traded fund.",
-   "why": "Mandatory periodic reporting for mutual funds.",
-   "check": "",
-   "original": "MNC : Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund - Kotak Nifty MNC ETF as on December 29, 2026 is Rs. 31.017. |SUBJECT: Declaration of NAV",
    "latency": 1879.1,
    "lane": "fast"
   }
