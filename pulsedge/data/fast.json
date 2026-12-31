@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T19:37:25+05:30",
+ "updated": "2026-12-31T19:37:54+05:30",
  "items": [
   {
    "id": "9d866d5c4b2a9eb6",
@@ -484,6 +484,42 @@
    "check": "",
    "original": "HDFC Bank Limited has informed the Exchange about change in Management |SUBJECT: Change in Management",
    "latency": 59.3,
+   "lane": "fast"
+  },
+  {
+   "id": "d5ba5b6302655598",
+   "time": "2026-12-31T18:52:16+05:30",
+   "headline": "Adani Power and Adani Enterprises among 5 Adani group stocks that surge upto 27% in 2026. Do you hold any of these shares?",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-and-adani-enterprises-among-5-adani-group-stocks-that-surge-upto-27-in-2026-do-you-hold-any-of-these-shares/slideshow/137202640.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "ADANIENT",
+     "direction": "up"
+    },
+    {
+     "symbol": "ADANIPOWER",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 15,
+   "confidence": 30,
+   "category": "Low importance",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company, but nothing in it usually moves a share price.",
+   "check": "",
+   "original": "Five Adani Group stocks gained in 2026, led by Adani Power and Adani Ports, while five others declined. The group’s combined market capitalisation rose 12% during the year.",
+   "latency": 2738.4,
    "lane": "fast"
   },
   {
@@ -2218,38 +2254,6 @@
    "check": "",
    "original": "NTPC LIMITED has informed the Exchange about Change in Directors/KMP/SMP/Auditor/RTA |SUBJECT: Change in Directors/KMP/SMP/Auditor/RTA",
    "latency": 1522.4,
-   "lane": "fast"
-  },
-  {
-   "id": "f2edda4c503e0df0",
-   "time": "2026-12-31T18:06:38+05:30",
-   "headline": "Indian Renewable Energy Development Agency Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/IREDAEQ_31122026180624_Intimationtappointmentgovt_nominee31122026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "IREDA",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 15,
-   "confidence": 30,
-   "category": "Low importance",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company, but nothing in it usually moves a share price.",
-   "check": "",
-   "original": "Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 |SUBJECT: General Updates",
-   "latency": 3406.3,
    "lane": "fast"
   }
  ]
