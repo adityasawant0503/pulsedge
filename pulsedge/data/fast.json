@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T08:58:02+05:30",
+ "updated": "2026-12-31T09:06:03+05:30",
  "items": [
+  {
+   "id": "d799e8e1950e2c4a",
+   "time": "2026-12-31T09:03:23+05:30",
+   "headline": "Dividend stocks today: IRCON, RVNL record date; check amount per share, history, yield, payment date",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/dividend-stocks-today-ircon-rvnl-record-date-check-amount-per-share-history-yield-payment-date-11798686255880.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "IRCON",
+     "direction": "down"
+    },
+    {
+     "symbol": "RVNL",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Infrastructure"
+   ],
+   "impact": 10,
+   "confidence": 90,
+   "category": "Corporate Action",
+   "action": "Expect minor price adjustment as shares trade ex-dividend; no fundamental change.",
+   "reason": [
+    "Shares trade ex-dividend, leading to a mechanical price drop equal to the dividend amount.",
+    "Routine corporate action with no new fundamental information."
+   ],
+   "risks": [
+    "None significant; standard market mechanics."
+   ],
+   "plain": "Two railway companies are paying out cash dividends to their owners today.",
+   "why": "The stock price drops by the dividend amount automatically, but the company's business value stays the same.",
+   "check": "",
+   "original": "Dividend stocks today: Two railway stocks are trading ex-dividend today, December 31. Check how much IRCON and RVNL shareholders will receive and when",
+   "latency": 161.0,
+   "lane": "fast"
+  },
   {
    "id": "59c01836d7a2f7a9",
    "time": "2026-12-31T08:57:01+05:30",
@@ -2341,33 +2382,6 @@
    "check": "",
    "original": "Notice of Postal Ballot & Remote E-voting - Disclosure under Regulation 30 of the Securities andExchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015. |SUBJECT: Shareholders meeting",
    "latency": 41.5,
-   "lane": "fast"
-  },
-  {
-   "id": "a8fc1ce21242ebb8",
-   "time": "2026-12-30T18:56:03+05:30",
-   "headline": "Avalon Technologies Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/AVALON2022_30122026185523_IntimationTWCP.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Avalon Technologies Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 68.2,
    "lane": "fast"
   }
  ]
