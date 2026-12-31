@@ -1,7 +1,53 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T10:10:25+05:30",
+ "updated": "2026-12-31T10:13:54+05:30",
  "items": [
+  {
+   "id": "0c8b4530875ddf9a",
+   "time": "2026-12-31T10:10:55+05:30",
+   "headline": "Why is Yes Bank share price falling today? Stock takes U-turn, crashes 6% after 16% rally in 2 weeks - Check key reasons",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/why-is-yes-bank-share-price-falling-today-stock-takes-u-turn-crashes-6-after-16-rally-in-2-weeks-check-key-reasons-11798690560527.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "YESBANK",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Banking"
+   ],
+   "impact": 60,
+   "confidence": 70,
+   "category": "company",
+   "action": "Watch for further price movement after details of the board‑approved deal emerge",
+   "reason": [
+    "Board approved a deal that investors view as potentially dilutive or risky"
+   ],
+   "risks": [
+    "Deal terms may be unfavorable",
+    "Market sentiment could reverse"
+   ],
+   "plain": "Yes Bank’s shares dropped after its board approved a deal.",
+   "why": "The deal could affect the bank’s earnings or capital, prompting investors to reassess its value.",
+   "check": "Look for the company’s filing detailing the deal’s terms.",
+   "original": "Yes Bank shares fell as much as 6% in Thursday trading, despite gaining nearly 17% Yes over the previous two weeks. The decline followed board approval of a deal under which Japan’s SMBC could invest up to ₹53,180 crore, raise its stake to 62% and take control of the lender.",
+   "latency": 179.5,
+   "lane": "fast",
+   "quotes": {
+    "YESBANK": {
+     "px": 20.83,
+     "prev": 22.02,
+     "move": -5.4,
+     "at": "2026-12-31T10:13:54+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "b7b4cf64fa06cd6e",
    "time": "2026-12-31T10:07:27+05:30",
@@ -2519,38 +2565,6 @@
    "why": "A routine notice that companies must file. It rarely affects the share price.",
    "check": "",
    "original": "SEBI Order for Compliance - Completion Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
-   "latency": 0.0,
-   "lane": "fast"
-  },
-  {
-   "id": "0a48e8e8e61a666b",
-   "time": "2026-12-30T20:00:25+05:30",
-   "headline": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
-   "source": "SEBI",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106547.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "BSE",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
    "latency": 0.0,
    "lane": "fast"
   }
