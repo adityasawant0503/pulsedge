@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-31T16:00+05:30",
+ "updated": "2026-12-31T16:31+05:30",
  "nifty50": {
   "updated": "2026-12-28",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged that Data Patterns received a ₹148.17 crore radar order, strengthening its order book. Hero MotoCorp announced a target of ₹1,500 crore revenue for FY27 and new programmes that could add ₹300‑400 crore next year. Vishal Mega Mart and Kalyan Jewellers both reported same‑store sales growth of 7‑8%, below their over‑10% targets. Alembic Pharmaceuticals got final USFDA approval for a bone‑strengthening injection, opening a large foreign market.",
+  "summary": "PulsEdge flagged mixed results for retailers, with both Kalyan Jewellers and Vishal Mega Mart reporting sales growth of 7-8%, which fell short of their 10% targets. On the positive side, Data Patterns secured a large defense order, and Alembic Pharmaceuticals gained final US approval for a new drug. Meanwhile, Cupid shares dropped sharply again after entering the derivatives market, and Yes Bank announced it is considering a merger.",
   "themes": [
-   "Defense contracts boost order books",
-   "Retail sales miss guidance",
-   "Foreign approvals expand markets"
+   "Retailers missing sales growth targets",
+   "Defense and pharma companies securing new business",
+   "Sharp price volatility in specific stocks"
   ],
   "watch": [
-   "Execution risk on Data Patterns’ new radar order",
-   "Hero MotoCorp’s new programmes and customer orders",
-   "Alembic’s US approval and competition in the US market"
+   "How management responds to the lower retail sales figures",
+   "Progress of the Yes Bank merger discussions",
+   "Whether Cupid shares stabilize after the recent drop"
   ],
   "date": "2026-12-31",
-  "basis": "76571f5afb01",
-  "updated": "2026-12-31T15:16+05:30",
-  "model": "openai/gpt-oss-20b",
-  "items": 73
+  "basis": "6f9db7524640",
+  "updated": "2026-12-31T16:31+05:30",
+  "model": "qwen/qwen3.8-27b",
+  "items": 103
  },
  "stocks": {
   "YESBANK": {
@@ -186,6 +186,22 @@
    "items": 2,
    "updated": "2026-12-31T15:45+05:30",
    "model": "qwen/qwen3.8-27b"
+  },
+  "VAML": {
+   "summary": "Vedanta Aluminium Metal Ltd. has announced a tender-offer buyback of its shares and submitted its official offer letter. The buyback program is scheduled to open on January 1, allowing the company to buy back shares from existing shareholders at a fixed price.",
+   "why": "This matters because a share buyback reduces the total number of shares, which can change how earnings are distributed per share and influence the company's capital structure.",
+   "upside": "Reducing the share count through a buyback can improve earnings per share and support the stock.",
+   "downside": "Funding constraints could delay the program, and the acceptance ratio might be low depending on total participation.",
+   "watch": [
+    "The closing date and final details of the buyback",
+    "The acceptance ratio for participating shareholders",
+    "Broader trends in the metals and mining sector"
+   ],
+   "about": "Vedanta Aluminium Metal Ltd. operates in the metals and mining sector and is part of the Nifty 500 index.",
+   "basis": "1d6b2a8a63d9",
+   "items": 3,
+   "updated": "2026-12-31T16:31+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "KALYANKJIL": {
    "summary": "Kalyan Jewellers reported same-store sales growth of 7-8%, which is below its target of over 10%. Recent reports also suggest that revenue growth may slow down and profit margins could shrink.",
@@ -411,38 +427,6 @@
    "updated": "2026-12-30T12:46+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "VAML": {
-   "summary": "Vedanta Aluminium Metal Ltd. has launched a share buyback that opens on January 1. The company recently submitted its official offer letter for this process. This follows a period where its shares dropped nearly 20% in the December quarter.",
-   "why": "A buyback reduces the total number of shares, which can change how earnings are distributed per share. It may also signal that management is confident in the company's value.",
-   "upside": "The buyback could support the share price by reducing the total number of shares in circulation.",
-   "downside": "The acceptance ratio for the buyback might be low if many shareholders participate, and the stock has already fallen significantly in the recent quarter.",
-   "watch": [
-    "The closing date and final price of the buyback offer",
-    "The total size and ratio of the buyback",
-    "How the stock reacts after the buyback opens"
-   ],
-   "about": "Vedanta Aluminium Metal Ltd. is a company in the Metals and Mining sector.",
-   "basis": "91fe96ce67ef",
-   "items": 3,
-   "updated": "2026-12-31T14:45+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
-  "SBIN": {
-   "summary": "State Bank of India is part of a group of public sector banks where analysts suggest share prices could rise if the government increases the limit on foreign investment. At the same time, a large number of restricted shares from various companies are set to be unlocked for sale in the coming months.",
-   "why": "If the foreign investment limit is raised, it could bring more money into the bank, which might support its business growth. However, the general increase in shares available for sale across the market could create extra selling pressure.",
-   "upside": "Raising the foreign investment cap could allow more foreign money to enter the bank, potentially supporting its loan growth and earnings.",
-   "downside": "The upcoming unlock of restricted shares from many companies could increase the supply of shares for sale, which might put downward pressure on prices.",
-   "watch": [
-    "Government decisions on raising the foreign investment limit for public sector banks",
-    "Market reaction to the large volume of restricted shares becoming available for sale",
-    "Performance of the broader Financials sector index"
-   ],
-   "about": "State Bank of India is a major financial services company and one of India's 50 largest listed companies.",
-   "basis": "c697a261af56",
-   "items": 3,
-   "updated": "2026-12-30T16:02+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
   "PRESTIGE": {
    "summary": "Prestige Estates Projects Ltd. has announced agreements to acquire partnership interests in Nexgrid Data Ventures and Nexgrid Realtors. It also disclosed a broader acquisition agreement that could expand its project portfolio. The company is in the realty sector and part of the Nifty 500.",
    "why": "These moves could affect the company's future revenue and costs, impacting shareholders.",
@@ -489,22 +473,6 @@
    "basis": "e0e8d00c610b",
    "items": 2,
    "updated": "2026-12-30T09:16+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
-  "PNB": {
-   "summary": "Punjab National Bank shares fell about 3% as the government asked banks to tighten digital security, while analysts note a possible boost if the foreign‑investment cap for public banks is raised. The broader financial sector showed a modest gain of 0.4% in the last session but is down 1.1% over five sessions.",
-   "why": "Higher security spending could pressure earnings, but more foreign capital could improve funding and loan growth.",
-   "upside": "If the government raises the foreign‑investment limit, PNB could benefit from additional capital and earnings support.",
-   "downside": "Stricter cybersecurity requirements may increase technology costs and weigh on profitability.",
-   "watch": [
-    "Outcome of the government’s digital security tightening for banks",
-    "Progress on the proposed foreign‑investment cap increase for PSU banks",
-    "Financial sector index performance over the next sessions"
-   ],
-   "about": "Punjab National Bank is a public sector bank in India that provides a range of banking and financial services.",
-   "basis": "4f5717158500",
-   "items": 2,
-   "updated": "2026-12-29T14:15+05:30",
    "model": "openai/gpt-oss-120b"
   },
   "MCX": {
@@ -586,22 +554,6 @@
    "updated": "2026-12-29T15:28+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "BANKBARODA": {
-   "summary": "Bank of Baroda shares are being monitored after analysts highlighted potential upside from a planned increase in foreign‑investment limits for public banks. The move could bring more foreign capital into the bank, boosting its funding base.",
-   "why": "This matters because additional foreign capital can strengthen the bank’s funding and support loan growth, which can improve earnings for shareholders.",
-   "upside": "Potential increase in foreign‑investment limits could lift the bank’s share price.",
-   "downside": "The policy change may be delayed or not approved, which could keep the upside unrealized.",
-   "watch": [
-    "Approval of the FDI limit hike for public banks",
-    "Bank of Baroda’s share price movement",
-    "Sector index performance of Financials"
-   ],
-   "about": "Bank of Baroda is a public sector bank in India.",
-   "basis": "04a94e032490",
-   "items": 1,
-   "updated": "2026-12-29T13:31+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "GESHIP": {
    "summary": "Great Eastern Shipping Co. Ltd. (GESHIP) has released an update on the business activities of its offshore subsidiary and announced contracts to acquire two new multi‑purpose platform supply vessels to be built in India, with delivery scheduled for the first half of FY 2029‑30.",
    "why": "These developments could affect the company’s future revenue and earnings by adding capacity and service offerings.",
@@ -665,6 +617,21 @@
    "items": 3,
    "updated": "2026-12-30T12:46+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "IDEA": {
+   "summary": "Vodafone Idea received a formal order or regulatory action from authorities. Official orders like this can sometimes impact the company.",
+   "why": "This matters because official orders from authorities can sometimes lead to unexpected financial penalties or legal hurdles that affect cash flow.",
+   "upside": "",
+   "downside": "The company could face potential financial penalties or operational restrictions from the recent regulatory action.",
+   "watch": [
+    "Details about the formal order or regulatory action",
+    "Any potential financial penalties or operational restrictions"
+   ],
+   "about": "Vodafone Idea Ltd. is a telecommunication company and part of India's Nifty 500 index.",
+   "basis": "38ab6f28e460",
+   "items": 2,
+   "updated": "2026-12-31T16:31+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "IRCON": {
    "summary": "IRCON International Ltd. has announced a dividend record date of December 31, 2026, with a cash payout of ₹2 per share. Shareholders holding the stock on that date will receive the dividend, but the share price is expected to adjust downward by the dividend amount on the ex‑date.",
@@ -856,21 +823,53 @@
    "updated": "2026-12-31T13:31+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "HDFCBANK": {
-   "summary": "HDFC Bank is facing a US class‑action lawsuit that alleges it misled investors about payments linked to Maharashtra's MSRDC. The lawsuit has raised concerns about the bank's disclosures and corporate governance. The Financials sector has slipped 1.5% in the last session and 1.4% over five sessions.",
-   "why": "The lawsuit could shake investor confidence and create uncertainty about the bank’s financial reporting, which matters to shareholders who rely on accurate information.",
+  "PNB": {
+   "summary": "Punjab National Bank shares dropped along with other public sector banks. This happened after the government asked lenders to strengthen their digital security systems.",
+   "why": "New security rules could lead to higher spending on technology. This may put temporary pressure on bank stocks.",
    "upside": "",
-   "downside": "The lawsuit may lead to prolonged legal uncertainty and potential reputational damage, which could affect the bank’s stock.",
+   "downside": "Stricter cybersecurity rules could increase technology spending and pressure bank stocks.",
    "watch": [
-    "Progress of the lawsuit and any court rulings",
-    "Sector performance and any broader market reaction",
-    "Investor sentiment and any changes in disclosure practices"
+    "Changes in digital security rules",
+    "Technology spending updates",
+    "Performance of public sector bank stocks"
    ],
-   "about": "HDFC Bank is a major Indian bank providing banking and financial services.",
-   "basis": "449bbd38bec1",
+   "about": "Punjab National Bank is a financial services company included in the Nifty 500 index.",
+   "basis": "e21450bb1044",
    "items": 1,
-   "updated": "2026-12-30T19:02+05:30",
-   "model": "openai/gpt-oss-20b"
+   "updated": "2026-12-31T16:31+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "UNOMINDA": {
+   "summary": "UNO Minda Limited recently informed the stock exchange that a court or government body has started a legal process against it. This legal trouble comes as its sector index, the Auto index, has seen recent declines.",
+   "why": "Legal trouble can lead to financial penalties or legal costs, which might hurt the company's profit and affect its share price.",
+   "upside": "",
+   "downside": "The legal process could result in financial penalties or costs that harm the company's profit.",
+   "watch": [
+    "Updates on the legal process and any orders passed",
+    "Any potential financial penalties or costs",
+    "The performance of the Auto sector index"
+   ],
+   "about": "UNO Minda Ltd. is an auto component company included in the Nifty 500 index.",
+   "basis": "79995c696233",
+   "items": 3,
+   "updated": "2026-12-31T16:31+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "SHREECEM": {
+   "summary": "Shree Cement has recently received multiple Goods and Services Tax (GST) demand orders from tax authorities in Bihar, Karnataka, and Punjab. These orders mean tax departments are asking the company to pay disputed tax amounts.",
+   "why": "This matters to shareholders because paying these disputed taxes could lead to unexpected cash outflows and reduce company profits.",
+   "upside": "",
+   "downside": "The tax demands could lead to cash outflows if the authorities uphold the payments.",
+   "watch": [
+    "Updates on the GST demand orders from Patna, Kalaburagi, and Mohali",
+    "Any official company responses or legal challenges regarding the tax notices",
+    "Potential impact on company cash reserves"
+   ],
+   "about": "Shree Cement Ltd. is a construction materials company operating in the cement sector and is part of India's Nifty 500 index.",
+   "basis": "7d8c0d305e48",
+   "items": 3,
+   "updated": "2026-12-31T16:31+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "NBCC": {
    "summary": "NBCC (India) Ltd. announced it has received a new work order worth about Rs 206.7 crore for architectural services for HCI in Seychelles. The order adds to its pipeline of projects.",
@@ -1000,37 +999,6 @@
    "updated": "2026-12-30T19:02+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "HFCL": {
-   "summary": "HFCL sold its entire stake in Nivetti Systems Private Limited. At the same time, the company stated it will surpass its profit guidance.",
-   "why": "Selling a stake brings in cash, but it also means the company will no longer earn money from that subsidiary. Meanwhile, beating profit targets is a major update for shareholders.",
-   "upside": "Surpassing profit guidance could mean the company is performing better than expected.",
-   "downside": "The company loses future earnings from the Nivetti Systems subsidiary.",
-   "watch": [
-    "How the cash from the sale is used",
-    "Final financial results to see if profit guidance is beaten"
-   ],
-   "about": "HFCL Ltd. is a telecommunication company included in the Nifty 500 index.",
-   "basis": "52d554a68706",
-   "items": 2,
-   "updated": "2026-12-30T19:20+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "ICICIGI": {
-   "summary": "ICICI Lombard General Insurance Company Ltd. has reported that a regulator has taken action against it. The company has notified the exchange about the orders passed. This could lead to a financial penalty.",
-   "why": "Shareholders should be aware because regulatory actions can affect the company’s earnings and may result in fines.",
-   "upside": "",
-   "downside": "The regulatory action could result in a financial penalty, which would reduce profits.",
-   "watch": [
-    "Details of the regulator’s orders and any fines announced",
-    "Company’s response or remedial measures",
-    "Impact on sector index and overall market sentiment"
-   ],
-   "about": "ICICI Lombard General Insurance Company Ltd. provides general insurance products.",
-   "basis": "85bbfa119608",
-   "items": 2,
-   "updated": "2026-12-30T18:30+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "CESC": {
    "summary": "CESC Ltd. has announced the incorporation of new subsidiary companies. The company is also in the process of acquiring entities that will be incorporated in the future.",
    "why": "Shareholders should note that new subsidiaries can broaden the company’s business scope, but the financial impact depends on future operations.",
@@ -1047,35 +1015,19 @@
    "updated": "2026-12-30T16:31+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "IOC": {
-   "summary": "Indian Oil Corporation Ltd. (IOC) is set to pay a small cash dividend to shareholders who hold the stock by the record date, with a potential price drop on the ex-dividend date. The company is part of the Nifty 500 and its sector index has slightly declined recently.",
-   "why": "Shareholders will receive a cash bonus, but the share price may adjust downward after the dividend.",
-   "upside": "The dividend could provide a small return to shareholders.",
-   "downside": "Share price may drop by the dividend amount on the ex-date.",
+  "SBIN": {
+   "summary": "State Bank of India is facing a potential increase in shares available for sale due to an upcoming IPO lock-in expiry affecting many firms by March 2027. Meanwhile, its sector index for financials has recently dropped over the past session and five sessions.",
+   "why": "An increase in available shares can put downward pressure on prices, though the market might absorb the supply easily. It is also helpful to watch how the broader financial sector is performing.",
+   "upside": "The market may absorb the new share supply without any significant price impact.",
+   "downside": "A larger number of shares available for sale can put downward pressure on prices.",
    "watch": [
-    "Record date for dividend",
-    "Ex-dividend date and price adjustment",
-    "Sector index performance"
+    "The upcoming IPO lock-in expiry and its effect on share supply",
+    "Movements in the financial sector index"
    ],
-   "about": "Indian Oil Corporation Ltd. operates in the oil and gas sector.",
-   "basis": "34a29db27212",
+   "about": "State Bank of India is one of India's 50 largest listed companies operating in the financial services sector.",
+   "basis": "b40a7ba3427b",
    "items": 2,
-   "updated": "2026-12-30T16:02+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
-  "SHREECEM": {
-   "summary": "Shree Cement Limited recently received a Goods and Services Tax (GST) demand order from the State Tax Officer in Mohali, Punjab. The tax department has asked the company to pay a specific amount of tax.",
-   "why": "This matters to shareholders because paying this tax demand could reduce the company's cash or profit if the amount is significant.",
-   "upside": "",
-   "downside": "The tax demand order could lead to a potential cash outflow for the company.",
-   "watch": [
-    "Updates on the GST demand order from Mohali, Punjab",
-    "Any potential impact on the company's cash or profit"
-   ],
-   "about": "Shree Cement Ltd. is a construction materials company included in the Nifty 500 index of India's largest listed companies.",
-   "basis": "5879b9c5e642",
-   "items": 2,
-   "updated": "2026-12-30T13:31+05:30",
+   "updated": "2026-12-31T16:31+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "IIFL": {
@@ -1140,22 +1092,6 @@
    "items": 2,
    "updated": "2026-12-29T16:02+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "IDEA": {
-   "summary": "PulsEdge has placed Vodafone Idea Ltd on its watch list after a recent NSE announcement, indicating that the company may be involved in an event that could move its share price.",
-   "why": "Shareholders should note this because such events often lead to price volatility.",
-   "upside": "",
-   "downside": "",
-   "watch": [
-    "Any further NSE announcements related to Vodafone Idea",
-    "Potential regulatory or policy changes affecting telecoms",
-    "Company’s financial results or earnings releases"
-   ],
-   "about": "Vodafone Idea Ltd provides telecommunications services in India.",
-   "basis": "7ac77bfcb818",
-   "items": 1,
-   "updated": "2026-12-31T16:00+05:30",
-   "model": "openai/gpt-oss-120b"
   },
   "ULTRACEMCO": {
    "summary": "UltraTech Cement Ltd. was flagged by PulsEdge on 31 Dec 2026, indicating a potential event that could move its share price.",
@@ -1236,6 +1172,21 @@
    "updated": "2026-12-30T19:31+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "HFCL": {
+   "summary": "HFCL sold its entire stake in Nivetti Systems Private Limited. At the same time, the company stated it will surpass its profit guidance.",
+   "why": "Selling a stake brings in cash, but it also means the company will no longer earn money from that subsidiary. Meanwhile, beating profit targets is a major update for shareholders.",
+   "upside": "Surpassing profit guidance could mean the company is performing better than expected.",
+   "downside": "The company loses future earnings from the Nivetti Systems subsidiary.",
+   "watch": [
+    "How the cash from the sale is used",
+    "Final financial results to see if profit guidance is beaten"
+   ],
+   "about": "HFCL Ltd. is a telecommunication company included in the Nifty 500 index.",
+   "basis": "52d554a68706",
+   "items": 2,
+   "updated": "2026-12-30T19:20+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "RBLBANK": {
    "summary": "RBL Bank shares jumped 30% after Delhi tax authorities dropped a ₹164 crore GST demand. The move has put the bank in focus for investors.",
    "why": "Shareholders see a direct benefit from the tax relief, which could improve the bank’s earnings and cash flow.",
@@ -1250,6 +1201,22 @@
    "basis": "bd81bd50d7cb",
    "items": 1,
    "updated": "2026-12-31T16:00+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "ICICIGI": {
+   "summary": "ICICI Lombard General Insurance Company Ltd. has reported that a regulator has taken action against it. The company has notified the exchange about the orders passed. This could lead to a financial penalty.",
+   "why": "Shareholders should be aware because regulatory actions can affect the company’s earnings and may result in fines.",
+   "upside": "",
+   "downside": "The regulatory action could result in a financial penalty, which would reduce profits.",
+   "watch": [
+    "Details of the regulator’s orders and any fines announced",
+    "Company’s response or remedial measures",
+    "Impact on sector index and overall market sentiment"
+   ],
+   "about": "ICICI Lombard General Insurance Company Ltd. provides general insurance products.",
+   "basis": "85bbfa119608",
+   "items": 2,
+   "updated": "2026-12-30T18:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "CONCOR": {
@@ -1297,6 +1264,22 @@
    "basis": "e8c84dcab061",
    "items": 1,
    "updated": "2026-12-30T16:31+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "IOC": {
+   "summary": "Indian Oil Corporation Ltd. (IOC) is set to pay a small cash dividend to shareholders who hold the stock by the record date, with a potential price drop on the ex-dividend date. The company is part of the Nifty 500 and its sector index has slightly declined recently.",
+   "why": "Shareholders will receive a cash bonus, but the share price may adjust downward after the dividend.",
+   "upside": "The dividend could provide a small return to shareholders.",
+   "downside": "Share price may drop by the dividend amount on the ex-date.",
+   "watch": [
+    "Record date for dividend",
+    "Ex-dividend date and price adjustment",
+    "Sector index performance"
+   ],
+   "about": "Indian Oil Corporation Ltd. operates in the oil and gas sector.",
+   "basis": "34a29db27212",
+   "items": 2,
+   "updated": "2026-12-30T16:02+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "FLUOROCHEM": {
@@ -1519,22 +1502,6 @@
    "items": 2,
    "updated": "2026-12-30T09:45+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "UNOMINDA": {
-   "summary": "UNO Minda Ltd has disclosed that a court or government body has started legal proceedings against it, while its auto sector index fell 0.1% in the last session and 1.0% over five sessions.",
-   "why": "Legal action could affect the company’s earnings and cash flow, which matters to shareholders.",
-   "upside": "",
-   "downside": "The case could result in financial penalties or other costs that hurt profit.",
-   "watch": [
-    "Outcome of the legal proceedings",
-    "Any further regulatory notices",
-    "Movement of the auto sector index"
-   ],
-   "about": "UNO Minda Ltd manufactures automobile and auto component products.",
-   "basis": "d0f5b9fcf047",
-   "items": 2,
-   "updated": "2026-12-29T23:47+05:30",
-   "model": "openai/gpt-oss-120b"
   }
  }
 }
