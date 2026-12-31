@@ -1,7 +1,45 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T20:02:02+05:30",
+ "updated": "2026-12-31T20:02:31+05:30",
  "items": [
+  {
+   "id": "445eb720e07449fd",
+   "time": "2026-12-31T20:01:27+05:30",
+   "headline": "Railtel Corporation Of India Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/RAILTEL_31122026200015_Railtel_Order_Book_Company_Rep_311226.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "RAILTEL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Telecom",
+    "Infrastructure"
+   ],
+   "impact": 65,
+   "confidence": 80,
+   "category": "Orders",
+   "action": "Watch for follow-through volume on the order announcement.",
+   "reason": [
+    "Company bagged a new order/contract.",
+    "New orders contribute to future revenue visibility."
+   ],
+   "risks": [
+    "Execution delays could defer revenue realization."
+   ],
+   "plain": "The company secured a new business order.",
+   "why": "New orders can boost future sales and revenue growth if executed properly.",
+   "check": "Look at the overall size of the order compared to the company's annual revenue.",
+   "original": "Railtel Corporation Of India Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
+   "latency": 64.9,
+   "lane": "fast"
+  },
   {
    "id": "836a0ff3b223135c",
    "time": "2026-12-31T20:00:23+05:30",
@@ -2221,33 +2259,6 @@
    "check": "",
    "original": "Roto Pumps Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 40.7,
-   "lane": "fast"
-  },
-  {
-   "id": "b14ab18a3eb4f5e5",
-   "time": "2026-12-31T18:12:16+05:30",
-   "headline": "Siti Networks Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_2502_WebXMLFile_20261231_181215820.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "SITI NETWORKS LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-   "latency": 70.5,
    "lane": "fast"
   }
  ]
