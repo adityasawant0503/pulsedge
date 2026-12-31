@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-31T23:36+05:30",
+ "updated": "2027-01-01T02:13+05:30",
  "nifty50": {
   "updated": "2026-12-28",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged a mix of strong new business orders, expansion plans, and mixed sales updates across various companies on Thursday. Metals, Realty, and Auto sectors ended as the strongest performers, while Pharma, Healthcare, and Consumer durables lagged. Meanwhile, foreign funds held a mostly similar index-futures long position compared to the previous session. Companies reported both upbeat revenue expectations and instances of missing specific sales growth targets.",
+  "summary": "PulsEdge flagged that two major cement companies, ACC and Orient Cement, officially merged into Ambuja Cements, creating a larger entity. This move may change future earnings but could temporarily pressure profits due to integration costs. Globally, oil prices posted their biggest annual gain in five years, driven by geopolitical tensions. A stronger US dollar also made imports more expensive for Indian companies.",
   "themes": [
-   "New orders and infrastructure wins boost future revenue potential.",
-   "Mixed retail sales performance as some firms missed growth targets.",
-   "Strong gains in Metals, Realty, and Auto sectors."
+   "Cement industry consolidation through major mergers",
+   "Rising global oil costs impacting fuel-dependent sectors",
+   "Stronger US dollar increasing import expenses"
   ],
   "watch": [
-   "Execution of newly secured orders and project clearances.",
-   "Whether companies can meet their ambitious financial guidance.",
-   "Shifts in foreign funds' index-futures positions."
+   "How Ambuja Cements manages integration costs after the mergers",
+   "Potential drop in oil prices if Middle East tensions ease",
+   "Impact of the strong dollar on Indian importers"
   ],
-  "date": "2026-12-31",
-  "basis": "e322b7c2e811",
-  "updated": "2026-12-31T19:30+05:30",
-  "model": "gemini-flash-lite-latest",
-  "items": 177
+  "date": "2027-01-01",
+  "basis": "2202ffa1ced2",
+  "updated": "2027-01-01T02:13+05:30",
+  "model": "qwen/qwen3.8-27b",
+  "items": 8
  },
  "stocks": {
   "YESBANK": {
@@ -234,6 +234,38 @@
    "items": 2,
    "updated": "2026-12-31T09:45+05:30",
    "model": "qwen/qwen3.8-27b"
+  },
+  "AMBUJACEM": {
+   "summary": "Ambuja Cements has completed the amalgamation of ACC Limited and Orient Cement Limited, creating a larger cement entity. It has also commissioned new projects, raising total capacity to 116.65 MTPA.",
+   "why": "The mergers and added capacity could reshape earnings and debt, while integration costs may temporarily affect profit margins.",
+   "upside": "If the larger company captures more market share and the new plants run at good utilization, earnings could improve.",
+   "downside": "Integration expenses and a slowdown in cement demand could pressure margins and leave capacity under‑used.",
+   "watch": [
+    "Progress of ACC and Orient integration",
+    "Utilisation of Bathinda brownfield and Ghodawat greenfield plants",
+    "Overall Indian cement demand trends"
+   ],
+   "about": "Ambuja Cements Ltd. manufactures and sells cement in India.",
+   "basis": "e574e4fc67f5",
+   "items": 4,
+   "updated": "2027-01-01T02:13+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
+  "ACC": {
+   "summary": "ACC Ltd. is merging into Ambuja Cements Ltd., meaning it will cease to exist as a separate listed company.",
+   "why": "Shareholders will see their holdings converted and may face liquidity constraints during the transition.",
+   "upside": "",
+   "downside": "Liquidity issues could arise as the shares move to the new entity.",
+   "watch": [
+    "Completion of the amalgamation",
+    "Share conversion mechanics",
+    "Market liquidity during the transition"
+   ],
+   "about": "ACC Ltd. manufactures cement and other construction materials.",
+   "basis": "6e4a36951df5",
+   "items": 1,
+   "updated": "2027-01-01T02:13+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "ADANIPORTS": {
    "summary": "Adani Ports plans to raise $10 billion by 2030 to expand its port infrastructure and build a global logistics business. The company intends to use this money for new projects and acquisitions.",
@@ -443,22 +475,6 @@
    "updated": "2026-12-30T12:46+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "AMBUJACEM": {
-   "summary": "Ambuja Cements has started operations at two new manufacturing plants, boosting its total cement production capacity. These new projects allow the company to make more cement than before.",
-   "why": "This matters because higher production capacity can help increase total sales volume if enough people buy the extra output. However, it also brings the risk that market demand might not be high enough right away.",
-   "upside": "New production projects could increase the company's sales and profits over time.",
-   "downside": "Market demand may not absorb the additional capacity immediately, leading to lower capacity utilization.",
-   "watch": [
-    "Whether market demand keeps up with the new production capacity",
-    "Updates on how well the new plants are performing",
-    "Overall sales volume growth"
-   ],
-   "about": "Ambuja Cements Ltd. is a construction materials company that manufactures and sells cement.",
-   "basis": "ff0f9fa52f44",
-   "items": 2,
-   "updated": "2026-12-31T17:02+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "PRESTIGE": {
    "summary": "Prestige Estates Projects Ltd. has announced agreements to acquire partnership interests in Nexgrid Data Ventures and Nexgrid Realtors. It also disclosed a broader acquisition agreement that could expand its project portfolio. The company is in the realty sector and part of the Nifty 500.",
    "why": "These moves could affect the company's future revenue and costs, impacting shareholders.",
@@ -555,21 +571,6 @@
    "updated": "2026-12-30T21:00+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "JKCEMENT": {
-   "summary": "J.K. Cement Ltd. has been named the preferred bidder for a limestone mining lease in Assam. This block covers an area of 30 hectares in Umrangsho.",
-   "why": "Securing its own raw material source can help lower production costs and support future growth for the company.",
-   "upside": "Having direct access to limestone can secure the supply needed for cement production.",
-   "downside": "Setting up the mining infrastructure requires high upfront costs.",
-   "watch": [
-    "Finalization of the mining lease",
-    "Updates on mining infrastructure spending"
-   ],
-   "about": "J.K. Cement Ltd. is a construction materials company that produces cement.",
-   "basis": "d77ce1e72d7a",
-   "items": 1,
-   "updated": "2026-12-29T20:00+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
   "RVNL": {
    "summary": "Rail Vikas Nigam Ltd. is in the news after emerging as the lowest bidder for a railway project worth ₹152.90 crore from East Central Railway. The company also set December 31 as the record date for a cash dividend payout to its shareholders.",
    "why": "Winning new contracts can help boost future revenue, while dividend payouts provide a cash reward to investors holding the shares by the record date.",
@@ -633,22 +634,6 @@
    "items": 3,
    "updated": "2026-12-30T12:46+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "PWL": {
-   "summary": "Physicswallah shares rose 4% after the company announced it is buying SmartSchool Education Limited. It also shared details about a new contract to build learning centers in Noida for the Uttar Pradesh government.",
-   "why": "These moves show the company is growing its business by adding new partners and government clients, which can bring in more money in the future.",
-   "upside": "The new government contract and acquisition could increase future revenue and show that public institutions trust the company's technology.",
-   "downside": "Merging with the new company might be difficult, and government clients often take a long time to pay for services.",
-   "watch": [
-    "How well the company integrates SmartSchool Education",
-    "The timeline for starting work on the Noida learning centers",
-    "Whether the stock price stays high after the recent jump"
-   ],
-   "about": "Physicswallah is an education technology company that provides learning services.",
-   "basis": "dcc40d51a559",
-   "items": 3,
-   "updated": "2026-12-31T23:36+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "HEGAM": {
    "summary": "HEG Advanced Materials Ltd. announced it has secured a new contract to perform work for a client, and its subsidiary Replus Engitech Private Limited also won a new business contract. The company highlighted these wins in recent exchange filings.",
@@ -806,22 +791,6 @@
    "basis": "2844c50db49d",
    "items": 1,
    "updated": "2026-12-31T17:02+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "POLICYBZR": {
-   "summary": "PB Fintech Limited has agreed to buy another business, as per its recent update to the stock exchange. This comes while its sector index saw small drops recently.",
-   "why": "This matters to shareholders because buying a new business can change how the company grows and operates. However, it is not yet clear how well the new business will fit with the current one.",
-   "upside": "Acquiring new businesses could help the company grow and offer more services to its customers.",
-   "downside": "There are unclear synergies between the new acquisition and the existing business.",
-   "watch": [
-    "Details about the business being acquired",
-    "How the integration progresses",
-    "Movements in the financial sector index"
-   ],
-   "about": "PB Fintech Ltd. is a financial services company included in the Nifty 500 index of India's largest listed companies.",
-   "basis": "6b6a76a3f41d",
-   "items": 1,
-   "updated": "2026-12-29T20:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
   "POWERGRID": {
@@ -1405,6 +1374,22 @@
    "items": 1,
    "updated": "2026-12-30T16:31+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "PWL": {
+   "summary": "Physicswallah Ltd. shares jumped about 4% after the company announced a key acquisition. The move has drawn market attention and lifted the stock in the short term.",
+   "why": "The acquisition could change the company’s growth trajectory and affect earnings, which matters to current shareholders.",
+   "upside": "If the acquired assets integrate well, they could boost revenue and market reach.",
+   "downside": "Integration challenges or higher costs could hurt profitability.",
+   "watch": [
+    "Progress of the acquisition integration",
+    "Upcoming quarterly earnings report",
+    "Further share price movement after the news"
+   ],
+   "about": "Physicswallah Ltd. provides online education services in India.",
+   "basis": "d3aaf9a2c05f",
+   "items": 1,
+   "updated": "2027-01-01T02:13+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "LEMONTREE": {
    "summary": "Lemon Tree Hotels is part of a broader industry trend where Indian hotel chains are adding about 3,800 luxury rooms by 2027. These new rooms are planned for metro cities and leisure destinations.",
