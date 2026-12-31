@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T17:30:29+05:30",
+ "updated": "2026-12-31T17:30:58+05:30",
  "items": [
   {
    "id": "acb55db4e2dc60d2",
@@ -63,6 +63,42 @@
    "check": "",
    "original": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
    "latency": 121.4,
+   "lane": "fast"
+  },
+  {
+   "id": "88296036c8c3ca56",
+   "time": "2026-12-31T17:28:07+05:30",
+   "headline": "CUPID shares crash: ₹28,550 crore gone in a month! 5 lessons for investors after a multibagger rally",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-crash-rs-28-550-crore-gone-in-a-month-5-lessons-for-investors-after-a-multibagger-rally-11798708028299.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "CUPID",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Healthcare"
+   ],
+   "impact": 30,
+   "confidence": 80,
+   "category": "Price Movement",
+   "action": "Avoid catching falling knives until consolidation forms.",
+   "reason": [
+    "Stock has dropped 50% in a month after a massive prior rally."
+   ],
+   "risks": [
+    "Further unwinding of speculative gains."
+   ],
+   "plain": "A healthcare stock fell sharply by half over a single month, erasing significant shareholder wealth.",
+   "why": "Reports on past price crashes do not change the underlying business operations or future earnings.",
+   "check": "",
+   "original": "CUPID share price crash: In one month, the healthcare stock has fallen around 50%, eroding nearly ₹28,550 crore wealth of shareholders",
+   "latency": 171.5,
    "lane": "fast"
   },
   {
@@ -2322,33 +2358,6 @@
    "check": "",
    "original": "Stock Market in 2026: Crashes, IPOs and Shockers",
    "latency": 698.4,
-   "lane": "fast"
-  },
-  {
-   "id": "1139da4235177fa0",
-   "time": "2026-12-31T16:10:08+05:30",
-   "headline": "Aptech Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/APTECHT_31122026160843_Final_Disclosure_Neeraj_Malik.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Aptech Limited has informed the Exchange regarding Resignation of Mr. Neeraj Malik as Other of the company w.e.f. December 31, 2026. |SUBJECT: Resignation",
-   "latency": 52.5,
    "lane": "fast"
   }
  ]
