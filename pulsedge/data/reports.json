@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-31T14:00+05:30",
+ "updated": "2026-12-31T14:18+05:30",
  "nifty50": {
   "updated": "2026-12-28",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged mixed results for retail stocks, with both Kalyan Jewellers and Vishal Mega Mart reporting sales growth below their targets. In defense, Data Patterns secured a large radar order that boosts its future revenue pipeline. Meanwhile, Cupid shares fell sharply again after entering the derivatives market, highlighting high volatility risks for investors.",
+  "summary": "PulsEdge flagged that Data Patterns secured a large defense order, while Hero MotoCorp outlined revenue targets for next year. Retail stocks Kalyan Jewellers and Vishal Mega Mart reported sales growth below their expected targets. Alembic Pharmaceuticals received final US approval for a new drug, opening a significant foreign market.",
   "themes": [
-   "Retail companies missing sales growth targets",
-   "Defense and pharma firms securing new business approvals",
-   "Sharp price drops in volatile stocks like Cupid"
+   "Defense and auto companies reported strong business updates",
+   "Retailers missed sales growth targets",
+   "Pharma firm gained access to the US market"
   ],
   "watch": [
-   "How Cupid shares react to further derivative trading",
-   "Execution of Hero MotoCorp's new international programs",
-   "Impact of Alembic's US drug approval on future sales"
+   "Vedanta Aluminium buyback opens on January 1",
+   "Execution of Hero MotoCorp's new global programs",
+   "Potential corrective actions from retail management"
   ],
   "date": "2026-12-31",
-  "basis": "8401469f7507",
-  "updated": "2026-12-31T13:31+05:30",
+  "basis": "7c0acc86e2a4",
+  "updated": "2026-12-31T14:18+05:30",
   "model": "qwen/qwen3.8-27b",
-  "items": 48
+  "items": 57
  },
  "stocks": {
   "YESBANK": {
@@ -410,6 +410,22 @@
    "updated": "2026-12-30T10:00+05:30",
    "model": "gemini-flash-lite-latest"
   },
+  "VAML": {
+   "summary": "Vedanta Aluminium Metal Ltd. is holding a share buyback, where the company purchases some of its shares back from current shareholders. At the same time, the company's Chief Financial Officer has resigned, and its shares fell in the December quarter.",
+   "why": "Leadership changes and buybacks can change how the company is run and affect the total number of shares available. These events matter for anyone holding the stock.",
+   "upside": "The share buyback could signal management confidence and alter the company's capital structure.",
+   "downside": "The Chief Financial Officer's exit and the low acceptance ratio risk could cause further management disruption and affect investor confidence.",
+   "watch": [
+    "The buyback closing date and final acceptance ratio",
+    "Further updates on leadership changes after the CFO's exit",
+    "Broader trends in the metals and mining sector index"
+   ],
+   "about": "Vedanta Aluminium Metal Ltd. is a metals and mining company listed among India's largest firms.",
+   "basis": "2fb9893bc7eb",
+   "items": 4,
+   "updated": "2026-12-31T14:18+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "HONASA": {
    "summary": "Honasa Consumer Ltd. has announced acquisitions of a majority stake in Fang Oral and a 26% stake in Couch Commerce. These moves aim to expand its product range and reach more customers. The company has filed the details with the exchange.",
    "why": "Shareholders should be aware that acquisitions can grow the business but also add costs and integration work.",
@@ -424,22 +440,6 @@
    "basis": "d6708bb8c467",
    "items": 4,
    "updated": "2026-12-30T12:46+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
-  "VAML": {
-   "summary": "Vedanta Aluminium Metal Ltd. has submitted a letter for a share buyback, while its shares fell about 20% in December and the CFO resigned. The buyback record date also caused a 2% drop.",
-   "why": "Shareholders should note that buybacks can change the number of shares and may reflect management confidence, but leadership changes and sector weakness could affect the company.",
-   "upside": "If the buyback is priced well and accepted, it could improve the company’s capital structure.",
-   "downside": "The recent share price decline, CFO exit, and a weak metals sector could weigh on the company.",
-   "watch": [
-    "Buyback record date and pricing terms",
-    "CFO resignation and leadership stability",
-    "Performance of the metals sector index"
-   ],
-   "about": "It is a metals and mining company.",
-   "basis": "b79c931cb6c6",
-   "items": 3,
-   "updated": "2026-12-31T12:26+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "SBIN": {
@@ -521,22 +521,6 @@
    "items": 2,
    "updated": "2026-12-29T14:15+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "BANDHANBNK": {
-   "summary": "Bandhan Bank shares fell more than 2% after the company disclosed a cybersecurity incident. The bank stated it is taking steps to fix the issue, which has drawn attention from investors.",
-   "why": "A security breach can damage a bank's reputation and may lead to legal costs or fines, which could affect the company's profits and the value of its shares.",
-   "upside": "The bank has confirmed it is taking steps to fix the security issue, which may help restore customer confidence.",
-   "downside": "A potential data leak could result in legal liabilities and further damage to the bank's reputation.",
-   "watch": [
-    "Official updates on how the cybersecurity incident is being resolved",
-    "Any announcements regarding legal actions or regulatory fines",
-    "How the stock price reacts in the coming days compared to the financial sector"
-   ],
-   "about": "Bandhan Bank is a financial services company listed on the NSE and part of the Nifty 500 index.",
-   "basis": "0c354b01c1eb",
-   "items": 2,
-   "updated": "2026-12-29T12:01+05:30",
-   "model": "qwen/qwen3.8-27b"
   },
   "MCX": {
    "summary": "MCX saw copper futures jump about 7% per kg after a fresh tariff announcement, boosting trading activity on the exchange. The broader financial sector index has been slipping, down 1.5% in the last session and 1.4% over five sessions.",
@@ -648,22 +632,6 @@
    "items": 1,
    "updated": "2026-12-31T09:15+05:30",
    "model": "qwen/qwen3.8-27b"
-  },
-  "INDHOTEL": {
-   "summary": "Indian Hotels Co. Ltd. is planning to add about 3,800 luxury rooms by 2027 and is reporting near‑90% occupancy in its Goa hotels with higher rates than last year.",
-   "why": "The expansion and strong occupancy could lift revenue and earnings for shareholders, but depend on sustained demand and smooth project execution.",
-   "upside": "If the new premium rooms are completed on schedule and attract guests, revenue and earnings could improve.",
-   "downside": "Construction delays, regulatory hurdles, or a tourism slowdown could hurt the expected benefits.",
-   "watch": [
-    "Progress on the 3,800 luxury rooms rollout",
-    "Occupancy and rate trends in other key markets",
-    "Tourism demand and regulatory developments"
-   ],
-   "about": "Indian Hotels Co. Ltd. operates hotels and resorts across India.",
-   "basis": "0caf9d929d9e",
-   "items": 2,
-   "updated": "2026-12-30T09:16+05:30",
-   "model": "openai/gpt-oss-120b"
   },
   "GESHIP": {
    "summary": "Great Eastern Shipping Co. Ltd. (GESHIP) has released an update on the business activities of its offshore subsidiary and announced contracts to acquire two new multi‑purpose platform supply vessels to be built in India, with delivery scheduled for the first half of FY 2029‑30.",
@@ -1426,6 +1394,21 @@
    "updated": "2026-12-30T09:16+05:30",
    "model": "qwen/qwen3.8-27b"
   },
+  "INDHOTEL": {
+   "summary": "Indian Hotel chains, including Indian Hotels Co. Ltd., are expanding their luxury segment. They plan to add about 3,800 premium rooms across metro cities and leisure destinations by 2027.",
+   "why": "This expansion is important to shareowners because adding more premium rooms could boost future revenue and earnings for the company.",
+   "upside": "Adding more premium rooms could boost future revenue and earnings.",
+   "downside": "Construction or regulatory delays could slow down the expansion plans.",
+   "watch": [
+    "Progress on adding the new luxury rooms by 2027",
+    "Any updates on construction or regulatory delays"
+   ],
+   "about": "Indian Hotels Co. Ltd. operates in the consumer services sector and is part of India's 500 largest listed companies.",
+   "basis": "2f0f185fb0dd",
+   "items": 1,
+   "updated": "2026-12-31T14:18+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "ITCHOTELS": {
    "summary": "ITC Hotels is part of an industry push to add about 3,800 luxury rooms by 2027, expanding its premium offering. The plan could lift future revenue if the new rooms are completed on schedule.",
    "why": "Shareholders could see higher earnings from the added premium rooms, but the outcome depends on execution.",
@@ -1521,6 +1504,22 @@
    "items": 1,
    "updated": "2026-12-29T12:15+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "BANDHANBNK": {
+   "summary": "Bandhan Bank shares dropped more than two percent recently. This followed a disclosure about a cybersecurity incident. The broader financial sector also fell during the same period.",
+   "why": "Security issues can disrupt banking operations and worry investors about the safety of systems and data. Such events often cause immediate downward pressure on share prices.",
+   "upside": "",
+   "downside": "The cybersecurity incident could lead to further disruptions or loss of customer trust.",
+   "watch": [
+    "Updates on the cybersecurity incident",
+    "Company disclosures regarding data safety",
+    "Performance of the wider financial sector"
+   ],
+   "about": "Bandhan Bank Ltd. is a financial services company included in the Nifty 500 index.",
+   "basis": "1900b1d875be",
+   "items": 1,
+   "updated": "2026-12-31T14:18+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "BELRISE": {
    "summary": "Belrise Industries Ltd. surged 24% over six days, reaching a new high on a backdrop of a healthy outlook. The rally has drawn attention from market watchers.",
