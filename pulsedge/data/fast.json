@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T09:54:54+05:30",
+ "updated": "2026-12-31T09:55:25+05:30",
  "items": [
   {
    "id": "6a0afabaebaf5418",
@@ -35,6 +35,53 @@
    "latency": 48.3,
    "lane": "fast",
    "checked": "confirmed by a second AI check"
+  },
+  {
+   "id": "664f87f2afcad215",
+   "time": "2026-12-31T09:52:37+05:30",
+   "headline": "Hindustan Copper share price jumps nearly 10% after Trump imposes tariffs on copper imports; MCX copper futures surge 9%",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/hindustan-copper-share-price-jumps-nearly-10-after-trump-imposes-tariffs-on-copper-imports-mcx-copper-futures-surge-9-11798690139074.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "HINDCOPPER",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Metals"
+   ],
+   "impact": 60,
+   "confidence": 70,
+   "category": "company",
+   "action": "Watch for continuation above the day’s high",
+   "reason": [
+    "Tariff could boost domestic copper demand and improve margins",
+    "Price already surged; further moves need confirmation"
+   ],
+   "risks": [
+    "Global copper price volatility may offset tariff benefit",
+    "Implementation delays or trade retaliation"
+   ],
+   "plain": "Hindustan Copper’s shares rose about 10% after the US announced a copper import tariff.",
+   "why": "The tariff may increase domestic demand and improve earnings, but the price jump may already reflect the news.",
+   "check": "Monitor copper price trends and any official updates on tariff implementation",
+   "original": "Hindustan Copper share price surged nearly 10% after US President Donald Trump announced a 15% tariff on refined copper imports from January 1, 2027. Meanwhile, copper futures on the MCX jumped as much as 9%.",
+   "latency": 168.1,
+   "lane": "fast",
+   "quotes": {
+    "HINDCOPPER": {
+     "px": 378.15,
+     "prev": 348.05,
+     "move": 8.65,
+     "at": "2026-12-31T09:55:25+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "e30667b374747c38",
@@ -2507,33 +2554,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "Tejas Networks signed an approximately $77 million agreement to supply 4G base station equipment, software and services to an international customer over three financial years starting FY28. The deal is subject to conditions precedent. Its shares have fallen 37% in six months.",
    "latency": 238.1,
-   "lane": "fast"
-  },
-  {
-   "id": "ce46b1276369b1be",
-   "time": "2026-12-30T19:47:20+05:30",
-   "headline": "Indian Emulsifiers Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/INDIANEMULSIFIERS_30122026194506_Intimation_of_TWC_December_2026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Indian Emulsifiers Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 65.6,
    "lane": "fast"
   }
  ]
