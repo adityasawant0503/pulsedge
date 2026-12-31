@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T16:36:30+05:30",
+ "updated": "2026-12-31T16:36:58+05:30",
  "items": [
   {
    "id": "83d1cc4167c2ac87",
@@ -124,6 +124,33 @@
    "check": "",
    "original": "TRANSPORT CORPORATION OF INDIA: CO WHOLLY OWNED SUBSIDIARY TCI INTERNATIONAL LOGISTICS (SHANGHAI) CO., LTD. INCORPORATED IN CHINA ON DECEMBER 29, 2026; UPDATE FOLLOWS EARLIER INTIMATION ON SEPTEMBER 29, 2026.",
    "latency": 60.5,
+   "lane": "fast"
+  },
+  {
+   "id": "fb0d6e3262b4c5a2",
+   "time": "2026-12-31T16:30:00+05:30",
+   "headline": "Result: Conversion/Switch Auction of State Government Securities",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64296",
+   "section": "macro",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "Macro",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Result: Conversion/Switch Auction of State Government Securities",
+   "latency": 418.4,
    "lane": "fast"
   },
   {
@@ -2337,33 +2364,6 @@
    "check": "",
    "original": "DOLAT ALGOTECH LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 36.9,
-   "lane": "fast"
-  },
-  {
-   "id": "af301dd3a8742cdd",
-   "time": "2026-12-31T14:40:15+05:30",
-   "headline": "Sakuma Exports Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_2368_WebXMLFile_20261231_144014883.xml",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "SAKUMA EXPORTS LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-   "latency": 32.8,
    "lane": "fast"
   }
  ]
