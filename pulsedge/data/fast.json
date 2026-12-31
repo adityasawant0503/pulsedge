@@ -1,7 +1,34 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T11:50:58+05:30",
+ "updated": "2026-12-31T11:55:24+05:30",
  "items": [
+  {
+   "id": "b334eb7886ff1ea7",
+   "time": "2026-12-31T11:54:35+05:30",
+   "headline": "BLB Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_1893_WebXMLFile_20261231_115434665.xml",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Regulatory Filing",
+   "action": "",
+   "reason": [
+    "Routine trading window closure intimation with no impact on operations."
+   ],
+   "risks": [],
+   "plain": "The company temporarily restricted its insiders from trading shares, which is a routine administrative procedure.",
+   "why": "This is a standard legal compliance measure before financial results and does not affect the company's business or profits.",
+   "check": "",
+   "original": "BLB Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+   "latency": 50.0,
+   "lane": "fast"
+  },
   {
    "id": "86b58a70bfc7046d",
    "time": "2026-12-31T11:49:50+05:30",
@@ -2671,38 +2698,6 @@
    "check": "",
    "original": "COPPER FUTURES ON COMEX JUMP AS MUCH AS 18% ON US IMPORT TARIFFS",
    "latency": 31.6,
-   "lane": "fast"
-  },
-  {
-   "id": "dfa06a34688e7fed",
-   "time": "2026-12-31T08:54:33+05:30",
-   "headline": "US markets today: Anthropic, Nvidia, AMD shares under pressure? What's dragging AI stocks lower as Nasdaq slides",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-amd-broadcom-shares-under-pressure-whats-dragging-ai-stocks-lower-as-nasdaq-slides-11798685044686.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Technology"
-   ],
-   "impact": 10,
-   "confidence": 20,
-   "category": "Global Markets",
-   "action": "Monitor Nifty IT opening sentiment for any spillover from US tech weakness.",
-   "reason": [
-    "US tech stock decline is a global market color item.",
-    "No specific Indian listed company is named or directly impacted."
-   ],
-   "risks": [
-    "Potential sentiment drag on Indian IT stocks at open."
-   ],
-   "plain": "Major US technology companies saw their share prices fall yesterday.",
-   "why": "This is general global market news that does not directly change the business or finances of specific Indian companies.",
-   "check": "",
-   "original": "US markets today: Nvidia shares declined 2.46% to close at $136.67. Advanced Micro Devices (AMD) fell 0.82% to $473.05, while Broadcom dropped 1.08% to $393.69.",
-   "latency": 1821.6,
    "lane": "fast"
   }
  ]
