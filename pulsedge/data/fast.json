@@ -1,7 +1,41 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T17:28:59+05:30",
+ "updated": "2026-12-31T17:29:29+05:30",
  "items": [
+  {
+   "id": "acb55db4e2dc60d2",
+   "time": "2026-12-31T17:28:30+05:30",
+   "headline": "Mahindra & Mahindra Financial Services Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/M_MFIN_31122026172738_ESOPAllotment31122026signed.pdf",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "M&MFIN",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "impact": 0,
+   "confidence": 90,
+   "category": "Corporate Action",
+   "action": "",
+   "reason": [
+    "Routine equity transfer disclosure with no fundamental business impact."
+   ],
+   "risks": [],
+   "plain": "A company transferred some of its shares internally.",
+   "why": "Internal share transfers do not change the company's business operations, earnings, or debt.",
+   "check": "",
+   "original": "Mahindra & Mahindra Financial Services Limited has informed the Exchange regarding Transfer of Equity Shares of the Company from Mahindra & Mahindra Financial Services Limited- Employees' Stock Option Trust to eligible persons pursuant to exercise of vested stock options. |SUBJECT: Updates",
+   "latency": 59.4,
+   "lane": "fast"
+  },
   {
    "id": "2717807adc4d8a9c",
    "time": "2026-12-31T17:25:39+05:30",
@@ -2313,38 +2347,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "SARLA PERFORMANCE FIBERS: CO'S WOS SELLS ENTIRE 60% STAKE IN SARLA EUROPE, PORTUGAL FOR EUR 3,000",
    "latency": 67.9,
-   "lane": "fast"
-  },
-  {
-   "id": "1b03b68fa3333fa4",
-   "time": "2026-12-31T16:08:30+05:30",
-   "headline": "GlaxoSmithKline Pharmaceuticals Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/AIATOP_1095_WebXMLFile_20261231_160828822.xml",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "GLAXO",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "GLAXOSMITHKLINE PHARMACEUTICALS LIMITED has informed the Exchange about Action(s) taken or orders passed (sub-para 20) |SUBJECT: Actions initiated/taken or orders passed-XBRL",
-   "latency": 26.5,
    "lane": "fast"
   }
  ]
