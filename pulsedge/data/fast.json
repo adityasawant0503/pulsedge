@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T11:22:59+05:30",
+ "updated": "2026-12-31T11:26:25+05:30",
  "items": [
   {
    "id": "1d6978cc240a7c91",
@@ -147,6 +147,69 @@
    "check": "",
    "original": "Form 2.1 for FY 2025-26 |SUBJECT: Annual Disclosure",
    "latency": 85.5,
+   "lane": "fast"
+  },
+  {
+   "id": "986b239037cc738d",
+   "time": "2026-12-31T11:14:38+05:30",
+   "headline": "India bonds buckle on last day of worst year in four",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Bonds",
+    "Macro"
+   ],
+   "impact": 20,
+   "confidence": 50,
+   "category": "Macro",
+   "action": "Skip routine bond market updates.",
+   "reason": [
+    "Routine reporting on government bond yields and US rate hike expectations."
+   ],
+   "risks": [
+    "Broader market sentiment shifts."
+   ],
+   "plain": "Indian government bonds fell as foreign interest rate worries grew.",
+   "why": "Higher interest rates globally can make borrowing more expensive for everyone, but this is a general market update.",
+   "check": "",
+   "original": "Indian government bonds fell after hawkish Federal Reserve minutes strengthened expectations of US rate hikes. The benchmark 6.94% 2036 bond yield rose 2.5 basis points to 7.2964% on Thursday morning. Yields have gained 70 basis points in 2026 amid inflation, high oil prices and tighter policy. Trad",
+   "latency": 707.2,
+   "lane": "fast"
+  },
+  {
+   "id": "f6270b1cfc565c9b",
+   "time": "2026-12-31T11:13:48+05:30",
+   "headline": "Top FMCG stocks to buy for 2027: ITC, HUL, Godrej Consumer among analysts' picks",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-fmcg-stocks-to-buy-for-2027-itc-hul-godrej-consumer-among-analysts-picks/slideshow/137189770.cms",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "FMCG"
+   ],
+   "impact": 10,
+   "confidence": 40,
+   "category": "Analyst Picks",
+   "action": "Ignore broker round-ups and long-term picks.",
+   "reason": [
+    "Analyst recommendations and round-ups do not warrant a buy or sell call."
+   ],
+   "risks": [
+    "Analyst predictions often fail to materialize."
+   ],
+   "plain": "Analysts shared a list of consumer goods companies they like for the long term.",
+   "why": "Broker round-ups of multiple stocks offer no immediate new information about a company's actual performance.",
+   "check": "",
+   "original": "A sustained recovery will require stronger volume growth, margin improvement and consistent earnings growth.",
+   "latency": 757.2,
    "lane": "fast"
   },
   {
@@ -2605,63 +2668,6 @@
    "check": "Look for the official company announcement explaining the reason for the price drop.",
    "original": "Patanjali Foods share price fall reason: One day's crash of 23% erased Patanjali Foods' market cap by ₹7,459 crore. market experts said that fall in Patanjali Foods shares points to a broader loss of confidence after the company put buyback plan on hold.",
    "latency": 184.2,
-   "lane": "fast"
-  },
-  {
-   "id": "2ec13bacd2158e74",
-   "time": "2026-12-31T08:00:08+05:30",
-   "headline": "Small-caps beat gold and bonds, but large-caps may lead in 2027",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/2026-asset-scorecard-small-caps-outshine-gold-and-bonds-large-caps-eye-2027-rebound-11797421167581.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "positional",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Market Overview"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Market Commentary",
-   "action": "No specific stock action required; monitor broad market sentiment.",
-   "reason": [
-    "General market outlook without specific company news.",
-    "No direct impact on individual listed stocks."
-   ],
-   "risks": [
-    "None specific to a single stock."
-   ],
-   "plain": "Small companies outperformed gold and bonds, but big companies might lead next year.",
-   "why": "This is a general market opinion, not news about a specific company's sales or costs.",
-   "check": "",
-   "original": "Domestic inflows and strong profit growth lifted small cap stocks past bullion and bonds in a turbulent year. With valuations turning attractive, market leadership is expected to shift toward large-caps in 2027, while bonds may offer steadier returns.",
-   "latency": 234.7,
-   "lane": "fast"
-  },
-  {
-   "id": "9ae56a41c2c64c72",
-   "time": "2026-12-31T07:31:25+05:30",
-   "headline": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh/articleshow/137185869.cms",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "macro",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "",
-   "why": "",
-   "check": "",
-   "original": "Oil prices rebounded after Houthi attacks triggered an alert in Riyadh, which ended minutes later. Brent and US futures climbed 2.4%, recovering after both benchmarks dropped 3% on Wednesday. The attacks come amid the US-Israeli war on Iran, which has disrupted shipping routes. Houthis claimed strik",
-   "latency": 968.9,
    "lane": "fast"
   }
  ]
