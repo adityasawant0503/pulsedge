@@ -1,7 +1,66 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T16:17:26+05:30",
+ "updated": "2026-12-31T16:17:56+05:30",
  "items": [
+  {
+   "id": "af1b30a1e732cd50",
+   "time": "2026-12-31T16:16:49+05:30",
+   "headline": "Savita Oil Technologies Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/SOTL_31122026161634_gstorder31122026.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Savita Oil Technologies Limited has informed the Exchange about Action(s) taken or orders passed |SUBJECT: Action(s) taken or orders passed",
+   "latency": 67.5,
+   "lane": "fast"
+  },
+  {
+   "id": "132cbb55bb58ce63",
+   "time": "2026-12-31T16:16:42+05:30",
+   "headline": "Torrent Power Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/TORNTPOWER_31122026161630_Retirement_of_SRM.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "TORNTPOWER",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 15,
+   "confidence": 30,
+   "category": "Low importance",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company, but nothing in it usually moves a share price.",
+   "check": "",
+   "original": "Torrent Power Limited has informed the Exchange regarding Cessation of Mr Saurabh Mashruwala as Senior Management Personnel of the company w.e.f. December 31, 2026. |SUBJECT: Cessation",
+   "latency": 74.5,
+   "lane": "fast"
+  },
   {
    "id": "e244a791a196ea3f",
    "time": "2026-12-31T16:14:02+05:30",
@@ -2315,63 +2374,6 @@
    "check": "",
    "original": "Electronics Mart India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 63.1,
-   "lane": "fast"
-  },
-  {
-   "id": "a13974e2529f40ba",
-   "time": "2026-12-31T14:06:50+05:30",
-   "headline": "Ramkrishna Forgings Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_2188_WebXMLFile_20261231_140649455.xml",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Regulatory",
-   "action": "",
-   "reason": [
-    "Routine trading window closure intimation."
-   ],
-   "risks": [],
-   "plain": "The company announced a temporary trading restriction for its internal members.",
-   "why": "This is a standard regulatory compliance step that has no impact on business operations or earnings.",
-   "check": "",
-   "original": "RAMKRISHNA FORGINGS LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-   "latency": 91.1,
-   "lane": "fast"
-  },
-  {
-   "id": "746679c0e7212a1b",
-   "time": "2026-12-31T14:02:54+05:30",
-   "headline": "PANW stock price today: Palo Alto Networks hits record high, nearly triples in 2026; what's driving the rally?",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/panw-stock-price-today-palo-alto-networks-hits-record-high-nearly-triples-in-2026-whats-driving-the-rally-11798704456665.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Cybersecurity"
-   ],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Global Tech",
-   "action": "No direct action for Indian listed stocks.",
-   "reason": [
-    "News concerns a US-listed company (Palo Alto Networks).",
-    "No Indian listed entity is named or directly impacted."
-   ],
-   "risks": [],
-   "plain": "A US cybersecurity company's stock price reached a new record high.",
-   "why": "This news affects a foreign company and does not change the business or financials of any Indian listed firm.",
-   "check": "",
-   "original": "PANW stock price today: Palo Alto Networks shares hit a record high after nearly tripling in 2026. Cybersecurity stocks are gaining ground after Alphabet disclosed a breach of its AI testing environment.",
-   "latency": 51.8,
    "lane": "fast"
   }
  ]
