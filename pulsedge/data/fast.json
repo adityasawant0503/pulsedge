@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T15:21:56+05:30",
+ "updated": "2026-12-31T15:22:26+05:30",
  "items": [
+  {
+   "id": "5c7402bd34c97326",
+   "time": "2026-12-31T15:21:11+05:30",
+   "headline": "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/patanjali-foods-share-price-today-jumps-8-after-brutal-23-single-day-fall-stock-down-38-in-month-what-went-wrong-11798708433655.html",
+   "section": "trading",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "PATANJALI",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "Trading",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Patanjali Foods shares rebounded nearly 8% on Thursday after falling 23% in the previous session, but remain down about 38% over the past month. The volatility followed the company’s decision to pause its ₹965 crore buyback plan; its board is due to consider revised terms.",
+   "latency": 75.2,
+   "lane": "fast",
+   "quotes": {
+    "PATANJALI": {
+     "px": 247.2,
+     "prev": 228.45,
+     "move": 8.21,
+     "at": "2026-12-31T15:22:26+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "a9a631a31981c257",
    "time": "2026-12-31T15:12:15+05:30",
@@ -2341,34 +2382,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "Jeena Sikho Lifecare shares rose 18% on Thursday. Trading volumes surged, but the stock remains down 57% over six months. Q2FY27 revenue grew 23.9% year on year, while net profit fell 37.7% and EBITDA margins narrowed.",
    "latency": 229.1,
-   "lane": "fast"
-  },
-  {
-   "id": "0046ea0130b44aaa",
-   "time": "2026-12-31T13:06:11+05:30",
-   "headline": "Small-cap stock falls 7% today after 23% fall in 2026; nears 52-week low | Brokerages remain bullish | Target, SL",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-motherson-sumi-wiring-falls-7-today-after-23-fall-in-2026-brokerages-remain-bullish-11798701022040.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [],
-   "sectors": [],
-   "impact": 10,
-   "confidence": 90,
-   "category": "market_colour",
-   "action": "",
-   "reason": [
-    "Routine report on a small-cap stock price fall and broker targets.",
-    "No specific company name or material corporate filing mentioned."
-   ],
-   "risks": [],
-   "plain": "An unnamed small-cap stock dropped significantly in value, though analysts still hold positive views.",
-   "why": "General market price movements without official company announcements do not change the underlying business fundamentals.",
-   "check": "",
-   "original": "The small-cap stock opened at ₹40.66 apiece on NSE today, as compared to previous close of ₹40.87 on Wednesday and touched an intraday low of ₹36.75 on December 31.",
-   "latency": 125.6,
    "lane": "fast"
   }
  ]
