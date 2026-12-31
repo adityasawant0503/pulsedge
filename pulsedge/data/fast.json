@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T15:59:27+05:30",
+ "updated": "2026-12-31T15:59:56+05:30",
  "items": [
+  {
+   "id": "fc8178a350ebc3cd",
+   "time": "2026-12-31T15:59:07+05:30",
+   "headline": "Cupid Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/CUPID_31122026155850_IntimationClosureofTradingWindow.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "CUPID",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Cupid Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+   "latency": 49.4,
+   "lane": "fast"
+  },
   {
    "id": "3715c81d55bb766d",
    "time": "2026-12-31T15:57:50+05:30",
@@ -2342,35 +2374,6 @@
    "why": "It names a listed company or a kind of event that often moves share prices.",
    "check": "Open the source and read what the company actually said.",
    "original": "QUESS CORP LIMITED has informed the Exchange about Action(s) taken or orders passed (sub-para 20) |SUBJECT: Actions initiated/taken or orders passed-XBRL",
-   "lane": "fast"
-  },
-  {
-   "id": "0345d0ce5d859839",
-   "time": "2026-12-31T13:33:30+05:30",
-   "headline": "Bajaj Auto Credit Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/content/debt/WDM/BAJAJAUTOCREDIT_31122026133204_Q3_Dec26_Intimation.pdf",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Automobile"
-   ],
-   "impact": 0,
-   "confidence": 95,
-   "category": "Corporate Governance",
-   "action": "",
-   "reason": [
-    "Routine trading window intimation carries no direct financial impact."
-   ],
-   "risks": [],
-   "plain": "The company announced routine administrative updates regarding its trading window closure periods for insiders.",
-   "why": "This is a standard regulatory compliance filing that does not change the company's business operations or profits.",
-   "check": "",
-   "original": "Trading Window |SUBJECT: Trading Window",
-   "latency": 79.5,
    "lane": "fast"
   }
  ]
