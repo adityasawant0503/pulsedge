@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T11:39:23+05:30",
+ "updated": "2026-12-31T11:40:23+05:30",
  "items": [
   {
    "id": "292e894b28049903",
@@ -59,6 +59,54 @@
    "check": "",
    "original": "SRF Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 75.6,
+   "lane": "fast"
+  },
+  {
+   "id": "3286c9f130585409",
+   "time": "2026-12-31T11:36:44+05:30",
+   "headline": "SAIL vs Vedanta Iron & Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Best steel stock to buy? Target, stop-loss",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/sail-vs-vedanta-iron-steel-vs-jsw-steel-vs-tata-steel-vs-jindal-steel-best-steel-stock-to-buy-target-stoploss-11798688900344.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "JINDALSTEL",
+     "direction": "up"
+    },
+    {
+     "symbol": "TATASTEEL",
+     "direction": "up"
+    },
+    {
+     "symbol": "JSWSTEEL",
+     "direction": "up"
+    },
+    {
+     "symbol": "VEDL",
+     "direction": "up"
+    },
+    {
+     "symbol": "SAIL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 15,
+   "confidence": 30,
+   "category": "Low importance",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company, but nothing in it usually moves a share price.",
+   "check": "",
+   "original": "SAIL vs Vedanta Iron &amp; Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Experts believe SAIL shares are available at most attractive valuations against its peers",
+   "latency": 219.5,
    "lane": "fast"
   },
   {
@@ -2661,40 +2709,6 @@
    "check": "",
    "original": "Stock to buy today for intraday: Brokerage firm Religare Broking has recommended Messho shares for intraday trading today. It has assigned a target price of ₹294, implying an upside of 7% from the previous close of ₹274.35 on NSE.",
    "latency": 72.8,
-   "lane": "fast"
-  },
-  {
-   "id": "03dcb3d40665578f",
-   "time": "2026-12-31T08:40:08+05:30",
-   "headline": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Currency",
-    "Macro"
-   ],
-   "impact": 20,
-   "confidence": 50,
-   "category": "Market Context",
-   "action": "Monitor currency-linked sectors for volatility if the rupee weakens significantly.",
-   "reason": [
-    "Fed minutes signal hawkish stance, pressuring INR.",
-    "No specific listed company named or directly impacted."
-   ],
-   "risks": [
-    "Rupee weakness may increase import costs for some sectors.",
-    "Market sentiment could turn risk-off."
-   ],
-   "plain": "The Indian rupee might weaken because the US central bank hinted at keeping interest rates high.",
-   "why": "A weaker rupee can raise costs for companies that buy foreign goods, but it helps exporters. No single company is named.",
-   "check": "Look at how the rupee moves against the dollar in the first hour of trading.",
-   "original": "The rupee may start Thursday on a weaker note as demand for dollars builds following Federal Reserve minutes that signaled further rate increases. Traders are pricing in a January hike and more tightening next year. Down about 4% this year, the currency has rebounded from record lows. Dealers expect",
-   "latency": 295.5,
    "lane": "fast"
   }
  ]
