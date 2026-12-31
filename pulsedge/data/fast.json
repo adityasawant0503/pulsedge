@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T11:31:57+05:30",
+ "updated": "2026-12-31T11:33:28+05:30",
  "items": [
   {
    "id": "bb9129c13bfc3784",
@@ -254,6 +254,43 @@
    "check": "",
    "original": "Sutlej Textiles and Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 75.4,
+   "lane": "fast"
+  },
+  {
+   "id": "1a7e82b86e43aad5",
+   "time": "2026-12-31T11:17:04+05:30",
+   "headline": "IRCTC dividend alert! Last chance to buy railway stock for extra money | Check amount, record date, yield, returns",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/irctc-dividend-alert-last-day-to-buy-railway-stock-for-6-cash-reward-check-record-date-yield-history-returns-11798694476406.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "IRCTC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Railway"
+   ],
+   "impact": 20,
+   "confidence": 90,
+   "category": "Corporate Action",
+   "action": "Ignore as dividend announcements are routine and priced in.",
+   "reason": [
+    "Standard dividend record date announcement.",
+    "Market impact is usually minimal as the price adjusts for the payout."
+   ],
+   "risks": [
+    "Stock price typically adjusts downward by the dividend amount on the ex-date."
+   ],
+   "plain": "The railway company announced a dividend record date, offering an extra payout to eligible shareholders.",
+   "why": "Dividends distribute a portion of company earnings to shareholders, but do not change the underlying business value.",
+   "check": "",
+   "original": "IRCTC dividend: The railway stock was trading at ₹430.75, up 0.45% or ₹1.95 on the NSE in morning trade, as compared to previous session's closing price of ₹428.80.",
+   "latency": 984.7,
    "lane": "fast"
   },
   {
@@ -2650,38 +2687,6 @@
    "check": "",
    "original": "SPOT GOLD RISES NEARLY 1% TO $3,558.83/OZ",
    "latency": 36.6,
-   "lane": "fast"
-  },
-  {
-   "id": "6e297cc7e819b3d0",
-   "time": "2026-12-31T08:16:26+05:30",
-   "headline": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/gold-slips-as-energy-prices-lift-yields-before-us-inflation-data-11798685187408.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Metals",
-    "Energy"
-   ],
-   "impact": 10,
-   "confidence": 50,
-   "category": "commodities",
-   "action": "Monitor global commodity trends for broader market sentiment shifts.",
-   "reason": [
-    "Global macro news with no specific Indian listed company impact."
-   ],
-   "risks": [
-    "Potential spillover to global risk sentiment."
-   ],
-   "plain": "Gold prices dropped because energy costs pushed up bond yields before new US inflation data.",
-   "why": "This is a global market update that does not directly change the sales, costs, or profits of specific Indian companies.",
-   "check": "Look at how global gold prices affect local jewelry demand.",
-   "original": "Gold slumped as rising energy prices pushed bond yields higher ahead of key US inflation data due later this week.",
-   "latency": 98.4,
    "lane": "fast"
   }
  ]
