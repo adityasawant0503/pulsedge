@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T16:21:58+05:30",
+ "updated": "2026-12-31T16:22:38+05:30",
  "items": [
   {
    "id": "1f5bcd83ecc835e1",
@@ -347,6 +347,33 @@
    "check": "",
    "original": "KSOLVES INDIA LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 48.8,
+   "lane": "fast"
+  },
+  {
+   "id": "7309c300e42d2b8a",
+   "time": "2026-12-31T16:11:00+05:30",
+   "headline": "Stock Market in 2026: Crashes, IPOs and Shockers",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/stock-market-in-2026-crashes-ipos-and-shockers/videoshow/137196946.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 90,
+   "category": "Market Outlook",
+   "action": "Ignore long-term speculative opinion pieces.",
+   "reason": [
+    "Broad market speculation about future years without specific actionable events."
+   ],
+   "risks": [],
+   "plain": "An opinion article discusses broad predictions for the stock market in a future year.",
+   "why": "It contains no concrete financial results or company data that would change business operations today.",
+   "check": "",
+   "original": "Stock Market in 2026: Crashes, IPOs and Shockers",
+   "latency": 698.4,
    "lane": "fast"
   },
   {
@@ -2344,33 +2371,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "9f9580306ad17760",
-   "time": "2026-12-31T14:10:47+05:30",
-   "headline": "Stock market holidays 2027: BSE, NSE to remain closed for 10 days in the new year | Check full official holiday calendar",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/stock-market-holidays-2027-bse-nse-to-remain-closed-for-10-days-in-the-new-year-check-full-official-holiday-calendar-11798703055001.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Holiday Calendar",
-   "action": "",
-   "reason": [
-    "Routine announcement of trading holidays for the upcoming year."
-   ],
-   "risks": [],
-   "plain": "The stock exchanges released the list of trading holidays for the upcoming year.",
-   "why": "Knowing when the market is closed helps plan trading schedules without affecting company fundamentals.",
-   "check": "",
-   "original": "Stock market holidays 2027: The Indian stock market will remain closed for 10 days in 2027 on account of various national and religious festivals, according to the official holiday calendar released by the National Stock Exchange (NSE).",
-   "latency": 210.7,
-   "lane": "fast"
   }
  ]
 }
