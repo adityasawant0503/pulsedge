@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2026-12-31T11:30+05:30",
+ "updated": "2026-12-31T11:45+05:30",
  "nifty50": {
   "updated": "2026-12-28",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "Hindustan Copper shares jumped nearly 10% after the US announced tariffs on copper imports, which may boost domestic demand. Vedanta shares rose 5% as the company set a goal to reach $50 billion in revenue within two years. In contrast, retail stocks like Vishal Mega Mart and Kalyan Jewellers missed their sales growth targets, which could weigh on their future earnings. Yes Bank shares fell 6% following a board-approved deal that investors are reassessing.",
+  "summary": "Hero MotoCorp set a revenue target of Rs 1,500 cr for FY27 and plans new programmes that could add Rs 300‑400 cr next year. Same‑store sales at Vishal Mega Mart and Kalyan Jewellers grew 7‑8%, below their over‑10% targets. Cupid shares fell another 20% after entering derivatives, showing sharp price swings. Alembic Pharmaceuticals received final USFDA approval for a generic osteoporosis injection, opening a large foreign market.",
   "themes": [
-   "US copper tariffs driving domestic metal stock gains",
-   "Retail companies missing sales growth targets",
-   "Major corporate announcements impacting bank and metal stocks"
+   "Revenue guidance and new programmes",
+   "Same‑store sales performance",
+   "Market volatility and regulatory moves"
   ],
   "watch": [
-   "Whether Vedanta can fund its expansion without straining cash flow",
-   "If retail companies announce corrective actions to boost sales",
-   "How the Yes Bank deal affects its capital and earnings"
+   "Hero MotoCorp’s new programmes and their execution",
+   "Copper tariffs and their effect on copper stocks",
+   "Alembic’s progress in the US market"
   ],
   "date": "2026-12-31",
-  "basis": "78d56159c4cd",
-  "updated": "2026-12-31T10:45+05:30",
-  "model": "qwen/qwen3.8-27b",
-  "items": 23
+  "basis": "c0c9202895a6",
+  "updated": "2026-12-31T11:45+05:30",
+  "model": "openai/gpt-oss-20b",
+  "items": 32
  },
  "stocks": {
   "YESBANK": {
@@ -633,22 +633,6 @@
    "updated": "2026-12-30T10:15+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "RVNL": {
-   "summary": "RVNL announced a dividend record date of December 31, meaning shareholders will receive a cash payout. The company also disclosed a pending legal case that could affect its profits. Additionally, RVNL won a lowest‑bid contract with North Eastern Railway, adding potential revenue.",
-   "why": "The dividend impacts short‑term cash returns for shareholders, while the litigation could reduce earnings. The new contract could boost future revenue but carries execution risk.",
-   "upside": "If the North Eastern Railway project proceeds smoothly, RVNL could see increased earnings from the contract.",
-   "downside": "Legal costs or an unfavorable litigation outcome could cut into the company’s profit.",
-   "watch": [
-    "Dividend ex‑date and payout amount",
-    "Resolution of the pending litigation",
-    "Conversion of the lowest‑bid win into a final contract and project progress"
-   ],
-   "about": "RVNL builds and maintains railway infrastructure projects across India.",
-   "basis": "bc1347ee34c3",
-   "items": 4,
-   "updated": "2026-12-31T11:15+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
   "WAAREEENER": {
    "summary": "Waaree Energies is selling parts of its business, including a 49% stake in Waasang Solar One, and has entered a joint venture agreement. These moves could bring cash but also change revenue streams.",
    "why": "Shareholders should note that selling units can affect future earnings and that a joint venture may alter how the company operates.",
@@ -679,6 +663,22 @@
    "basis": "a8f850dfb688",
    "items": 2,
    "updated": "2026-12-31T11:15+05:30",
+   "model": "openai/gpt-oss-20b"
+  },
+  "RVNL": {
+   "summary": "Rail Vikas Nigam Ltd. (RVNL) has announced a dividend record date of December 31, 2026, and has updated investors on a pending litigation case.",
+   "why": "Shareholders will receive a cash payout on the record date, and legal proceedings could affect the company's earnings.",
+   "upside": "The dividend payout may boost short‑term demand.",
+   "downside": "Legal costs from the litigation case could reduce profit.",
+   "watch": [
+    "Dividend record date and payout timeline",
+    "Outcome of the litigation case",
+    "Stock price adjustment on ex‑dividend date"
+   ],
+   "about": "Rail Vikas Nigam Ltd. is a construction company.",
+   "basis": "2833687f4219",
+   "items": 2,
+   "updated": "2026-12-31T11:45+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "PIDILITIND": {
@@ -855,6 +855,22 @@
    "items": 3,
    "updated": "2026-12-30T13:46+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "ADANIENT": {
+   "summary": "Adani Enterprises' wind energy arm has received official approval for its new 5 MW wind turbine. The company also secured around 1,000 MW in orders for this turbine from independent power producers in India.",
+   "why": "This news matters to shareholders because government approval and new orders show growth in the company's renewable energy business. However, a single turbine model may not significantly impact the overall revenue of such a large conglomerate.",
+   "upside": "Official government recognition of its technology could help the company win more future contracts.",
+   "downside": "The broader metals and mining sector index has seen recent declines, dropping 2.2% in the last session and 3.1% over five sessions.",
+   "watch": [
+    "Execution of the 1,000 MW wind turbine orders.",
+    "Further government approvals for renewable energy products.",
+    "Overall performance of the metals and mining sector."
+   ],
+   "about": "Adani Enterprises Ltd. is one of India's 50 largest listed companies, operating in the metals and mining sector among other businesses.",
+   "basis": "e671f62d5259",
+   "items": 2,
+   "updated": "2026-12-31T11:45+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "KIMS": {
    "summary": "Krishna Institute of Medical Sciences Ltd. (KIMS) has signed an agreement to acquire another business, though the details of the deal are still unclear. The announcement comes as the broader healthcare index showed a slight dip of 0.3% in the last session but a modest gain of 0.1% over five sessions.",
