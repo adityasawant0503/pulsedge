@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T08:09:33+05:30",
+ "updated": "2026-12-31T08:10:34+05:30",
  "items": [
   {
    "id": "6e184af05352bcf0",
@@ -62,6 +62,44 @@
    "check": "Look at the hotel's occupancy rates and same‑store sales in the next quarter.",
    "original": "LEMON TREE HOTELS: CO. OPENS 90-ROOM HOTEL AT STATUE OF UNITY, GUJARAT; PORTFOLIO EXPANDS TO 16 OPERATIONAL HOTELS",
    "latency": 34.6,
+   "lane": "fast"
+  },
+  {
+   "id": "7d96b836504ffa5e",
+   "time": "2026-12-31T08:07:30+05:30",
+   "headline": "Patanjali Foods shares: ₹7,459 crore market cap wiped out as stock crashes 23% in one day | Buyback board meeting date",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-rs-7-459-crore-market-cap-wiped-out-as-stock-crashes-23-in-one-day-buyback-board-meeting-date-11798683970420.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "PATANJALI",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "FMCG"
+   ],
+   "impact": 80,
+   "confidence": 95,
+   "category": "Price Action",
+   "action": "Observe if the stock stabilizes or continues to gap down in the next session.",
+   "reason": [
+    "Headline reports a 23% price crash, which is a description of market movement, not new fundamental news.",
+    "No specific new event (like a fraud or order loss) is detailed, only the result."
+   ],
+   "risks": [
+    "Potential for further volatility due to panic selling.",
+    "Lack of clear catalyst mentioned in the snippet."
+   ],
+   "plain": "The company's stock price dropped significantly in a single day, losing a large amount of value.",
+   "why": "This describes what the price did, not why it happened, so it does not provide new information about the business.",
+   "check": "Look for the official company announcement explaining the reason for the price drop.",
+   "original": "Patanjali Foods share price fall reason: One day's crash of 23% erased Patanjali Foods' market cap by ₹7,459 crore. market experts said that fall in Patanjali Foods shares points to a broader loss of confidence after the company put buyback plan on hold.",
+   "latency": 184.2,
    "lane": "fast"
   },
   {
@@ -2291,33 +2329,6 @@
    "check": "",
    "original": "US Stock Market live: Nasdaq, S&P 500 futures edge higher as chip stocks recover; Fed minutes in focus",
    "latency": 861.1,
-   "lane": "fast"
-  },
-  {
-   "id": "efb4c30ae3ead5bf",
-   "time": "2026-12-30T18:36:27+05:30",
-   "headline": "PNGS Reva Diamond Jewellery Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/PNGSREVA_30122026183525_Closure_of_Trading_Window_Q3_signed.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "PNGS Reva Diamond Jewellery Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 42.2,
    "lane": "fast"
   }
  ]
