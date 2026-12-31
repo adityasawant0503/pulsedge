@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T14:59:59+05:30",
+ "updated": "2026-12-31T15:00:38+05:30",
  "items": [
+  {
+   "id": "1960620181785fab",
+   "time": "2026-12-31T14:59:50+05:30",
+   "headline": "HDFC Life Insurance Company Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/AIATOP_15574_WebXMLFile_20261231_145948213.xml",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "HDFCLIFE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "HDFC Life Insurance Company Limited has informed the Exchange about Action(s) taken or orders passed (sub-para 20) |SUBJECT: Actions initiated/taken or orders passed-XBRL",
+   "latency": 48.5,
+   "lane": "fast",
+   "quotes": {
+    "HDFCLIFE": {
+     "px": 581.75,
+     "prev": 578.05,
+     "move": 0.64,
+     "at": "2026-12-31T15:00:38+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "64eb9027e876e59d",
    "time": "2026-12-31T14:56:42+05:30",
@@ -2346,33 +2387,6 @@
    "check": "",
    "original": "Ganga Forging Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 36.0,
-   "lane": "fast"
-  },
-  {
-   "id": "c142d9bfaa44fe53",
-   "time": "2026-12-31T12:52:33+05:30",
-   "headline": "Shrem Invit",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/obj/latest/corporates/announcements/SHREMINVIT/SHREMINVIT_31122026125232_ShremInvITTradingwindowClosure31122026.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Shrem InvIT has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 81.0,
    "lane": "fast"
   }
  ]
