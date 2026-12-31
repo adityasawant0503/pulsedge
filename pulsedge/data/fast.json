@@ -1,7 +1,65 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T10:59:57+05:30",
+ "updated": "2026-12-31T11:01:26+05:30",
  "items": [
+  {
+   "id": "5f3642222a36023d",
+   "time": "2026-12-31T10:59:26+05:30",
+   "headline": "Last dividend stock record date of 2026: IRCON, RVNL - Check amount, payout timeline",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/last-dividend-stock-record-date-of-2026-ircon-rvnl-check-amount-payout-timeline-railway-psu-dividend-11798692838003.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "IRCON",
+     "direction": "up"
+    },
+    {
+     "symbol": "RVNL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Capital Goods",
+    "Infrastructure"
+   ],
+   "impact": 50,
+   "confidence": 80,
+   "category": "Corporate Action",
+   "action": "Watch for price adjustment near the record date.",
+   "reason": [
+    "Interim dividend record date announced.",
+    "Payout provides steady cash return for eligible shareholders."
+   ],
+   "risks": [
+    "Stock price typically adjusts downward by the dividend amount on the ex-date."
+   ],
+   "plain": "Two railway infrastructure companies announced December 31 as the record date for cash payouts to their shareholders.",
+   "why": "Investors holding these shares by the record date will receive a cash reward, which can influence short-term demand.",
+   "check": "Check the ex-date to ensure you hold the shares before the cutoff.",
+   "original": "IRCON International and RVNL set December 31 as the record date for their interim dividends. IRCON approved ₹2 per share and RVNL ₹1 per share; both said payments would be made within 30 days of declaration.&nbsp;",
+   "latency": 120.6,
+   "lane": "fast",
+   "quotes": {
+    "IRCON": {
+     "px": 100.29,
+     "prev": 101.54,
+     "move": -1.23,
+     "at": "2026-12-31T11:01:26+05:30",
+     "delay": 900
+    },
+    "RVNL": {
+     "px": 171.75,
+     "prev": 172.75,
+     "move": -0.58,
+     "at": "2026-12-31T11:01:26+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "a0b6489746d25c4b",
    "time": "2026-12-31T10:58:53+05:30",
@@ -29,6 +87,53 @@
    "original": "Annual Impact Report for FY 2024-25 |SUBJECT: Annual Impact Report",
    "latency": 64.5,
    "lane": "fast"
+  },
+  {
+   "id": "e8a8a2e84cffd8e4",
+   "time": "2026-12-31T10:58:06+05:30",
+   "headline": "MCX copper rate today: Prices up 7% per kg after Donald Trump's fresh tariff announcement - What investors should know",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/commodities/mcx-copper-rate-today-prices-up-7-per-kg-after-donald-trumps-fresh-tariff-announcement-what-investors-should-know-11798694208934.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "MCX",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Financial Services",
+    "Exchange"
+   ],
+   "impact": 60,
+   "confidence": 75,
+   "category": "Commodity Markets",
+   "action": "Watch for sustained high trading volumes in metal futures.",
+   "reason": [
+    "Copper futures surged 7% following tariff news.",
+    "Higher volatility and trading volume generally increase exchange revenue."
+   ],
+   "risks": [
+    "Sudden policy reversals can trigger sharp corrections in commodity prices."
+   ],
+   "plain": "Copper futures jumped sharply following new tariff announcements, boosting activity on the commodity exchange.",
+   "why": "Higher trading volumes and price swings in key metals can increase transaction fee earnings for the exchange platform.",
+   "check": "See if trading volumes remain elevated over the next few sessions.",
+   "original": "Copper rate today per kg in India today: Copper futures on the Multi Commodity Exchange (MCX) for the January contract gained more than 7% to hit a high of ₹1,253.15 per kg.",
+   "latency": 200.6,
+   "lane": "fast",
+   "quotes": {
+    "MCX": {
+     "px": 3881.9,
+     "prev": 3809.8,
+     "move": 1.89,
+     "at": "2026-12-31T11:01:26+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "4d9e1b74ebd154af",
@@ -2508,74 +2613,6 @@
    "why": "This is a standard daily update that does not change the company's business or financial health.",
    "check": "",
    "original": "HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Charity Fund for Cancer Cure(Feb2030)Regular75%IDCWDonationOption as on December 30, 2026 is Rs. 10.0422. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "d79bb7e1ad7798e8",
-   "time": "2026-12-31T07:00:00+05:30",
-   "headline": "HDFC Charity Fund for Cancer Cure (Feb2030)Direct75%IDCWDonationOption",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "HDFCAMC",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Asset Management"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Routine Filing",
-   "action": "No action required; this is a standard daily update.",
-   "reason": [
-    "Routine NAV disclosure for a specific fund scheme.",
-    "No new information regarding the company's financials."
-   ],
-   "risks": [],
-   "plain": "The asset manager shared the daily value of a specific charity fund.",
-   "why": "This is a standard daily update that does not change the company's business or financial health.",
-   "check": "",
-   "original": "HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Charity Fund for Cancer Cure (Feb2030)Direct75%IDCWDonationOption as on December 30, 2026 is Rs. 10.0422. |SUBJECT: Declaration of NAV",
-   "lane": "fast"
-  },
-  {
-   "id": "38a83fe2a8c8516c",
-   "time": "2026-12-31T07:00:00+05:30",
-   "headline": "HDFC Charity Fund for Cancer Cure(Feb2030)Regular50%IDCWDonationOption",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "HDFCAMC",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Asset Management"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Routine Filing",
-   "action": "No action required; this is a standard daily update.",
-   "reason": [
-    "Routine NAV disclosure for a specific fund scheme.",
-    "No new information regarding the company's financials."
-   ],
-   "risks": [],
-   "plain": "The asset manager shared the daily value of a specific charity fund.",
-   "why": "This is a standard daily update that does not change the company's business or financial health.",
-   "check": "",
-   "original": "HDFC Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of HDFC Charity Fund for Cancer Cure(Feb2030)Regular50%IDCWDonationOption as on December 30, 2026 is Rs. 10.0422. |SUBJECT: Declaration of NAV",
    "lane": "fast"
   }
  ]
