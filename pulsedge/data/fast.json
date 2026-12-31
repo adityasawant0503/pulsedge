@@ -1,7 +1,75 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T14:38:48+05:30",
+ "updated": "2026-12-31T14:39:17+05:30",
  "items": [
+  {
+   "id": "a5ecaf986b3a8ece",
+   "time": "2026-12-31T14:38:41+05:30",
+   "headline": "Mittal Life Style Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/MITTAL_31122026143752_Closure_of_trading_window.pdf",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 8,
+   "confidence": 30,
+   "category": "Routine filing",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "A routine notice that companies must file. It rarely affects the share price.",
+   "check": "",
+   "original": "Mittal Life Style Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
+   "latency": 36.8,
+   "lane": "fast"
+  },
+  {
+   "id": "bb9a447becb74809",
+   "time": "2026-12-31T14:38:35+05:30",
+   "headline": "UltraTech Cement Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_31122026143813_GST_order.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "ULTRACEMCO",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "UltraTech Cement Limited has informed the Exchange about order passed by Joint Commissioner CGST & Central Excise, Ujjain Commissionerate, Madhya Pradesh |SUBJECT: Action(s) taken or orders passed",
+   "latency": 42.8,
+   "lane": "fast",
+   "quotes": {
+    "ULTRACEMCO": {
+     "px": 11550.0,
+     "prev": 11995.0,
+     "move": -3.71,
+     "at": "2026-12-31T14:39:17+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "9e0949947e5384a6",
    "time": "2026-12-31T14:36:15+05:30",
@@ -2302,64 +2370,6 @@
    "check": "",
    "original": "Bharatiya Global Infomedia Limited has informed the Exchange regarding Proceedings of undefined held on December 31, 2026 |SUBJECT: Shareholders meeting",
    "latency": 79.7,
-   "lane": "fast"
-  },
-  {
-   "id": "d16e10e55ba8e56d",
-   "time": "2026-12-31T12:33:30+05:30",
-   "headline": "Rajratan Global Wire Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_17984_WebXMLFile_20261231_123329288.xml",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Corporate Action",
-   "action": "",
-   "reason": [
-    "Routine trading window closure intimation.",
-    "No material price-sensitive information."
-   ],
-   "risks": [],
-   "plain": "The company announced the temporary closure of its trading window for insiders.",
-   "why": "This is a routine compliance procedure to prevent insider trading before financial results and has no impact on business operations.",
-   "check": "",
-   "original": "RAJRATAN GLOBAL WIRE LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-   "latency": 29.3,
-   "lane": "fast"
-  },
-  {
-   "id": "2fd65a15f469c7c3",
-   "time": "2026-12-31T12:33:00+05:30",
-   "headline": "ICICI Prudential Mutual Fund - iSIF Hybrid Long-Short Fund Plan - DP-G",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financial Services"
-   ],
-   "impact": 0,
-   "confidence": 100,
-   "category": "NAV Update",
-   "action": "",
-   "reason": [
-    "Routine disclosure of mutual fund Net Asset Value.",
-    "Does not directly impact the listed asset management company's core earnings."
-   ],
-   "risks": [],
-   "plain": "A mutual fund scheme released its updated Net Asset Value per unit.",
-   "why": "NAV updates are routine daily disclosures for mutual funds and do not change the underlying business revenue or profit of the asset manager.",
-   "check": "",
-   "original": "ISIFHLSDG : ICICI Prudential Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of ICICI Prudential Mutual Fund - iSIF Hybrid Long-Short Fund Plan - DP-G as on December 30, 2026 is Rs. 10.9726. |SUBJECT: Declaration of NAV",
-   "latency": 59.3,
    "lane": "fast"
   }
  ]
