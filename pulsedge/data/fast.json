@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T13:00:29+05:30",
+ "updated": "2026-12-31T13:00:59+05:30",
  "items": [
+  {
+   "id": "36f8295ba6dd3ff0",
+   "time": "2026-12-31T12:59:33+05:30",
+   "headline": "USER REPORTS SHOW PROBLEMS WITH ICICI BANK SVCS - DOWNDETECTOR",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/12656",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "ICICIBANK",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 15,
+   "confidence": 30,
+   "category": "Low importance",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company, but nothing in it usually moves a share price.",
+   "check": "",
+   "original": "USER REPORTS SHOW PROBLEMS WITH ICICI BANK SVCS - DOWNDETECTOR",
+   "latency": 86.9,
+   "lane": "fast"
+  },
   {
    "id": "df35acdfcc6a53dd",
    "time": "2026-12-31T12:54:45+05:30",
@@ -2391,37 +2423,6 @@
    "check": "",
    "original": "Indian government bonds fell after hawkish Federal Reserve minutes strengthened expectations of US rate hikes. The benchmark 6.94% 2036 bond yield rose 2.5 basis points to 7.2964% on Thursday morning. Yields have gained 70 basis points in 2026 amid inflation, high oil prices and tighter policy. Trad",
    "latency": 707.2,
-   "lane": "fast"
-  },
-  {
-   "id": "f6270b1cfc565c9b",
-   "time": "2026-12-31T11:13:48+05:30",
-   "headline": "Top FMCG stocks to buy for 2027: ITC, HUL, Godrej Consumer among analysts' picks",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-fmcg-stocks-to-buy-for-2027-itc-hul-godrej-consumer-among-analysts-picks/slideshow/137189770.cms",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "positional",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "FMCG"
-   ],
-   "impact": 10,
-   "confidence": 40,
-   "category": "Analyst Picks",
-   "action": "Ignore broker round-ups and long-term picks.",
-   "reason": [
-    "Analyst recommendations and round-ups do not warrant a buy or sell call."
-   ],
-   "risks": [
-    "Analyst predictions often fail to materialize."
-   ],
-   "plain": "Analysts shared a list of consumer goods companies they like for the long term.",
-   "why": "Broker round-ups of multiple stocks offer no immediate new information about a company's actual performance.",
-   "check": "",
-   "original": "A sustained recovery will require stronger volume growth, margin improvement and consistent earnings growth.",
-   "latency": 757.2,
    "lane": "fast"
   }
  ]
