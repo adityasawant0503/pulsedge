@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T08:44:32+05:30",
+ "updated": "2026-12-31T08:45:03+05:30",
  "items": [
   {
    "id": "946e5b3532ca65df",
@@ -68,6 +68,40 @@
    "check": "",
    "original": "Stock to buy today for intraday: Brokerage firm Religare Broking has recommended Messho shares for intraday trading today. It has assigned a target price of ₹294, implying an upside of 7% from the previous close of ₹274.35 on NSE.",
    "latency": 72.8,
+   "lane": "fast"
+  },
+  {
+   "id": "03dcb3d40665578f",
+   "time": "2026-12-31T08:40:08+05:30",
+   "headline": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Currency",
+    "Macro"
+   ],
+   "impact": 20,
+   "confidence": 50,
+   "category": "Market Context",
+   "action": "Monitor currency-linked sectors for volatility if the rupee weakens significantly.",
+   "reason": [
+    "Fed minutes signal hawkish stance, pressuring INR.",
+    "No specific listed company named or directly impacted."
+   ],
+   "risks": [
+    "Rupee weakness may increase import costs for some sectors.",
+    "Market sentiment could turn risk-off."
+   ],
+   "plain": "The Indian rupee might weaken because the US central bank hinted at keeping interest rates high.",
+   "why": "A weaker rupee can raise costs for companies that buy foreign goods, but it helps exporters. No single company is named.",
+   "check": "Look at how the rupee moves against the dollar in the first hour of trading.",
+   "original": "The rupee may start Thursday on a weaker note as demand for dollars builds following Federal Reserve minutes that signaled further rate increases. Traders are pricing in a January hike and more tightening next year. Down about 4% this year, the currency has rebounded from record lows. Dealers expect",
+   "latency": 295.5,
    "lane": "fast"
   },
   {
@@ -2334,33 +2368,6 @@
    "check": "",
    "original": "Tata Consultancy Services Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
    "latency": 57.5,
-   "lane": "fast"
-  },
-  {
-   "id": "1aaaf46d3ffc5c33",
-   "time": "2026-12-30T18:45:01+05:30",
-   "headline": "Bombshell court ruling takes down one of crypto’s hottest trades",
-   "source": "CNBC World Markets",
-   "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-   "section": "global",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Global: no clear India link",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "World news with no clear link to Indian shares.",
-   "check": "",
-   "original": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
-   "latency": 127.5,
    "lane": "fast"
   }
  ]
