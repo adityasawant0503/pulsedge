@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T09:30:32+05:30",
+ "updated": "2026-12-31T09:45:39+05:30",
  "summary": {
-  "calls": 6238,
-  "scored_calls": 3049,
+  "calls": 6242,
+  "scored_calls": 3053,
   "wrong_company": 1005,
   "d1": {
    "scored": 2971,
@@ -32,7 +32,7 @@
    "name": "RedBox Act verdicts",
    "rule": "An Act (buy or sell) verdict on a stock whose news came from RedBox Global India.",
    "registered": "2026-12-15T14:00:00+05:30",
-   "calls": 34,
+   "calls": 36,
    "d1": {
     "scored": 28,
     "hits": 14,
@@ -53,7 +53,7 @@
    "name": "Sell-side Act verdicts",
    "rule": "An Act verdict that says the stock will fall (a sell), from any source.",
    "registered": "2026-12-15T14:00:00+05:30",
-   "calls": 10,
+   "calls": 12,
    "d1": {
     "scored": 9,
     "hits": 8,
@@ -71,6 +71,66 @@
   }
  ],
  "calls": [
+  {
+   "id": "eb3a6fe6c0e14b21",
+   "symbol": "VMM",
+   "time": "2026-12-31T09:40:42+05:30",
+   "call": "sell",
+   "dir": "down",
+   "scored": true,
+   "source": "RedBox Global India",
+   "headline": "VISHAL MEGA MART: REPORTS SAME STORE SALES GROWTH AT 7-8%, BELOW GUIDANCE OF OVER 10% (NOT KALYAN JEWELLERS)",
+   "url": "https://t.me/Indiaredboxglobal/12635",
+   "alert_px": 83.47,
+   "alert_move": -0.75,
+   "alert_at": "2026-12-31T09:41:25+05:30",
+   "alert_delay": 900
+  },
+  {
+   "id": "ce9b6924171124ad",
+   "symbol": "KALYANKJIL",
+   "time": "2026-12-31T09:37:22+05:30",
+   "call": "sell",
+   "dir": "down",
+   "scored": true,
+   "source": "RedBox Global India",
+   "headline": "KALYAN JEWELLERS: SSSG AT 7-8% VS GUIDANCE OF OVER 10%",
+   "url": "https://t.me/Indiaredboxglobal/12634",
+   "alert_px": 718.2,
+   "alert_move": 0.45,
+   "alert_at": "2026-12-31T09:37:55+05:30",
+   "alert_delay": 900
+  },
+  {
+   "id": "12cf0a23c4def042",
+   "symbol": "KALYANKJIL",
+   "time": "2026-12-31T09:33:56+05:30",
+   "call": "watch",
+   "dir": "down",
+   "scored": true,
+   "source": "RedBox Global India",
+   "headline": "KALYAN JEWELLERS: CO MARGINS TO BE IMPACTED CHANNEL CHECKS TV|| REVENUE GROWTH TO BE LOWER AT 23% VS 31% : TV CITING CHANNEL CHECKS",
+   "url": "https://t.me/Indiaredboxglobal/12633",
+   "alert_px": 718.5,
+   "alert_move": 0.49,
+   "alert_at": "2026-12-31T09:34:55+05:30",
+   "alert_delay": 900
+  },
+  {
+   "id": "d2571d2b774b25b0",
+   "symbol": "NTPCGREEN",
+   "time": "2026-12-31T09:28:29+05:30",
+   "call": "watch",
+   "dir": "up",
+   "scored": true,
+   "source": "ET Markets",
+   "headline": "NTPC Green Energy plans second debt sale for FY27 in January, bankers say",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/ntpc-green-energy-plans-second-debt-sale-for-fy27-in-january-bankers-say/articleshow/137187540.cms",
+   "alert_px": 76.19,
+   "alert_move": -0.42,
+   "alert_at": "2026-12-31T09:33:55+05:30",
+   "alert_delay": 900
+  },
   {
    "id": "40ba998338e972fb",
    "symbol": "VEDL",
