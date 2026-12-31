@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T17:26:56+05:30",
+ "updated": "2026-12-31T17:27:26+05:30",
  "items": [
+  {
+   "id": "2717807adc4d8a9c",
+   "time": "2026-12-31T17:25:39+05:30",
+   "headline": "Stock market open or closed tomorrow on 1st day of New Year 2027? Sensex, Nifty trading on or off?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/stock-market-open-or-closed-tomorrow-on-1st-day-of-new-year-2027-sensex-nifty-trading-on-or-off-11798717896682.html",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "MCX",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 15,
+   "confidence": 30,
+   "category": "Low importance",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company, but nothing in it usually moves a share price.",
+   "check": "",
+   "original": "Indian stock markets rose in the final trading session of 2026. NSE and BSE will operate as usual on January 1, 2027, while MCX will hold its morning session but close for evening trading. January’s sole exchange holiday is Republic Day, January 26.",
+   "latency": 107.2,
+   "lane": "fast"
+  },
   {
    "id": "6605f27f1f177d70",
    "time": "2026-12-31T17:23:35+05:30",
@@ -2313,38 +2345,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "GLAXOSMITHKLINE PHARMACEUTICALS LIMITED has informed the Exchange about Action(s) taken or orders passed (sub-para 20) |SUBJECT: Actions initiated/taken or orders passed-XBRL",
    "latency": 26.5,
-   "lane": "fast"
-  },
-  {
-   "id": "9dc1b892554a92bb",
-   "time": "2026-12-31T16:07:17+05:30",
-   "headline": "PTC Industries Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/PTCINDUSTRIES_31122026160618_Closure_of_trading_window_Q3FY27.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "PTCIL",
-     "direction": "up"
-    }
-   ],
-   "sectors": [],
-   "impact": 8,
-   "confidence": 30,
-   "category": "Routine filing",
-   "action": "No action",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "A routine notice that companies must file. It rarely affects the share price.",
-   "check": "",
-   "original": "Ptc Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 70.4,
    "lane": "fast"
   }
  ]
