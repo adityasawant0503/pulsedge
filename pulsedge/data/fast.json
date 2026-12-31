@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T12:12:56+05:30",
+ "updated": "2026-12-31T12:13:26+05:30",
  "items": [
   {
    "id": "b3a4ecef859ed0f0",
@@ -38,6 +38,33 @@
    "check": "Look for updates on the company's total renewable energy capacity targets.",
    "original": "NTPC: CO. COMMISSIONS ADDITIONAL 15.75 MW WIND CAPACITY IN GUJARAT; TOTAL INSTALLED CAPACITY RISES TO 91,696 MW",
    "latency": 30.2,
+   "lane": "fast"
+  },
+  {
+   "id": "d969f6619a82eaa2",
+   "time": "2026-12-31T12:11:59+05:30",
+   "headline": "Visdem Technosys Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/KUNDAN_31122026121121_Expansion_Plan_to_Middle_East_31_12_2026.pdf",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 90,
+   "category": "Corporate Filing",
+   "action": "Skip routine compliance filings without specific details.",
+   "reason": [
+    "Incomplete regulatory intimation with no specific material impact disclosed."
+   ],
+   "risks": [],
+   "plain": "The company submitted a standard regulatory update to the stock exchange.",
+   "why": "Routine compliance filings without details do not change the company's business or financials.",
+   "check": "",
+   "original": "Visdem Technosys Limited has informed the Exchange regarding 'Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015: Expansion in the Middle East'. |SUBJECT: Updates",
+   "latency": 87.4,
    "lane": "fast"
   },
   {
@@ -2522,31 +2549,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "2604acce53e9c803",
-   "time": "2026-12-31T10:01:50+05:30",
-   "headline": "NIIT Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/NIITLTD_31122026100132_SETradingWindowClosure31122026.pdf",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "regulatory",
-   "action": "",
-   "reason": [],
-   "risks": [],
-   "plain": "NIIT said its trading window is closed as per insider‑trading rules.",
-   "why": "No immediate effect on its business; just a compliance notice.",
-   "check": "",
-   "original": "NIIT Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 65.5,
-   "lane": "fast"
   }
  ]
 }
