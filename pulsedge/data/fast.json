@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2026-12-31T12:23:29+05:30",
+ "updated": "2026-12-31T12:24:29+05:30",
  "items": [
   {
    "id": "56979f0c2d2efbfc",
@@ -56,6 +56,52 @@
    "check": "",
    "original": "Healthcare Global Enterprises Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
    "latency": 66.1,
+   "lane": "fast"
+  },
+  {
+   "id": "25c545a880ee2d2b",
+   "time": "2026-12-31T12:21:25+05:30",
+   "headline": "Why Hindustan Copper, Polycab India, KEI Industries shares are rising today? Explained",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/why-hindustan-copper-polycab-india-kei-industries-shares-are-rising-today-explained-11798697554300.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "HINDCOPPER",
+     "direction": "up"
+    },
+    {
+     "symbol": "POLYCAB",
+     "direction": "up"
+    },
+    {
+     "symbol": "KEI",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Metals",
+    "Electricals"
+   ],
+   "impact": 20,
+   "confidence": 90,
+   "category": "market_report",
+   "action": "Ignore roundup articles explaining past price moves.",
+   "reason": [
+    "Describes price movements that have already happened.",
+    "Contains general market commentary without new fundamental triggers."
+   ],
+   "risks": [
+    "Chasing stocks after a strong momentum move can lead to short-term pullbacks."
+   ],
+   "plain": "Several cable and metal manufacturing company shares saw noticeable price increases during Thursday's trading session.",
+   "why": "This is a retrospective news roundup explaining past price moves rather than announcing new business developments or financial results.",
+   "check": "",
+   "original": "On Thursday, Hindustan Copper shares were up 8.48% at ₹377.55 on the NSE. Polycab India shares gained 7.96% to ₹7,286.50, while KEI Industries advanced 6.47% to ₹3,677.90.",
+   "latency": 184.5,
    "lane": "fast"
   },
   {
@@ -2504,35 +2550,6 @@
    "check": "Look at the subsidiary's recent profit growth to see if the increased investment makes sense.",
    "original": "MAS FINANCIAL SERVICES: CO ACQUIRES 10,70,709 EQUITY SHARES IN MAS RURAL HOUSING AND MORTGAGE FINANCE LTD; SHAREHOLDING INCREASES TO 65.16% FROM 63.74% WITH AN INVESTMENT OF ₹24.99 CR.",
    "latency": 39.8,
-   "lane": "fast"
-  },
-  {
-   "id": "23cb95632a013282",
-   "time": "2026-12-31T10:24:12+05:30",
-   "headline": "MAS Financial Services Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/MASFIN_31122026102323_Final.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Financial Services"
-   ],
-   "impact": 10,
-   "confidence": 80,
-   "category": "Corporate Action",
-   "action": "",
-   "reason": [
-    "Routine investment in a subsidiary company with minimal immediate impact on consolidated financials."
-   ],
-   "risks": [],
-   "plain": "The financial services company invested more money into one of its smaller subsidiary businesses.",
-   "why": "Subsidiary investments are routine internal capital allocations and rarely change the parent company's immediate earnings or sales.",
-   "check": "",
-   "original": "MAS Financial Services Limited has informed the Exchange about investment in Subsidiary Company |SUBJECT: General Updates",
-   "latency": 73.4,
    "lane": "fast"
   }
  ]
