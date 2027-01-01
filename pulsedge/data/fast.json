@@ -1,7 +1,35 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2027-01-01T18:00:13+05:30",
+ "updated": "2027-01-01T18:10:13+05:30",
  "items": [
+  {
+   "id": "8db204b4973e9720",
+   "time": "2027-01-01T18:09:07+05:30",
+   "headline": "Malu Paper Mills Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_2386_WebXMLFile_20270101_180906337.xml",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [],
+   "impact": 0,
+   "confidence": 100,
+   "category": "Corporate Governance",
+   "action": "",
+   "reason": [
+    "Routine trading window closure intimation.",
+    "No new financial or operational information."
+   ],
+   "risks": [],
+   "plain": "The company is temporarily closing its trading window for insiders.",
+   "why": "This is a standard administrative rule to prevent insider trading before financial results come out, so it does not affect business operations.",
+   "check": "",
+   "original": "MALU PAPER MILLS LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+   "latency": 66.4,
+   "lane": "fast"
+  },
   {
    "id": "22a72536973c6d5c",
    "time": "2027-01-01T18:00:11+05:30",
@@ -2509,33 +2537,6 @@
    "check": "Open the source and read what the company actually said.",
    "original": "Sathlokhar Synergys E&C Global Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
    "latency": 76.8,
-   "lane": "fast"
-  },
-  {
-   "id": "6f858847d15515f9",
-   "time": "2027-01-01T15:02:01+05:30",
-   "headline": "Wealth First Portfolio Managers Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/WEALTH_01012027150138_IntimationOfAcquisition.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Wealth First Portfolio Managers Limited has informed the Exchange about Acquisition |SUBJECT: Acquisition",
-   "latency": 86.8,
    "lane": "fast"
   }
  ]
