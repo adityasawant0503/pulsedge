@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2027-01-01T17:51:12+05:30",
+ "updated": "2027-01-01T17:51:43+05:30",
  "items": [
   {
    "id": "1ef1e7b07cb79950",
@@ -339,6 +339,45 @@
    "check": "Compare these growth numbers with those reported by other major vehicle makers.",
    "original": "TVS Motor Company Limited has informed the Exchange regarding Monthly Business Updates for the month of December 2026 |SUBJECT: Monthly Business Updates",
    "latency": 72.9,
+   "lane": "fast"
+  },
+  {
+   "id": "162c459d3ce01649",
+   "time": "2027-01-01T17:33:17+05:30",
+   "headline": "Eternal among 5 stocks hitting 52-week low; slipped up to 11% in a month",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/eternal-among-5-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/137224171.cms",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "ETERNAL",
+     "direction": "down"
+    },
+    {
+     "symbol": "EICHERMOT",
+     "direction": "down"
+    }
+   ],
+   "sectors": [],
+   "impact": 20,
+   "confidence": 70,
+   "category": "market_report",
+   "action": "",
+   "reason": [
+    "Stock hit a 52-week low reflecting past price declines.",
+    "Routine market round-up with no new fundamental business catalyst."
+   ],
+   "risks": [
+    "Momentum selling can sometimes persist in weak markets."
+   ],
+   "plain": "Several well-known stocks dropped to their lowest prices in a year after falling steadily over the past month.",
+   "why": "This is just a backward-looking report on past price movements and does not change how the underlying businesses actually make money.",
+   "check": "",
+   "original": "Five BSE 200 stocks, including Eternal, Eicher Motors and Meesho, hit fresh 52-week lows. Eternal led the decline, falling over 11% in the past month.",
+   "latency": 1106.3,
    "lane": "fast"
   },
   {
@@ -2574,38 +2613,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "8e3b2e5361268517",
-   "time": "2027-01-01T14:39:42+05:30",
-   "headline": "Jeena Sikho Lifecare shares surge 38% in 2 days - What's behind jump in ayurvedic healthcare JSLL stock price?",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/jeena-sikho-lifecare-shares-surge-38-in-2-days-whats-behind-jump-in-ayurvedic-healthcare-jsll-stock-price-11798793478380.html",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Healthcare"
-   ],
-   "impact": 20,
-   "confidence": 50,
-   "category": "Price Action",
-   "action": "",
-   "reason": [
-    "Reports on past price movements without new fundamental catalysts.",
-    "Broker/market roundups do not warrant direct action."
-   ],
-   "risks": [
-    "High volatility in small-cap stocks."
-   ],
-   "plain": "An ayurvedic healthcare company's shares jumped significantly over two days accompanied by high trading volumes.",
-   "why": "It reports past price movement rather than a new business development affecting sales or costs.",
-   "check": "",
-   "original": "Jeena Sikho Lifecare shares rose 17% on Friday, extending a two-session rally to 38% and recording a sharp surge in trading volumes. The rebound contrasts with steep longer-term losses, as the stock has fallen 63% year to date. The company operates Ayurveda clinical services and product businesses.",
-   "latency": 252.1,
-   "lane": "fast"
   }
  ]
 }
