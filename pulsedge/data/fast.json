@@ -1,7 +1,48 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2027-01-01T14:02:56+05:30",
+ "updated": "2027-01-01T14:05:25+05:30",
  "items": [
+  {
+   "id": "df2244184f8dc1c3",
+   "time": "2027-01-01T14:04:05+05:30",
+   "headline": "Voltas Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/VOLTAS_RB_01012027135856_RSElettersigned.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "VOLTAS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) |SUBJECT: Action(s) initiated or orders passed",
+   "latency": 81.0,
+   "lane": "fast",
+   "quotes": {
+    "VOLTAS": {
+     "px": 1081.6,
+     "prev": 1074.4,
+     "move": 0.67,
+     "at": "2027-01-01T14:05:25+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "3cb05de921a19ac1",
    "time": "2027-01-01T13:59:07+05:30",
@@ -2553,35 +2594,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "da48d08d46e20504",
-   "time": "2027-01-01T11:15:11+05:30",
-   "headline": "Solar Energy Corporation Of India Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/content/debt/WDM/SECINCD_01012027111458_SE_Intimation_s.pdf",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [
-    "Power"
-   ],
-   "impact": 0,
-   "confidence": 90,
-   "category": "Regulatory Filing",
-   "action": "",
-   "reason": [
-    "Routine regulatory disclosure with no immediate price impact."
-   ],
-   "risks": [],
-   "plain": "A routine regulatory disclosure was filed by a solar energy entity without any major company-specific news.",
-   "why": "It contains no new details regarding sales, profits, or major business changes that affect stock prices.",
-   "check": "",
-   "original": "Disclosure Under Regulation 51 |SUBJECT: Disclosure Under Regulation 51",
-   "latency": 110.1,
-   "lane": "fast"
   }
  ]
 }
