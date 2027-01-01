@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2027-01-01T15:00:28+05:30",
+ "updated": "2027-01-01T15:00:56+05:30",
  "items": [
+  {
+   "id": "2f64bbf56746e8f6",
+   "time": "2027-01-01T15:00:20+05:30",
+   "headline": "HERO MOTOCORP: DECEMBER TOTAL SALES 544625 UNITS VS 456479 UNITS (YOY); EST 495000",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/12811",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "HEROMOTOCO",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 15,
+   "confidence": 30,
+   "category": "Low importance",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company, but nothing in it usually moves a share price.",
+   "check": "",
+   "original": "HERO MOTOCORP: DECEMBER TOTAL SALES 544625 UNITS VS 456479 UNITS (YOY); EST 495000",
+   "latency": 36.7,
+   "lane": "fast"
+  },
   {
    "id": "70e69856b513b773",
    "time": "2027-01-01T14:59:12+05:30",
@@ -2564,51 +2596,6 @@
    "original": "Disclosure under Regulation 7(1) |SUBJECT: Disclosure under Regulation 7(1)",
    "latency": 134.3,
    "lane": "fast"
-  },
-  {
-   "id": "f41e4c50a908987e",
-   "time": "2027-01-01T11:36:33+05:30",
-   "headline": "Eicher Motors Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/EICHERMOT_01012027113537_EMLMonthlyBusinessUpdate1stJanuary2027Signed.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "EICHERMOT",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Auto"
-   ],
-   "impact": 50,
-   "confidence": 70,
-   "category": "sales numbers",
-   "action": "Watch for volume growth compared to previous months and industry peers.",
-   "reason": [
-    "Monthly volume numbers indicate ongoing demand trends for motorcycles."
-   ],
-   "risks": [
-    "Headline numbers may hide regional weakness or margin pressures."
-   ],
-   "plain": "Eicher Motors released its monthly vehicle sales update for December.",
-   "why": "Monthly sales figures help track demand for the company's motorcycles, which directly affects its future revenue and growth.",
-   "check": "Compare these sales numbers with previous months to see if growth is speeding up or slowing down.",
-   "original": "Eicher Motors Limited has informed the Exchange regarding Monthly Business Updates for the month of December 2026 |SUBJECT: Monthly Business Updates",
-   "latency": 74.3,
-   "lane": "fast",
-   "quotes": {
-    "EICHERMOT": {
-     "px": 8567.0,
-     "prev": 8485.5,
-     "move": 0.96,
-     "at": "2027-01-01T11:37:47+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
