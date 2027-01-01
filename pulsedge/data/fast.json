@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2027-01-01T10:37:12+05:30",
+ "updated": "2027-01-01T10:38:42+05:30",
  "items": [
   {
    "id": "644c2ddd8a3fdd3b",
@@ -35,6 +35,53 @@
    "latency": 35.2,
    "lane": "fast",
    "checked": "confirmed by a second AI check"
+  },
+  {
+   "id": "a0f8c4335002f224",
+   "time": "2027-01-01T10:34:11+05:30",
+   "headline": "JBM Auto share price today jumps 7% on heavy volumes, stock defies 55% six-month slump - What’s driving the rally?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/jbm-auto-share-price-today-jumps-7-on-heavy-volumes-stock-defies-55-six-month-slump-what-s-driving-the-rally-11798777229774.html",
+   "section": "news",
+   "call": "watch",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "JBMA",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Automobile"
+   ],
+   "impact": 50,
+   "confidence": 70,
+   "category": "Price Action",
+   "action": "Watch for follow-through volume before assuming a trend reversal.",
+   "reason": [
+    "Significant surge in trading volume alongside a sharp price jump.",
+    "Occurs after a prolonged six-month downward trend."
+   ],
+   "risks": [
+    "Volume spikes can sometimes be temporary pump events without fundamental backing.",
+    "Broader downtrend may still act as resistance."
+   ],
+   "plain": "The company's share price jumped significantly today alongside a massive surge in trading volume.",
+   "why": "High trading volume shows sudden intense buyer interest, which can signal a short-term trend shift after months of decline.",
+   "check": "Look whether trading volumes stay high in the coming sessions or quickly fade away.",
+   "original": "JBM Auto shares surged nearly 8.7% to ₹470.05 in Friday intraday trading as volumes spiked, including an 8,758% jump in the one-week average volume difference. The stock was still down about 35% over six months.",
+   "latency": 271.6,
+   "lane": "fast",
+   "quotes": {
+    "JBMA": {
+     "px": 450.0,
+     "prev": 432.4,
+     "move": 4.07,
+     "at": "2027-01-01T10:38:42+05:30",
+     "delay": 900
+    }
+   }
   },
   {
    "id": "ca0b70ffd162218b",
@@ -2508,33 +2555,6 @@
    "check": "",
    "original": "M. K. Sons Fine Jewels Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 49.1,
-   "lane": "fast"
-  },
-  {
-   "id": "fbcb059567a72996",
-   "time": "2026-12-31T19:03:55+05:30",
-   "headline": "Gem Aromatics Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/GEMAROMATICS2024_31122026190329_Intimation.pdf",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 45,
-   "confidence": 30,
-   "category": "News",
-   "action": "Read the source before acting",
-   "reason": [
-    "Keyword rules (AI classification is off)"
-   ],
-   "risks": [],
-   "plain": "",
-   "why": "It names a listed company or a kind of event that often moves share prices.",
-   "check": "Open the source and read what the company actually said.",
-   "original": "Gem Aromatics Limited has informed the Exchange regarding Resignation of Ms. Akshita Deepak Gohil as Company Secretary & Compliance Officer of the company w.e.f. December 31, 2026. |SUBJECT: Resignation",
-   "latency": 29.3,
    "lane": "fast"
   }
  ]
