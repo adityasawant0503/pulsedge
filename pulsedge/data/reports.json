@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2027-01-01T18:00+05:30",
+ "updated": "2027-01-01T18:31+05:30",
  "nifty50": {
   "updated": "2026-12-28",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged a mixed day where APL Apollo reported a sharp drop in steel sales, missing its growth targets. Meanwhile, Indian Bank showed strong growth in loans and deposits, while Coal India posted higher production figures. Several companies, including Titagarh and Adani Green Energy, announced new projects or partnerships to expand their operations.",
+  "summary": "PulsEdge flagged a mixed day for Indian stocks, with APL Apollo reporting a sharp drop in Q3 sales volume that could push earnings estimates lower. PulsEdge flagged TVS Motor’s December sales jump, showing stronger demand for its vehicles. PulsEdge flagged Rail Vikas NIGAM and IRCON International winning large multi‑year contracts that could lift future revenue streams. PulsEdge flagged Indian Bank’s solid growth in business, deposits and loans, signalling healthy financial performance.",
   "themes": [
-   "Mixed performance in industrial sectors with steel volumes falling but coal output rising",
-   "Strong banking sector growth driven by increased lending and deposits",
-   "Expansion moves in infrastructure and green energy through new contracts and partnerships"
+   "Sales performance swings – APL Apollo down, TVS Motor up",
+   "Infrastructure contracts – Rail Vikas and IRCON win big orders",
+   "Financial sector strength – Indian Bank’s business growth"
   ],
   "watch": [
-   "How analysts adjust earnings estimates for APL Apollo after the sales miss",
-   "Progress on the new rail wheel plant and metro construction projects",
-   "Whether Indian Bank's loan growth outpacing deposit growth affects its profits"
+   "Execution delays on Rail Vikas and IRCON contracts could affect projected revenues",
+   "Lower sales at APL Apollo may lead to earnings revisions",
+   "Adani Green Energy’s partnership timeline will influence renewable project rollout"
   ],
   "date": "2027-01-01",
-  "basis": "60c6218c4ae0",
-  "updated": "2027-01-01T17:32+05:30",
-  "model": "qwen/qwen3.8-27b",
-  "items": 143
+  "basis": "459b83e81c76",
+  "updated": "2027-01-01T18:31+05:30",
+  "model": "openai/gpt-oss-20b",
+  "items": 160
  },
  "stocks": {
   "APLAPOLLO": {
@@ -777,6 +777,22 @@
    "items": 2,
    "updated": "2026-12-31T10:16+05:30",
    "model": "gemini-flash-lite-latest"
+  },
+  "BANKINDIA": {
+   "summary": "Bank of India (BANKINDIA) has released provisional business figures for the third quarter of FY27, showing its earnings and provisions for bad loans. These numbers are preliminary and could change when the audited results are published. The broader Financials sector index slipped slightly in recent trading.",
+   "why": "Earnings and loan‑loss provisions directly impact the bank's profitability and therefore affect shareholders' returns.",
+   "upside": "If the provisional numbers are stronger than market expectations and are confirmed in the audited results, investor sentiment could improve.",
+   "downside": "If the final audited results differ negatively from the provisional figures, confidence in the bank's performance could weaken.",
+   "watch": [
+    "Release of the audited Q3FY27 results",
+    "Any revision in bad‑loan provisions or profit margins",
+    "Continued movement of the Financials sector index"
+   ],
+   "about": "Bank of India is a commercial bank that provides a range of banking and financial services across India.",
+   "basis": "6990b2ce72e6",
+   "items": 1,
+   "updated": "2027-01-01T18:31+05:30",
+   "model": "openai/gpt-oss-120b"
   },
   "NMDC": {
    "summary": "['NMDC reported December 2026 iron ore production of 5.74 million tonnes and sales of 4.72 million tonnes.', 'Cumulative production rose 19.5% year‑on‑year to 44.07 million tonnes, indicating stronger operational performance.']",
