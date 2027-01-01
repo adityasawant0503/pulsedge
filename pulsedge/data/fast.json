@@ -1,7 +1,44 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2027-01-01T08:55:42+05:30",
+ "updated": "2027-01-01T08:57:43+05:30",
  "items": [
+  {
+   "id": "ba3b0c81cf69897b",
+   "time": "2027-01-01T08:56:43+05:30",
+   "headline": "Dividend, buyback record date today, 1st January 2027: IRCTC, Kama Holdings; check details, history",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/dividend-buyback-record-date-today-1st-january-2027-irctc-kama-holdings-check-details-history-11798771642865.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "IRCTC",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Transport"
+   ],
+   "impact": 30,
+   "confidence": 70,
+   "category": "corporate",
+   "action": "Watch for price movement around the ex‑dividend date",
+   "reason": [
+    "Low importance: 30 out of 100",
+    "Dividend returns cash to shareholders"
+   ],
+   "risks": [
+    "Price may adjust down on the ex‑dividend day"
+   ],
+   "plain": "IRCTC announced an interim dividend of ₹6 per share, record date Jan 1.",
+   "why": "The payout returns cash to investors and may slightly affect the share’s price around the ex‑dividend date.",
+   "check": "Check the stock’s price on the ex‑dividend day for any gap",
+   "original": "IRCTC has declared an interim dividend of ₹6 per share, while Kama Holdings has announced a ₹350 crore share buyback. January 1 is the record date for both corporate actions. Here’s a look at the details and the companies’ dividend and buyback history.",
+   "latency": 60.1,
+   "lane": "fast"
+  },
   {
    "id": "46d6d5501cb51837",
    "time": "2027-01-01T08:54:47+05:30",
@@ -2300,33 +2337,6 @@
    "why": "Routine informational filing.",
    "check": "",
    "original": "NEXT50ADD : DSP Asset Managers Private Limited has informed the Exchange that the Net Asset Value (per unit) of DSP Mutual Fund - DSP Nifty Next 50 ETF as on December 30, 2026 is Rs. 71.415. |SUBJECT: Declaration of NAV",
-   "latency": 121.9,
-   "lane": "fast"
-  },
-  {
-   "id": "a84d618751a3d41b",
-   "time": "2026-12-31T18:34:00+05:30",
-   "headline": "DSP Mutual Fund - DSP BSE Top 10 Banks ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Corporate Action",
-   "action": "",
-   "reason": [
-    "Routine NAV disclosure for a mutual fund scheme."
-   ],
-   "risks": [],
-   "plain": "A mutual fund shared its daily net asset value.",
-   "why": "Standard disclosure.",
-   "check": "",
-   "original": "BANK10ADD : DSP Asset Managers Private Limited has informed the Exchange that the Net Asset Value (per unit) of DSP Mutual Fund - DSP BSE Top 10 Banks ETF as on December 30, 2026 is Rs. 18.7917. |SUBJECT: Declaration of NAV",
    "latency": 121.9,
    "lane": "fast"
   }
