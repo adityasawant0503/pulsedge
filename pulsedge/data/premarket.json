@@ -1,9 +1,14 @@
 {
  "date": "2027-01-01",
- "updated": "2027-01-01T08:15:44+05:30",
- "writer": "premarket",
- "data_as_of": "2027-01-01T08:15:44+05:30",
- "market": {},
+ "updated": "2027-01-01T08:20:45+05:30",
+ "writer": "live",
+ "data_as_of": "2027-01-01T08:20:45+05:30",
+ "market": {
+  "status": "Open",
+  "open": true,
+  "message": "Normal Market has Closed",
+  "as_of": "2026-12-31T15:40:00+05:30"
+ },
  "sentiment": "Mildly bearish",
  "breadth": {
   "up": 1,
@@ -21,11 +26,11 @@
     "Nifty 50 last close 25,309.90 (+0.92%)",
     "Implied open near 25,343",
     "Against Nifty futures' last close 25,177.7",
-    "TradingView (GIFT Nifty) against NSE's last close · live · as of 08:15 IST"
+    "TradingView (GIFT Nifty) against NSE's last close · live · as of 08:20 IST"
    ],
    "quality": "realtime",
    "src": "TradingView (GIFT Nifty) against NSE's last close",
-   "as_of": "2027-01-01T08:15:44+05:30"
+   "as_of": "2027-01-01T08:20:45+05:30"
   },
   {
    "title": "US close - Dow/S&P/Nasdaq direction",
@@ -43,7 +48,7 @@
    ],
    "quality": "final",
    "src": "TradingView (US futures 10 min delayed)",
-   "as_of": "2027-01-01T08:15:44+05:30"
+   "as_of": "2027-01-01T08:20:45+05:30"
   },
   {
    "title": "Asian markets live - Nikkei, Hang Seng",
@@ -55,11 +60,11 @@
    "detail": [
     "Nikkei 61,060.24 +0.50%",
     "Hang Seng 22,773.48 +0.22%",
-    "TradingView · live · as of 08:15 IST"
+    "TradingView · live · as of 08:20 IST"
    ],
    "quality": "realtime",
    "src": "TradingView",
-   "as_of": "2027-01-01T08:15:44+05:30"
+   "as_of": "2027-01-01T08:20:45+05:30"
   },
   {
    "title": "DXY + USDINR move",
@@ -71,11 +76,11 @@
    "detail": [
     "DXY 107.44 +0.43%",
     "USD/INR 93.580 -0.10%",
-    "TradingView · live · as of 08:15 IST"
+    "TradingView · live · as of 08:20 IST"
    ],
    "quality": "realtime",
    "src": "TradingView",
-   "as_of": "2027-01-01T08:15:44+05:30"
+   "as_of": "2027-01-01T08:20:45+05:30"
   },
   {
    "title": "Brent crude level",
@@ -86,25 +91,89 @@
    "group": "global",
    "detail": [
     "Rising crude hurts India (OMCs, paints, aviation); helps upstream",
-    "TradingView · delayed 10 min · as of 08:15 IST"
+    "TradingView · delayed 10 min · as of 08:20 IST"
    ],
    "quality": "delayed_10m",
    "src": "TradingView",
-   "as_of": "2027-01-01T08:15:44+05:30"
+   "as_of": "2027-01-01T08:20:45+05:30"
   },
   {
    "title": "India VIX",
    "label": "India VIX",
    "dir": "flat",
-   "value": "13.39 (+0.00%) — normal",
-   "sub": "Previous close 13.39 · today 12.71–13.79",
+   "value": "13.37 (-0.16%) — normal",
+   "sub": "Previous close 13.39 · today 12.71–13.80",
    "group": "india",
    "detail": [
-    "TradingView · delayed 15 min · as of 08:15 IST"
+    "NSE · age unknown · as of 31 Dec 15:40 IST"
    ],
-   "quality": "delayed_15m",
-   "src": "TradingView",
-   "as_of": "2027-01-01T08:15:44+05:30"
+   "quality": "stale",
+   "src": "NSE",
+   "as_of": "2026-12-31T15:40:00+05:30"
+  },
+  {
+   "title": "Key levels - Nifty pivots and CPR",
+   "label": "Key levels (Nifty)",
+   "dir": "flat",
+   "value": "Pivot 25,222 · CPR normal · open above CPR",
+   "sub": "Support 25,133 · pivot 25,222 · resistance 25,398",
+   "group": "trade",
+   "detail": [
+    "GIFT-implied open 25,343 is above the CPR, between Pivot 25,222 and R1 25,398",
+    "Previous session (2026-12-31): high 25,309.9 · low 25,045.1 · close 25,309.9",
+    "Resistance R1 25,398 · R2 25,486 · R3 25,663",
+    "Support S1 25,133 · S2 24,957 · S3 24,869",
+    "Central pivot range 25,178–25,266 (0.35% wide, normal)",
+    "Last session's range 265 pts against a 5-day average of 298",
+    "Bank Nifty: pivot 62,726 · R1 63,193 · S1 62,493 · CPR 62,610–62,843",
+    "NSE daily index history (previous session) · final close · session of 31 Dec"
+   ],
+   "quality": "final",
+   "src": "NSE daily index history (previous session)",
+   "as_of": "2026-12-31"
+  },
+  {
+   "title": "Options positioning - Nifty",
+   "label": "Options (Nifty)",
+   "dir": "flat",
+   "value": "PCR 0.77 · max pain 25,250",
+   "sub": "Support 24,000 · resistance 26,500 · expected move ±1.01%",
+   "group": "trade",
+   "detail": [
+    "Nifty options expiring 2027-01-05 · at-the-money strike 25,300 · figures are from the previous session",
+    "Put/call ratio by open interest 0.77 (balanced); by volume 0.87",
+    "At-the-money straddle ₹255 — the market is pricing about ±1.01% (±255 pts) to expiry · IV 12.0%",
+    "Put wall (biggest put open interest below spot) 24,000 · call wall (biggest call open interest above) 26,500",
+    "Heaviest call strikes 26,500, 25,500, 26,000 · heaviest put strikes 24,000, 25,000, 24,500",
+    "Open interest added today: calls -205,693 · puts +544,647",
+    "Bank Nifty (2027-01-25): PCR 0.89 · max pain 63,500 · walls 60,000 / 65,000 · straddle ₹1,981 (±3.15%)",
+    "NSE option chain · age unknown · as of 31 Dec 15:45 IST"
+   ],
+   "quality": "stale",
+   "src": "NSE option chain",
+   "as_of": "2026-12-31T15:45:00+05:30"
+  },
+  {
+   "title": "Market breadth and flows",
+   "label": "Breadth and flows",
+   "dir": "up",
+   "value": "6,750 up · 2,767 down · A/D 2.44",
+   "sub": "Leaders Metal, Realty · laggards Pharma, Cement",
+   "group": "trade",
+   "detail": [
+    "Whole market: 6,750 advancing · 2,767 declining · 73 unchanged",
+    "Nifty 50: 36 up · 14 down",
+    "Leading sectors Metal +2.15%, Realty +1.98%, Auto +1.46%",
+    "Lagging sectors Pharma -1.05%, Cement -0.80%, Healthcare Index -0.57%",
+    "Midcap 100 +0.75%",
+    "Smallcap 100 +0.33%",
+    "Last session (2026-12-31): FII net +₹1,698 cr",
+    "FII index futures: 21.2% long (was 21.7% on 2026-12-30)",
+    "NSE (breadth, sectors); NSE/NSDL end-of-day flows · age unknown · as of 08:20 IST"
+   ],
+   "quality": "stale",
+   "src": "NSE (breadth, sectors); NSE/NSDL end-of-day flows",
+   "as_of": "2027-01-01T08:20:45+05:30"
   },
   {
    "title": "Today's calendar",
@@ -202,6 +271,39 @@
  "source": "NSE live indices, VIX, breadth and option chain; TradingView (GIFT Nifty, Asia, FX and gold in real time; US futures and crude 10 min delayed); CNBC / Yahoo as backups. Each checklist item says which, and whether it is live",
  "data": {
   "instruments": {
+   "nifty": {
+    "v": 25309.9,
+    "chg_pct": 0.92,
+    "prev": 25078.65,
+    "open": 25113.45,
+    "high": 25309.9,
+    "low": 25045.1,
+    "quality": "stale",
+    "src": "NSE",
+    "as_of": "2026-12-31T15:40:00+05:30"
+   },
+   "banknifty": {
+    "v": 62959.55,
+    "chg_pct": 0.49,
+    "prev": 62653.45,
+    "open": 62587.75,
+    "high": 62959.55,
+    "low": 62260.05,
+    "quality": "stale",
+    "src": "NSE",
+    "as_of": "2026-12-31T15:40:00+05:30"
+   },
+   "vix": {
+    "v": 13.37,
+    "chg_pct": -0.16,
+    "prev": 13.39,
+    "open": 13.39,
+    "high": 13.8,
+    "low": 12.71,
+    "quality": "stale",
+    "src": "NSE",
+    "as_of": "2026-12-31T15:40:00+05:30"
+   },
    "gift": {
     "v": 25211,
     "chg_pct": -0.419,
@@ -211,7 +313,7 @@
     "low": 25189,
     "quality": "realtime",
     "src": "TradingView",
-    "as_of": "2027-01-01T08:15:44+05:30"
+    "as_of": "2027-01-01T08:20:45+05:30"
    },
    "niftyfut": {
     "v": 25177.65,
@@ -222,7 +324,7 @@
     "low": 25150,
     "quality": "delayed_15m",
     "src": "TradingView",
-    "as_of": "2027-01-01T08:15:44+05:30"
+    "as_of": "2027-01-01T08:20:45+05:30"
    },
    "es": {
     "v": 7315.5,
@@ -233,7 +335,7 @@
     "low": 7272,
     "quality": "delayed_10m",
     "src": "TradingView",
-    "as_of": "2027-01-01T08:15:44+05:30"
+    "as_of": "2027-01-01T08:20:45+05:30"
    },
    "nq": {
     "v": 27493.25,
@@ -244,7 +346,7 @@
     "low": 27267,
     "quality": "delayed_10m",
     "src": "TradingView",
-    "as_of": "2027-01-01T08:15:44+05:30"
+    "as_of": "2027-01-01T08:20:45+05:30"
    },
    "us30cfd": {
     "v": 49436.9,
@@ -255,7 +357,7 @@
     "low": 49240.6,
     "quality": "realtime",
     "src": "TradingView",
-    "as_of": "2027-01-01T08:15:44+05:30"
+    "as_of": "2027-01-01T08:20:45+05:30"
    },
    "nikkei": {
     "v": 61060.24,
@@ -266,7 +368,7 @@
     "low": 60507.19,
     "quality": "realtime",
     "src": "TradingView",
-    "as_of": "2027-01-01T08:15:44+05:30"
+    "as_of": "2027-01-01T08:20:45+05:30"
    },
    "hangseng": {
     "v": 22773.48,
@@ -277,7 +379,7 @@
     "low": 22564.56,
     "quality": "realtime",
     "src": "TradingView",
-    "as_of": "2027-01-01T08:15:44+05:30"
+    "as_of": "2027-01-01T08:20:45+05:30"
    },
    "usdinr": {
     "v": 93.58,
@@ -288,7 +390,7 @@
     "low": 93.47,
     "quality": "realtime",
     "src": "TradingView",
-    "as_of": "2027-01-01T08:15:44+05:30"
+    "as_of": "2027-01-01T08:20:45+05:30"
    },
    "dxy": {
     "v": 107.445,
@@ -299,7 +401,7 @@
     "low": 106.71,
     "quality": "realtime",
     "src": "TradingView",
-    "as_of": "2027-01-01T08:15:44+05:30"
+    "as_of": "2027-01-01T08:20:45+05:30"
    },
    "brent": {
     "v": 90.33,
@@ -310,44 +412,177 @@
     "low": 85.56,
     "quality": "delayed_10m",
     "src": "TradingView",
-    "as_of": "2027-01-01T08:15:44+05:30"
-   },
-   "nifty": {
-    "v": 25309.9,
-    "chg_pct": 0.922,
-    "prev": null,
-    "open": 25113.45,
-    "high": 25309.9,
-    "low": 25045.1,
-    "quality": "delayed_15m",
-    "src": "TradingView",
-    "as_of": "2027-01-01T08:15:44+05:30"
-   },
-   "banknifty": {
-    "v": 62959.55,
-    "chg_pct": 0.489,
-    "prev": null,
-    "open": 62587.75,
-    "high": 62959.55,
-    "low": 62260.05,
-    "quality": "delayed_15m",
-    "src": "TradingView",
-    "as_of": "2027-01-01T08:15:44+05:30"
-   },
-   "vix": {
-    "v": 13.3875,
-    "chg_pct": 0,
-    "prev": null,
-    "open": 13.3875,
-    "high": 13.795,
-    "low": 12.7075,
-    "quality": "delayed_15m",
-    "src": "TradingView",
-    "as_of": "2027-01-01T08:15:44+05:30"
+    "as_of": "2027-01-01T08:20:45+05:30"
    }
   },
-  "levels": {},
-  "options": {},
+  "levels": {
+   "nifty": {
+    "prev": {
+     "date": "2026-12-31",
+     "open": 25113.45,
+     "high": 25309.9,
+     "low": 25045.1,
+     "close": 25309.9
+    },
+    "pivots": {
+     "p": 25221.63,
+     "r1": 25398.17,
+     "r2": 25486.43,
+     "r3": 25662.97,
+     "s1": 25133.37,
+     "s2": 24956.83,
+     "s3": 24868.57
+    },
+    "cpr": {
+     "top": 25265.77,
+     "bottom": 25177.5,
+     "width_pct": 0.35,
+     "read": "normal"
+    },
+    "avg_range_5d": 298.27,
+    "prev_range": 264.8
+   },
+   "banknifty": {
+    "prev": {
+     "date": "2026-12-31",
+     "open": 62587.75,
+     "high": 62959.55,
+     "low": 62260.05,
+     "close": 62959.55
+    },
+    "pivots": {
+     "p": 62726.38,
+     "r1": 63192.72,
+     "r2": 63425.88,
+     "r3": 63892.22,
+     "s1": 62493.22,
+     "s2": 62026.88,
+     "s3": 61793.72
+    },
+    "cpr": {
+     "top": 62842.97,
+     "bottom": 62609.8,
+     "width_pct": 0.372,
+     "read": "normal"
+    },
+    "avg_range_5d": 837.12,
+    "prev_range": 699.5
+   }
+  },
+  "options": {
+   "nifty": {
+    "spot": 25309.9,
+    "atm": 25300,
+    "pcr_oi": 0.766,
+    "pcr_volume": 0.866,
+    "pcr_read": "balanced",
+    "max_pain": 25250,
+    "call_wall": 26500,
+    "put_wall": 24000,
+    "top_call_oi": [
+     {
+      "strike": 26500,
+      "oi": 216999
+     },
+     {
+      "strike": 25500,
+      "oi": 185733
+     },
+     {
+      "strike": 26000,
+      "oi": 170723
+     }
+    ],
+    "top_put_oi": [
+     {
+      "strike": 24000,
+      "oi": 164586
+     },
+     {
+      "strike": 25000,
+      "oi": 126517
+     },
+     {
+      "strike": 24500,
+      "oi": 110690
+     }
+    ],
+    "oi_total": {
+     "calls": 2713971,
+     "puts": 2078498
+    },
+    "oi_change": {
+     "calls": -205693,
+     "puts": 544647
+    },
+    "straddle": 254.8,
+    "implied_move_pct": 1.01,
+    "atm_iv": 12.0,
+    "as_of": "2026-12-31T15:45:00+05:30",
+    "session": "previous",
+    "expiry": "2027-01-05",
+    "next_expiries": [
+     "2027-01-12",
+     "2027-01-19"
+    ]
+   },
+   "banknifty": {
+    "spot": 62959.55,
+    "atm": 63000,
+    "pcr_oi": 0.886,
+    "pcr_volume": 0.911,
+    "pcr_read": "balanced",
+    "max_pain": 63500,
+    "call_wall": 65000,
+    "put_wall": 60000,
+    "top_call_oi": [
+     {
+      "strike": 65000,
+      "oi": 53043
+     },
+     {
+      "strike": 63000,
+      "oi": 27506
+     },
+     {
+      "strike": 66000,
+      "oi": 26621
+     }
+    ],
+    "top_put_oi": [
+     {
+      "strike": 60000,
+      "oi": 18233
+     },
+     {
+      "strike": 62000,
+      "oi": 15426
+     },
+     {
+      "strike": 61000,
+      "oi": 15141
+     }
+    ],
+    "oi_total": {
+     "calls": 340165,
+     "puts": 301399
+    },
+    "oi_change": {
+     "calls": 6005,
+     "puts": 3288
+    },
+    "straddle": 1981.3,
+    "implied_move_pct": 3.15,
+    "atm_iv": 15.33,
+    "as_of": "2026-12-31T15:45:00+05:30",
+    "session": "previous",
+    "expiry": "2027-01-25",
+    "next_expiries": [
+     "2027-02-23",
+     "2027-03-30"
+    ]
+   }
+  },
   "live_file": "data/live.json"
  }
 }
