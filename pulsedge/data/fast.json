@@ -1,7 +1,54 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2027-01-01T11:51:31+05:30",
+ "updated": "2027-01-01T11:51:55+05:30",
  "items": [
+  {
+   "id": "61dccd829dcb03e0",
+   "time": "2027-01-01T11:50:55+05:30",
+   "headline": "Haitong’s December data indicates that BSE’s derivatives business is slowing down.",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/12776",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "down",
+   "tickers": [
+    {
+     "symbol": "BSE",
+     "direction": "down"
+    }
+   ],
+   "sectors": [
+    "Financial Services"
+   ],
+   "impact": 65,
+   "confidence": 75,
+   "category": "business_update",
+   "action": "Watch for follow-through in trading volume trends.",
+   "reason": [
+    "Data shows a drop in overall index options trading activity.",
+    "Loss of market share in a key growth segment could hurt future revenue."
+   ],
+   "risks": [
+    "Monthly data can be volatile and may reverse.",
+    "Broader market sentiment might overshadow segment data."
+   ],
+   "plain": "Industry data shows trading activity and market share for stock exchange derivatives declined in December.",
+   "why": "Fewer trades and lower market share can reduce fee income from the company's key growth area.",
+   "check": "Look at the next monthly volume update to see if the decline continues.",
+   "original": "1. Lower industry activity: Overall trading in index options fell 12% in December compared with November. 2. Loss of market share: BSE’s share of index options trading declined to 34% in Q3FY27 from 36% in Q2FY27. This means BSE is losing some business to competitors, mainly NSE. 3. Sharp fall in fu",
+   "latency": 60.6,
+   "lane": "fast",
+   "quotes": {
+    "BSE": {
+     "px": 4191.3,
+     "prev": 4149.9,
+     "move": 1.0,
+     "at": "2027-01-01T11:51:55+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "1908116c95d1c693",
    "time": "2027-01-01T11:49:14+05:30",
@@ -2713,39 +2760,6 @@
    "check": "",
    "original": "US markets today: The Dow Jones Industrial Average declined 0.88% to close at 49,520.78 on Thursday, December 31. The S&amp;P 500 dropped 0.90% to 7,265.61, while the technology-heavy Nasdaq Composite fell 0.96% to 24,493.17.",
    "latency": 2203.1,
-   "lane": "fast"
-  },
-  {
-   "id": "ba74564f17c04480",
-   "time": "2027-01-01T08:46:59+05:30",
-   "headline": "US markets today: Why did Nasdaq, Dow Jones and S&P 500 end 2026 in red? 3 key factors behind Wall Street's sell-off",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-why-did-nasdaq-dow-jones-and-s-p-500-end-2026-in-red-3-key-factors-behind-wall-streets-selloff-11798771720439.html",
-   "section": "macro",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [],
-   "sectors": [
-    "Global Markets"
-   ],
-   "impact": 10,
-   "confidence": 50,
-   "category": "Market Sentiment",
-   "action": "Observe opening sentiment in Indian markets for any spillover from global tech weakness.",
-   "reason": [
-    "US markets ended the year with a decline, driven by tech sector weakness.",
-    "This is general market color with no specific new information affecting individual Indian stocks directly."
-   ],
-   "risks": [
-    "Global risk-off sentiment could dampen Indian market open.",
-    "Tech-heavy Indian stocks might see minor pressure."
-   ],
-   "plain": "American stock markets fell on the last day of the year.",
-   "why": "This shows global investors were cautious, which might make Indian markets start the new year slightly lower, but it does not change any specific company's business.",
-   "check": "Check how Indian tech stocks open compared to the previous day's close.",
-   "original": "US markets today: The Dow Jones Industrial Average declined 0.88% to close at 49,520.78 on Thursday, December 31. The S&amp;P 500 dropped 0.90% to 7,265.61, while the technology-heavy Nasdaq Composite fell 0.96% to 24,493.17.",
-   "latency": 253.0,
    "lane": "fast"
   }
  ]
