@@ -1,7 +1,41 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2027-01-01T12:15:31+05:30",
+ "updated": "2027-01-01T12:20:32+05:30",
  "items": [
+  {
+   "id": "61a77f69bd0958e7",
+   "time": "2027-01-01T12:18:09+05:30",
+   "headline": "HDB Financial Services Ltd",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/HDBFSL_01012027121645_Letter_for_end_use_statement_NSE_December_2026_sd.pdf",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "HDBFS",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "Financials"
+   ],
+   "impact": 10,
+   "confidence": 90,
+   "category": "Compliance",
+   "action": "",
+   "reason": [
+    "Routine disclosure regarding the utilization of funds raised."
+   ],
+   "risks": [],
+   "plain": "The company reported how it used the money raised from a recent issue.",
+   "why": "It is a routine compliance filing confirming that raised funds are being used as planned, with no direct impact on daily sales or profits.",
+   "check": "",
+   "original": "Statement of utilization of issue proceeds |SUBJECT: Statement of utilization of issue proceeds",
+   "latency": 143.0,
+   "lane": "fast"
+  },
   {
    "id": "0c42c72066d39892",
    "time": "2027-01-01T12:14:53+05:30",
@@ -2719,51 +2753,6 @@
    "original": "LANDMARK PROPERTY DEVELOPMENT COMPANY LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
    "latency": 33.6,
    "lane": "fast"
-  },
-  {
-   "id": "8d0f5bf277949a9d",
-   "time": "2027-01-01T09:43:26+05:30",
-   "headline": "Cupid shares: Up 7,600% in 5 years, multibagger stock crashes another 15% despite record Q3 forecast, down 53% in 3 days",
-   "source": "Mint Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-up-7-600-in-5-years-multibagger-stock-crashes-another-15-despite-record-q3-forecast-down-53-in-3-days-11798775171149.html",
-   "section": "news",
-   "call": "watch",
-   "horizon": "swing",
-   "direction": "down",
-   "tickers": [
-    {
-     "symbol": "CUPID",
-     "direction": "down"
-    }
-   ],
-   "sectors": [],
-   "impact": 60,
-   "confidence": 70,
-   "category": "stock",
-   "action": "Watch for further price reaction after the record Q3 results are released",
-   "reason": [
-    "Record Q3 forecast but shares fell sharply",
-    "Momentum may continue if sentiment stays negative"
-   ],
-   "risks": [
-    "Positive earnings may not translate into price recovery",
-    "Market sentiment could worsen"
-   ],
-   "plain": "Cupid’s shares fell sharply after a huge rally, even though the company posted a record third‑quarter forecast.",
-   "why": "The drop shows investors are skeptical despite strong earnings, which could keep the stock under pressure.",
-   "check": "Look at the next day’s trading volume and any management commentary on the forecast.",
-   "original": "Cupid shares, which have rallied nearly 7,600% in five years, have crashed 53% in just three sessions since their F&amp;O debut. Even the management’s record Q3 business forecast has failed to stem the sell-off",
-   "latency": 167.2,
-   "lane": "fast",
-   "quotes": {
-    "CUPID": {
-     "px": 168.43,
-     "prev": 198.15,
-     "move": -15.0,
-     "at": "2027-01-01T09:46:13+05:30",
-     "delay": 900
-    }
-   }
   }
  ]
 }
