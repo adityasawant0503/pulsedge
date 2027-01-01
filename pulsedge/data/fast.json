@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2027-01-01T10:20:14+05:30",
+ "updated": "2027-01-01T10:20:43+05:30",
  "items": [
   {
    "id": "f2b5da3f98347c62",
@@ -32,6 +32,38 @@
    "check": "Look for announcements regarding the total expected monetary value of this contract.",
    "original": "Refex Industries Limited (\"RIL\") has received 'Slab-wise Rate Contract for Pond Ash Transportation from one of the Maharatna Companies under the Ministry of Power' |SUBJECT: Bagging/Receiving of orders/contracts",
    "latency": 56.4,
+   "lane": "fast"
+  },
+  {
+   "id": "495ae28388c52df8",
+   "time": "2027-01-01T10:17:29+05:30",
+   "headline": "36% crash in a month! Patanjali Foods shares rebound after falling 6% today | Should you buy, sell or hold?",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/36-crash-in-a-month-patanjali-foods-shares-rebound-after-falling-6-today-should-you-buy-sell-or-hold-11798776871347.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "FMCG"
+   ],
+   "impact": 20,
+   "confidence": 80,
+   "category": "market_report",
+   "action": "Ignore routine price movement reports and analyst opinion round-ups.",
+   "reason": [
+    "Stock price movement round-up with no new fundamental corporate announcements.",
+    "Brokerage rating and general market chatter do not provide actionable new business metrics."
+   ],
+   "risks": [
+    "Reacting to media noise can lead to poor short-term trading decisions."
+   ],
+   "plain": "A food company's shares rebounded slightly after experiencing a sharp drop over the past month.",
+   "why": "General price tracking and opinion articles do not change the underlying business operations, sales, or profits of the company.",
+   "check": "",
+   "original": "The stock opened at ₹252 apiece on the NSE, against its previous close of ₹254 on Thursday. During the session, it touched an intraday high of ₹254.65 and a low of ₹252.",
+   "latency": 194.7,
    "lane": "fast"
   },
   {
@@ -2455,33 +2487,6 @@
    "check": "",
    "original": "Five Adani Group stocks gained in 2026, led by Adani Power and Adani Ports, while five others declined. The group’s combined market capitalisation rose 12% during the year.",
    "latency": 2738.4,
-   "lane": "fast"
-  },
-  {
-   "id": "103cd09d8a15d89d",
-   "time": "2026-12-31T18:50:59+05:30",
-   "headline": "Pavna Industries Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/PAVNA_31122026185027_TW31122026sd.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Corporate Governance",
-   "action": "",
-   "reason": [
-    "Routine trading window closure announcement."
-   ],
-   "risks": [],
-   "plain": "The company announced a temporary closure of its trading window for insiders.",
-   "why": "This is a routine regulatory compliance step before financial results and has no direct impact on business operations.",
-   "check": "",
-   "original": "Pavna Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "latency": 62.0,
    "lane": "fast"
   }
  ]
