@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2027-01-01T10:15+05:30",
+ "updated": "2027-01-01T10:30+05:30",
  "nifty50": {
   "updated": "2026-12-28",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged that Ambuja Cements officially merged with ACC and Orient Cement, creating a larger entity with a new share capital structure. In the auto sector, Force Motors reported higher December sales, while Escorts Kubota saw a drop in tractor and construction machine numbers. Delhivery faces a challenge as its largest client moves logistics in-house, potentially reducing its order volume. Meanwhile, L&T Technology Services secured a five-year contract worth about 580 crore rupees, providing steady future income.",
+  "summary": "PulsEdge flagged Hyundai Motor India’s record annual sales, pushing the auto sector higher. Cement companies Ambuja, ACC and Orient announced a merger, creating a larger player. Escorts reported a drop in tractor sales while Force Motors saw growth, showing mixed signals in auto equipment. ESDS launched a big GPU compute cluster in Sydney, adding a tech boost.",
   "themes": [
-   "Major cement companies are combining to form larger, more powerful entities.",
-   "Auto sales show mixed results, with some brands growing and others facing weaker demand.",
-   "Logistics and IT firms are navigating client shifts and securing long-term contracts."
+   "Auto sales surge overall but individual manufacturers show divergent trends",
+   "Cement industry consolidation with Ambuja merging ACC and Orient",
+   "Tech and infrastructure firms announce new capacity and orders"
   ],
   "watch": [
-   "How the merged cement company manages integration costs and debt levels.",
-   "Whether Delhivery can replace the volume lost from its biggest client.",
-   "The impact of rising oil prices on fuel-heavy sectors like transport and aviation."
+   "How smoothly Ambuja, ACC and Orient integrate and affect earnings",
+   "Impact of Delhivery’s biggest client moving logistics in‑house on its volumes",
+   "Whether Hyundai can sustain its record sales and margin growth"
   ],
   "date": "2027-01-01",
-  "basis": "f16b6f1794fe",
-  "updated": "2027-01-01T09:45+05:30",
-  "model": "qwen/qwen3.8-27b",
-  "items": 21
+  "basis": "8cd94e3ed7e6",
+  "updated": "2027-01-01T10:30+05:30",
+  "model": "openai/gpt-oss-120b",
+  "items": 32
  },
  "stocks": {
   "YESBANK": {
@@ -331,22 +331,6 @@
    "updated": "2026-12-30T18:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "DIXON": {
-   "summary": "Dixon Technologies plans to invest 11B rupees over the next 3-4 years. The company also cancelled a joint venture with HKC, leading to a share price drop.",
-   "why": "Shareholders should note the capex could boost future sales, but the JV cancellation may hurt growth prospects.",
-   "upside": "Successful execution of the capex could increase production and sales.",
-   "downside": "Execution delays or lower demand could hurt returns, and the JV cancellation may reduce growth.",
-   "watch": [
-    "Capex execution progress",
-    "Demand for consumer durables",
-    "Share price reaction to JV cancellation"
-   ],
-   "about": "The company is an electronics manufacturer.",
-   "basis": "f6c35112b8a2",
-   "items": 2,
-   "updated": "2027-01-01T10:15+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
   "MEESHO": {
    "summary": "Meesho is moving its logistics operations in-house, which may reduce costs and improve profitability. The company has also announced the issuance of new shares to raise capital.",
    "why": "These moves could impact your ownership percentage due to dilution, but may also strengthen the company's financial position and operational efficiency.",
@@ -410,6 +394,22 @@
    "items": 1,
    "updated": "2027-01-01T09:45+05:30",
    "model": "qwen/qwen3.8-27b"
+  },
+  "DIXON": {
+   "summary": "Dixon Technologies (India) Ltd. has announced a planned capital expenditure of 11 billion rupees over the next 3‑4 years to expand its manufacturing capacity. The company is an electronics manufacturer operating in the consumer durables sector. The announcement was flagged by PulsEdge as a potential growth driver for the firm.",
+   "why": "Investing in new factories can increase production and future sales, which may benefit shareholders if demand for consumer durables remains strong.",
+   "upside": "If demand stays robust, the expansion could boost future sales and profits.",
+   "downside": "Execution delays or lower demand could hurt the return on the capital invested.",
+   "watch": [
+    "Progress of the 11 billion‑rupee capex implementation",
+    "Demand trends in the consumer durables sector",
+    "Performance of the Consumer Durables index"
+   ],
+   "about": "Dixon Technologies is an electronics manufacturer.",
+   "basis": "b2283f00b1c4",
+   "items": 1,
+   "updated": "2027-01-01T10:30+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "DIVISLAB": {
    "summary": "PulsEdge flagged two large block deals involving Divi's Laboratories where Societe Generale bought shares and Morgan Stanley Asia Singapore sold shares. These trades, worth around ₹82-95 crore each, occurred on December 30 and 31, 2026.",
@@ -507,53 +507,21 @@
    "updated": "2026-12-30T13:15+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "MUTHOOTFIN": {
-   "summary": "PulsEdge flagged that Muthoot Finance is in focus due to asset quality concerns. Borrowers are taking longer to repay gold loans, and the value of the gold backing these loans is dropping.",
-   "why": "This matters because it increases the chance that lenders will lose money on bad loans and may slow down their ability to lend new money.",
-   "upside": "",
-   "downside": "There is a potential for higher loan loss provisions in upcoming quarters.",
+  "M&M": {
+   "summary": "In December, tractor sales were 27,238 units, down from 30,200 units year‑on‑year. Auto sales jumped to 110,940 units, up from 86,000 units.",
+   "why": "These figures show how the company's revenue and profit are affected by its farm equipment and vehicle segments.",
+   "upside": "Higher auto sales could boost revenue and strengthen market position.",
+   "downside": "Weak rural demand and potential supply chain or input cost pressures could hurt earnings.",
    "watch": [
-    "Repayment trends for gold loans",
-    "Changes in the value of gold backing the loans",
-    "Loan loss provisions in upcoming quarters"
+    "Tractor sales trend in coming months",
+    "Auto sales and margin impact from supply chain",
+    "Revised monthly business updates from the exchange"
    ],
-   "about": "Muthoot Finance Ltd. is a financial services company in India.",
-   "basis": "7542d46c75df",
-   "items": 1,
-   "updated": "2026-12-30T10:00+05:30",
-   "model": "gemini-flash-lite-latest"
-  },
-  "SHRIRAMFIN": {
-   "summary": "Shriram Finance is flagged for asset quality concerns as borrowers delay gold loan repayments and gold collateral values fall.",
-   "why": "Shareholders may see higher loan loss provisions, which could cut earnings and limit future lending.",
-   "upside": "",
-   "downside": "Potential for higher loan loss provisions and a slowdown in new lending.",
-   "watch": [
-    "Upcoming loan loss provisions",
-    "Repayment pace of gold loan borrowers",
-    "Gold collateral value trend"
-   ],
-   "about": "It operates in the financial services sector.",
-   "basis": "7542d46c75df",
-   "items": 1,
-   "updated": "2026-12-30T19:02+05:30",
+   "about": "Mahindra & Mahindra is an automobile and auto components company.",
+   "basis": "0119b77a9060",
+   "items": 4,
+   "updated": "2027-01-01T10:30+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "MANAPPURAM": {
-   "summary": "Manappuram Finance is in focus due to asset quality concerns in the gold loan sector. Borrowers are taking longer to repay loans, and the value of the gold backing these loans is dropping.",
-   "why": "This matters because lenders could lose money on bad loans and may slow down their ability to lend new money.",
-   "upside": "",
-   "downside": "The company faces the potential for higher loan loss provisions in upcoming quarters.",
-   "watch": [
-    "Changes in gold loan repayment trends",
-    "Fluctuations in gold prices",
-    "Upcoming loan loss provisions"
-   ],
-   "about": "Manappuram Finance Ltd. is a financial services company in India.",
-   "basis": "7542d46c75df",
-   "items": 1,
-   "updated": "2026-12-30T10:00+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "HONASA": {
    "summary": "Honasa Consumer Ltd. has announced acquisitions of a majority stake in Fang Oral and a 26% stake in Couch Commerce. These moves aim to expand its product range and reach more customers. The company has filed the details with the exchange.",
@@ -778,21 +746,20 @@
    "updated": "2026-12-30T15:46+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "JIOFIN": {
-   "summary": "Jio Financial Services Ltd. received a key regulatory approval to expand its insurance operations, while its digital payments arm experienced a cyber fraud incident involving ₹3.63 crore. The company shut down the affected system within 32 minutes and reported no material impact. Both events have drawn attention from PulsEdge.",
-   "why": "Shareholders should note that the new insurance license could open additional revenue streams, whereas the cyber incident may affect customer trust and invite regulatory scrutiny.",
-   "upside": "The IRDAI approval could lead to higher future earnings from expanded insurance offerings.",
-   "downside": "The cyber fraud incident could damage the company’s reputation and increase regulatory oversight.",
+  "ABREL": {
+   "summary": "Aditya Birla Real Estate Ltd. is a realty company included in the Nifty 500 index. A major brokerage firm recently suggested a large potential price increase for the stock over the long term.",
+   "why": "Analyst reports can attract new buyers to the stock and temporarily lift its trading volume and market interest.",
+   "upside": "An analyst report suggesting a large potential price increase could attract new buyers and boost market interest.",
+   "downside": "Brokerage targets often do not materialize within expected timeframes.",
    "watch": [
-    "Progress on the implementation of the new insurance license",
-    "Any further security incidents or regulatory actions",
-    "Market reaction to the company’s broader financial performance"
+    "Changes in trading volume and market interest",
+    "Broader movement of the Nifty Realty sector index"
    ],
-   "about": "",
-   "basis": "f99fbc922b02",
-   "items": 2,
-   "updated": "2026-12-31T20:01+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "Aditya Birla Real Estate Ltd. is a company that operates in the realty sector.",
+   "basis": "99398c9c5ea3",
+   "items": 1,
+   "updated": "2027-01-01T10:30+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "AFFLE": {
    "summary": "Affle 3i Ltd has provided an update on its planned acquisition of Perion Network Ltd. The announcement shows the deal is moving forward, but integration could affect the company’s size and costs.",
@@ -1424,22 +1391,6 @@
    "updated": "2026-12-30T16:31+05:30",
    "model": "openai/gpt-oss-20b"
   },
-  "PWL": {
-   "summary": "Physicswallah Ltd. shares jumped about 4% after the company announced a key acquisition. The move has drawn market attention and lifted the stock in the short term.",
-   "why": "The acquisition could change the company’s growth trajectory and affect earnings, which matters to current shareholders.",
-   "upside": "If the acquired assets integrate well, they could boost revenue and market reach.",
-   "downside": "Integration challenges or higher costs could hurt profitability.",
-   "watch": [
-    "Progress of the acquisition integration",
-    "Upcoming quarterly earnings report",
-    "Further share price movement after the news"
-   ],
-   "about": "Physicswallah Ltd. provides online education services in India.",
-   "basis": "d3aaf9a2c05f",
-   "items": 1,
-   "updated": "2027-01-01T02:13+05:30",
-   "model": "openai/gpt-oss-120b"
-  },
   "DEVYANI": {
    "summary": "Devyani International Ltd. has informed the stock exchange about regulatory actions taken or orders passed against it by authorities. The exact details of these orders and penalties are not yet fully clear.",
    "why": "This matters to shareholders because regulatory penalties can reduce company profits or force changes in how the business operates.",
@@ -1455,22 +1406,6 @@
    "items": 2,
    "updated": "2026-12-31T18:01+05:30",
    "model": "gemini-flash-lite-latest"
-  },
-  "TATAPOWER": {
-   "summary": "Tata Power is expanding its renewable energy projects while its profit growth is slowing and debt is rising. The company also announced a potential 3.8 GW data‑centre opportunity pipeline for 2027, though the revenue is not yet booked.",
-   "why": "Shareholders watch profit trends, debt levels and new revenue sources because they affect earnings and risk.",
-   "upside": "If the data‑centre pipeline materialises and renewable projects deliver higher sales, earnings could improve.",
-   "downside": "Rising debt, margin pressure and unresolved legal risks could hurt profitability.",
-   "watch": [
-    "Progress and commercialisation of renewable energy projects",
-    "Actual booking of the 3.8 GW data‑centre pipeline",
-    "Changes in the company's debt and profit margins"
-   ],
-   "about": "Tata Power generates and distributes electricity, including renewable power.",
-   "basis": "ed1fb9f1fbe7",
-   "items": 2,
-   "updated": "2026-12-31T07:16+05:30",
-   "model": "openai/gpt-oss-120b"
   }
  }
 }
