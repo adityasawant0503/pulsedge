@@ -1,7 +1,80 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2027-01-01T13:10:31+05:30",
+ "updated": "2027-01-01T13:11:30+05:30",
  "items": [
+  {
+   "id": "821d1e1098073025",
+   "time": "2027-01-01T13:11:18+05:30",
+   "headline": "BHARAT COKING COAL LIMITED: PROVISIONAL MONTHLY PRODUCTION PERFORMANCE FOR DECEMBER 2026 REVEALS 11.3% GROWTH IN RAW COAL PRODUCTION AT 3.66 MILLION TONNES; COKING COAL PRODUCTION UP 17.5% TO 3.63 MILLION TONNES, NON-COK",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/12794",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "BHARATCOAL",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 15,
+   "confidence": 30,
+   "category": "Low importance",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company, but nothing in it usually moves a share price.",
+   "check": "",
+   "original": "BHARAT COKING COAL LIMITED: PROVISIONAL MONTHLY PRODUCTION PERFORMANCE FOR DECEMBER 2026 REVEALS 11.3% GROWTH IN RAW COAL PRODUCTION AT 3.66 MILLION TONNES; COKING COAL PRODUCTION UP 17.5% TO 3.63 MILLION TONNES, NON-COK",
+   "latency": 12.6,
+   "lane": "fast"
+  },
+  {
+   "id": "c69c75342cc7020e",
+   "time": "2027-01-01T13:10:23+05:30",
+   "headline": "Canara HSBC Life Insurance Company Limited",
+   "source": "NSE Announcements",
+   "url": "https://nsearchives.nseindia.in/corporate/CANARAHSBCLIFE_01012027130959_SE_intimation_-_IRDAI_penalty_order_-_December_2026.pdf",
+   "section": "news",
+   "call": "watch",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "CANHLIFE",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 45,
+   "confidence": 30,
+   "category": "News",
+   "action": "Read the source before acting",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company or a kind of event that often moves share prices.",
+   "check": "Open the source and read what the company actually said.",
+   "original": "Canara HSBC Life Insurance Company Limited has informed the Exchange about Action(s) taken or orders passed |SUBJECT: Action(s) taken or orders passed",
+   "latency": 67.6,
+   "lane": "fast",
+   "quotes": {
+    "CANHLIFE": {
+     "px": 118.14,
+     "prev": 120.17,
+     "move": -1.69,
+     "at": "2027-01-01T13:11:30+05:30",
+     "delay": 900
+    }
+   }
+  },
   {
    "id": "c4abf362d76a9a76",
    "time": "2027-01-01T13:09:31+05:30",
@@ -2606,67 +2679,6 @@
    "check": "Compare these monthly sales numbers with the previous month's figures to spot any growth trends.",
    "original": "Steel Strips Wheels Limited has informed the Exchange regarding Monthly Business Updates for the month of December 2026 |SUBJECT: Monthly Business Updates",
    "latency": 53.2,
-   "lane": "fast"
-  },
-  {
-   "id": "3a396fef9e84176d",
-   "time": "2027-01-01T10:48:26+05:30",
-   "headline": "Indian Oil Corporation Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/IOC_01012027104814_2027_01_01_Reg_30_Change_in_Senior_management_S.pdf",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [
-    {
-     "symbol": "IOC",
-     "direction": "up"
-    }
-   ],
-   "sectors": [
-    "Energy"
-   ],
-   "impact": 10,
-   "confidence": 50,
-   "category": "Management",
-   "action": "",
-   "reason": [
-    "Routine change in senior management personnel."
-   ],
-   "risks": [],
-   "plain": "The oil company announced a routine change in its senior management personnel.",
-   "why": "Management changes happen often and usually do not immediately alter the company's daily sales, costs, or overall profits.",
-   "check": "",
-   "original": "Indian Oil Corporation Limited has informed the Exchange regarding 'Change in Senior Management Personnel'. |SUBJECT: Updates",
-   "latency": 61.9,
-   "lane": "fast"
-  },
-  {
-   "id": "a58bd63646b85d71",
-   "time": "2027-01-01T10:47:57+05:30",
-   "headline": "Praveen Capital Private Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/content/debt/WDM/PCPLNCD_01012027104746_Intimation_NSE.pdf",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Compliance",
-   "action": "",
-   "reason": [
-    "Routine compliance filing from an unlisted entity."
-   ],
-   "risks": [],
-   "plain": "A private entity issued a standard notice regarding its trading window closure.",
-   "why": "This is a routine administrative filing that does not involve any publicly listed companies.",
-   "check": "",
-   "original": "Trading Window |SUBJECT: Trading Window",
-   "latency": 90.9,
    "lane": "fast"
   }
  ]
