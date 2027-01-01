@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2027-01-01T08:57:43+05:30",
+ "updated": "2027-01-01T09:03:11+05:30",
  "items": [
   {
    "id": "ba3b0c81cf69897b",
@@ -217,6 +217,43 @@
    "check": "Check how Indian tech stocks open compared to the previous day's close.",
    "original": "US markets today: The Dow Jones Industrial Average declined 0.88% to close at 49,520.78 on Thursday, December 31. The S&amp;P 500 dropped 0.90% to 7,265.61, while the technology-heavy Nasdaq Composite fell 0.96% to 24,493.17.",
    "latency": 253.0,
+   "lane": "fast"
+  },
+  {
+   "id": "659eeea4b3cea01e",
+   "time": "2027-01-01T08:46:57+05:30",
+   "headline": "Patanjali Foods among 3 stocks that closed above VWAP",
+   "source": "ET Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-3-stocks-that-closed-above-vwap/slideshow/137214810.cms",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "up",
+   "tickers": [
+    {
+     "symbol": "PATANJALI",
+     "direction": "up"
+    }
+   ],
+   "sectors": [
+    "FMCG"
+   ],
+   "impact": 10,
+   "confidence": 80,
+   "category": "market_colour",
+   "action": "No specific action required as this is a routine end-of-day technical observation.",
+   "reason": [
+    "Closing above VWAP is a standard technical indicator of intraday strength, not a fundamental news event.",
+    "It describes price behavior rather than a new corporate development."
+   ],
+   "risks": [
+    "Technical signals can reverse quickly without underlying news support."
+   ],
+   "plain": "The stock price ended the day higher than its average trading price.",
+   "why": "This is a normal daily market observation that does not change the company's business, sales, or financial health.",
+   "check": "",
+   "original": "Three Nifty500 stocks closed more than 3% above their respective volume-weighted average prices (VWAP) on December 31, indicating positive price momentum, according to StockEdge's technical scan data.",
+   "latency": 974.8,
    "lane": "fast"
   },
   {
@@ -2310,33 +2347,6 @@
    "why": "Standard fund update.",
    "check": "",
    "original": "NIFTYADD : DSP Asset Managers Private Limited has informed the Exchange that the Net Asset Value (per unit) of DSP Mutual Fund - DSP Nifty 50 ETF as on December 30, 2026 is Rs. 264.7233. |SUBJECT: Declaration of NAV",
-   "latency": 121.9,
-   "lane": "fast"
-  },
-  {
-   "id": "f3ec678b394b0d64",
-   "time": "2026-12-31T18:34:00+05:30",
-   "headline": "DSP Mutual Fund - DSP Nifty Next 50 ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Corporate Action",
-   "action": "",
-   "reason": [
-    "Routine NAV disclosure for a mutual fund scheme."
-   ],
-   "risks": [],
-   "plain": "A mutual fund published its daily net asset value.",
-   "why": "Routine informational filing.",
-   "check": "",
-   "original": "NEXT50ADD : DSP Asset Managers Private Limited has informed the Exchange that the Net Asset Value (per unit) of DSP Mutual Fund - DSP Nifty Next 50 ETF as on December 30, 2026 is Rs. 71.415. |SUBJECT: Declaration of NAV",
    "latency": 121.9,
    "lane": "fast"
   }
