@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2027-01-01T15:03+05:30",
+ "updated": "2027-01-01T15:16+05:30",
  "nifty50": {
   "updated": "2026-12-28",
   "symbols": [
@@ -75,22 +75,6 @@
   "items": 81
  },
  "stocks": {
-  "YESBANK": {
-   "summary": "Yes Bank is undergoing major changes, including a potential merger with SMBC and a new investment from J.P. Morgan. The bank also disclosed regulatory actions and updated credit ratings, which have caused its share price to fall recently.",
-   "why": "These events could change who owns the bank and how it is run, which directly affects the value of existing shares. Regulatory penalties or higher borrowing costs could also reduce the bank's profits.",
-   "upside": "A partnership with large international banks like SMBC and J.P. Morgan could strengthen the bank's financial position and reputation.",
-   "downside": "Issuing new shares to raise money could reduce the ownership percentage of current shareholders, and regulatory penalties might lower earnings.",
-   "watch": [
-    "Details of the merger or acquisition deal with SMBC.",
-    "The final terms of the J.P. Morgan investment and any new shares issued.",
-    "Specific penalties or restrictions from the regulatory actions."
-   ],
-   "about": "Yes Bank is a financial services company listed in India's Nifty 500 index.",
-   "basis": "2fcd151cff0b",
-   "items": 13,
-   "updated": "2027-01-01T15:03+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
   "APLAPOLLO": {
    "summary": "APL Apollo Tubes Ltd. reported weak Q3FY27 sales volumes of 7.49 lakh tonnes, down 22% QoQ and 18% YoY, missing estimates by 20%. 9MFY27 volumes fell 8% YoY, indicating a miss against FY27 growth guidance of 15–20%.",
    "why": "Lower sales volumes reduce revenue and can cut profits, affecting shareholder returns.",
@@ -171,6 +155,22 @@
    "updated": "2026-12-31T18:31+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "COALINDIA": {
+   "summary": "Coal India has set up a new subsidiary called CILUP Akshay Urja Limited in Uttar Pradesh for renewable energy projects, holding a 51 percent share. At the same time, the state-owned coal miner reported higher coal production and sales volume for December compared to the previous year.",
+   "why": "Monthly production and sales numbers affect the company's revenue and business activity. Setting up a renewable energy subsidiary also shows the company is moving into new power sources.",
+   "upside": "Higher production and sales volumes compared to last year could support stronger business activity and revenue generation.",
+   "downside": "Higher production may not automatically translate to higher profits if realization prices drop, and production could potentially be lower in other months.",
+   "watch": [
+    "Future monthly coal production and sales numbers",
+    "Progress of the new renewable energy subsidiary in Uttar Pradesh",
+    "Changes in coal realization prices"
+   ],
+   "about": "Coal India Ltd. is a state-owned coal miner in India.",
+   "basis": "c313301c8c68",
+   "items": 3,
+   "updated": "2027-01-01T15:16+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "RKFORGE": {
    "summary": "Ramkrishna Forgings Ltd’s joint venture, Ramkrishna Titagarh Rail Wheels Ltd, has started commercial production at a new wheel plant in Chennai/Tiruvallur with an installed capacity of 228,000 wheels per year. The launch could boost the company’s sales and profit outlook, though the initial ramp‑up may face technical or supply‑chain delays.",
    "why": "The new production line adds a supplementary revenue stream and could increase future earnings for shareholders.",
@@ -218,22 +218,6 @@
    "items": 3,
    "updated": "2026-12-31T13:31+05:30",
    "model": "openai/gpt-oss-20b"
-  },
-  "COALINDIA": {
-   "summary": "Coal India released its production and sales numbers for December. The state-owned miner reported higher coal production and sales volume compared to the same time last year.",
-   "why": "These figures show how much coal the company produced and sold, which affects its revenue and business activity.",
-   "upside": "Higher production and sales volumes could lead to stronger revenue generation.",
-   "downside": "Higher production may not automatically translate to higher profits if realization prices drop, and production might be lower than previous months.",
-   "watch": [
-    "Monthly production and sales updates",
-    "Coal realization prices",
-    "Overall sector performance"
-   ],
-   "about": "Coal India Ltd. is a state-owned coal miner and one of India's 50 largest listed companies.",
-   "basis": "31522eac40c1",
-   "items": 2,
-   "updated": "2027-01-01T12:15+05:30",
-   "model": "gemini-flash-lite-latest"
   },
   "LUPIN": {
    "summary": "PulsEdge flagged that Lupin has launched a new medication, Vortioxetine tablets, in the United States. This could boost foreign sales but faces pricing pressure in the US generic market.",
@@ -426,6 +410,22 @@
    "items": 2,
    "updated": "2026-12-30T18:30+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "YESBANK": {
+   "summary": "PulsEdge flagged that Yes Bank has disclosed regulatory actions and a major deal involving SMBC. The bank is also planning to issue new securities, consider a merger, and sign agreements that could affect its management and control.",
+   "why": "These updates involve significant corporate changes, potential new liabilities, and shifts in ownership that can directly impact shareholder value and the bank's future direction.",
+   "upside": "An investment or deal with a major firm could strengthen the bank's financial position and provide funds for business growth.",
+   "downside": "Regulatory penalties, integration risks from a merger, and unfavorable deal terms could increase costs and hurt earnings.",
+   "watch": [
+    "Details and terms of the SMBC deal",
+    "Updates on regulatory actions and potential penalties",
+    "Plans for issuing new securities and potential mergers"
+   ],
+   "about": "Yes Bank Ltd. is a financial services company operating in the banking sector.",
+   "basis": "82523692b895",
+   "items": 10,
+   "updated": "2027-01-01T15:16+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "RAILTEL": {
    "summary": "Railtel has announced it has secured new business orders and contracts in recent filings. The company highlighted that these new agreements could add to its revenue stream.",
