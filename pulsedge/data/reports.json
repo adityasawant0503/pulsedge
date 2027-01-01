@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2027-01-01T11:01+05:30",
+ "updated": "2027-01-01T11:17+05:30",
  "nifty50": {
   "updated": "2026-12-28",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged Hyundai Motor India’s record annual sales, pushing the auto sector higher. Cement companies Ambuja, ACC and Orient announced a merger, creating a larger player. Escorts reported a drop in tractor sales while Force Motors saw growth, showing mixed signals in auto equipment. ESDS launched a big GPU compute cluster in Sydney, adding a tech boost.",
+  "summary": "PulsEdge flagged that ACC and Ambuja Cements have officially merged, creating a single larger cement entity. In the auto sector, Hyundai reported record annual sales, while Force Motors saw year-on-year growth in December. Meanwhile, Escorts Kubota reported lower tractor sales compared to the same period last year. The market also saw new manufacturing starts in railways and a major green energy partnership.",
   "themes": [
-   "Auto sales surge overall but individual manufacturers show divergent trends",
-   "Cement industry consolidation with Ambuja merging ACC and Orient",
-   "Tech and infrastructure firms announce new capacity and orders"
+   "Major corporate mergers and new manufacturing capacity coming online.",
+   "Mixed performance in the auto sector with both record highs and sales declines.",
+   "Expansion into new global markets and renewable energy partnerships."
   ],
   "watch": [
-   "How smoothly Ambuja, ACC and Orient integrate and affect earnings",
-   "Impact of Delhivery’s biggest client moving logistics in‑house on its volumes",
-   "Whether Hyundai can sustain its record sales and margin growth"
+   "Integration costs and liquidity changes following the ACC-Ambuja merger.",
+   "Whether Hyundai's high sales translate into stable profit margins.",
+   "Ramp-up progress at the new Titagarh rail wheel plant."
   ],
   "date": "2027-01-01",
-  "basis": "8cd94e3ed7e6",
-  "updated": "2027-01-01T10:30+05:30",
-  "model": "openai/gpt-oss-120b",
-  "items": 32
+  "basis": "845e8218cc99",
+  "updated": "2027-01-01T11:17+05:30",
+  "model": "qwen/qwen3.8-27b",
+  "items": 46
  },
  "stocks": {
   "YESBANK": {
@@ -92,20 +92,20 @@
    "model": "gemini-flash-lite-latest"
   },
   "CUPID": {
-   "summary": "Cupid Ltd. shares have fallen sharply, dropping over 50% in three days, even though the company reported record third-quarter profits. The stock is now down significantly from its recent high despite strong business results.",
-   "why": "This matters because the share price has moved away from the company's actual earnings, showing that investor confidence is currently low despite good financial news.",
-   "upside": "The company expects to beat its yearly revenue and profit targets, which could support the business if sales continue to grow.",
-   "downside": "Investors may keep selling the stock because they are skeptical about its value, and the recent entry into the derivatives market has increased volatility.",
+   "summary": "Cupid shares have fallen sharply, dropping 53% in three days after a 7,600% rally, and crashed another 20% after entering the derivatives market, despite a record third‑quarter forecast.",
+   "why": "Shareholders see the stock under pressure as investors remain skeptical even after strong earnings.",
+   "upside": "Record Q3 revenue and profit forecasts could improve the company’s financial health.",
+   "downside": "Panic selling, derivative unwinding and the risk of missing ambitious targets could trigger further price declines.",
    "watch": [
-    "Whether the share price stabilizes after the recent sharp drops",
-    "If the company meets its ambitious yearly revenue and profit targets",
-    "How the stock behaves now that it is part of the futures and options segment"
+    "Q3 FY27 business update release",
+    "Derivative activity and potential liquidity issues",
+    "Market reaction to earnings and guidance"
    ],
-   "about": "Cupid Ltd. is a company in the Fast Moving Consumer Goods sector.",
-   "basis": "0ccc687943bc",
-   "items": 6,
-   "updated": "2027-01-01T10:00+05:30",
-   "model": "qwen/qwen3.8-27b"
+   "about": "Cupid Ltd. is a Fast Moving Consumer Goods company listed on the Nifty 500.",
+   "basis": "d0bf40522c84",
+   "items": 5,
+   "updated": "2027-01-01T11:17+05:30",
+   "model": "openai/gpt-oss-20b"
   },
   "HYUNDAI": {
    "summary": "Hyundai Motor India Ltd. reported a significant jump in December sales to 66,129 units, up from 58,702 units the previous year, and announced its highest-ever annual sales of 8,24,407 units. The company’s sales growth has attracted attention from PulsEdge and analysts.",
@@ -139,6 +139,22 @@
    "updated": "2026-12-31T18:31+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "TITAGARH": {
+   "summary": "Titagarh Rail Systems announced that its joint venture, Ramkrishna Titagarh Rail Wheels, has started commercial production at a new rail wheel manufacturing plant in Tamil Nadu. The facility has an installed capacity to produce 2,28,000 wheels per year.",
+   "why": "This milestone marks the shift from spending money on building the plant to actually making and selling products. It expands the company's local manufacturing capacity for essential railway parts.",
+   "upside": "The new plant could boost future sales and revenue by increasing the supply of locally manufactured rail wheels.",
+   "downside": "There is a risk of execution delays in scaling up production or facing initial margin pressures.",
+   "watch": [
+    "How quickly production ramps up at the new plant",
+    "Updates on sales and revenue from the joint venture",
+    "Any further announcements regarding capacity utilization"
+   ],
+   "about": "Titagarh Rail Systems is a capital goods company operating in the railway manufacturing sector.",
+   "basis": "c82984c0d7db",
+   "items": 3,
+   "updated": "2027-01-01T11:17+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "DATAPATTNS": {
    "summary": "Data Patterns (India) Ltd. has secured a radar system order worth ₹148.17 crore from the Electronics & Radar Development Establishment, boosting its total order book to ₹2,697.83 crore. The company has also bagged new orders and contracts, indicating growing business activity.",
    "why": "For shareholders, larger orders signal potential revenue growth and a stronger order book, which can support future earnings.",
@@ -155,6 +171,38 @@
    "updated": "2026-12-31T13:31+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "ADANIGREEN": {
+   "summary": "Adani Green Energy has entered binding term sheets with TotalEnergies for a significant investment of 1,550 crore rupees in a joint venture. The plans also include adding 1,250 MWAC in assets and developing 7 GWAC of new renewable energy projects.",
+   "why": "This partnership and cash injection matter because they can lower funding costs and speed up large-scale green energy expansion, which helps long-term revenue.",
+   "upside": "Working with a global energy partner could help secure better funding, technology, and execution capabilities for future projects.",
+   "downside": "These term sheets are still preliminary until definitive agreements are signed, and large-scale renewable projects face risks of execution delays.",
+   "watch": [
+    "Signing of definitive agreements with TotalEnergies",
+    "Progress on the planned new renewable projects",
+    "Updates on asset contributions"
+   ],
+   "about": "Adani Green Energy Ltd. operates in the power sector as part of India's large listed companies.",
+   "basis": "30cd166964aa",
+   "items": 2,
+   "updated": "2027-01-01T11:17+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
+  "RKFORGE": {
+   "summary": "Ramkrishna Forgings has announced that its joint venture, Ramkrishna Titagarh Rail Wheels, has started commercial production at a new railway wheel manufacturing plant in Tamil Nadu. This new facility has an installed capacity of 2,28,000 wheels per year.",
+   "why": "Starting production at a joint venture can create new revenue and profit streams for the parent company from the railway sector. However, the success depends on how smoothly the new plant ramps up its operations.",
+   "upside": "The new manufacturing plant could increase future sales and revenue from the railway sector.",
+   "downside": "There are risks of delays in ramping up production to full capacity at the new facility.",
+   "watch": [
+    "Production ramp-up progress at the new plant",
+    "Revenue contributions from the joint venture",
+    "Broader sector trends in the automobile and auto components industry"
+   ],
+   "about": "Ramkrishna Forgings Ltd. operates in the automobile and auto components sector and is part of the Nifty 500 index.",
+   "basis": "479ccc681c5a",
+   "items": 2,
+   "updated": "2027-01-01T11:17+05:30",
+   "model": "gemini-flash-lite-latest"
+  },
   "LUPIN": {
    "summary": "PulsEdge flagged that Lupin has launched a new medication, Vortioxetine tablets, in the United States. This could boost foreign sales but faces pricing pressure in the US generic market.",
    "why": "PulsEdge flagged that the launch may affect the company’s revenue and overall business performance.",
@@ -169,22 +217,6 @@
    "basis": "3cad9abcbc45",
    "items": 2,
    "updated": "2026-12-31T19:30+05:30",
-   "model": "openai/gpt-oss-20b"
-  },
-  "RKFORGE": {
-   "summary": "Ramkrishna Forgings Ltd. has begun commercial production at a new railway wheel plant in Tamil Nadu, created through a joint venture.",
-   "why": "The new facility could add sales and revenue streams for the company.",
-   "upside": "The plant’s operation may boost future sales and revenue.",
-   "downside": "Delays in reaching full production capacity could limit the expected benefits.",
-   "watch": [
-    "Progress of ramp‑up at the new plant",
-    "Capacity utilization of the new plant",
-    "Revenue contribution from the railway sector"
-   ],
-   "about": "Ramkrishna Forgings Ltd. is an automobile and auto components company.",
-   "basis": "c3a8355e2e0d",
-   "items": 1,
-   "updated": "2027-01-01T11:01+05:30",
    "model": "openai/gpt-oss-20b"
   },
   "IRFC": {
@@ -443,22 +475,6 @@
    "updated": "2027-01-01T08:45+05:30",
    "model": "qwen/qwen3.8-27b"
   },
-  "BDL": {
-   "summary": "Bharat Dynamics Ltd. is the main maker of the Astra MK II missiles, which the Indian Air Force plans to start using by March 2027. This new missile has a longer range of 250 kilometers.",
-   "why": "If the company successfully builds and delivers these missiles, it could lead to steady income from long-term manufacturing contracts.",
-   "upside": "Securing these long-term orders could provide stable revenue for several years.",
-   "downside": "Delays in testing or government approval processes could push the expected income further into the future.",
-   "watch": [
-    "Updates on missile testing progress",
-    "Official announcements about the March 2027 start date",
-    "Changes in defense procurement timelines"
-   ],
-   "about": "Bharat Dynamics Ltd. is a capital goods company that manufactures defense equipment, including missiles.",
-   "basis": "5cc36f75c329",
-   "items": 2,
-   "updated": "2026-12-30T11:15+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
   "KPIL": {
    "summary": "Kalpataru Projects International has secured new contracts worth ₹1,837 crores for power and building projects. This brings its total order inflows for the fiscal year 2027 to ₹31,000 crores.",
    "why": "A larger backlog of secured work suggests the company has a steady stream of future revenue, which can support its financial performance.",
@@ -524,20 +540,20 @@
    "model": "openai/gpt-oss-20b"
   },
   "HONASA": {
-   "summary": "Honasa Consumer Ltd. has announced acquisitions of a majority stake in Fang Oral and a 26% stake in Couch Commerce. These moves aim to expand its product range and reach more customers. The company has filed the details with the exchange.",
-   "why": "Shareholders should be aware that acquisitions can grow the business but also add costs and integration work.",
-   "upside": "Successful integration could increase sales and broaden the customer base.",
-   "downside": "Integration challenges or overpayment could hurt earnings.",
+   "summary": "Honasa Consumer Ltd. is expanding its business through new acquisitions. The company announced plans to buy a majority stake in oral care brand Fang Oral and increase its stake in Couch Commerce Private Limited.",
+   "why": "Corporate acquisitions can change how a company grows and spends its money. This matters for shareholders because buying new businesses involves costs and integration efforts.",
+   "upside": "These acquisitions could help the company sell more types of products and reach new customers.",
+   "downside": "Acquisitions can be expensive, and they carry risks of integration and potential dilution of earnings.",
    "watch": [
-    "Progress of integrating Fang Oral and Couch Commerce into Honasa’s operations",
-    "Financial impact of the ₹85 crore consideration for Couch Commerce",
-    "Any regulatory approvals or antitrust reviews related to the acquisitions"
+    "The progress of the Fang Oral acquisition",
+    "The integration of Couch Commerce Private Limited",
+    "Overall performance of the Fast Moving Consumer Goods sector"
    ],
-   "about": "",
-   "basis": "d6708bb8c467",
-   "items": 4,
-   "updated": "2026-12-30T12:46+05:30",
-   "model": "openai/gpt-oss-20b"
+   "about": "Honasa Consumer Ltd. is a fast-moving consumer goods company listed on the Nifty 500 index.",
+   "basis": "35af82a28ae7",
+   "items": 3,
+   "updated": "2027-01-01T11:17+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "PRESTIGE": {
    "summary": "Prestige Estates Projects Ltd. has announced agreements to acquire partnership interests in Nexgrid Data Ventures and Nexgrid Realtors. It also disclosed a broader acquisition agreement that could expand its project portfolio. The company is in the realty sector and part of the Nifty 500.",
@@ -840,22 +856,6 @@
    "updated": "2026-12-31T17:02+05:30",
    "model": "gemini-flash-lite-latest"
   },
-  "POWERGRID": {
-   "summary": "Power Grid Corporation of India has announced it is acquiring Humnabad Power Transmission Limited. The company also set a record date for an upcoming corporate action, which determines who gets benefits like dividends.",
-   "why": "Buying another company can help grow the business and increase assets, but it also brings risks like high costs to merge the two operations.",
-   "upside": "The acquisition could increase Power Grid’s asset base and earnings if the integration goes smoothly.",
-   "downside": "Integration costs for the new acquisition could be high, and the deal might be small or not central to the main business.",
-   "watch": [
-    "Details on the size and cost of the Humnabad Power Transmission acquisition",
-    "The outcome of the upcoming corporate action tied to the record date",
-    "How the Energy sector index performs in the coming days"
-   ],
-   "about": "Power Grid is a power transmission company and one of India's 50 largest listed companies.",
-   "basis": "7f8e96a73bab",
-   "items": 3,
-   "updated": "2026-12-31T21:30+05:30",
-   "model": "qwen/qwen3.8-27b"
-  },
   "LT": {
    "summary": "Larsen & Toubro has finished transferring its data center and cloud services business to Vyoma.AI for 1,275 crore rupees. It also sold its entire stake in L&T Network Services Private Limited to Vyoma for 15.71 crore rupees.",
    "why": "Selling parts of a business can change how a company makes its money and affect its future earnings.",
@@ -918,6 +918,21 @@
    "items": 3,
    "updated": "2026-12-30T13:46+05:30",
    "model": "openai/gpt-oss-20b"
+  },
+  "POWERGRID": {
+   "summary": "Power Grid Corporation of India has announced plans to acquire another company, along with the specific purchase of Humnabad Power Transmission. These moves involve expanding its business and adding to its asset base.",
+   "why": "This matters to shareholders because buying new companies can help the business grow and increase earnings, though integration costs could be high.",
+   "upside": "The acquisitions could successfully increase Power Grid's asset base and earnings.",
+   "downside": "Integration costs for the new deals could be high, and the acquisitions might turn out to be small or non-core.",
+   "watch": [
+    "Details on the cost and size of the recent acquisitions",
+    "Progress on integrating Humnabad Power Transmission"
+   ],
+   "about": "Power Grid Corporation of India is one of India's 50 largest listed companies operating in the power sector.",
+   "basis": "fed4816ce201",
+   "items": 2,
+   "updated": "2027-01-01T11:17+05:30",
+   "model": "gemini-flash-lite-latest"
   },
   "DRREDDY": {
    "summary": "PulsEdge flagged a regulatory action received by Dr. Reddy's Laboratories. The company has been notified of an order that could affect product sales or incur penalties. The healthcare sector index fell slightly in recent sessions.",
