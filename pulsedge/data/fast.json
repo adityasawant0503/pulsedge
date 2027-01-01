@@ -1,6 +1,6 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2027-01-01T12:20:32+05:30",
+ "updated": "2027-01-01T12:21:01+05:30",
  "items": [
   {
    "id": "61a77f69bd0958e7",
@@ -34,6 +34,37 @@
    "check": "",
    "original": "Statement of utilization of issue proceeds |SUBJECT: Statement of utilization of issue proceeds",
    "latency": 143.0,
+   "lane": "fast"
+  },
+  {
+   "id": "db1bb18561df8656",
+   "time": "2027-01-01T12:17:55+05:30",
+   "headline": "Mrs Bectors Food Specialities Shares: Motilal Oswal sees 17% returns in FMCG stock as firm targets 2x revenue by 2031",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/mrs-bectors-food-specialities-shares-motilal-oswal-sees-17-returns-in-fmcg-stock-as-firm-targets-2x-revenue-by-2031-11798785339335.html",
+   "section": "news",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "FMCG"
+   ],
+   "impact": 20,
+   "confidence": 60,
+   "category": "Brokerage Report",
+   "action": "",
+   "reason": [
+    "Based on a broker target and long-term revenue ambitions."
+   ],
+   "risks": [
+    "Long-term targets may not materialize as guided."
+   ],
+   "plain": "A brokerage firm predicts a food company's shares could rise based on long-term growth targets.",
+   "why": "Brokerage reports reflect opinions rather than confirmed earnings changes, so skipping them avoids short-term noise.",
+   "check": "",
+   "original": "Motilal Oswal said that Mrs Bectors Food Specialities has set an ambition to double revenue by 2031, implying a 15% CAGR, in line with its guidance of mid-teen growth. It said that the coimpany is building a bakery-led brand and that margin levers are in place.&nbsp;",
+   "latency": 186.6,
    "lane": "fast"
   },
   {
@@ -2726,33 +2757,6 @@
      "delay": 900
     }
    }
-  },
-  {
-   "id": "2d8f5d9b3a34481e",
-   "time": "2027-01-01T09:48:09+05:30",
-   "headline": "Landmark Property Development Company Limited",
-   "source": "NSE Announcements",
-   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_2778_WebXMLFile_20270101_094808590.xml",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 100,
-   "category": "Corporate Governance",
-   "action": "",
-   "reason": [
-    "Routine regulatory intimation regarding trading window closure."
-   ],
-   "risks": [],
-   "plain": "The company announced a routine temporary closure of its trading window for insiders.",
-   "why": "This is a standard compliance procedure with no impact on business operations, sales, or profits.",
-   "check": "",
-   "original": "LANDMARK PROPERTY DEVELOPMENT COMPANY LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-   "latency": 33.6,
-   "lane": "fast"
   }
  ]
 }
