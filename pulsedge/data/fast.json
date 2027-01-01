@@ -1,7 +1,39 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2027-01-01T11:28:57+05:30",
+ "updated": "2027-01-01T11:34:01+05:30",
  "items": [
+  {
+   "id": "6943bfdaa837f341",
+   "time": "2027-01-01T11:33:46+05:30",
+   "headline": "EICHER MOTORS: (MOTORCYCLE) DECEMBER TOTAL SALES 151474 UNITS VS 103574 UNITS (YOY); EST 131000",
+   "source": "RedBox Global India",
+   "url": "https://t.me/Indiaredboxglobal/12772",
+   "section": "trading",
+   "call": "ignore",
+   "horizon": "swing",
+   "direction": "mixed",
+   "tickers": [
+    {
+     "symbol": "EICHERMOT",
+     "direction": "up"
+    }
+   ],
+   "sectors": [],
+   "impact": 15,
+   "confidence": 30,
+   "category": "Low importance",
+   "action": "No action",
+   "reason": [
+    "Keyword rules (AI classification is off)"
+   ],
+   "risks": [],
+   "plain": "",
+   "why": "It names a listed company, but nothing in it usually moves a share price.",
+   "check": "",
+   "original": "EICHER MOTORS: (MOTORCYCLE) DECEMBER TOTAL SALES 151474 UNITS VS 103574 UNITS (YOY); EST 131000",
+   "latency": 15.9,
+   "lane": "fast"
+  },
   {
    "id": "b17f88747d030616",
    "time": "2027-01-01T11:26:35+05:30",
@@ -2688,36 +2720,6 @@
    "why": "General market chatter and live updates do not provide specific company data needed to evaluate fundamental changes.",
    "check": "",
    "original": "Stock Market Live Updates: Sensex trades choppy, Nifty below 25,300; realty, media stocks slip",
-   "lane": "fast"
-  },
-  {
-   "id": "9bd791c52b7e8f29",
-   "time": "2027-01-01T07:27:46+05:30",
-   "headline": "Stock Market Live Updates: Sensex falls over 100 pts, Nifty below 25,250; all sectors in red",
-   "source": "ET Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms",
-   "section": "trading",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "down",
-   "tickers": [],
-   "sectors": [
-    "Broad Market"
-   ],
-   "impact": 20,
-   "confidence": 50,
-   "category": "Live Blog",
-   "action": "",
-   "reason": [
-    "Routine live blog updates on market indices trading lower."
-   ],
-   "risks": [
-    "Live blog noise."
-   ],
-   "plain": "Major stock market indices opened lower with all key sectors trading in negative territory.",
-   "why": "General market ticks fluctuate constantly and do not represent standalone corporate news.",
-   "check": "",
-   "original": "Stock Market Live Updates: Sensex falls over 100 pts, Nifty below 25,250; all sectors in red",
    "lane": "fast"
   }
  ]
