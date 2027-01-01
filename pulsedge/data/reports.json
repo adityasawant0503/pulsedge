@@ -1,6 +1,6 @@
 {
  "note": "AI-written plain-English reports from PulsEdge's own feed, shown in the terminal's search. Educational information, not investment advice.",
- "updated": "2027-01-01T16:00+05:30",
+ "updated": "2027-01-01T16:31+05:30",
  "nifty50": {
   "updated": "2026-12-28",
   "symbols": [
@@ -57,22 +57,22 @@
   ]
  },
  "today": {
-  "summary": "PulsEdge flagged a mix of sales dips and new production starts. Steel maker APL Apollo reported a sharp drop in Q3 sales volume, missing its growth targets. Coal India posted higher production and sales for December, while a joint venture of Titagarh Rail Systems began commercial production of rail wheels. Adani Green Energy announced a large partnership with TotalEnergies and Hyundai Motor India revealed record annual sales.",
+  "summary": "PulsEdge flagged a sharp drop in steel sales for APL Apollo, which missed its growth targets for the year. In contrast, Indian Bank reported strong growth in loans and deposits, while Coal India saw higher production and sales volumes. Hyundai Motor India also announced its highest-ever annual sales figures.",
   "themes": [
-   "Steel and automotive sales falling",
-   "New rail wheel production capacity",
-   "Renewable energy partnership"
+   "Mixed results in the metals sector with steel volumes falling but coal output rising",
+   "Strong growth in banking and auto sectors driven by higher loans and vehicle sales",
+   "New manufacturing capacity coming online in railways and chemicals"
   ],
   "watch": [
-   "APL Apollo’s potential earnings revision",
-   "Titagarh Rail Wheels ramp‑up to full capacity",
-   "Adani Green Energy project execution delays"
+   "Whether APL Apollo's low sales lead to lower profit estimates",
+   "How Indian Bank manages margins as loan growth outpaces deposit growth",
+   "Execution risks for new rail wheel and chemical manufacturing plants"
   ],
   "date": "2027-01-01",
-  "basis": "f756fdddc9b5",
-  "updated": "2027-01-01T13:00+05:30",
-  "model": "openai/gpt-oss-20b",
-  "items": 81
+  "basis": "e39f76314fea",
+  "updated": "2027-01-01T16:31+05:30",
+  "model": "qwen/qwen3.8-27b",
+  "items": 129
  },
  "stocks": {
   "APLAPOLLO": {
@@ -235,6 +235,22 @@
    "updated": "2026-12-31T19:30+05:30",
    "model": "openai/gpt-oss-20b"
   },
+  "INDIANB": {
+   "summary": "Indian Bank reported strong year‑on‑year growth, with total business up 14.9%, deposits up 12.8% and advances up 17.5% as of December 2026. The financials sector rose 1.3% in the last session but fell 0.6% over the past five sessions.",
+   "why": "Higher loan and deposit growth can boost the bank’s core income and profitability, but slower deposit growth relative to loans may squeeze margins.",
+   "upside": "If deposit growth catches up with loan growth, the bank’s margins could improve.",
+   "downside": "If deposit growth continues to lag behind loan growth, margins could be pressured.",
+   "watch": [
+    "Deposit growth versus loan growth trends",
+    "Core income and profitability in the next earnings release",
+    "Movement of the Financials sector index"
+   ],
+   "about": "Indian Bank provides banking and financial services in India.",
+   "basis": "5f12e86d3722",
+   "items": 1,
+   "updated": "2027-01-01T16:31+05:30",
+   "model": "openai/gpt-oss-120b"
+  },
   "IRFC": {
    "summary": "IRFC signed new loan agreements worth ₹8,000 crore with NTPC Mining and Sinnar Thermal. These deals add to the company's total assets and expected future interest income.",
    "why": "For share owners, these loans represent potential future earnings from interest payments, provided the borrowers repay the money as agreed.",
@@ -394,22 +410,6 @@
    "items": 1,
    "updated": "2027-01-01T02:13+05:30",
    "model": "openai/gpt-oss-120b"
-  },
-  "GMRAIRPORT": {
-   "summary": "GMR Airports Ltd. saw a large block deal on 30 December 2026: GVL Investments bought 340 lakh shares for ₹90.9 each, while Varalakshmi Enterprises sold the same number of shares at the same price. Both trades were worth about ₹309 crore.",
-   "why": "Shareholders should note that big investors buying or selling can reflect confidence or concerns, but a single trade does not show a clear trend.",
-   "upside": "If the buyer’s purchase is seen as a sign of confidence, it could support the stock.",
-   "downside": "If the seller’s trade signals a lack of confidence, it could weigh on the stock.",
-   "watch": [
-    "Any further block deals involving GMR Airports.",
-    "Price movement around the ₹90.9 level.",
-    "Announcements of new airport projects or regulatory changes."
-   ],
-   "about": "",
-   "basis": "2e91b4a631b6",
-   "items": 2,
-   "updated": "2026-12-30T18:30+05:30",
-   "model": "openai/gpt-oss-20b"
   },
   "YESBANK": {
    "summary": "Yes Bank has recently disclosed regulatory actions, a credit rating update, plans to issue securities, and possible merger talks. Its shares fell after a board‑approved deal and a large investment from JP Morgan was announced.",
