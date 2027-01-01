@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01T12:01:04+05:30",
+ "updated": "2027-01-01T12:16:00+05:30",
  "summary": {
-  "calls": 6347,
-  "scored_calls": 3142,
+  "calls": 6349,
+  "scored_calls": 3144,
   "wrong_company": 1005,
   "d1": {
    "scored": 3027,
@@ -32,7 +32,7 @@
    "name": "RedBox Act verdicts",
    "rule": "An Act (buy or sell) verdict on a stock whose news came from RedBox Global India.",
    "registered": "2026-12-15T14:00:00+05:30",
-   "calls": 45,
+   "calls": 46,
    "d1": {
     "scored": 28,
     "hits": 14,
@@ -71,6 +71,36 @@
   }
  ],
  "calls": [
+  {
+   "id": "fa0b75290c326ca0",
+   "symbol": "COALINDIA",
+   "time": "2027-01-01T12:07:37+05:30",
+   "call": "watch",
+   "dir": "up",
+   "scored": true,
+   "source": "NSE Announcements",
+   "headline": "Coal India Limited: Provisional Production and Off-take Performance of CIL and Subsidiary Companies for the month of December 26 and Progressive December 26. |S",
+   "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_01012027120717_Production.pdf",
+   "alert_px": 386.4,
+   "alert_move": -0.16,
+   "alert_at": "2027-01-01T12:15:35+05:30",
+   "alert_delay": 900
+  },
+  {
+   "id": "fc64e91b077731aa",
+   "symbol": "COALINDIA",
+   "time": "2027-01-01T12:03:04+05:30",
+   "call": "buy",
+   "dir": "up",
+   "scored": true,
+   "source": "RedBox Global India",
+   "headline": "COAL INDIA: DEC COAL PRODUCTION AT 82.2MT VS 75.7MT YOY; OFFTAKE AT 76.6MT VS 66MT YOY",
+   "url": "https://t.me/Indiaredboxglobal/12780",
+   "alert_px": 386.1,
+   "alert_move": -0.23,
+   "alert_at": "2027-01-01T12:04:03+05:30",
+   "alert_delay": 900
+  },
   {
    "id": "2699007054e5c01b",
    "symbol": "APLAPOLLO",
