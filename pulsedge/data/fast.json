@@ -1,7 +1,41 @@
 {
  "note": "Posts from the fastest sources, sorted within about a minute of appearing (pulsedge-bot/fast_lane.py). The terminal shows them until the 15-minute news run adds them to feed.json.",
- "updated": "2027-01-01T08:48:12+05:30",
+ "updated": "2027-01-01T08:51:12+05:30",
  "items": [
+  {
+   "id": "0cddffec02608859",
+   "time": "2027-01-01T08:48:06+05:30",
+   "headline": "China’s new trade rules from January 1, 2027: Which sectors and stocks could gain or lose? | Full list",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/chinas-new-trade-rules-from-january-1-2027-which-sectors-and-stocks-could-be-affected-check-winners-losers-l-11798772566055.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "positional",
+   "direction": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Exports",
+    "Imports"
+   ],
+   "impact": 20,
+   "confidence": 40,
+   "category": "Policy",
+   "action": "Monitor specific tariff line items for direct impact on export-heavy sectors.",
+   "reason": [
+    "China reducing tariffs on 936 categories may benefit Indian exporters of those specific goods.",
+    "No specific Indian listed company is named, and the net effect on Indian imports/exports is complex and sector-specific."
+   ],
+   "risks": [
+    "Retaliatory measures from other trade partners.",
+    "Implementation details may differ from the announcement."
+   ],
+   "plain": "China plans to lower taxes on many imported goods starting next year.",
+   "why": "This could help Indian companies that sell those specific products to China, but it is too broad to affect one stock clearly.",
+   "check": "Look for which specific Indian products are on the list of lowered tariffs.",
+   "original": "China new trade rules from January 1: China has announced to reduce provisional import tariffs on 936 product categories. This will benefit several Indian exporters from sectors like pharma, chemicals, steel, and shrimp. Take a look at the stocks that may benefit from China's new trade policy.&nbsp;",
+   "latency": 186.0,
+   "lane": "fast"
+  },
   {
    "id": "6f7e801393346f5d",
    "time": "2027-01-01T08:47:30+05:30",
@@ -41,6 +75,39 @@
    "latency": 42.4,
    "lane": "fast",
    "checked": "unclear price direction"
+  },
+  {
+   "id": "ba74564f17c04480",
+   "time": "2027-01-01T08:46:59+05:30",
+   "headline": "US markets today: Why did Nasdaq, Dow Jones and S&P 500 end 2026 in red? 3 key factors behind Wall Street's sell-off",
+   "source": "Mint Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-why-did-nasdaq-dow-jones-and-s-p-500-end-2026-in-red-3-key-factors-behind-wall-streets-selloff-11798771720439.html",
+   "section": "macro",
+   "call": "ignore",
+   "horizon": "intraday",
+   "direction": "down",
+   "tickers": [],
+   "sectors": [
+    "Global Markets"
+   ],
+   "impact": 10,
+   "confidence": 50,
+   "category": "Market Sentiment",
+   "action": "Observe opening sentiment in Indian markets for any spillover from global tech weakness.",
+   "reason": [
+    "US markets ended the year with a decline, driven by tech sector weakness.",
+    "This is general market color with no specific new information affecting individual Indian stocks directly."
+   ],
+   "risks": [
+    "Global risk-off sentiment could dampen Indian market open.",
+    "Tech-heavy Indian stocks might see minor pressure."
+   ],
+   "plain": "American stock markets fell on the last day of the year.",
+   "why": "This shows global investors were cautious, which might make Indian markets start the new year slightly lower, but it does not change any specific company's business.",
+   "check": "Check how Indian tech stocks open compared to the previous day's close.",
+   "original": "US markets today: The Dow Jones Industrial Average declined 0.88% to close at 49,520.78 on Thursday, December 31. The S&amp;P 500 dropped 0.90% to 7,265.61, while the technology-heavy Nasdaq Composite fell 0.96% to 24,493.17.",
+   "latency": 253.0,
+   "lane": "fast"
   },
   {
    "id": "7a3b69c5e0c1dbd6",
@@ -2241,60 +2308,6 @@
    "why": "Standard reporting requirement.",
    "check": "",
    "original": "SENSEXADD : DSP Asset Managers Private Limited has informed the Exchange that the Net Asset Value (per unit) of DSP Mutual Fund - DSP S&P BSE Sensex ETF as on December 30, 2026 is Rs. 84.2893. |SUBJECT: Declaration of NAV",
-   "latency": 121.9,
-   "lane": "fast"
-  },
-  {
-   "id": "0003f553e962ec35",
-   "time": "2026-12-31T18:34:00+05:30",
-   "headline": "DSP Mutual Fund - DSP Nifty Healthcare ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Corporate Action",
-   "action": "",
-   "reason": [
-    "Routine NAV disclosure for a mutual fund scheme."
-   ],
-   "risks": [],
-   "plain": "A mutual fund published its daily net asset value.",
-   "why": "Routine fund accounting update.",
-   "check": "",
-   "original": "HEALTHADD : DSP Asset Managers Private Limited has informed the Exchange that the Net Asset Value (per unit) of DSP Mutual Fund - DSP Nifty Healthcare ETF as on December 30, 2026 is Rs. 19.3546. |SUBJECT: Declaration of NAV",
-   "latency": 121.9,
-   "lane": "fast"
-  },
-  {
-   "id": "3213cff7d0140561",
-   "time": "2026-12-31T18:34:00+05:30",
-   "headline": "DSP Mutual Fund - DSP Nifty FMCG ETF",
-   "source": "NSE Announcements",
-   "url": "",
-   "section": "news",
-   "call": "ignore",
-   "horizon": "intraday",
-   "direction": "mixed",
-   "tickers": [],
-   "sectors": [],
-   "impact": 0,
-   "confidence": 0,
-   "category": "Corporate Action",
-   "action": "",
-   "reason": [
-    "Routine NAV disclosure for a mutual fund scheme."
-   ],
-   "risks": [],
-   "plain": "A mutual fund shared its daily net asset value.",
-   "why": "Standard disclosure for fund investors.",
-   "check": "",
-   "original": "FMCGADD : DSP Asset Managers Private Limited has informed the Exchange that the Net Asset Value (per unit) of DSP Mutual Fund - DSP Nifty FMCG ETF as on December 30, 2026 is Rs. 46.9778. |SUBJECT: Declaration of NAV",
    "latency": 121.9,
    "lane": "fast"
   }
